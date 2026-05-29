@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "용인시제11선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154528",
+      "name": "엄교섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4135/Hb100154528/gicho/thumbnail.100154528.JPG?ver=1991124",
+      "birth": "19660210",
+      "gender": "남",
+      "age": 60,
+      "job": "개인사업자",
+      "edu": [
+        "연세대학교 정경대학원 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(전)경기도의회의원",
+        "(현)더불어민주당 당대표 특보단(특별보좌역)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,183만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,602만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100154528/byeonguk/20260514102330929_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100154528/byeonguk/20260514102331013_5.PDF"
+      ],
+      "addr": "경기도 용인시 처인구 학산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100154528/hakruk/20260423153005004_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100154528/gyungruk/20260514102331252_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163958",
+      "name": "기주옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4135/Hb100163958/gicho/thumbnail.100163958.JPG?ver=2108328",
+      "birth": "19871104",
+      "gender": "여",
+      "age": 38,
+      "job": "용인시의회의원",
+      "edu": [
+        "연세대학교 대학원 졸업(지역학석사)"
+      ],
+      "career": [
+        "(현)용인시의회의원",
+        "(전)IT 스타트업 아드리엘 본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 209만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,782만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 용인시 기흥구 동백중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100163958/hakruk/20260512155137768_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100163958/gyungruk/20260514165457085_1.PDF"
+      ]
+    }
+  ]
+}

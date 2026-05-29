@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "파주시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160436",
+      "name": "이종춘",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100160436/gicho/thumbnail.100160436.JPEG?ver=2164957",
+      "birth": "19660815",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "경민대학(현 경민대학교) 인터넷비즈니스과 졸업"
+      ],
+      "career": [
+        "(전)파주시 재정경제실장(3급)",
+        "(전)파주시 자치행정국장(4급)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "9억 1,791만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,233만원",
+        "체납": "83만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100160436/junkwa/20260324171127982_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100160436/byeonguk/20260511200233643_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100160436/byeonguk/20260511200233742_5.PDF"
+      ],
+      "addr": "경기도 파주시 독암길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100160436/hakruk/20260324171128093_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100160436/gyungruk/20260511200234103_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155791",
+      "name": "한규민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100155791/gicho/thumbnail.100155791.JPEG?ver=1997565",
+      "birth": "19980115",
+      "gender": "남",
+      "age": 28,
+      "job": "정당인",
+      "edu": [
+        "한국외국어대학교 대학원 이어이문학과 졸업(문학석사)"
+      ],
+      "career": [
+        "(전)자유기업원 연구원",
+        "(현)국민의힘 파주시을 당원협의회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 111만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "327만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155791/byeonguk/20260513215342625_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155791/byeonguk/20260513215342727_5.PDF"
+      ],
+      "addr": "경기도 파주시 후곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155791/hakruk/20260223174115103_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155791/gyungruk/20260513215343042_8.PDF"
+      ]
+    }
+  ]
+}

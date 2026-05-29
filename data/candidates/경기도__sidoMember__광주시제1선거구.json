@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "광주시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155319",
+      "name": "최보라",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100155319/gicho/thumbnail.100155319.JPG?ver=1993890",
+      "birth": "19851009",
+      "gender": "여",
+      "age": 40,
+      "job": "SK하이닉스 반도체 TL",
+      "edu": [
+        "연세대학교 반도체시스템공학부 반도체인프라및환경융합공학전공 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 경기도당 노동위원회 부위원장",
+        "(전)전국금속노동조합연맹 비상근 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 4,841만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 5,531만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광주시 중앙로175번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100155319/hakruk/20260220175348465_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100155319/gyungruk/20260512165817058_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162083",
+      "name": "김동균",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100162083/gicho/thumbnail.100162083.JPG?ver=2042470",
+      "birth": "19800208",
+      "gender": "남",
+      "age": 46,
+      "job": "저스트모던 대표",
+      "edu": [
+        "동원대학교 사회복지학과 재학중"
+      ],
+      "career": [
+        "(현)사단법인 한국효도회 경기도 광주시지역회 회장",
+        "(현)국민의힘 광주시갑 당원협의회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,000만원",
+        "체납": "23만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100162083/junkwa/20260410104023805_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100162083/byeonguk/20260513181420338_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100162083/byeonguk/20260513181420439_5.PDF"
+      ],
+      "addr": "경기도 광주시 경안천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100162083/hakruk/20260410104023905_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100162083/gyungruk/20260513181420759_9.PDF"
+      ]
+    }
+  ]
+}

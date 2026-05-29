@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "남양주시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161787",
+      "name": "김창식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100161787/gicho/thumbnail.100161787.JPG?ver=2103237",
+      "birth": "19600830",
+      "gender": "남",
+      "age": 65,
+      "job": "경기도의회의원",
+      "edu": [
+        "한국방송통신대학교 농학과 재학중"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)더불어민주당 사회복지특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 607만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,143만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161787/byeonguk/20260511155751276_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161787/byeonguk/20260511155751376_5.PDF"
+      ],
+      "addr": "경기도 남양주시 별내4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161787/hakruk/20260406161821421_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161787/gyungruk/20260511155751746_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156254",
+      "name": "류상근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100156254/gicho/thumbnail.100156254.JPG?ver=2000326",
+      "birth": "19611203",
+      "gender": "남",
+      "age": 64,
+      "job": "법무법인(로펌) 씨케이 법무이사",
+      "edu": [
+        "경희대학교 경영대학원 경영학 석사"
+      ],
+      "career": [
+        "(전)경희대학교 경영대학원 총학생회장",
+        "(전)별내동 아파트연합회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 4,263만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,517만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156254/junkwa/20260225170004412_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156254/byeonguk/20260513101823000_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156254/byeonguk/20260513101823106_5.PDF"
+      ],
+      "addr": "경기도 남양주시 순화궁로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156254/hakruk/20260225170004551_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156254/gyungruk/20260513101823379_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "수원시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160197",
+      "name": "채명기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100160197/gicho/thumbnail.100160197.JPG?ver=2021303",
+      "birth": "19660205",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "아주대학교 공공정책대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전) 제11대,제12대 수원시의회의원",
+        "(전) 더불어민주당 경기도당 수원시의회 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 5,588만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "928만원",
+        "체납": "280만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100160197/junkwa/20260323172610683_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100160197/byeonguk/20260514191011785_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100160197/byeonguk/20260514191011864_6.PDF"
+      ],
+      "addr": "경기도 수원시 영통구 봉영로1744번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100160197/hakruk/20260323172610782_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100160197/gyungruk/20260514191012174_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159175",
+      "name": "이필근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100159175/gicho/thumbnail.100159175.JPG?ver=2019634",
+      "birth": "19581027",
+      "gender": "남",
+      "age": 67,
+      "job": "사업가",
+      "edu": [
+        "아주대학교 공공정책대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)수원시 권선구청장",
+        "(전)수원시컨벤션센터 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 1,424만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,607만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100159175/byeonguk/20260514191454035_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100159175/byeonguk/20260514191454125_4.PDF"
+      ],
+      "addr": "경기도 수원시 영통구 광교중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100159175/hakruk/20260320142823246_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100159175/gyungruk/20260514191454384_7.PDF"
+      ]
+    }
+  ]
+}

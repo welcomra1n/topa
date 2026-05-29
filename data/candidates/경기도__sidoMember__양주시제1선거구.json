@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "양주시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163333",
+      "name": "채정선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4116/Hb100163333/gicho/thumbnail.100163333.JPG?ver=2100106",
+      "birth": "19700415",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "서울여자대학교 일반대학원 박사과정 재학중(사회복지 전공)"
+      ],
+      "career": [
+        "(전)양주시옥정종합사회복지관 관장",
+        "(전)양주시지역사회보장협의체 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 4,891만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,653만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 양주시 백석읍 호명로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163333/hakruk/20260513171752509_6.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163333/gyungruk/20260513171752822_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163074",
+      "name": "이영주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4116/Hb100163074/gicho/thumbnail.100163074.JPG?ver=2095413",
+      "birth": "19800229",
+      "gender": "남",
+      "age": 46,
+      "job": "경기도의원",
+      "edu": [
+        "명지대학교 대학원 지방행정학과 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(현)경기도의원",
+        "(현)국민의힘 약자와의 동행위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "39억 8,689만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,782만원",
+        "체납": "30만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163074/byeonguk/20260513173513022_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163074/byeonguk/20260513173513111_7.PDF"
+      ],
+      "addr": "경기도 양주시 백석읍 기산로471번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163074/hakruk/20260428111934818_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163074/gyungruk/20260513173513472_11.PDF"
+      ]
+    }
+  ]
+}

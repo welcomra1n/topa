@@ -1,0 +1,157 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "오산시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160337",
+      "name": "김상미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4127/Hb100160337/gicho/thumbnail.100160337.JPG?ver=2022850",
+      "birth": "19780201",
+      "gender": "여",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 테크노경영대학원 글로벌경영학과 석사과정 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 오산시지역위원회 을지키는민생실천위원회 위원장",
+        "(현)더불어민주당 경기도당 을지키는민생실천위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 5,501만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 5,886만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 오산시 경기대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100160337/hakruk/20260324144506600_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100160337/gyungruk/20260514184913630_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163649",
+      "name": "정윤영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4127/Hb100163649/gicho/thumbnail.100163649.JPG?ver=2104229",
+      "birth": "19771224",
+      "gender": "남",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "단국대학교 행정법무대학원 사회복지학과 중퇴(2022년03월01일~2022년09월30일)"
+      ],
+      "career": [
+        "(전)국회사무처 선임비서관(5급상당,안민석의원실)",
+        "(현)더불어민주당 경기도당 탄소중립특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "17억 5,427만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,507만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100163649/junkwa/20260508133914096_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100163649/byeonguk/20260514100709970_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100163649/byeonguk/20260514100710036_2.PDF"
+      ],
+      "addr": "경기도 오산시 내삼미로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100163649/hakruk/20260508133914129_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100163649/gyungruk/20260514100710407_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162882",
+      "name": "조미선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4127/Hb100162882/gicho/thumbnail.100162882.JPG?ver=2076290",
+      "birth": "19910613",
+      "gender": "여",
+      "age": 34,
+      "job": "오산시의회의원",
+      "edu": [
+        "서던캘리포니아 대학교 졸업(예술학사, 2012.08-2015.12)"
+      ],
+      "career": [
+        "(현)국제로타리3750지구 통역위원회 위원",
+        "(현)국민의힘 중앙차세대 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 3,354만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 4,517만원",
+        "체납": "208만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 오산시 원당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100162882/hakruk/20260424140608465_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100162882/gyungruk/20260514185145376_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158317",
+      "name": "박창선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4127/Hb100158317/gicho/thumbnail.100158317.JPG?ver=2012383",
+      "birth": "19690525",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "단국대학교 행정법무대학원 졸업[사회복지학석사(사회복지)]"
+      ],
+      "career": [
+        "(전) 국민의힘 경기도당 부위원장",
+        "(현) 오산시 풋살연맹 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 5,638만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,381만원",
+        "체납": "19만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100158317/byeonguk/20260514185429660_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100158317/byeonguk/20260514185429757_2.PDF"
+      ],
+      "addr": "경기도 오산시 동부대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100158317/hakruk/20260316114453751_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100158317/gyungruk/20260514185430116_6.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성남시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157803",
+      "name": "정연화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100157803/gicho/thumbnail.100157803.JPEG?ver=2009206",
+      "birth": "19590726",
+      "gender": "여",
+      "age": 66,
+      "job": "성남시의회의원",
+      "edu": [
+        "서정대학교 사회복지상담과 졸업"
+      ],
+      "career": [
+        "(전)사)한국외식업중앙회 경기도교육원장",
+        "(현)성남시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 3,733만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,741만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 분당구 장미로100번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100157803/hakruk/20260515164040999_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100157803/gyungruk/20260515164041098_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155785",
+      "name": "김보석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100155785/gicho/thumbnail.100155785.JPG?ver=1997600",
+      "birth": "19900909",
+      "gender": "남",
+      "age": 35,
+      "job": "성남시의회의원",
+      "edu": [
+        "가천대학교 응용통계학과 졸업"
+      ],
+      "career": [
+        "(전)금융IT컨설턴트",
+        "(현)성남시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,132만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "164만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100155785/byeonguk/20260514173716898_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100155785/byeonguk/20260514173717001_5.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 야탑로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100155785/hakruk/20260514173717373_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100155785/gyungruk/20260514173717423_11.PDF"
+      ]
+    }
+  ]
+}

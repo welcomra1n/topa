@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "부천시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158687",
+      "name": "이재영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100158687/gicho/thumbnail.100158687.JPG?ver=2014294",
+      "birth": "19781129",
+      "gender": "남",
+      "age": 47,
+      "job": "경기도의회의원",
+      "edu": [
+        "중앙대학교 신문방송대학원 언론학석사"
+      ],
+      "career": [
+        "(전)더불어민주당 국회의원 보좌관",
+        "(현)경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,195만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,823만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100158687/byeonguk/20260514161908115_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100158687/byeonguk/20260514161908211_2.PDF"
+      ],
+      "addr": "경기도 부천시 원미구 도약로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100158687/hakruk/20260514162338678_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100158687/gyungruk/20260514162338706_2.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161310",
+      "name": "박민석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100161310/gicho/thumbnail.100161310.JPG?ver=2032337",
+      "birth": "20011223",
+      "gender": "남",
+      "age": 24,
+      "job": "구로코리아 대표",
+      "edu": [
+        "영락의료과학고등학교 졸업"
+      ],
+      "career": [
+        "(현)구로코리아 대표",
+        "(현)국민의힘 부천시을 청년부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,521만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "171만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100161310/byeonguk/20260513185956824_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100161310/byeonguk/20260513185956922_4.PDF"
+      ],
+      "addr": "경기도 부천시 원미구 도약로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100161310/hakruk/20260513185957292_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100161310/gyungruk/20260513185957384_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "안산시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157214",
+      "name": "이철형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100157214/gicho/thumbnail.100157214.JPG?ver=2069486",
+      "birth": "19730406",
+      "gender": "남",
+      "age": 53,
+      "job": "복싱체육관 관장",
+      "edu": [
+        "한국산업기술대학교 컴퓨터공학부 컴퓨터공학전공 졸업"
+      ],
+      "career": [
+        "(전)제20대 대통령후보 이재명 경선대책 위원회 비서실 일정관리팀장",
+        "(전)제21대 대통령후보 이재명 조직본부 조직특보단 특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 1,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,182만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100157214/byeonguk/20260515132558943_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100157214/byeonguk/20260515132559020_4.PDF"
+      ],
+      "addr": "경기도 안산시 단원구 초지2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100157214/hakruk/20260427165540675_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100157214/gyungruk/20260515132559288_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163891",
+      "name": "안종철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100163891/gicho/thumbnail.100163891.JPG?ver=2106663",
+      "birth": "19660822",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "국제사이버대학교 ESG 경영학과 졸업"
+      ],
+      "career": [
+        "(전)안산도시공사 노조위원장",
+        "(현)안산시 햇빛나눔봉사단 단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,650만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "730만원",
+        "체납": "18만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163891/byeonguk/20260515143549997_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163891/byeonguk/20260515143550087_4.PDF"
+      ],
+      "addr": "경기도 안산시 단원구 적금로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163891/hakruk/20260511142621555_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163891/gyungruk/20260515143550416_8.PDF"
+      ]
+    }
+  ]
+}

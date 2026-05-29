@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "수원시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158701",
+      "name": "한운옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100158701/gicho/thumbnail.100158701.JPEG?ver=2014314",
+      "birth": "19770505",
+      "gender": "여",
+      "age": 49,
+      "job": "경기대학교 초빙교수",
+      "edu": [
+        "숙명여자대학교 대학원 인력개발정책학과 졸업(정책학 박사)"
+      ],
+      "career": [
+        "(현)주식회사 한국미래정책연구소 소장",
+        "(전)더불어민주당 여성리더십센터 부소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "51억 1,503만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9억 809만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 영통구 에듀타운로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158701/hakruk/20260318142432552_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158701/gyungruk/20260514110802097_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158181",
+      "name": "손민아",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100158181/gicho/thumbnail.100158181.JPG?ver=2144891",
+      "birth": "19920729",
+      "gender": "여",
+      "age": 33,
+      "job": "정당인",
+      "edu": [
+        "대전대학교 군사학과 졸업(정치언론홍보학과 복수전공)"
+      ],
+      "career": [
+        "(전)육군 대위",
+        "(현)국민의힘 경기도당 여성정책기획위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,080만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "704만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158181/byeonguk/20260514162555216_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158181/byeonguk/20260514162555311_4.PDF"
+      ],
+      "addr": "경기도 수원시 권선구 당수로129번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158181/hakruk/20260515172000423_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158181/gyungruk/20260514162555700_8.PDF"
+      ]
+    }
+  ]
+}

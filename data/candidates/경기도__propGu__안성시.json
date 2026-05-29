@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "안성시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164515",
+      "name": "소희경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4138/Hb100164515/gicho/thumbnail.100164515.JPG?ver=2121174",
+      "birth": "19781006",
+      "gender": "여",
+      "age": 47,
+      "job": "베르디음악학원 원장",
+      "edu": [
+        "중앙대학교 작곡과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 경기도당 홍보소통위원회 부위원장",
+        "(현)더불어민주당 경기도당 안성지역위원회 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,980만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,627만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안성시 석정2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100164515/hakruk/20260514190530698_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100164515/gyungruk/20260514182337930_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164519",
+      "name": "김온유",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4138/Hb100164519/gicho/thumbnail.100164519.JPG?ver=2123456",
+      "birth": "19800111",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "평택대학교 일반대학원 사회복지학과 박사과정 2학기 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 저출산고령화사회위원회 부위원장 ",
+        "(현)국민의힘 안성시 당원협의회 부위원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 1,362만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "271만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안성시 공도읍 상마정앞길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100164519/hakruk/20260514190533000_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100164519/gyungruk/20260514190551696_1.PDF"
+      ]
+    }
+  ]
+}

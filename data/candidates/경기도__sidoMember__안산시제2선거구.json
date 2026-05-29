@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "안산시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157525",
+      "name": "김태희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4118/Hb100157525/gicho/thumbnail.100157525.JPG?ver=2009065",
+      "birth": "19770215",
+      "gender": "남",
+      "age": 49,
+      "job": "경기도의원",
+      "edu": [
+        "한양대학교 국제학대학원 중국학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)제8대 안산시의회의원",
+        "(전)국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 280만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,867만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100157525/byeonguk/20260514171829711_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100157525/byeonguk/20260514171829789_4.PDF"
+      ],
+      "addr": "경기도 안산시 상록구 건건8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100157525/hakruk/20260310170653242_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100157525/gyungruk/20260514171830040_7.PDF"
+      ]
+    }
+  ]
+}

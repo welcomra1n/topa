@@ -1,0 +1,158 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남양주시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157090",
+      "name": "김수연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100157090/gicho/thumbnail.100157090.JPG?ver=2127320",
+      "birth": "19840625",
+      "gender": "여",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 간호학과 졸업"
+      ],
+      "career": [
+        "(전) 간호사",
+        "(현) 더불어민주당 남양주을 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,386만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "806만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 남양주시 별내4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157090/hakruk/20260304155954647_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157090/gyungruk/20260515153110083_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162282",
+      "name": "김상수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100162282/gicho/thumbnail.100162282.JPG?ver=2046090",
+      "birth": "19800612",
+      "gender": "남",
+      "age": 45,
+      "job": "남양주시의회의원",
+      "edu": [
+        "한양대학교 공공정책대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전) 남양주시청 공무원",
+        "(현) 남양주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,705만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,288만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162282/byeonguk/20260514174701086_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162282/byeonguk/20260514174701200_5.PDF"
+      ],
+      "addr": "경기도 남양주시 별내5로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162282/hakruk/20260413160241540_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162282/gyungruk/20260514174701534_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162096",
+      "name": "김동훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100162096/gicho/thumbnail.100162096.JPG?ver=2041436",
+      "birth": "19720912",
+      "gender": "남",
+      "age": 53,
+      "job": "남양주시의회의원",
+      "edu": [
+        "경영전문학사(경영 전공)"
+      ],
+      "career": [
+        "(현) 남양주시의회의원",
+        "(현) 국민의힘 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,883만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "946만원",
+        "체납": "20만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162096/byeonguk/20260513110217029_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162096/byeonguk/20260513110217127_6.PDF"
+      ],
+      "addr": "경기도 남양주시 별내1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162096/hakruk/20260409173237185_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162096/gyungruk/20260513110217448_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162349",
+      "name": "함은총",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100162349/gicho/thumbnail.100162349.JPG?ver=2049089",
+      "birth": "19880616",
+      "gender": "남",
+      "age": 37,
+      "job": "주부",
+      "edu": [
+        "진주산업대학교 벤처경영학과 졸업(경영학사)"
+      ],
+      "career": [
+        "(전) 글로벌기업가정신연구(중소기업청 국책연구)연구조교",
+        "(전) 아산제약 영업사원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 7,557만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "758만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162349/byeonguk/20260511165505955_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162349/byeonguk/20260511165506034_4.PDF"
+      ],
+      "addr": "경기도 남양주시 별내3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162349/hakruk/20260414134927863_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162349/gyungruk/20260511165506354_8.PDF"
+      ]
+    }
+  ]
+}

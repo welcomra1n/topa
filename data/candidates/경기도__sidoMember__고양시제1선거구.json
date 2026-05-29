@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "고양시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155234",
+      "name": "임유진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100155234/gicho/thumbnail.100155234.JPG?ver=1993432",
+      "birth": "19781003",
+      "gender": "여",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 언론정보대학원 졸업 (언론학석사)"
+      ],
+      "career": [
+        "(전) 창원특례시 대외협력관",
+        "(현) 더불어민주당 중앙당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 804만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,572만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산동구 위시티3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100155234/hakruk/20260220171642802_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100155234/gyungruk/20260514183437038_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163348",
+      "name": "이다겸",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100163348/gicho/thumbnail.100163348.JPG?ver=2100220",
+      "birth": "19800601",
+      "gender": "남",
+      "age": 46,
+      "job": "기업인",
+      "edu": [
+        "수원과학대학(현 수원과학대학교)방송연예과 졸업"
+      ],
+      "career": [
+        "(전)경기주택도시공사 GH기회수도파트너스 지역대표",
+        "(현)흥창사 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,152만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "139만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163348/byeonguk/20260514162514368_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163348/byeonguk/20260514162514427_2.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 마상로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163348/hakruk/20260504145317361_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163348/gyungruk/20260514162514709_5.PDF"
+      ]
+    }
+  ]
+}

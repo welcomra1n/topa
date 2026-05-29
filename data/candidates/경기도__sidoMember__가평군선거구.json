@@ -1,0 +1,129 @@
+{
+  "electionType": "시·도의원",
+  "district": "가평군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161929",
+      "name": "박재현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4144/Hb100161929/gicho/thumbnail.100161929.JPG?ver=2039599",
+      "birth": "19731110",
+      "gender": "남",
+      "age": 52,
+      "job": "백둔리상신노인전문요양원 시설장",
+      "edu": [
+        "강서대학교 일반대학원 상담복지신학과(사회복지학) 박사과정 재학중"
+      ],
+      "career": [
+        "(현) 가평군사회복지사협회 협회장",
+        "(현) 서정대학교 글로벌산업공학과 겸임교원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 6,501만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "41만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100161929/junkwa/20260408131448084_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100161929/byeonguk/20260514194814335_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100161929/byeonguk/20260514194814385_2.PDF"
+      ],
+      "addr": "경기도 가평군 가평읍 석봉로153번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100161929/hakruk/20260514220013851_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100161929/gyungruk/20260514194853750_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158203",
+      "name": "박영선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4144/Hb100158203/gicho/thumbnail.100158203.JPG?ver=2011739",
+      "birth": "19651210",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 공과대학 토목공학과 졸업"
+      ],
+      "career": [
+        "(전) 가평군청 건설도시국장",
+        "(현) 가평중,고등학교총동문회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 4,425만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5,130만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100158203/byeonguk/20260514152246003_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100158203/byeonguk/20260514152246117_2.PDF"
+      ],
+      "addr": "경기도 가평군 가평읍 정간내로19번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100158203/hakruk/20260313161015288_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100158203/gyungruk/20260514152122526_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162278",
+      "name": "강태만",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4144/Hb100162278/gicho/thumbnail.100162278.JPG?ver=2045994",
+      "birth": "19590817",
+      "gender": "남",
+      "age": 66,
+      "job": "정치인",
+      "edu": [
+        "경희대학교 한국어학(문학사)"
+      ],
+      "career": [
+        "(전) 아랍에미리트 내무성·왕실 7년 7월 근무",
+        "(전) 경기도 가평군청 공무원 24년 4월 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "8억 9,950만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "957만원",
+        "체납": "135만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100162278/junkwa/20260413155230493_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100162278/byeonguk/20260515104222487_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100162278/byeonguk/20260515104222576_4.PDF"
+      ],
+      "addr": "경기도 가평군 가평읍 문화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100162278/hakruk/20260413155230607_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100162278/gyungruk/20260515104222777_7.PDF"
+      ]
+    }
+  ]
+}

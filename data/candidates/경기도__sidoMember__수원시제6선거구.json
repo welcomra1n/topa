@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "수원시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155806",
+      "name": "최찬민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4103/Hb100155806/gicho/thumbnail.100155806.JPG?ver=1997664",
+      "birth": "19730122",
+      "gender": "남",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "아주대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)김영진 국회의원 보좌관",
+        "(전)수원시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 2,660만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,853만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100155806/junkwa/20260223175549524_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100155806/byeonguk/20260514175610673_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100155806/byeonguk/20260514175610736_5.PDF"
+      ],
+      "addr": "경기도 수원시 팔달구 장다리로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100155806/hakruk/20260223175549755_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100155806/gyungruk/20260514175611081_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161823",
+      "name": "한원찬",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4103/Hb100161823/gicho/thumbnail.100161823.JPG?ver=2037788",
+      "birth": "19650901",
+      "gender": "남",
+      "age": 60,
+      "job": "경기도의회의원",
+      "edu": [
+        "수원대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)10대, 11대 수원시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,079만원",
+        "체납": "397만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100161823/junkwa/20260406174418650_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100161823/byeonguk/20260514184003395_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100161823/byeonguk/20260514184003497_7.PDF"
+      ],
+      "addr": "경기도 수원시 팔달구 팔달문로103번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100161823/hakruk/20260406174418744_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100161823/gyungruk/20260514184003873_11.PDF"
+      ]
+    }
+  ]
+}

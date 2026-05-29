@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "수원시제12선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163695",
+      "name": "이병숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100163695/gicho/thumbnail.100163695.JPG?ver=2104868",
+      "birth": "19680930",
+      "gender": "여",
+      "age": 57,
+      "job": "경기도의원",
+      "edu": [
+        "동국대학교 수학과 졸업"
+      ],
+      "career": [
+        "(전)수원시의원",
+        "(현)경기도의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 6,316만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,565만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 영통구 영통로90번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100163695/hakruk/20260508174157264_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100163695/gyungruk/20260514191819298_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161548",
+      "name": "김기정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100161548/gicho/thumbnail.100161548.JPG?ver=2035115",
+      "birth": "19601025",
+      "gender": "남",
+      "age": 65,
+      "job": "수원시의원",
+      "edu": [
+        "수원대학교 대학원 행정학과 박사과정 휴학중"
+      ],
+      "career": [
+        "(전)수원시 의회 의장(12대 전반기)",
+        "(현)잠원초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 6,414만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5,779만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100161548/byeonguk/20260514192114907_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100161548/byeonguk/20260514192114937_7.PDF"
+      ],
+      "addr": "경기도 수원시 영통구 매영로310번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100161548/hakruk/20260403103407450_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100161548/gyungruk/20260514192115207_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "용인시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163004",
+      "name": "장정순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100163004/gicho/thumbnail.100163004.JPG?ver=2084209",
+      "birth": "19630217",
+      "gender": "여",
+      "age": 63,
+      "job": "용인시의회의원",
+      "edu": [
+        "명지대학교 체육학사 (체육학 전공) 학위취득"
+      ],
+      "career": [
+        "(현)용인시의회의원",
+        "(현)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 9,879만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,203만원",
+        "체납": "1,231만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 용인시 수지구 풍덕천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100163004/hakruk/20260427144503395_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100163004/gyungruk/20260514214629569_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162284",
+      "name": "강영웅",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100162284/gicho/thumbnail.100162284.JPG?ver=2046047",
+      "birth": "19821104",
+      "gender": "남",
+      "age": 43,
+      "job": "용인시의원",
+      "edu": [
+        "단국대학교 경영대학원졸업 경영학석사(세무회계)"
+      ],
+      "career": [
+        "(현) 국민의힘 용인시의회의원",
+        "(현) 국민의힘 중앙연수원 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,631만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,116만원",
+        "체납": "85만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162284/byeonguk/20260514202348241_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162284/byeonguk/20260514202348327_5.PDF"
+      ],
+      "addr": "경기도 용인시 수지구 신봉3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162284/hakruk/20260413160549877_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162284/gyungruk/20260514215830741_1.PDF"
+      ]
+    }
+  ]
+}

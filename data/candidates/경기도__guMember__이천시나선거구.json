@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "이천시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155642",
+      "name": "최덕수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4134/Hb100155642/gicho/thumbnail.100155642.JPG?ver=1996850",
+      "birth": "19720118",
+      "gender": "남",
+      "age": 54,
+      "job": "주식회사 건축사사무소 예가 대표이사(건축사)",
+      "edu": [
+        "인하대학교 대학원 도시재생학전공 박사과정 제4차 재학중"
+      ],
+      "career": [
+        "(전)이천지역건축사회 회장",
+        "(전)이천고등학교장학회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 9,990만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4,157만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100155642/junkwa/20260223154456118_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100155642/byeonguk/20260514104522768_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100155642/byeonguk/20260514104522868_5.PDF"
+      ],
+      "addr": "경기도 이천시 경충대로2762번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100155642/hakruk/20260515175859015_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100155642/gyungruk/20260514104523100_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162852",
+      "name": "송옥란",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4134/Hb100162852/gicho/thumbnail.100162852.JPG?ver=2112259",
+      "birth": "19620305",
+      "gender": "여",
+      "age": 64,
+      "job": "이천시의회의원",
+      "edu": [
+        "경희대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)이천시의회의원",
+        "(현)국민의힘 이천사랑봉사단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,445만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "73만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 이천시 증신로156번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100162852/hakruk/20260423170120173_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100162852/gyungruk/20260514092621095_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154529",
+      "name": "박선진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4134/Hb100154529/gicho/thumbnail.100154529.JPG?ver=1991166",
+      "birth": "19850112",
+      "gender": "여",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 문학사(사회복지학전공)"
+      ],
+      "career": [
+        "(전)육군부사관 전역",
+        "(현)국민의힘 경기도당 청년수석부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,093만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,171만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154529/byeonguk/20260514105952056_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154529/byeonguk/20260514105952157_4.PDF"
+      ],
+      "addr": "경기도 이천시 마장면 마도로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154529/hakruk/20260220112106892_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154529/gyungruk/20260514105952404_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156786",
+      "name": "이종성",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4134/Hb100156786/gicho/thumbnail.100156786.JPG?ver=2003214",
+      "birth": "19660501",
+      "gender": "남",
+      "age": 60,
+      "job": "농업인",
+      "edu": [
+        "연세대학교 정보대학원 졸업(정보학 석사)"
+      ],
+      "career": [
+        "(전)이천시청 사회복지 공무원",
+        "(전)이천시 연합동문회 제14대 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,334만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100156786/byeonguk/20260514094956968_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100156786/byeonguk/20260514094957068_4.PDF"
+      ],
+      "addr": "경기도 이천시 향교로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100156786/hakruk/20260303131028686_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100156786/gyungruk/20260514094957387_8.PDF"
+      ]
+    }
+  ]
+}

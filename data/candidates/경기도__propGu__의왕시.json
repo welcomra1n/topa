@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "의왕시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164483",
+      "name": "김은영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4124/Hb100164483/gicho/thumbnail.100164483.JPG?ver=2112525",
+      "birth": "19750529",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "아주대학교 공공정책대학원 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(현) 민주평화통일자문회의 의왕시협의회 자문위원",
+        "(현) 더불어민주당 경기도당 의왕과천지역위원회 고천동협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "69억 346만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3억 4,425만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 의왕시 왕곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100164483/hakruk/20260514151634879_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100164483/gyungruk/20260514151634980_2.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164488",
+      "name": "김수빈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4124/Hb100164488/gicho/thumbnail.100164488.JPG?ver=2112481",
+      "birth": "19970710",
+      "gender": "여",
+      "age": 28,
+      "job": "정당인",
+      "edu": [
+        "미국 뉴욕주립대학교 버팔로 졸업 (문학석사, 2019.08~2021.02, 국제무역전공)"
+      ],
+      "career": [
+        "(현) 국민의힘 중앙차세대여성위원회 부위원장",
+        "(전) 의왕청년회의소(JC) 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,332만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "156만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 의왕시 경수대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100164488/hakruk/20260515143151086_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100164488/gyungruk/20260515143151184_9.PDF"
+      ]
+    }
+  ]
+}

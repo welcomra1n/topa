@@ -1,0 +1,199 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "양평군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158914",
+      "name": "임정숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100158914/gicho/thumbnail.100158914.JPG?ver=2016433",
+      "birth": "19750426",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "명지대학교 대학원 아동학과 박사과정 수료(아동가족심리치료전공)"
+      ],
+      "career": [
+        "(전)경기도시장상권진흥원 비상임이사",
+        "(전)양평군청소년상담복지센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 9,843만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 9,423만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 양평군 용문면 다문북길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158914/hakruk/20260322103116200_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158914/gyungruk/20260514143549437_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158129",
+      "name": "이정수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100158129/gicho/thumbnail.100158129.JPG?ver=2015603",
+      "birth": "19790623",
+      "gender": "남",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "한라대학교 국제통상학과 졸업"
+      ],
+      "career": [
+        "(전) 민선7기 양평군청 정책비서관",
+        "(전) 더불어민주당 여주시양평군 지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,323만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "64만원",
+        "체납": "31만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158129/byeonguk/20260514165406818_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158129/byeonguk/20260514165406908_4.PDF"
+      ],
+      "addr": "경기도 양평군 개군면 하자포길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158129/hakruk/20260322143052078_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158129/gyungruk/20260514165407256_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158776",
+      "name": "전병곤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100158776/gicho/thumbnail.100158776.JPG?ver=2014647",
+      "birth": "19990519",
+      "gender": "남",
+      "age": 27,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 정책대학원 도시및지방행정학과 석사과정 휴학"
+      ],
+      "career": [
+        "(현) 국민의힘 경기도당 청년위원회 수석부위원장",
+        "(전) 국회 김선교의원실 국회인턴"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,000원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158776/byeonguk/20260514144141231_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158776/byeonguk/20260514144141353_4.PDF"
+      ],
+      "addr": "경기도 양평군 지평면 지평의병로62번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158776/hakruk/20260322101959205_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158776/gyungruk/20260514144141613_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158634",
+      "name": "지민희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100158634/gicho/thumbnail.100158634.JPG?ver=2108428",
+      "birth": "19830525",
+      "gender": "여",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 정치대학원 의회 · 지방정치전공 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(현)양평군의회 부의장",
+        "(현)국민의힘 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8,164만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "568만원",
+        "체납": "40만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158634/junkwa/20260322102743490_1.PDF"
+      ],
+      "addr": "경기도 양평군 강하면 강하1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158634/hakruk/20260322143243382_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158634/gyungruk/20260514165519956_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163286",
+      "name": "이학표",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100163286/gicho/thumbnail.100163286.JPG?ver=2099938",
+      "birth": "19600210",
+      "gender": "남",
+      "age": 66,
+      "job": "농업인",
+      "edu": [
+        "광운대학교 경영대학원 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)지평면이장협의회회장",
+        "(전)지평면주민자치위원회위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "38억 8,374만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,835만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100163286/junkwa/20260504102114629_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100163286/byeonguk/20260514143910309_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100163286/byeonguk/20260514143910419_6.PDF"
+      ],
+      "addr": "경기도 양평군 지평면 대평로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100163286/hakruk/20260504102114707_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100163286/gyungruk/20260514143910780_10.PDF"
+      ]
+    }
+  ]
+}

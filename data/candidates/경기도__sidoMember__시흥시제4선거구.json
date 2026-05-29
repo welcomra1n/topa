@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "시흥시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157965",
+      "name": "김종배",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100157965/gicho/thumbnail.100157965.JPG?ver=2114926",
+      "birth": "19600515",
+      "gender": "남",
+      "age": 66,
+      "job": "경기도의회의원",
+      "edu": [
+        "경기대학교 대학원(서울) 졸업(법학박사)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)경기도의회 건설교통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "48억 8,557만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 267만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157965/junkwa/20260312101753550_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157965/byeonguk/20260514211413679_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157965/byeonguk/20260514211413765_6.PDF"
+      ],
+      "addr": "경기도 시흥시 봉화로143번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157965/hakruk/20260312101753591_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157965/gyungruk/20260514211414065_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163706",
+      "name": "최성열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100163706/gicho/thumbnail.100163706.JPG?ver=2127049",
+      "birth": "19590624",
+      "gender": "남",
+      "age": 66,
+      "job": "보성산전 대표",
+      "edu": [
+        "중앙대학교 회계학과 졸업"
+      ],
+      "career": [
+        "(전)최성열 수학전문학원 원장",
+        "(현)국민의힘 시흥시(을) 당협 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "839만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,289만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100163706/junkwa/20260508183256904_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100163706/byeonguk/20260515152019421_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100163706/byeonguk/20260515152019476_4.PDF"
+      ],
+      "addr": "경기도 시흥시 마유로446번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100163706/hakruk/20260508183256998_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100163706/gyungruk/20260515152019686_7.PDF"
+      ]
+    }
+  ]
+}

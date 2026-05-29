@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "화성시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156676",
+      "name": "송현미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100156676/gicho/thumbnail.100156676.JPG?ver=2002590",
+      "birth": "19720410",
+      "gender": "여",
+      "age": 54,
+      "job": "무한광고 대표",
+      "edu": [
+        "국제사이버대학교 사회복지학과 재학중(4학년)"
+      ],
+      "career": [
+        "(현)더불어민주당 화성갑 지역위원회 부위원장",
+        "(현)더불어민주당 전국당원대회 대의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,081만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,822만원",
+        "체납": "67만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 만세구 우정읍 조암동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100156676/hakruk/20260514205110835_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100156676/gyungruk/20260514205110912_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162795",
+      "name": "김정주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100162795/gicho/thumbnail.100162795.JPG?ver=2072091",
+      "birth": "19591231",
+      "gender": "남",
+      "age": 66,
+      "job": "사단법인 화성시관광협의회 대표",
+      "edu": [
+        "한경대학교(현 한경국립대학교)산업대학원 농학석사(원예학과)졸업"
+      ],
+      "career": [
+        "(전)화성시의회 의원",
+        "(현)해원학교(특수학교) 운영위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 6,612만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,277만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100162795/junkwa/20260423104452427_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100162795/byeonguk/20260515102819077_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100162795/byeonguk/20260515102819108_5.PDF"
+      ],
+      "addr": "경기도 화성시 만세구 우정읍 국화길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100162795/hakruk/20260423104452484_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100162795/gyungruk/20260515102819326_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161585",
+      "name": "조오순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100161585/gicho/thumbnail.100161585.JPG?ver=2035555",
+      "birth": "19630512",
+      "gender": "여",
+      "age": 63,
+      "job": "제9대 화성시의원",
+      "edu": [
+        "수원대학교 생활과학사(아동가족복지학전공)학사학위 취득"
+      ],
+      "career": [
+        "(전)제8대 화성시의원",
+        "(전)국민의힘 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 5,512만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "905만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 만세구 우정읍 안두미2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161585/hakruk/20260403142006983_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161585/gyungruk/20260514205620363_11.PDF"
+      ]
+    }
+  ]
+}

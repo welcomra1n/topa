@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "화성시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157217",
+      "name": "신동희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4155/Hb100157217/gicho/thumbnail.100157217.JPG?ver=2005596",
+      "birth": "19670703",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "행정학사(행정학 전공)"
+      ],
+      "career": [
+        "(현)화성시아파트입주자대표회의 회장",
+        "(현)화성시 체육회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 1,245만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,040만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100157217/byeonguk/20260515162145524_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100157217/byeonguk/20260515162145595_5.PDF"
+      ],
+      "addr": "경기도 화성시 병점구 영통로61번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100157217/hakruk/20260305171217869_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100157217/gyungruk/20260515162145914_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161408",
+      "name": "오문섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4155/Hb100161408/gicho/thumbnail.100161408.JPG?ver=2033287",
+      "birth": "19520401",
+      "gender": "남",
+      "age": 74,
+      "job": "화성시의회의원",
+      "edu": [
+        "단국대학교 대학원 체육학과 졸업(이학박사)"
+      ],
+      "career": [
+        "(전)화성시의회 부의장",
+        "(전)수원과학대 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 1,376만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,679만원",
+        "체납": "12만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100161408/junkwa/20260401171117532_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100161408/byeonguk/20260514162239860_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100161408/byeonguk/20260514162239948_2.PDF"
+      ],
+      "addr": "경기도 화성시 병점구 영통로27번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100161408/hakruk/20260401171117626_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100161408/gyungruk/20260514162330796_1.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163077",
+      "name": "이세원",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4155/Hb100163077/gicho/thumbnail.100163077.JPG?ver=2095646",
+      "birth": "19921022",
+      "gender": "남",
+      "age": 33,
+      "job": "회사원",
+      "edu": [
+        "경희사이버대학교 마케팅·리더십경영학부 2학년 제적(2018.03.01.~2019.09.30.)"
+      ],
+      "career": [
+        "(현)트랜스코스모스코리아 재직중",
+        "(현)개혁신당 경기도당 생활민원대응 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,849만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "112만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100163077/byeonguk/20260514170230734_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100163077/byeonguk/20260514170230834_4.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄순환대로8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100163077/hakruk/20260428124356836_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100163077/gyungruk/20260514170231043_8.PDF"
+      ]
+    }
+  ]
+}

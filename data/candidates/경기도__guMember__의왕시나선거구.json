@@ -1,0 +1,201 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "의왕시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157840",
+      "name": "김태흥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4124/Hb100157840/gicho/thumbnail.100157840.JPG?ver=2009623",
+      "birth": "19650322",
+      "gender": "남",
+      "age": 61,
+      "job": "의왕시의회의원",
+      "edu": [
+        "한양대학교 공학대학원 졸업(공학석사)"
+      ],
+      "career": [
+        "(현) 의왕시의회 부의장",
+        "(현) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "16억 1,150만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,899만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100157840/junkwa/20260514154508875_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100157840/byeonguk/20260513221534865_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100157840/byeonguk/20260526193151985_1.PDF"
+      ],
+      "addr": "경기도 의왕시 갈미로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100157840/hakruk/20260311104537273_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100157840/gyungruk/20260513221535362_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155729",
+      "name": "이랑이",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4124/Hb100155729/gicho/thumbnail.100155729.JPG?ver=1997216",
+      "birth": "19590120",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전) 의왕시의회 제8대 시의원",
+        "(현) 민주평화통일자문회의 의왕시협의회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 6,540만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,540만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100155729/junkwa/20260223165334182_1.PDF"
+      ],
+      "addr": "경기도 의왕시 흥안대로434번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100155729/hakruk/20260223165334313_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100155729/gyungruk/20260513220921690_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155589",
+      "name": "박재영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4124/Hb100155589/gicho/thumbnail.100155589.JPG?ver=1996662",
+      "birth": "19630828",
+      "gender": "여",
+      "age": 62,
+      "job": "열린화가협회 대표",
+      "edu": [
+        "건국대학교 대학원 졸업 (경영학 박사)"
+      ],
+      "career": [
+        "(현) 국민의힘 경기도당 부위원장",
+        "(현) 국민의힘 경기도당 의왕과천당원협의회 내손1동 여성회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 6,109만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,526만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100155589/junkwa/20260223145112231_1.PDF"
+      ],
+      "addr": "경기도 의왕시 계원대학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100155589/hakruk/20260223145112373_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100155589/gyungruk/20260513222655443_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157812",
+      "name": "노선희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4124/Hb100157812/gicho/thumbnail.100157812.JPG?ver=2009230",
+      "birth": "19620818",
+      "gender": "여",
+      "age": 63,
+      "job": "의왕시의회의원",
+      "edu": [
+        "고려대학교 식량자원학과 졸업"
+      ],
+      "career": [
+        "(현) (주)엠에이치반도체 대표이사",
+        "(전) 의왕시 여성기업인협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "26억 2,250만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 8,072만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100157812/junkwa/20260310171954915_1.PDF"
+      ],
+      "addr": "경기도 의왕시 내손로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100157812/hakruk/20260310171955088_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100157812/gyungruk/20260513222323993_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100161965",
+      "name": "양성혁",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4124/Hb100161965/gicho/thumbnail.100161965.JPG?ver=2039627",
+      "birth": "19931129",
+      "gender": "남",
+      "age": 32,
+      "job": "공인회계사",
+      "edu": [
+        "고려대학교 통계학과 졸업"
+      ],
+      "career": [
+        "(현) 공인회계사",
+        "(현) 의왕시 공동주택관리 전문감사관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,372만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,729만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100161965/byeonguk/20260513220105529_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100161965/byeonguk/20260513220105623_2.PDF"
+      ],
+      "addr": "경기도 의왕시 내손중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100161965/hakruk/20260408141156230_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100161965/gyungruk/20260513221058720_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "안산시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163522",
+      "name": "유재수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4118/Hb100163522/gicho/thumbnail.100163522.JPG?ver=2102289",
+      "birth": "19690222",
+      "gender": "남",
+      "age": 57,
+      "job": "안산시의회의원",
+      "edu": [
+        "경희대학교 경영대학원 EMBA학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전)제9대 안산시의회 전반기 도시환경위원회 위원장",
+        "(현)제9대 안산시의회 후반기 문화복지위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "7억 390만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5,222만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100163522/junkwa/20260506165002709_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100163522/byeonguk/20260514192303113_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100163522/byeonguk/20260514192303210_5.PDF"
+      ],
+      "addr": "경기도 안산시 상록구 성호로12안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100163522/hakruk/20260506165002790_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100163522/gyungruk/20260514192303602_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165640",
+      "name": "김양우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4118/Hb100165640/gicho/thumbnail.100165640.JPG?ver=2127122",
+      "birth": "19790510",
+      "gender": "남",
+      "age": 47,
+      "job": "한산정보통신 대표",
+      "edu": [
+        "수원대학교 공공정책대학원(야) 정책학과 석사과정 재학중"
+      ],
+      "career": [
+        "(현)안산광덕초등학교 운영위원회 지역위원",
+        "(현)안산시 배구협회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "1억 2,269만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "203만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100165640/junkwa/20260515140506420_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100165640/byeonguk/20260515140506072_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100165640/byeonguk/20260515140506140_5.PDF"
+      ],
+      "addr": "경기도 안산시 상록구 안산천동로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100165640/hakruk/20260515140506520_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100165640/gyungruk/20260515140506613_11.PDF"
+      ]
+    }
+  ]
+}

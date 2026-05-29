@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "의정부시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161249",
+      "name": "최선자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100161249/gicho/thumbnail.100161249.JPG?ver=2031332",
+      "birth": "19721008",
+      "gender": "여",
+      "age": 53,
+      "job": "개인사업자",
+      "edu": [
+        "용인대학교 산업디자인학과 4년 수료"
+      ],
+      "career": [
+        "(전)더불어민주당 의정부(갑) 여성위원장",
+        "(현)민주평화통일자문회의 의정부협의회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 1,884만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 3,766만원",
+        "체납": "19만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 의정부시 의정로40번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161249/hakruk/20260331153850477_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161249/gyungruk/20260514195648784_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160365",
+      "name": "박지은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100160365/gicho/thumbnail.100160365.JPG?ver=2023016",
+      "birth": "19790329",
+      "gender": "여",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "협성대학교 대학원 졸업(아동보육학,문학박사)"
+      ],
+      "career": [
+        "(현)대통령직속 민주평화통일자문회의 의정부시협의회 부회장",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,041만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,777만원",
+        "체납": "12만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 의정부시 본원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100160365/hakruk/20260514202823228_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100160365/gyungruk/20260514184648074_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157127",
+      "name": "주제하",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100157127/gicho/thumbnail.100157127.JPG?ver=2007157",
+      "birth": "19790403",
+      "gender": "남",
+      "age": 47,
+      "job": "한국교직원공제회 재정전문위원",
+      "edu": [
+        "한국열린사이버대학교 재학중"
+      ],
+      "career": [
+        "(현)한국자유총연맹 의정부지회 청년회장",
+        "(현)의정부시해병대전우회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 5,924만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "372만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100157127/byeonguk/20260514194957048_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100157127/byeonguk/20260514194957149_5.PDF"
+      ],
+      "addr": "경기도 의정부시 녹양로34번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100157127/hakruk/20260304190106305_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100157127/gyungruk/20260514194957542_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100162003",
+      "name": "장수봉",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100162003/gicho/thumbnail.100162003.JPG?ver=2039793",
+      "birth": "19590622",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "서울대학교 사회교육과 졸업"
+      ],
+      "career": [
+        "(전)제7대 의정부시의회 부의장",
+        "(전)삼성카드 강남지역단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 4,250만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,042만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100162003/byeonguk/20260514194310315_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100162003/byeonguk/20260514194310421_5.PDF"
+      ],
+      "addr": "경기도 의정부시 백석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100162003/hakruk/20260408161811113_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100162003/gyungruk/20260514194310854_9.PDF"
+      ]
+    }
+  ]
+}

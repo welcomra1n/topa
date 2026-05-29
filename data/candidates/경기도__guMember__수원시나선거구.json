@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "수원시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164900",
+      "name": "오세철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4101/Hb100164900/gicho/thumbnail.100164900.JPG?ver=2115333",
+      "birth": "19671213",
+      "gender": "남",
+      "age": 58,
+      "job": "수원시의회의원",
+      "edu": [
+        "아주대학교 공공정책대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)수원시의회 예산결산특별위원장",
+        "(전)수원시빙상경기연맹회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "6억 2,060만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,016만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100164900/junkwa/20260514144638620_6.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100164900/byeonguk/20260514144638108_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100164900/byeonguk/20260514144638210_2.PDF"
+      ],
+      "addr": "경기도 수원시 장안구 파장천로12번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100164900/hakruk/20260514144638719_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100164900/gyungruk/20260514144638820_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160234",
+      "name": "김은수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4101/Hb100160234/gicho/thumbnail.100160234.JPG?ver=2022065",
+      "birth": "19660803",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "수원대학교 공공정책대학원 정책학과 졸업 (정책학 석사)"
+      ],
+      "career": [
+        "(전)제10대 수원시의원(안전교통건설위원장)",
+        "(현)국민의힘 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 6,420만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "737만원",
+        "체납": "121만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 장안구 경수대로976번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100160234/hakruk/20260324104349748_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100160234/gyungruk/20260515101244855_9.PDF"
+      ]
+    }
+  ]
+}

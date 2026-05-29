@@ -1,0 +1,196 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "의정부시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155099",
+      "name": "정성교",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100155099/gicho/thumbnail.100155099.JPG?ver=1992878",
+      "birth": "19820110",
+      "gender": "남",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "체육학사(체육학전공)"
+      ],
+      "career": [
+        "(전)이재강 국회의원실 인턴",
+        "(현)더불어민주당 의정부시을 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "1억 5,413만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "272만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155099/junkwa/20260220161557945_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155099/byeonguk/20260514183752694_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155099/byeonguk/20260514183752764_5.PDF"
+      ],
+      "addr": "경기도 의정부시 호국로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155099/hakruk/20260220161558110_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155099/gyungruk/20260514183752996_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155571",
+      "name": "권영선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100155571/gicho/thumbnail.100155571.JPG?ver=1996537",
+      "birth": "19681226",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "숭실대학교 대학원 졸업(교육학 박사)"
+      ],
+      "career": [
+        "(현)글로벌HRD연구소 선임연구원",
+        "(전)의정부도시교육재단 팀장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,003만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "228만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 의정부시 회룡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155571/hakruk/20260223143021374_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155571/gyungruk/20260514203406428_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161586",
+      "name": "이다연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100161586/gicho/thumbnail.100161586.JPG?ver=2035521",
+      "birth": "19830522",
+      "gender": "남",
+      "age": 43,
+      "job": "자영업",
+      "edu": [
+        "경복대학 세무회계정보과 졸업"
+      ],
+      "career": [
+        "(전)국세공무원",
+        "(현)국민의힘 의정부시(을) 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 662만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "588만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161586/byeonguk/20260514204336975_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161586/byeonguk/20260514204337063_4.PDF"
+      ],
+      "addr": "경기도 의정부시 장곡로596번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161586/hakruk/20260403164303632_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161586/gyungruk/20260514204337396_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165397",
+      "name": "김현채",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100165397/gicho/thumbnail.100165397.JPEG?ver=2119933",
+      "birth": "19710606",
+      "gender": "여",
+      "age": 54,
+      "job": "의정부시의회의원",
+      "edu": [
+        "중부대학교 일반대학원 수료(보건복지경영학 박사과정)"
+      ],
+      "career": [
+        "(현)의정부시의회 운영위원장",
+        "(현)의정부시의회 행정복지 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 580만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,108만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 의정부시 서부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100165397/hakruk/20260515185309096_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100165397/gyungruk/20260514201303114_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100165397/gyungruk/20260514201303222_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155275",
+      "name": "박윤희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100155275/gicho/thumbnail.100155275.JPG?ver=1994683",
+      "birth": "19670312",
+      "gender": "여",
+      "age": 59,
+      "job": "간호사",
+      "edu": [
+        "서울보건전문대학 간호과 졸업(현 을지대학교)"
+      ],
+      "career": [
+        "(현)경기도의료원 의정부병원 33년 근무 간호사",
+        "(현)제22기 민주평화통일자문회의 의정부시협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 4,203만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,293만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155275/junkwa/20260220175413923_1.PDF"
+      ],
+      "addr": "경기도 의정부시 장곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155275/hakruk/20260220175414628_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155275/gyungruk/20260514203941751_9.PDF"
+      ]
+    }
+  ]
+}

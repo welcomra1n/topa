@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "안양시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165765",
+      "name": "박순임",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100165765/gicho/thumbnail.100165765.JPG?ver=2128451",
+      "birth": "19600425",
+      "gender": "여",
+      "age": 66,
+      "job": "헤어디자인벨르 대표",
+      "edu": [
+        "수원대학교 경영학사(경영학전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 안양시동안구(갑) 여성위원장",
+        "(현)안양시호남향우회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,763만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "323만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안양시 동안구 운곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100165765/hakruk/20260515171702488_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100165765/gyungruk/20260515171702578_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165766",
+      "name": "이재옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100165766/gicho/thumbnail.100165766.JPG?ver=2128449",
+      "birth": "19590312",
+      "gender": "여",
+      "age": 67,
+      "job": "예술인",
+      "edu": [
+        "상명여자대학교(현 상명대학교) 대학원 미술학과 졸업(미술학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 안양만안 문화예술정책 특별위원장",
+        "(전)안양예총회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 263만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,371만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안양시 만안구 병목안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100165766/hakruk/20260515181552855_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100165766/gyungruk/20260515181552935_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165833",
+      "name": "김유미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100165833/gicho/thumbnail.100165833.JPG?ver=2128722",
+      "birth": "19740902",
+      "gender": "여",
+      "age": 51,
+      "job": "나무병원 미소환경 대표이사",
+      "edu": [
+        "국립창원대학교 행정학과 졸업(행정학사)"
+      ],
+      "career": [
+        "(현)경기도 여성정책포럼 연구국장",
+        "(현)안양동안을 당협 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 6,204만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "770만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안양시 동안구 학의로408번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100165833/hakruk/20260515174049349_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100165833/gyungruk/20260515174049448_12.PDF"
+      ]
+    }
+  ]
+}

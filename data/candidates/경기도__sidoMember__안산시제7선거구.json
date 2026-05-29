@@ -1,0 +1,97 @@
+{
+  "electionType": "시·도의원",
+  "district": "안산시제7선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163244",
+      "name": "황은화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100163244/gicho/thumbnail.100163244.JPG?ver=2098835",
+      "birth": "19730514",
+      "gender": "여",
+      "age": 53,
+      "job": "안산시의회의원",
+      "edu": [
+        "신안산대학교 뷰티디자인과 졸업"
+      ],
+      "career": [
+        "(현)안산시의회의원",
+        "(현)더불어민주당 중앙당 다문화위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,262만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,355만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 단원구 신길로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163244/hakruk/20260430150306181_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163244/gyungruk/20260515112109596_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163575",
+      "name": "박건희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100163575/gicho/thumbnail.100163575.JPG?ver=2103094",
+      "birth": "19730217",
+      "gender": "여",
+      "age": 53,
+      "job": "국민의힘 경기도당 대변인",
+      "edu": [
+        "세종대학교 대학원 졸업 (무용학박사)"
+      ],
+      "career": [
+        "(전)디지털서울문화예술대학교 무용학과 조교수(학과장)",
+        "(현)국민의힘 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "30억 2,918만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,237만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 단원구 원선로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163575/hakruk/20260507112312410_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163575/gyungruk/20260515132104243_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158115",
+      "name": "방우성",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19680426",
+      "gender": "남",
+      "age": 58,
+      "job": "택배노동자",
+      "edu": [
+        "마포고등학교 졸업"
+      ],
+      "career": [
+        "(전)안산시산업단지근로자복지관장",
+        "(현)진보당 안산시단원구지역위원회 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "수원시제9선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156914",
+      "name": "최영옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100156914/gicho/thumbnail.100156914.JPG?ver=2003734",
+      "birth": "19670106",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "단국대학교 대학원 교육학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)수원시의원",
+        "(전)수원시여성문화공간 휴센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "27억 2,218만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 7,138만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100156914/junkwa/20260303164654667_1.PDF"
+      ],
+      "addr": "경기도 수원시 영통구 센트럴타운로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100156914/hakruk/20260303164654774_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100156914/gyungruk/20260514192328875_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161456",
+      "name": "이오수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100161456/gicho/thumbnail.100161456.JPG?ver=2034036",
+      "birth": "19731001",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "안동대학교(현 국립경국대학교) 수학교육과 졸업"
+      ],
+      "career": [
+        "(현)경기도의원",
+        "(전)광교입주자대표협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 9,768만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,528만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100161456/byeonguk/20260514192814606_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100161456/byeonguk/20260514192814636_5.PDF"
+      ],
+      "addr": "경기도 수원시 영통구 도청로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100161456/hakruk/20260402114012856_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100161456/gyungruk/20260514192814924_9.PDF"
+      ]
+    }
+  ]
+}

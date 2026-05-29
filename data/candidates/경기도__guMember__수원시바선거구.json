@@ -1,0 +1,157 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "수원시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156706",
+      "name": "조인희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4103/Hb100156706/gicho/thumbnail.100156706.JPG?ver=2002722",
+      "birth": "19870130",
+      "gender": "남",
+      "age": 39,
+      "job": "자영업",
+      "edu": [
+        "경기대학교 일반대학원 상담학과 석사과정 수료"
+      ],
+      "career": [
+        "(현) 더불어민주당 수원시 병 지역위원회 청년위원장",
+        "(현) 더불어민주당 경기도당 청년위원회 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,506만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "606만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100156706/byeonguk/20260514191756509_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100156706/byeonguk/20260514191756589_4.PDF"
+      ],
+      "addr": "경기도 수원시 권선구 당수로129번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100156706/hakruk/20260227173036984_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100156706/gyungruk/20260514191756911_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158392",
+      "name": "김미경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4103/Hb100158392/gicho/thumbnail.100158392.JPG?ver=2012668",
+      "birth": "19670307",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "국제사이버대학교 복지행정학과 졸업"
+      ],
+      "career": [
+        "(현) 제 12대 수원시의회 의원",
+        "(전) 제 11대 수원시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 3,890만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,002만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 팔달구 화양로50번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100158392/hakruk/20260316154239608_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100158392/gyungruk/20260514183142575_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156868",
+      "name": "정옥선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4103/Hb100156868/gicho/thumbnail.100156868.JPG?ver=2003538",
+      "birth": "19700201",
+      "gender": "여",
+      "age": 56,
+      "job": "세형산업(주) 대표",
+      "edu": [
+        "한국방송통신대학교 교육학과 졸업"
+      ],
+      "career": [
+        "(전)수원시 팔달구 매산동 주민자치위원회 사무국장",
+        "(현)국민의힘 경기도당 여성위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,840만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,497만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 팔달구 세류로83번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100156868/hakruk/20260303154410295_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100156868/gyungruk/20260514173745492_1.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100155946",
+      "name": "민경록",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4103/Hb100155946/gicho/thumbnail.100155946.JPG?ver=1998754",
+      "birth": "19740312",
+      "gender": "남",
+      "age": 52,
+      "job": "학원설립·운영자",
+      "edu": [
+        "중앙대학교 행정대학원 행정학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전)팔달구 주민자치협의회 회장",
+        "(전)팔달구 주민참여예산위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 5,261만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "986만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100155946/junkwa/20260427165413114_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100155946/byeonguk/20260514202631364_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100155946/byeonguk/20260514202631465_5.PDF"
+      ],
+      "addr": "경기도 수원시 팔달구 덕영대로735번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100155946/hakruk/20260427165438912_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100155946/gyungruk/20260514202631800_9.PDF"
+      ]
+    }
+  ]
+}

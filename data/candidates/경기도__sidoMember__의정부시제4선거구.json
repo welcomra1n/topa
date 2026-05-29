@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "의정부시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155951",
+      "name": "조병진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100155951/gicho/thumbnail.100155951.JPG?ver=1998743",
+      "birth": "19790927",
+      "gender": "남",
+      "age": 46,
+      "job": "강원특별자치도교육청 교육공무직",
+      "edu": [
+        "연세대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당의정부시(을) 교육연수위원장",
+        "(전)아주대학교 입학사정센터 입학사정관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 3,064만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "267만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155951/junkwa/20260224145001279_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155951/byeonguk/20260514195745914_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155951/byeonguk/20260514195746032_6.PDF"
+      ],
+      "addr": "경기도 의정부시 용현로122번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155951/hakruk/20260224145001506_3.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100155951/gyungruk/20260514195746452_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163557",
+      "name": "박웅비",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100163557/gicho/thumbnail.100163557.JPG?ver=2102594",
+      "birth": "19870725",
+      "gender": "남",
+      "age": 38,
+      "job": "장례지도사",
+      "edu": [
+        "신흥대학교 지적부동산과 졸업(현 신한대학교)"
+      ],
+      "career": [
+        "(현)국민의힘 의정부시(을) 당원협의회 청년위원장",
+        "(현)(주)모시다 대표(장례지도사)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 5,704만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,120만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100163557/junkwa/20260506175118680_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100163557/byeonguk/20260514195230649_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100163557/byeonguk/20260514195230765_5.PDF"
+      ],
+      "addr": "경기도 의정부시 오목로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100163557/hakruk/20260506175118763_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100163557/gyungruk/20260514195231041_9.PDF"
+      ]
+    }
+  ]
+}

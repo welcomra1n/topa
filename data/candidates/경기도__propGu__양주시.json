@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "양주시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164472",
+      "name": "유선희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4116/Hb100164472/gicho/thumbnail.100164472.JPG?ver=2113852",
+      "birth": "19690817",
+      "gender": "여",
+      "age": 56,
+      "job": "대학교 강사",
+      "edu": [
+        "인하대학교 대학원 소비자아동학과 박사과정 수료 (아동복지학전공)"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 양주시협의회 부회장",
+        "(현)대진대학교 사회복지상담학과(야) 강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 2,375만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,483만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 양주시 옥정서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100164472/hakruk/20260513220325040_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100164472/gyungruk/20260513220325130_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164459",
+      "name": "최영진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4116/Hb100164459/gicho/thumbnail.100164459.JPG?ver=2113867",
+      "birth": "19690907",
+      "gender": "여",
+      "age": 56,
+      "job": "대학생",
+      "edu": [
+        "성심여자대학교(현 가톨릭대학교) 음악과 졸업"
+      ],
+      "career": [
+        "(전)김수현피아노학원 운영",
+        "(전)구세군강북종합사회복지관 피아노 강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,074만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "57만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 양주시 삼숭로38번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100164459/hakruk/20260514175631744_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100164459/gyungruk/20260514175631838_9.PDF"
+      ]
+    }
+  ]
+}

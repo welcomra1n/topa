@@ -1,0 +1,41 @@
+{
+  "electionType": "시·도의원",
+  "district": "안산시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162460",
+      "name": "이은미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100162460/gicho/thumbnail.100162460.JPG?ver=2054154",
+      "birth": "19820329",
+      "gender": "여",
+      "age": 44,
+      "job": "경기도의회의원",
+      "edu": [
+        "중앙대학교 국악교육대학원 국악교육전공(석사과정) 수료"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 4,442만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,453만원",
+        "체납": "141만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 단원구 한양대학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100162460/hakruk/20260428190057542_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100162460/gyungruk/20260515110223045_9.PDF"
+      ]
+    }
+  ]
+}

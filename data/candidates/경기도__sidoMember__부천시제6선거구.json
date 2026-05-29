@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "부천시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161634",
+      "name": "김동희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100161634/gicho/thumbnail.100161634.JPG?ver=2035801",
+      "birth": "19550108",
+      "gender": "여",
+      "age": 71,
+      "job": "경기도의회의원",
+      "edu": [
+        "한국방송통신대학교 중어중문학과 졸업"
+      ],
+      "career": [
+        "(현) 제11대 경기도의회의원",
+        "(전) 제8대 부천시의회 전반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 730만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,918만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 부천시 소사구 범안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161634/hakruk/20260403163254123_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161634/gyungruk/20260514210516663_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165594",
+      "name": "이희용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100165594/gicho/thumbnail.100165594.JPG?ver=2125585",
+      "birth": "19791126",
+      "gender": "남",
+      "age": 46,
+      "job": "이지아카데미 한의대편입전문학원 대표",
+      "edu": [
+        "한양대학교 행정·자치대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)이지아카데미 한의대편입전문학원 대표",
+        "(전)한양대학교 산학협력단 연구원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,586만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "227만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100165594/byeonguk/20260515132628609_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100165594/byeonguk/20260515132628698_5.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 연동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100165594/hakruk/20260515132629018_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100165594/gyungruk/20260515132629044_10.PDF"
+      ]
+    }
+  ]
+}

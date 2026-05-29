@@ -1,0 +1,116 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "광주시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161018",
+      "name": "박지현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100161018/gicho/thumbnail.100161018.JPG?ver=2029567",
+      "birth": "19850709",
+      "gender": "남",
+      "age": 40,
+      "job": "참재가노인복지센터 대표",
+      "edu": [
+        "고려사이버대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전)국회의원 소병훈의원실 비서(6급상당)",
+        "(현)더불어민주당 광주시을 지역위원회 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,824만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "254만원",
+        "체납": "82만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100161018/byeonguk/20260514083824650_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100161018/byeonguk/20260514083824751_5.PDF"
+      ],
+      "addr": "경기도 광주시 수레실길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100161018/hakruk/20260330115036247_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100161018/gyungruk/20260514083825130_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157901",
+      "name": "황소제",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100157901/gicho/thumbnail.100157901.JPG?ver=2011517",
+      "birth": "19700201",
+      "gender": "여",
+      "age": 56,
+      "job": "광주시의회의원",
+      "edu": [
+        "호원대학교 자동차융합공학과/사회복지학(복수전공) 졸업"
+      ],
+      "career": [
+        "(현)광주시의회의원",
+        "(전)더불어민주당 경기도당 노동위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,643만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,069만원",
+        "체납": "4,476만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광주시 양촌길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100157901/hakruk/20260313135658236_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100157901/gyungruk/20260514082303580_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100157901/gyungruk/20260514082303680_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158261",
+      "name": "최서윤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100158261/gicho/thumbnail.100158261.JPG?ver=2013729",
+      "birth": "19810220",
+      "gender": "여",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "단국대학교 교육대학원 교육학과  체육교육 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)광주시의회 의회운영위원회 위원장",
+        "(현)국민의힘 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,644만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,887만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광주시 마루들길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158261/hakruk/20260316164144134_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158261/gyungruk/20260513172057865_10.PDF"
+      ]
+    }
+  ]
+}

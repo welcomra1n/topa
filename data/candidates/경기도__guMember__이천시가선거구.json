@@ -1,0 +1,202 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "이천시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154421",
+      "name": "조주환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4134/Hb100154421/gicho/thumbnail.100154421.JPG?ver=1990930",
+      "birth": "19710905",
+      "gender": "남",
+      "age": 54,
+      "job": "태권도 관장",
+      "edu": [
+        "가천대학교 스포츠문화대학원 졸업(체육학 석사)"
+      ],
+      "career": [
+        "(현)이천시태권도협회 회장",
+        "(전)더불어민주당 이천시지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 7,931만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,579만원",
+        "체납": "211만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154421/junkwa/20260220100821459_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154421/byeonguk/20260514135851783_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154421/byeonguk/20260514135851873_5.PDF"
+      ],
+      "addr": "경기도 이천시 이섭대천로1419번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154421/hakruk/20260220100821673_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154421/gyungruk/20260514135852287_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155712",
+      "name": "정신화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4134/Hb100155712/gicho/thumbnail.100155712.JPG?ver=1997133",
+      "birth": "19720201",
+      "gender": "여",
+      "age": 54,
+      "job": "샘물노인복지센터 대표",
+      "edu": [
+        "극동대학교 경영행정대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)샘물노인복지센터 대표",
+        "(현)강동대학교 창업경영학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,619만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 2,651만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 이천시 애련정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100155712/hakruk/20260223163619579_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100155712/gyungruk/20260514105609415_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159928",
+      "name": "김재국",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4134/Hb100159928/gicho/thumbnail.100159928.JPG?ver=2020006",
+      "birth": "19720118",
+      "gender": "남",
+      "age": 54,
+      "job": "이천시의회의원",
+      "edu": [
+        "세종사이버대학교 사회복지학부 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)미래에너지 대표",
+        "(현)이천시의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "35억 6,336만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,633만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100159928/byeonguk/20260514134935227_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100159928/byeonguk/20260514134935315_7.PDF"
+      ],
+      "addr": "경기도 이천시 구만리로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100159928/hakruk/20260323112503804_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100159928/gyungruk/20260514134935683_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163025",
+      "name": "박명서",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4134/Hb100163025/gicho/thumbnail.100163025.JPG?ver=2085356",
+      "birth": "19650731",
+      "gender": "남",
+      "age": 60,
+      "job": "이천시의회의원",
+      "edu": [
+        "동원대학 부동산컨설팅과 졸업"
+      ],
+      "career": [
+        "(현)이천시의회의장",
+        "(전)이천시의회운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 458만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,376만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100163025/junkwa/20260427161034838_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100163025/byeonguk/20260514141755742_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100163025/byeonguk/20260514141755836_5.PDF"
+      ],
+      "addr": "경기도 이천시 증신로291번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100163025/hakruk/20260427161245569_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100163025/gyungruk/20260514141756201_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154853",
+      "name": "강연희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4134/Hb100154853/gicho/thumbnail.100154853.JPG?ver=1992050",
+      "birth": "19710924",
+      "gender": "여",
+      "age": 54,
+      "job": "예술인",
+      "edu": [
+        "성공회대학교 NGO대학원 졸업(여성학석사)"
+      ],
+      "career": [
+        "(전)경기도교육청 주민참여예산자문위원회 이천지역위원",
+        "(전)더불어민주당21대대선후보이재명경기도당선거대책위원회이천지역위원회공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 9,303만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "577만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154853/junkwa/20260220143148213_1.PDF"
+      ],
+      "addr": "경기도 이천시 백사면 청백리로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154853/hakruk/20260220143148383_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154853/gyungruk/20260514162146389_7.PDF"
+      ]
+    }
+  ]
+}

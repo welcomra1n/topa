@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "화성시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162559",
+      "name": "이홍근",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100162559/gicho/thumbnail.100162559.JPG?ver=2057380",
+      "birth": "19650327",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "수원대학교 공공정책대학원 정책학과(석사과정) 재학(1학기)"
+      ],
+      "career": [
+        "(전)화성시의원",
+        "(현)경기도의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 3,402만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,328만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100162559/byeonguk/20260514195909050_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100162559/byeonguk/20260514195909150_5.PDF"
+      ],
+      "addr": "경기도 화성시 만세구 향남읍 진개울길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100162559/hakruk/20260417165042365_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100162559/gyungruk/20260514195909479_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161972",
+      "name": "박연숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100161972/gicho/thumbnail.100161972.JPG?ver=2039693",
+      "birth": "19651020",
+      "gender": "여",
+      "age": 60,
+      "job": "(사)화성시의정회 사무총장",
+      "edu": [
+        "중앙대학교 대학원 의회학과 졸업(의회학박사)"
+      ],
+      "career": [
+        "(전)화성시의회의원",
+        "(현)국민의힘 경기도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "17억 932만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 602만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161972/junkwa/20260408151356549_1.PDF"
+      ],
+      "addr": "경기도 화성시 만세구 향남읍 상신하길로274번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161972/hakruk/20260408175439978_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161972/gyungruk/20260515150552694_8.PDF"
+      ]
+    }
+  ]
+}

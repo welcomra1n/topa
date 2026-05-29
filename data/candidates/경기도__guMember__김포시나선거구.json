@@ -1,0 +1,165 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김포시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156685",
+      "name": "전하준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100156685/gicho/thumbnail.100156685.JPG?ver=2002612",
+      "birth": "19960327",
+      "gender": "남",
+      "age": 30,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 공학대학 소방방재학부 재난관리공학전공 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 김포시갑지역위원회 대학생위원장",
+        "(현)더불어민주당 김포시갑지역위원회 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,276만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "127만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100156685/byeonguk/20260514183946694_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100156685/byeonguk/20260514183946749_2.PDF"
+      ],
+      "addr": "경기도 김포시 김포한강1로98번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100156685/hakruk/20260227165645514_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100156685/gyungruk/20260514184031140_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161570",
+      "name": "김기남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100161570/gicho/thumbnail.100161570.JPG?ver=2035325",
+      "birth": "19790325",
+      "gender": "남",
+      "age": 47,
+      "job": "김포시의회 의원",
+      "edu": [
+        "연세대학교 행정대학원 정치행정리더십전공 석사과정졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)김포시의회 운영위원장",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,155만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "331만원",
+        "체납": "45만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100161570/byeonguk/20260514182414934_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100161570/byeonguk/20260514182414980_2.PDF"
+      ],
+      "addr": "경기도 김포시 걸포2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100161570/hakruk/20260403114501776_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100161570/gyungruk/20260514182441013_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162367",
+      "name": "황성석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100162367/gicho/thumbnail.100162367.JPG?ver=2049619",
+      "birth": "19710929",
+      "gender": "남",
+      "age": 54,
+      "job": "김포시의회의원",
+      "edu": [
+        "대경상업고등학교 (현 대경생활과학고등학교) 졸업"
+      ],
+      "career": [
+        "(전)가현초등학교 운영위원",
+        "(현)김포시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 483만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "381만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100162367/byeonguk/20260515105740390_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100162367/byeonguk/20260515105740491_2.PDF"
+      ],
+      "addr": "경기도 김포시 김포한강2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100162367/hakruk/20260414161607646_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100162367/gyungruk/20260515105806654_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157163",
+      "name": "황태진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100157163/gicho/thumbnail.100157163.JPG?ver=2005316",
+      "birth": "19771205",
+      "gender": "남",
+      "age": 48,
+      "job": "기업가",
+      "edu": [
+        "경희대학교대학원 관광학과 (박사과정) 수료"
+      ],
+      "career": [
+        "(전)두원공과대학교 호텔관광과 겸임교수",
+        "(현)(사)김포사랑운동본부 청년분과 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 5,815만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "143만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100157163/junkwa/20260305111018371_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100157163/byeonguk/20260514140948336_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100157163/byeonguk/20260514140948421_4.PDF"
+      ],
+      "addr": "경기도 김포시 중봉로33번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100157163/hakruk/20260305111018488_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100157163/gyungruk/20260514140948640_7.PDF"
+      ]
+    }
+  ]
+}

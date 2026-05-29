@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "화성시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163440",
+      "name": "오현정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100163440/gicho/thumbnail.100163440.JPG?ver=2100975",
+      "birth": "19700303",
+      "gender": "여",
+      "age": 56,
+      "job": "비영리민간단체장",
+      "edu": [
+        "한국방송통신대학교 교육학과 졸업"
+      ],
+      "career": [
+        "(현)다올공동체센터(비영리민간단체)대표",
+        "(현)화성시마을공동체활성화위원회 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,433만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "761만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 만세구 우정읍 조암동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100163440/hakruk/20260504175017857_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100163440/gyungruk/20260514201544393_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163084",
+      "name": "심용진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100163084/gicho/thumbnail.100163084.JPG?ver=2096087",
+      "birth": "19650421",
+      "gender": "남",
+      "age": 61,
+      "job": "농업",
+      "edu": [
+        "삼일실업고등학교(현 삼일공업고등학교)졸업"
+      ],
+      "career": [
+        "(현)매송면 송전탑지중화 추진위원장",
+        "(전)매송면 원평1리 이장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 8,803만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,309만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100163084/junkwa/20260428144704042_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100163084/byeonguk/20260514201152714_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100163084/byeonguk/20260514201152764_4.PDF"
+      ],
+      "addr": "경기도 화성시 효행구 매송면 화성로2357번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100163084/hakruk/20260428144704134_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100163084/gyungruk/20260514201153113_8.PDF"
+      ]
+    }
+  ]
+}

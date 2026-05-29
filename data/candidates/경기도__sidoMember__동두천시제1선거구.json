@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "동두천시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162739",
+      "name": "안시현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4117/Hb100162739/gicho/thumbnail.100162739.JPG?ver=2069057",
+      "birth": "19830730",
+      "gender": "여",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 일반대학원 박사과정 휴학(정치국제학과)"
+      ],
+      "career": [
+        "(현) 하윤연구소 대표",
+        "(현) 민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 동두천시 송터로6번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100162739/hakruk/20260514144741291_3.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100162739/gyungruk/20260512174843519_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160308",
+      "name": "홍석우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4117/Hb100160308/gicho/thumbnail.100160308.JPG?ver=2022520",
+      "birth": "19590330",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 법학전문대학원 박사과정 수료"
+      ],
+      "career": [
+        "(전) 제9대 경기도의회의원",
+        "(전) 서정대학교 사회복지상담과 전임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 2,805만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,357만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100160308/byeonguk/20260514164659319_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100160308/byeonguk/20260514164659388_7.PDF"
+      ],
+      "addr": "경기도 동두천시 평화로2185번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100160308/hakruk/20260515110038449_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100160308/gyungruk/20260511195625538_10.PDF"
+      ]
+    }
+  ]
+}

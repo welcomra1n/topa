@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "고양시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163228",
+      "name": "최규진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100163228/gicho/thumbnail.100163228.JPG?ver=2098639",
+      "birth": "19861001",
+      "gender": "남",
+      "age": 39,
+      "job": "고양시의회의원",
+      "edu": [
+        "한국방송통신대학교 법학과 3학년 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 고양시의회 대표의원",
+        "(현)더불어민주당 전략기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,343만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "273만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163228/byeonguk/20260514212539128_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163228/byeonguk/20260514212539221_5.PDF"
+      ],
+      "addr": "경기도 고양시 일산동구 강송로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163228/hakruk/20260514212539664_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163228/gyungruk/20260514212539750_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160702",
+      "name": "강주내",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100160702/gicho/thumbnail.100160702.JPG?ver=2026909",
+      "birth": "19691118",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "광주대학교 대학원 졸업(행정학 박사)"
+      ],
+      "career": [
+        "(전)고양시의회의원 기획행정위원장",
+        "(전)광주대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "32억 8,377만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 4,799만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100160702/junkwa/20260428084241579_1.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 오금1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100160702/hakruk/20260428084241683_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100160702/gyungruk/20260514213503040_9.PDF"
+      ]
+    }
+  ]
+}

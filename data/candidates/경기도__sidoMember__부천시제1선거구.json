@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "부천시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162402",
+      "name": "이선구",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100162402/gicho/thumbnail.100162402.JPG?ver=2051956",
+      "birth": "19580810",
+      "gender": "남",
+      "age": 67,
+      "job": "경기도의회의원",
+      "edu": [
+        "한국방송통신대학교 농학과 졸업"
+      ],
+      "career": [
+        "(전) 부천시 체육회 사무처장",
+        "(현) 경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 1,567만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,027만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100162402/junkwa/20260513145320047_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100162402/byeonguk/20260513145319657_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100162402/byeonguk/20260513145319687_5.PDF"
+      ],
+      "addr": "경기도 부천시 원미구 부일로571번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100162402/hakruk/20260513145320136_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100162402/gyungruk/20260515160404584_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161467",
+      "name": "장호영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100161467/gicho/thumbnail.100161467.JPG?ver=2165129",
+      "birth": "19871015",
+      "gender": "남",
+      "age": 38,
+      "job": "공인회계사",
+      "edu": [
+        "건국대학교 경영·경영정보학부 졸업(경영학전공)"
+      ],
+      "career": [
+        "(전)삼일회계법인 감사본부 이사",
+        "(현)한길세무그룹 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,617만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,714만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100161467/byeonguk/20260515103000873_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100161467/byeonguk/20260515103000954_5.PDF"
+      ],
+      "addr": "경기도 부천시 원미구 길주로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100161467/hakruk/20260515103001415_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100161467/gyungruk/20260515103001512_11.PDF"
+      ]
+    }
+  ]
+}

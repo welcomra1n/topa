@@ -1,0 +1,238 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "용인시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156563",
+      "name": "서정일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100156563/gicho/thumbnail.100156563.JPG?ver=2125590",
+      "birth": "19710326",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 공공정책대학원 지방자치학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전) 부승찬국회의원 비서관",
+        "(전) 용인환경정의 난개발조사위원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 3,754만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5억 3,985만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 용인시 수지구 광교중앙로295번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100156563/hakruk/20260227144934693_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100156563/gyungruk/20260515162948235_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154933",
+      "name": "박해규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100154933/gicho/thumbnail.100154933.JPG?ver=2120028",
+      "birth": "19760713",
+      "gender": "남",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 문과대학 국어국문학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 용인병 직능위원회 부위원장",
+        "(전)수지구 지플러스 학원 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 7,319만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "468만원",
+        "체납": "74만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100154933/junkwa/20260220150025314_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100154933/byeonguk/20260514205719928_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100154933/byeonguk/20260514205720006_4.PDF"
+      ],
+      "addr": "경기도 용인시 수지구 신봉1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100154933/hakruk/20260220150025532_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100154933/gyungruk/20260514205720267_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162125",
+      "name": "조강현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100162125/gicho/thumbnail.100162125.JPG?ver=2042760",
+      "birth": "19970101",
+      "gender": "남",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "단국대학교 대학원 재학중(경영학 박사과정)"
+      ],
+      "career": [
+        "(현)국민의힘 용인시병 사무국장",
+        "(전)국민의힘 경기도당 청년위원회 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 8,314만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "658만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162125/junkwa/20260508163704127_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162125/byeonguk/20260514191303357_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162125/byeonguk/20260514191303465_2.PDF"
+      ],
+      "addr": "경기도 용인시 수지구 도마치로89번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162125/hakruk/20260508163704167_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162125/gyungruk/20260514190416958_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162591",
+      "name": "김희영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100162591/gicho/thumbnail.100162591.JPG?ver=2061334",
+      "birth": "19660423",
+      "gender": "여",
+      "age": 60,
+      "job": "용인시의회의원",
+      "edu": [
+        "단국대학교 대학원 졸업 (문화예술학 박사)"
+      ],
+      "career": [
+        "(현)용인특례시의원",
+        "(현)단국대학교 교육대학원 초빙교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 3,284만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,568만원",
+        "체납": "2,693만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 용인시 수지구 성복2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162591/hakruk/20260420134736322_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162591/gyungruk/20260515161712183_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100157351",
+      "name": "오대희",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100157351/gicho/thumbnail.100157351.JPG?ver=2006553",
+      "birth": "19731212",
+      "gender": "남",
+      "age": 52,
+      "job": "광희자산개발 주식회사 대표 ",
+      "edu": [
+        "상명대학교 대학원 졸업(부동산학 박사)"
+      ],
+      "career": [
+        "(현)사)한국부동산산업학회 도시재생위원회 부위원장",
+        "(현)한국건설기술인협회 인정 품질관리 특급기술인(건축산업기사)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 1,141만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,348만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100157351/byeonguk/20260514190752653_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100157351/byeonguk/20260514190752757_2.PDF"
+      ],
+      "addr": "경기도 용인시 수지구 광교마을로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100157351/hakruk/20260306132012281_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100157351/gyungruk/20260514190753096_6.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100161277",
+      "name": "이승도",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100161277/gicho/thumbnail.100161277.JPG?ver=2031563",
+      "birth": "19900828",
+      "gender": "남",
+      "age": 35,
+      "job": "동양미래대학교 컴퓨터공학부 강사",
+      "edu": [
+        "서울대학교 사회과학대학 경제학부 졸업"
+      ],
+      "career": [
+        "(현) 개발도사 대표",
+        "(전) 삼성전자 개발팀"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,038만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,086만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100161277/byeonguk/20260515115801360_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100161277/byeonguk/20260515115801446_4.PDF"
+      ],
+      "addr": "경기도 용인시 수지구 광교중앙로296번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100161277/hakruk/20260331163904486_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100161277/gyungruk/20260515174907278_1.PDF"
+      ]
+    }
+  ]
+}

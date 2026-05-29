@@ -1,0 +1,153 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김포시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159342",
+      "name": "정영혜",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100159342/gicho/thumbnail.100159342.JPG?ver=2019486",
+      "birth": "19750920",
+      "gender": "여",
+      "age": 50,
+      "job": "김포시의회의원",
+      "edu": [
+        "중앙대학교 사회복지대학원 아동복지학과 졸업(문학석사)"
+      ],
+      "career": [
+        "(현)김포시의회의원",
+        "(현)더불어민주당 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,273만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "312만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 김포시 걸포1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100159342/hakruk/20260320171622942_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100159342/gyungruk/20260514155145482_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160105",
+      "name": "이희성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100160105/gicho/thumbnail.100160105.JPG?ver=2021491",
+      "birth": "19850121",
+      "gender": "남",
+      "age": 41,
+      "job": "김포시의회의원",
+      "edu": [
+        "동국대학교 문화예술대학원 예술경영학과 졸업(예술경영학석사)"
+      ],
+      "career": [
+        "(전)대통령직속 국가균형발전위원회 국민소통 특별위원",
+        "(현)김포시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 9,216만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,743만원",
+        "체납": "160만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160105/byeonguk/20260514163316392_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160105/byeonguk/20260514163316416_2.PDF"
+      ],
+      "addr": "경기도 김포시 김포한강8로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160105/hakruk/20260323161438929_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160105/gyungruk/20260514163349629_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163381",
+      "name": "김현주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100163381/gicho/thumbnail.100163381.JPG?ver=2148793",
+      "birth": "19750101",
+      "gender": "여",
+      "age": 51,
+      "job": "김포시의회의원",
+      "edu": [
+        "배화여자전문대학(현 배화여자대학교)전통조리과 졸업"
+      ],
+      "career": [
+        "(현)제8대 김포시의회의원",
+        "(현)김포시학부모회장협의회 고문"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 8,974만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,355만원",
+        "체납": "124만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 김포시 감정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100163381/hakruk/20260514203815634_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100163381/gyungruk/20260514163802957_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162449",
+      "name": "유영숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100162449/gicho/thumbnail.100162449.JPG?ver=2109833",
+      "birth": "19730325",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "청주대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(전)제7대 김포시의회의원",
+        "(현)제8대 김포시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "23억 2,651만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,827만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100162449/junkwa/20260416101854993_1.PDF"
+      ],
+      "addr": "경기도 김포시 김포한강2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100162449/hakruk/20260416101855066_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100162449/gyungruk/20260514163006380_1.PDF"
+      ]
+    }
+  ]
+}

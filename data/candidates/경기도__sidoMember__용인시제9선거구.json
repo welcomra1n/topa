@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "용인시제9선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163207",
+      "name": "고찬석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100163207/gicho/thumbnail.100163207.JPG?ver=2098458",
+      "birth": "19600308",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "강남대학교 부동산·법무·행정대학원 법학과 졸업(법학석사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 정책위원회 부의장",
+        "(전) 경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 4,408만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,863만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163207/byeonguk/20260514113314768_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163207/byeonguk/20260514113314864_4.PDF"
+      ],
+      "addr": "경기도 용인시 기흥구 동백평촌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163207/hakruk/20260430103837630_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163207/gyungruk/20260514113315073_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161521",
+      "name": "신현정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100161521/gicho/thumbnail.100161521.JPG?ver=2034641",
+      "birth": "19710411",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 테크노경영대학원 복지경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현) 용인시장학인재단 자문위원",
+        "(현) 탄천시민공원추진위원회 수석감사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 835만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,114만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 용인시 기흥구 동백2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100161521/hakruk/20260402165700840_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100161521/gyungruk/20260514145925729_8.PDF"
+      ]
+    }
+  ]
+}

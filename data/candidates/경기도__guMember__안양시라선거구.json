@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안양시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162429",
+      "name": "윤경숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100162429/gicho/thumbnail.100162429.JPG?ver=2052425",
+      "birth": "19610902",
+      "gender": "여",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 문과대학 국어국문학과 졸업"
+      ],
+      "career": [
+        "(현)안양시의회의원",
+        "(전)더불어민주당 경기도당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 5,048만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4억 258만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100162429/junkwa/20260415173328239_1.PDF"
+      ],
+      "addr": "경기도 안양시 만안구 삼막로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100162429/hakruk/20260415173328336_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100162429/gyungruk/20260514164930507_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154495",
+      "name": "이중민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100154495/gicho/thumbnail.100154495.JPG?ver=1993800",
+      "birth": "19890911",
+      "gender": "남",
+      "age": 36,
+      "job": "정당인",
+      "edu": [
+        "광운대학교 경영대학원 경영정보 전공 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)대한민국 육군 소령",
+        "(현)더불어민주당 안양만안 평화안보위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "700만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "205만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100154495/byeonguk/20260514160500480_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100154495/byeonguk/20260514162935349_3.PDF"
+      ],
+      "addr": "경기도 안양시 만안구 만안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100154495/hakruk/20260220174727736_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100154495/gyungruk/20260514162935719_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156936",
+      "name": "조은석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100156936/gicho/thumbnail.100156936.JPG?ver=2003835",
+      "birth": "19730419",
+      "gender": "남",
+      "age": 53,
+      "job": "회사원",
+      "edu": [
+        "중앙대학교 신문방송대학원 신문방송학과 졸업(언론학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 안양시만안구당원협의회 사무국장",
+        "(현)안양시야구소프트볼협회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 9,639만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "288만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100156936/junkwa/20260303172410952_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100156936/byeonguk/20260513210610783_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100156936/byeonguk/20260513210610886_6.PDF"
+      ],
+      "addr": "경기도 안양시 만안구 충훈로90번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100156936/hakruk/20260303172411073_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100156936/gyungruk/20260513210611100_10.PDF"
+      ]
+    }
+  ]
+}

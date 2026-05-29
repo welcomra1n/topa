@@ -1,0 +1,121 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "용인시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162876",
+      "name": "박희정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100162876/gicho/thumbnail.100162876.JPG?ver=2125273",
+      "birth": "19730723",
+      "gender": "여",
+      "age": 52,
+      "job": "용인시의회의원",
+      "edu": [
+        "대구효성가톨릭대학교 성악과 졸업"
+      ],
+      "career": [
+        "(현) 용인시의회의원",
+        "(현) 용인시 도시계획위원회 심의위원 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 1,460만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 743만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162876/junkwa/20260424134553746_1.PDF"
+      ],
+      "addr": "경기도 용인시 기흥구 사은로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162876/hakruk/20260424134553815_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162876/gyungruk/20260514183503055_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163615",
+      "name": "이민희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100163615/gicho/thumbnail.100163615.JPG?ver=2103613",
+      "birth": "19810122",
+      "gender": "여",
+      "age": 45,
+      "job": "(주)세영컴퍼니 대표이사",
+      "edu": [
+        "서경대학교 대학원 졸업(공공디자인·행정학석사)"
+      ],
+      "career": [
+        "(현) 경기도교육청 교육정책자문위원",
+        "(현) 유기견없는도시(반려견순찰대)이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 6,139만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "507만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163615/junkwa/20260507174202225_1.PDF"
+      ],
+      "addr": "경기도 용인시 기흥구 중부대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163615/hakruk/20260507174202320_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163615/gyungruk/20260514170947745_7.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100158249",
+      "name": "김교순",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100158249/gicho/thumbnail.100158249.JPG?ver=2011995",
+      "birth": "19780626",
+      "gender": "남",
+      "age": 47,
+      "job": "중소기업 대표",
+      "edu": [
+        "숭실대학교 정보과학대학원 정보보안학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전) 한보라마을 대책위원회 대표(보라동623 냉동창고 건설 반대)",
+        "(전) 한보라마을6단지 입주자대표회장(제7기)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 7,247만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,783만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100158249/byeonguk/20260514114628254_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100158249/byeonguk/20260514114628344_5.PDF"
+      ],
+      "addr": "경기도 용인시 기흥구 한보라1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100158249/hakruk/20260313173331080_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100158249/gyungruk/20260514114628695_9.PDF"
+      ]
+    }
+  ]
+}

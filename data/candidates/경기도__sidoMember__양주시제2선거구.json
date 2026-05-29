@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "양주시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162968",
+      "name": "정석원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4116/Hb100162968/gicho/thumbnail.100162968.JPG?ver=2082620",
+      "birth": "19761023",
+      "gender": "남",
+      "age": 49,
+      "job": "변호사",
+      "edu": [
+        "서울대학교 응용생물화학부(농화학) 졸업"
+      ],
+      "career": [
+        "(현) 법률사무소 덕승재 대표",
+        "(현)더불어민주당 정성호 국회의원 법률자문특별보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,181만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,107만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100162968/byeonguk/20260513211041449_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100162968/byeonguk/20260513211041550_5.PDF"
+      ],
+      "addr": "경기도 양주시 평화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100162968/hakruk/20260427111151323_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100162968/gyungruk/20260513211041969_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154390",
+      "name": "김한섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4116/Hb100154390/gicho/thumbnail.100154390.JPG?ver=1990900",
+      "birth": "19760805",
+      "gender": "남",
+      "age": 49,
+      "job": "자영업",
+      "edu": [
+        "경희대학교 체육학부 스포츠의학과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 양주시 당원협의회 사무국장",
+        "(현)펀휘트니스 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,324만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "123만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100154390/byeonguk/20260512201218293_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100154390/byeonguk/20260512201218399_5.PDF"
+      ],
+      "addr": "경기도 양주시 엄상동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100154390/hakruk/20260220095617292_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100154390/gyungruk/20260512201218737_9.PDF"
+      ]
+    }
+  ]
+}

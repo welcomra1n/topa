@@ -1,0 +1,81 @@
+{
+  "electionType": "시·도의원",
+  "district": "의정부시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161243",
+      "name": "유수연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100161243/gicho/thumbnail.100161243.JPG?ver=2031299",
+      "birth": "19740914",
+      "gender": "여",
+      "age": 51,
+      "job": "동네공감 사회적협동조합 이사장",
+      "edu": [
+        "이화여자대학교 화학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 의정부시갑 교육연수위원장",
+        "(현)의정부시지속가능발전협의회 공동체복지위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,277만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 9,530만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 의정부시 신촌로53번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161243/hakruk/20260331152944337_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161243/gyungruk/20260514200534635_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162270",
+      "name": "김정영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100162270/gicho/thumbnail.100162270.JPG?ver=2045695",
+      "birth": "19740401",
+      "gender": "남",
+      "age": 52,
+      "job": "경기도의회의원",
+      "edu": [
+        "고려대학교 공학대학원 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)제11대 경기도의회 운영위원회 위원장(전반기)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 249만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,776만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100162270/byeonguk/20260514183313803_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100162270/byeonguk/20260514183313861_7.PDF"
+      ],
+      "addr": "경기도 의정부시 신촌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100162270/hakruk/20260413152215321_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100162270/gyungruk/20260514185216976_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100162270/gyungruk/20260514185217046_2.PDF"
+      ]
+    }
+  ]
+}

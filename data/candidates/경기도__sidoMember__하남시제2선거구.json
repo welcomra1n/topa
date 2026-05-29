@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "하남시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160247",
+      "name": "강성삼",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4131/Hb100160247/gicho/thumbnail.100160247.JPG?ver=2123863",
+      "birth": "19681013",
+      "gender": "남",
+      "age": 57,
+      "job": "하남시의회의원",
+      "edu": [
+        "신구대학교 지적공간정보학과 졸업"
+      ],
+      "career": [
+        "(현)하남시의회의원",
+        "(전)하남시의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 3,081만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "396만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100160247/byeonguk/20260514143740163_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100160247/byeonguk/20260514143740250_5.PDF"
+      ],
+      "addr": "경기도 하남시 신평로73번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100160247/hakruk/20260423194126699_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100160247/gyungruk/20260514143740568_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162553",
+      "name": "김성수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4131/Hb100162553/gicho/thumbnail.100162553.JPG?ver=2057388",
+      "birth": "19720320",
+      "gender": "남",
+      "age": 54,
+      "job": "경기도의원",
+      "edu": [
+        "연세대학교 행정대학원 지방자치·도시행정전공 석사과정 휴학중"
+      ],
+      "career": [
+        "(현)경기도의회 의원",
+        "(전)경기도의회 예산결산특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "324억 718만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "32억 6,101만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100162553/junkwa/20260423194214822_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100162553/byeonguk/20260515095213810_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100162553/byeonguk/20260515095213900_7.PDF"
+      ],
+      "addr": "경기도 하남시 하남대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100162553/hakruk/20260423194214858_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100162553/gyungruk/20260515095214209_11.PDF"
+      ]
+    }
+  ]
+}

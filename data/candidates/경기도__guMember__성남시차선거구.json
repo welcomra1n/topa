@@ -1,0 +1,193 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성남시차선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162769",
+      "name": "이종목",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100162769/gicho/thumbnail.100162769.JPG?ver=2120106",
+      "birth": "19860630",
+      "gender": "남",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "동서울대학교 공연예술학부 실용음악전공 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 성남분당을 지역위원회 사무국장",
+        "(전)김병욱국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,669만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "323만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100162769/byeonguk/20260513213115159_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100162769/byeonguk/20260513213115261_5.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 서현로494번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100162769/hakruk/20260513213115611_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100162769/gyungruk/20260513213115708_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157877",
+      "name": "최종성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100157877/gicho/thumbnail.100157877.JPG?ver=2009793",
+      "birth": "19730615",
+      "gender": "남",
+      "age": 52,
+      "job": "성남시의회의원",
+      "edu": [
+        "연세대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)분당동 주민자치위원회 위원장",
+        "(현)성남시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 981만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "589만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100157877/byeonguk/20260513213427892_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100157877/byeonguk/20260513213427990_5.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 수내로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100157877/hakruk/20260513213428500_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100157877/gyungruk/20260513213428599_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157441",
+      "name": "이정아",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100157441/gicho/thumbnail.100157441.JPG?ver=2112768",
+      "birth": "19720312",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "경원대학교(현 가천대학교) 생활과학대학 아동학전공 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 분당을 당원협의회 운영팀장",
+        "(전)한솔마을5단지 리모델링 주택조합 사무장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,704만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "174만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 분당구 궁내로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100157441/hakruk/20260513214019748_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100157441/gyungruk/20260513214019849_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161284",
+      "name": "서희경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100161284/gicho/thumbnail.100161284.JPG?ver=2031636",
+      "birth": "19611005",
+      "gender": "여",
+      "age": 64,
+      "job": "성남시의회의원",
+      "edu": [
+        "성심여자대학교(현 가톨릭대학교) 의류직물학과 졸업"
+      ],
+      "career": [
+        "(현)성남시의회의원",
+        "(현)국민의힘 경기도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 8,827만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,681만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 분당구 내정로165번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100161284/hakruk/20260513213750092_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100161284/gyungruk/20260513213750188_11.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163633",
+      "name": "홍승우",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100163633/gicho/thumbnail.100163633.JPEG?ver=2103816",
+      "birth": "19920509",
+      "gender": "남",
+      "age": 34,
+      "job": "회사원",
+      "edu": [
+        "여주대학교 호텔관광과 졸업"
+      ],
+      "career": [
+        "(현)개혁신당 경기도당 성남시 뉴미디어전략특별위원회 위원장",
+        "(현)그린웹서비스 영상콘텐츠 제작자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,792만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "716만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100163633/byeonguk/20260515140253382_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100163633/byeonguk/20260515140253483_4.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 야탑로271번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100163633/hakruk/20260515140253862_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100163633/gyungruk/20260515140253958_9.PDF"
+      ]
+    }
+  ]
+}

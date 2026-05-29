@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성남시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157554",
+      "name": "박기범",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4105/Hb100157554/gicho/thumbnail.100157554.JPG?ver=2007750",
+      "birth": "19670301",
+      "gender": "남",
+      "age": 59,
+      "job": "성남시의회의원",
+      "edu": [
+        "고려대학교 노동대학원 졸업 [경제학석사(노동경제)]"
+      ],
+      "career": [
+        "(현)성남시의회의원",
+        "(현)공인노무사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,441만원",
+        "체납": "52만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157554/byeonguk/20260514110344768_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157554/byeonguk/20260514110344841_5.PDF"
+      ],
+      "addr": "경기도 성남시 수정구 수정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157554/hakruk/20260508111031585_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157554/gyungruk/20260514110345170_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155443",
+      "name": "김주현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4105/Hb100155443/gicho/thumbnail.100155443.JPG?ver=2119056",
+      "birth": "20010609",
+      "gender": "남",
+      "age": 24,
+      "job": "정당인",
+      "edu": [
+        "신구대학교 사진영상미디어과 2학년 재학중"
+      ],
+      "career": [
+        "(전)국민의힘 성남시 수정구 당원협의회 대학생위원장",
+        "(전)국민의힘 성남시 수정구 당원협의회 홍보팀장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 3,628만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "640만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100155443/byeonguk/20260514172825934_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100155443/byeonguk/20260514172826025_4.PDF"
+      ],
+      "addr": "경기도 성남시 수정구 남문로121번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100155443/hakruk/20260508111331115_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100155443/gyungruk/20260514172826338_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "시흥시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161897",
+      "name": "김선옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100161897/gicho/thumbnail.100161897.JPG?ver=2038624",
+      "birth": "19680118",
+      "gender": "남",
+      "age": 58,
+      "job": "시흥시의회의원",
+      "edu": [
+        "한국공학대학교 산업기술 · 경영대학원 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)시흥시의회의원",
+        "(전)문정복 국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "4억 8,493만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "899만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161897/junkwa/20260407154243916_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161897/byeonguk/20260514214849564_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161897/byeonguk/20260514214849658_5.PDF"
+      ],
+      "addr": "경기도 시흥시 복지로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161897/hakruk/20260514220029577_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161897/gyungruk/20260514214849949_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158355",
+      "name": "이상훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100158355/gicho/thumbnail.100158355.JPG?ver=2112568",
+      "birth": "19920828",
+      "gender": "남",
+      "age": 33,
+      "job": "시흥시의회의원",
+      "edu": [
+        "단국대학교 정보·지식재산대학원 글로벌벤처창업학과 졸업(창업학석사)"
+      ],
+      "career": [
+        "(현)시흥시의회 의원",
+        "(전)시흥시의회 예산결산특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,260만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "269만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100158355/byeonguk/20260514212505619_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100158355/byeonguk/20260514212505719_5.PDF"
+      ],
+      "addr": "경기도 시흥시 포도원로116번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100158355/hakruk/20260316141227970_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100158355/gyungruk/20260514212505981_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160364",
+      "name": "김영훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100160364/gicho/thumbnail.100160364.JPG?ver=2023130",
+      "birth": "19820624",
+      "gender": "남",
+      "age": 43,
+      "job": "영원바란스 대표",
+      "edu": [
+        "유한대학 산업시스템경영과 졸업(현 유한대학교)"
+      ],
+      "career": [
+        "(현)영원바란스 대표",
+        "(현)국민의힘 시흥갑 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 345만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "792만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160364/junkwa/20260324155145117_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160364/byeonguk/20260514201111585_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160364/byeonguk/20260514201111667_4.PDF"
+      ],
+      "addr": "경기도 시흥시 검바위1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160364/hakruk/20260324155145211_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160364/gyungruk/20260514201111917_7.PDF"
+      ]
+    }
+  ]
+}

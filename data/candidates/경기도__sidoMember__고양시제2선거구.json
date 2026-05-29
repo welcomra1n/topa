@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "고양시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162725",
+      "name": "변재석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100162725/gicho/thumbnail.100162725.JPG?ver=2068602",
+      "birth": "19790102",
+      "gender": "남",
+      "age": 47,
+      "job": "제11대 경기도의회의원",
+      "edu": [
+        "경희대학교 체육대학원 졸업(체육학 박사)"
+      ],
+      "career": [
+        "(현)제11대 경기도의회의원",
+        "(현)더불어민주당 경기도당 교육연수위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,202만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,355만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100162725/byeonguk/20260514192953011_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100162725/byeonguk/20260514192953090_5.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 푸른마을로120번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100162725/hakruk/20260422105428196_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100162725/gyungruk/20260514192953399_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162441",
+      "name": "이인애",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100162441/gicho/thumbnail.100162441.JPEG?ver=2052519",
+      "birth": "19870215",
+      "gender": "여",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 대학원 박사과정 수료(언어병리학전공)"
+      ],
+      "career": [
+        "(전)하디아동발달센터 대표원장",
+        "(현)경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,572만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "720만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 덕양구 은빛로29번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100162441/hakruk/20260415175027709_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100162441/gyungruk/20260514171052467_9.PDF"
+      ]
+    }
+  ]
+}

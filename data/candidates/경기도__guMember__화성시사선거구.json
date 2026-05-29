@@ -1,0 +1,123 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "화성시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164501",
+      "name": "장철규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4155/Hb100164501/gicho/thumbnail.100164501.JPG?ver=2113271",
+      "birth": "19700816",
+      "gender": "남",
+      "age": 55,
+      "job": "화성시의회의원",
+      "edu": [
+        "호원대학교 기계자동차공학과 졸업"
+      ],
+      "career": [
+        "(현)화성시의회의원(기획행정위원장)",
+        "(현)민주평화통일자문위원회위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,665만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,666만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100164501/byeonguk/20260514120113179_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100164501/byeonguk/20260514120113269_6.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄원천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100164501/hakruk/20260514120113709_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100164501/gyungruk/20260514120113799_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160705",
+      "name": "김창겸",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4155/Hb100160705/gicho/thumbnail.100160705.JPG?ver=2027049",
+      "birth": "19700324",
+      "gender": "남",
+      "age": 56,
+      "job": "자영업(임대업)",
+      "edu": [
+        "수원대학교 경영대학원 경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전) 농협중앙회 화성시지부장",
+        "(현) 화성시자원봉사센터 비상근이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "30억 7,273만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 7,465만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100160705/byeonguk/20260514134223368_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100160705/byeonguk/20260514134223448_6.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 메타폴리스로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100160705/hakruk/20260326135434520_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100160705/gyungruk/20260514134223757_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161990",
+      "name": "임채덕",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4155/Hb100161990/gicho/thumbnail.100161990.JPG?ver=2039753",
+      "birth": "19750222",
+      "gender": "남",
+      "age": 51,
+      "job": "화성시의회의원",
+      "edu": [
+        "경희대학교 대학원 농학과 졸업(농학석사)"
+      ],
+      "career": [
+        "(현)화성시의회의원(제8,9대)",
+        "(전)국민의힘 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "36억 3,661만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 3,085만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100161990/byeonguk/20260514151330093_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100161990/byeonguk/20260514151330156_2.PDF"
+      ],
+      "addr": "경기도 화성시 병점구 여울로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100161990/hakruk/20260408155750583_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100161990/gyungruk/20260514151505189_1.PDF"
+      ]
+    }
+  ]
+}

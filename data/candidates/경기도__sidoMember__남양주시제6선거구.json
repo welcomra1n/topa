@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "남양주시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161162",
+      "name": "유호준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100161162/gicho/thumbnail.100161162.JPG?ver=2030285",
+      "birth": "19950217",
+      "gender": "남",
+      "age": 31,
+      "job": "경기도의원",
+      "edu": [
+        "한양대학교 대학원 글로벌기후환경학과 박사과정 재학중"
+      ],
+      "career": [
+        "(현) 경기도의원",
+        "(전) 남양주시 청년정책위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 2,856만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "139만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161162/junkwa/20260330172804701_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161162/byeonguk/20260514183347394_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161162/byeonguk/20260514183347503_4.PDF"
+      ],
+      "addr": "경기도 남양주시 도농로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161162/hakruk/20260330172804811_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161162/gyungruk/20260514183347801_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163660",
+      "name": "나성주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100163660/gicho/thumbnail.100163660.JPG?ver=2104283",
+      "birth": "19901014",
+      "gender": "남",
+      "age": 35,
+      "job": "지윤 회사 대표",
+      "edu": [
+        "홍익대학교 상경대학 글로벌경영학과 졸업"
+      ],
+      "career": [
+        "(현) (주)지윤 대표이사",
+        "(현) 국민의힘 최고위원 청년특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 5,560만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,583만원",
+        "체납": "37만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163660/junkwa/20260508143838872_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163660/byeonguk/20260512162152434_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163660/byeonguk/20260512162152543_4.PDF"
+      ],
+      "addr": "경기도 남양주시 다산순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163660/hakruk/20260508143838973_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163660/gyungruk/20260512162152905_8.PDF"
+      ]
+    }
+  ]
+}

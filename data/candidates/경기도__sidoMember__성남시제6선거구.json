@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "성남시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158078",
+      "name": "김진명",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100158078/gicho/thumbnail.100158078.JPG?ver=2010941",
+      "birth": "19740511",
+      "gender": "남",
+      "age": 52,
+      "job": "경기도의회의원",
+      "edu": [
+        "광운대학교 대학원 졸업(행정학 박사)"
+      ],
+      "career": [
+        "(전)분당판교유스센터 관장",
+        "(현)경기도의회 경기도교육청 예산결산특별위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 199만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,431만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158078/byeonguk/20260513201559256_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158078/byeonguk/20260513201559355_6.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 돌마로522번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158078/hakruk/20260513201559765_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158078/gyungruk/20260513201559847_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156000",
+      "name": "송경택",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100156000/gicho/thumbnail.100156000.JPG?ver=2001538",
+      "birth": "19831007",
+      "gender": "남",
+      "age": 42,
+      "job": "안철수의원 비서관",
+      "edu": [
+        "단국대학교 체육교육과 졸업"
+      ],
+      "career": [
+        "(전)서울특별시의회의원",
+        "(전)대한빙상경기연맹 쇼트트랙 국가대표 감독"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,786만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "23만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156000/byeonguk/20260514193246064_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156000/byeonguk/20260514193246166_2.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 서현로255번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156000/hakruk/20260514162804640_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156000/gyungruk/20260514162804750_2.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "용인시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155032",
+      "name": "오수정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100155032/gicho/thumbnail.100155032.JPG?ver=2124190",
+      "birth": "19760902",
+      "gender": "여",
+      "age": 49,
+      "job": "트랜스밸리 대표",
+      "edu": [
+        "아주대학교 공공정책대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 용인(을) 직능위원장",
+        "(현) 대통령직속 민주평통용인시협의회 여성분과위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "23억 6,946만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 149만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 용인시 기흥구 탑실로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100155032/hakruk/20260515115259232_3.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100155032/gyungruk/20260515115118801_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162689",
+      "name": "임현수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100162689/gicho/thumbnail.100162689.JPG?ver=2066721",
+      "birth": "19830318",
+      "gender": "남",
+      "age": 43,
+      "job": "용인시의회의원",
+      "edu": [
+        "서원대학교 사범대학 체육교육과 졸업"
+      ],
+      "career": [
+        "(현)용인시의회의원",
+        "(현)더불어민주당 용인시의회 대표의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,687만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "231만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162689/byeonguk/20260514170336160_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162689/byeonguk/20260514170336253_5.PDF"
+      ],
+      "addr": "경기도 용인시 기흥구 흥덕1로79번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162689/hakruk/20260421144619590_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162689/gyungruk/20260514170336616_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163398",
+      "name": "김한울",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100163398/gicho/thumbnail.100163398.JPG?ver=2100511",
+      "birth": "19860507",
+      "gender": "남",
+      "age": 40,
+      "job": "변호사",
+      "edu": [
+        "아주대학교 법학전문대학원 졸업(법학전문석사)"
+      ],
+      "career": [
+        "(전)대한변호사협회 북한인권특별위원회 위원",
+        "(전)용인시의회 법률고문"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,683만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,183만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163398/byeonguk/20260514114805063_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163398/byeonguk/20260514114805137_5.PDF"
+      ],
+      "addr": "경기도 용인시 기흥구 흥덕3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163398/hakruk/20260504154630419_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163398/gyungruk/20260514114805453_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163610",
+      "name": "안치용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100163610/gicho/thumbnail.100163610.JPG?ver=2103493",
+      "birth": "19760620",
+      "gender": "남",
+      "age": 49,
+      "job": "용인시의회의원",
+      "edu": [
+        "용인대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)용인시의회의원",
+        "(현)국민의힘 경기도당 홍보위원회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,300만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,726만원",
+        "체납": "52만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 용인시 기흥구 강남동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163610/hakruk/20260507155548827_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163610/gyungruk/20260514170823367_8.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100165687",
+      "name": "정성규",
+      "party": "개혁신당",
+      "photo": "",
+      "birth": "19540119",
+      "gender": "남",
+      "age": 72,
+      "job": "사단법인 경기도사회적경제협회 남부시니어사업단 대표",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현) 명지대학교SMU새마을대학원장",
+        "(전) 용인시사회복지협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155268",
+      "name": "조병훈",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100155268/gicho/thumbnail.100155268.JPG?ver=2126538",
+      "birth": "19701210",
+      "gender": "여",
+      "age": 55,
+      "job": "노동자",
+      "edu": [
+        "단국대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(전) 용인시 경전철 손해배상청구 주민소송단",
+        "(현) 민주노총 용인시대표자회의 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 2,787만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "157만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100155268/junkwa/20260220173509264_1.PDF"
+      ],
+      "addr": "경기도 용인시 기흥구 용구대로1890번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100155268/hakruk/20260220173509460_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100155268/gyungruk/20260514175151866_7.PDF"
+      ]
+    }
+  ]
+}

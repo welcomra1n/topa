@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "평택시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155807",
+      "name": "안계명",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100155807/gicho/thumbnail.100155807.JPG?ver=1997786",
+      "birth": "19790615",
+      "gender": "남",
+      "age": 46,
+      "job": "스페이스큐브 대표",
+      "edu": [
+        "단국대학교 스포츠과학대학원 이학석사"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(전)더불어민주당 전현희 국회의원 비서"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 2,702만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,543만원",
+        "체납": "422만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155807/junkwa/20260223182008740_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155807/byeonguk/20260515174503604_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155807/byeonguk/20260515174503685_5.PDF"
+      ],
+      "addr": "경기도 평택시 안중읍 안현로서9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155807/hakruk/20260223182008897_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155807/gyungruk/20260515174504004_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158250",
+      "name": "이학수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100158250/gicho/thumbnail.100158250.JPEG?ver=2011945",
+      "birth": "19710827",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "국제대학교 상담심리치료학과 3학년 재학중"
+      ],
+      "career": [
+        "(현) 경기도의원",
+        "(현) 국민의힘 경기도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 7,253만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,028만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100158250/byeonguk/20260515130412440_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100158250/byeonguk/20260515130412529_7.PDF"
+      ],
+      "addr": "경기도 평택시 고덕국제대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100158250/hakruk/20260313171947098_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100158250/gyungruk/20260516103337628_1.PDF"
+      ]
+    }
+  ]
+}

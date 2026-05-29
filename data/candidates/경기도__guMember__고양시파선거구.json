@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고양시파선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163567",
+      "name": "김학영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4122/Hb100163567/gicho/thumbnail.100163567.JPG?ver=2103013",
+      "birth": "19630625",
+      "gender": "남",
+      "age": 62,
+      "job": "고양시의회의원",
+      "edu": [
+        "농협대학교 협동조합디지털경영과 졸업"
+      ],
+      "career": [
+        "(전)송포농업협동조합 비상임감사",
+        "(현)제9대 고양시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "45억 3,157만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 4,949만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163567/junkwa/20260507105156242_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163567/byeonguk/20260513193408080_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163567/byeonguk/20260513193408180_6.PDF"
+      ],
+      "addr": "경기도 고양시 일산서구 가좌2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163567/hakruk/20260507105156342_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163567/gyungruk/20260513193408584_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162934",
+      "name": "김수진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4122/Hb100162934/gicho/thumbnail.100162934.JPG?ver=2077331",
+      "birth": "19680829",
+      "gender": "여",
+      "age": 57,
+      "job": "고양시의회의원",
+      "edu": [
+        "한국외국어대학교 사범대학 영어교육과 졸업"
+      ],
+      "career": [
+        "(현) 고양시의회의원",
+        "(전) 국민의힘 경기도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "74억 589만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 2,037만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산서구 덕이로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100162934/hakruk/20260424171756988_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100162934/gyungruk/20260514132250659_1.PDF"
+      ]
+    }
+  ]
+}

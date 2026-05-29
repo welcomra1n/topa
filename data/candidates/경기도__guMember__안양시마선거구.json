@@ -1,0 +1,157 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안양시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155503",
+      "name": "이귀라",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100155503/gicho/thumbnail.100155503.JPG?ver=1996080",
+      "birth": "19830320",
+      "gender": "여",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "성결대학교 사회복지대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전) 국회의원 민병덕의원실 비서관",
+        "(전) 더불어민주당 안양시동안구(갑) 을지키는민생실천위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,422만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,293만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안양시 동안구 운곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100155503/hakruk/20260223115815825_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100155503/gyungruk/20260514121929531_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162594",
+      "name": "이동훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100162594/gicho/thumbnail.100162594.JPG?ver=2061189",
+      "birth": "19920328",
+      "gender": "남",
+      "age": 34,
+      "job": "안양시의회의원",
+      "edu": [
+        "백제예술대학교 연예매니지먼트학과 졸업"
+      ],
+      "career": [
+        "(현)안양시의회의원",
+        "(현)더불어민주당 안양시동안구갑 비산1동협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "155만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100162594/byeonguk/20260514082732658_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100162594/byeonguk/20260514082732738_4.PDF"
+      ],
+      "addr": "경기도 안양시 동안구 평촌대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100162594/hakruk/20260420133402547_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100162594/gyungruk/20260514082732976_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162009",
+      "name": "김보영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100162009/gicho/thumbnail.100162009.JPG?ver=2039824",
+      "birth": "19560905",
+      "gender": "여",
+      "age": 69,
+      "job": "안양시의회의원",
+      "edu": [
+        "성결대학교 사회개발대학원 졸업(문학석사)"
+      ],
+      "career": [
+        "(현)안양시의회의원",
+        "(전)안양시보건소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 3,847만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,027만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100162009/junkwa/20260408164939102_1.PDF"
+      ],
+      "addr": "경기도 안양시 동안구 동안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100162009/hakruk/20260408164939190_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100162009/gyungruk/20260514082434497_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158097",
+      "name": "허원구",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100158097/gicho/thumbnail.100158097.JPEG?ver=2011122",
+      "birth": "19660618",
+      "gender": "남",
+      "age": 59,
+      "job": "안양시의회의원",
+      "edu": [
+        "한세대학교 대학원 졸업(사회복지학박사)"
+      ],
+      "career": [
+        "(현)안양시의회의원",
+        "(현)이데아고령화연구소 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 8,783만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "351만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158097/byeonguk/20260514165623696_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158097/byeonguk/20260514165623807_5.PDF"
+      ],
+      "addr": "경기도 안양시 동안구 매곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158097/hakruk/20260427172230853_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158097/gyungruk/20260514165624076_8.PDF"
+      ]
+    }
+  ]
+}

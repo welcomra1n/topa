@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성남시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157479",
+      "name": "김선임",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4105/Hb100157479/gicho/thumbnail.100157479.JPG?ver=2007539",
+      "birth": "19650526",
+      "gender": "여",
+      "age": 61,
+      "job": "성남시의회의원",
+      "edu": [
+        "세종대학교 무용과 졸업"
+      ],
+      "career": [
+        "(현)제9대 성남시의회의원",
+        "(현)더불어민주당 경기도당 다문화위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,126만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,982만원",
+        "체납": "1,266만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 수정구 태평로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157479/hakruk/20260514134753741_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157479/gyungruk/20260514134753818_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156367",
+      "name": "이상호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4105/Hb100156367/gicho/thumbnail.100156367.JPEG?ver=2119110",
+      "birth": "19630408",
+      "gender": "남",
+      "age": 63,
+      "job": "성남시장애인체육회 상임부회장",
+      "edu": [
+        "가천대학교 대학원 졸업 (행정학박사)"
+      ],
+      "career": [
+        "(전)제7대 성남시의회 부의장",
+        "(전)제8대 성남시의회 국민의힘 대표의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "29억 8,536만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,379만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100156367/junkwa/20260508111306896_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100156367/byeonguk/20260514162426891_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100156367/byeonguk/20260514162427002_2.PDF"
+      ],
+      "addr": "경기도 성남시 수정구 성남대로1250번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100156367/hakruk/20260508111306991_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100156367/gyungruk/20260514162409014_1.PDF"
+      ]
+    }
+  ]
+}

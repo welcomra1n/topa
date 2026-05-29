@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "성남시제7선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158160",
+      "name": "정종혁",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100158160/gicho/thumbnail.100158160.JPG?ver=2136945",
+      "birth": "19780723",
+      "gender": "남",
+      "age": 47,
+      "job": "법무사",
+      "edu": [
+        "한국외국어대학교 정보통신공학과 졸업"
+      ],
+      "career": [
+        "(전)수정경찰서 선도심사위원회 전문위원",
+        "(현)법무사법인 혜안 대표법무사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 7,460만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,355만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158160/junkwa/20260513183108671_10.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158160/byeonguk/20260513183108217_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158160/byeonguk/20260513183108318_6.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 백현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158160/hakruk/20260513183108747_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158160/gyungruk/20260513183108836_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160672",
+      "name": "안계일",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100160672/gicho/thumbnail.100160672.JPG?ver=2026496",
+      "birth": "19570802",
+      "gender": "남",
+      "age": 68,
+      "job": "경기도의회의원",
+      "edu": [
+        "경기대학교 대학원 졸업(체육학 박사)"
+      ],
+      "career": [
+        "(전)제8대 경기도의회의원",
+        "(현)제11대 경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "14억 782만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,391만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100160672/junkwa/20260513184740846_10.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100160672/byeonguk/20260513184740417_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100160672/byeonguk/20260513184740520_6.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 내정로119번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100160672/hakruk/20260513184740898_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100160672/gyungruk/20260513184740996_12.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "하남시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163591",
+      "name": "오승철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4131/Hb100163591/gicho/thumbnail.100163591.JPG?ver=2103338",
+      "birth": "19790126",
+      "gender": "남",
+      "age": 47,
+      "job": "하남시의회 의원",
+      "edu": [
+        "광주보건대학(현 광주보건대학교) 안경광학과 졸업"
+      ],
+      "career": [
+        "(현) 하남시의회 더불어민주당 원내대표",
+        "(전) 더불어민주당 하남시을지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "19억 2,748만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,276만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100163591/junkwa/20260507141739966_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100163591/byeonguk/20260513202012874_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100163591/byeonguk/20260513202012973_5.PDF"
+      ],
+      "addr": "경기도 하남시 미사강변한강로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100163591/hakruk/20260507141740075_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100163591/gyungruk/20260513202013348_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157563",
+      "name": "정경섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4131/Hb100157563/gicho/thumbnail.100157563.JPG?ver=2008972",
+      "birth": "19760226",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 부위원장",
+        "(현)국민의힘 경기도당 고용노동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 9,630만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,715만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100157563/byeonguk/20260514135843706_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100157563/byeonguk/20260514135843801_5.PDF"
+      ],
+      "addr": "경기도 하남시 미사강변서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100157563/hakruk/20260508180327934_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100157563/gyungruk/20260514135844215_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "동두천시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164276",
+      "name": "한완수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4117/Hb100164276/gicho/thumbnail.100164276.JPG?ver=2115391",
+      "birth": "19621107",
+      "gender": "여",
+      "age": 63,
+      "job": "아이들웃음터 지역아동센터장",
+      "edu": [
+        "칼빈대학교 대학원 졸업 (상담심리치료학 박사)"
+      ],
+      "career": [
+        "(전)서정대학교 사회복지과 겸임교수",
+        "(현)아이들웃음터지역아동센터 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 580만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,827만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100164276/junkwa/20260514145337340_7.PDF"
+      ],
+      "addr": "경기도 동두천시 지행로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100164276/hakruk/20260514145337450_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100164276/gyungruk/20260514145337560_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164411",
+      "name": "이현숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4117/Hb100164411/gicho/thumbnail.100164411.JPG?ver=2115564",
+      "birth": "19681005",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전) 어린이집 대표(원장)",
+        "(전) 국민의힘 경기도당 지도위원회 지도위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,359만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "261만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 동두천시 동두천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100164411/hakruk/20260514191448560_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100164411/gyungruk/20260514191448660_12.PDF"
+      ]
+    }
+  ]
+}

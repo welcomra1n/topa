@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김포시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160432",
+      "name": "김계순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100160432/gicho/thumbnail.100160432.JPEG?ver=2023665",
+      "birth": "19800725",
+      "gender": "여",
+      "age": 45,
+      "job": "김포시의회의원",
+      "edu": [
+        "이화여자대학교 정책과학대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(현)김포시의회의원",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,834만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "209만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 김포시 고촌읍 수기로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160432/hakruk/20260324171225079_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160432/gyungruk/20260514135845289_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160138",
+      "name": "진병삼",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100160138/gicho/thumbnail.100160138.JPG?ver=2021124",
+      "birth": "19750721",
+      "gender": "남",
+      "age": 50,
+      "job": "(주)종합건축사 사무소 수 사장",
+      "edu": [
+        "인하공업전문대학 건축과졸업(공학전문학사)"
+      ],
+      "career": [
+        "(전)민주평화통일자문회의 김포시협의회 자문위원",
+        "(현)더불어민주당 김포시갑 지역위원회 풍무동 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 1,308만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5억 5,552만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160138/byeonguk/20260514195737782_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160138/byeonguk/20260514195737813_2.PDF"
+      ],
+      "addr": "경기도 김포시 유현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160138/hakruk/20260323170700444_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160138/gyungruk/20260514195822767_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162453",
+      "name": "박재영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100162453/gicho/thumbnail.100162453.JPEG?ver=2054022",
+      "birth": "19940514",
+      "gender": "남",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "한국산업기술대학교(현 한국공학대학교)에너지·전기공학과 제적(2013.03~2021.04)"
+      ],
+      "career": [
+        "(전)국민의힘 경기도당 김포시갑 당원협의회 장기동 운영위원",
+        "(전)Sotisfy 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,416만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "76만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100162453/byeonguk/20260514162758699_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100162453/byeonguk/20260514162758760_2.PDF"
+      ],
+      "addr": "경기도 김포시 돌문로95번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100162453/hakruk/20260416103846992_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100162453/gyungruk/20260514162826140_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157135",
+      "name": "정나라",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100157135/gicho/thumbnail.100157135.JPG?ver=2005029",
+      "birth": "19820910",
+      "gender": "여",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "배화여자대학(현 배화여자대학교) 식품영양과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 중앙여성위원회 위원",
+        "(현)김포시 출자 출연기관 운영심의위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,222만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,032만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 김포시 고촌읍 상미로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100157135/hakruk/20260304180834196_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100157135/gyungruk/20260514181416821_1.PDF"
+      ]
+    }
+  ]
+}

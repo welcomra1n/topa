@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "수원시카선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157035",
+      "name": "강은호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100157035/gicho/thumbnail.100157035.JPG?ver=2004514",
+      "birth": "19840530",
+      "gender": "여",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 예술문화대학 예술학부 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 수원시무지역위원회 세류3동협의회장",
+        "(전) 수원시청 직소민원상담관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 3,197만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,178만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 권선구 세지로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100157035/hakruk/20260304140916619_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100157035/gyungruk/20260516171516800_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158872",
+      "name": "정윤우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100158872/gicho/thumbnail.100158872.JPG?ver=2111636",
+      "birth": "19930412",
+      "gender": "남",
+      "age": 33,
+      "job": "(주)오름자산운용 대표이사",
+      "edu": [
+        "경영학사(경영학전공)"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 청년벤처네트워킹위원회 부위원장",
+        "(현)국민의힘 수원(무)당협운영협의회 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 8,496만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,537만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158872/byeonguk/20260513144143975_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158872/byeonguk/20260513144144073_6.PDF"
+      ],
+      "addr": "경기도 수원시 권선구 경수대로247번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158872/hakruk/20260319125305112_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158872/gyungruk/20260513144144367_9.PDF"
+      ]
+    }
+  ]
+}

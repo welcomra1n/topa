@@ -1,0 +1,167 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "용인시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154892",
+      "name": "임준교",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4135/Hb100154892/gicho/thumbnail.100154892.JPG?ver=1992252",
+      "birth": "19720301",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "국가평생교육진흥원 행정학사"
+      ],
+      "career": [
+        "(현)더불어민주당 용인시갑지역위원회 자치분권위원장",
+        "(전)이상식국회의원 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3,100만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "429만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100154892/junkwa/20260220145832179_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100154892/byeonguk/20260514172909262_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100154892/byeonguk/20260514172909333_4.PDF"
+      ],
+      "addr": "경기도 용인시 처인구 양지읍 주북로5번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100154892/hakruk/20260220145832317_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100154892/gyungruk/20260514172909572_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162701",
+      "name": "김진석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4135/Hb100162701/gicho/thumbnail.100162701.JPG?ver=2066128",
+      "birth": "19690524",
+      "gender": "남",
+      "age": 57,
+      "job": "용인시의회의원",
+      "edu": [
+        "명지대학교 대학원 지방행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)용인시의회의원",
+        "(현)민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7억 7,189만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,287만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100162701/junkwa/20260421154717894_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100162701/byeonguk/20260514173543532_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100162701/byeonguk/20260514173543593_7.PDF"
+      ],
+      "addr": "경기도 용인시 처인구 양지읍 남곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100162701/hakruk/20260421154717955_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100162701/gyungruk/20260514173543862_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163029",
+      "name": "김영식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4135/Hb100163029/gicho/thumbnail.100163029.JPG?ver=2085621",
+      "birth": "19571009",
+      "gender": "남",
+      "age": 68,
+      "job": "용인시의회의원",
+      "edu": [
+        "명지대학교 대학원 지방행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)국민의힘 경기도당 인재영입위원장",
+        "(현)용인특례시의회 국민의힘 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,219만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,701만원",
+        "체납": "121만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100163029/byeonguk/20260514174259061_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100163029/byeonguk/20260514174259122_6.PDF"
+      ],
+      "addr": "경기도 용인시 처인구 원삼면 이원로913번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100163029/hakruk/20260427162819427_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100163029/gyungruk/20260514174259392_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165841",
+      "name": "송주현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4135/Hb100165841/gicho/thumbnail.100165841.JPG?ver=2128829",
+      "birth": "19690112",
+      "gender": "여",
+      "age": 57,
+      "job": "단경예술단 대표",
+      "edu": [
+        "수원대학교 대학원 체육학과 졸업(이학박사)"
+      ],
+      "career": [
+        "(전)용인대학교 미래인재교육원 겸임교수",
+        "(현)용인무용협회지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "10억 17만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,457만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100165841/junkwa/20260515174359821_10.PDF"
+      ],
+      "addr": "경기도 용인시 처인구 중부대로1388번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100165841/hakruk/20260515174359912_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100165841/gyungruk/20260515174400003_12.PDF"
+      ]
+    }
+  ]
+}

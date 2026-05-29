@@ -1,0 +1,129 @@
+{
+  "electionType": "시·도의원",
+  "district": "수원시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163586",
+      "name": "장한별",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100163586/gicho/thumbnail.100163586.JPG?ver=2103301",
+      "birth": "19850303",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 문화인류학과 졸업"
+      ],
+      "career": [
+        "(현)경기도의원",
+        "(전)국회의원 백혜련의원실 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,502만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,041만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163586/byeonguk/20260513132401500_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163586/byeonguk/20260513132401601_4.PDF"
+      ],
+      "addr": "경기도 수원시 권선구 호매실로166번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163586/hakruk/20260507140526059_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163586/gyungruk/20260513133703400_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163385",
+      "name": "조정근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100163385/gicho/thumbnail.100163385.JPG?ver=2100398",
+      "birth": "19790703",
+      "gender": "남",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 대학원 법학과 박사과정 재학중"
+      ],
+      "career": [
+        "(현)권선구 호매실동 지역사회보장 협의체 위원",
+        "(전)권선구 호매실동 주민자치회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 3,895만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "112만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163385/junkwa/20260504150004591_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163385/byeonguk/20260514133341897_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163385/byeonguk/20260514133341998_4.PDF"
+      ],
+      "addr": "경기도 수원시 권선구 호매실로166번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163385/hakruk/20260504150004691_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163385/gyungruk/20260514133342396_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154455",
+      "name": "배득현",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100154455/gicho/thumbnail.100154455.JPG?ver=1991007",
+      "birth": "19920210",
+      "gender": "남",
+      "age": 34,
+      "job": "공공행정 연구원",
+      "edu": [
+        "경희대학교 산업경영공학과 졸업"
+      ],
+      "career": [
+        "(현)전세사기·깡통전세 피해자 경기대책위원회 간사",
+        "(현)청년기후행동 단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100154455/junkwa/20260220110744062_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100154455/byeonguk/20260515113844971_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100154455/byeonguk/20260515113845042_4.PDF"
+      ],
+      "addr": "경기도 수원시 팔달구 동말로77번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100154455/hakruk/20260220110744276_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100154455/gyungruk/20260515113845339_7.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "김포시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156385",
+      "name": "김철환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100156385/gicho/thumbnail.100156385.JPG?ver=2001073",
+      "birth": "19820612",
+      "gender": "남",
+      "age": 43,
+      "job": "박상혁국회의원 보좌관",
+      "edu": [
+        "중앙대학교 행정대학원 행정학과 재학중(석사과정)"
+      ],
+      "career": [
+        "(전)경기도의원",
+        "(현)박상혁국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,432만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,968만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100156385/byeonguk/20260514115827513_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100156385/byeonguk/20260514115827595_5.PDF"
+      ],
+      "addr": "경기도 김포시 김포한강2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100156385/hakruk/20260306102354504_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100156385/gyungruk/20260514115827853_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158051",
+      "name": "박상우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100158051/gicho/thumbnail.100158051.JPEG?ver=2010851",
+      "birth": "19921215",
+      "gender": "남",
+      "age": 33,
+      "job": "정당인",
+      "edu": [
+        "미국 워싱턴대학교 졸업 (문학사,커뮤니케이션 전공) (2012.09~2017.08)"
+      ],
+      "career": [
+        "(전)김포시청 비서실 근무",
+        "(전)KDI국제정책대학원 연구보조원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,018만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "782만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100158051/byeonguk/20260514143353778_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100158051/byeonguk/20260514143353851_5.PDF"
+      ],
+      "addr": "경기도 김포시 김포한강11로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100158051/hakruk/20260312174437134_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100158051/gyungruk/20260514143354129_9.PDF"
+      ]
+    }
+  ]
+}

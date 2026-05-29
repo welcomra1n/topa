@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "용인시제10선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157362",
+      "name": "우현욱",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100157362/gicho/thumbnail.100157362.JPG?ver=2119032",
+      "birth": "19810122",
+      "gender": "남",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 공과대학 화학공학과 졸업 "
+      ],
+      "career": [
+        "(전) S-OIL 정유 공정기술/프로젝트 엔지니어",
+        "(전) 사우디아람코 공정기술 선임 엔지니어"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 7,961만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "198만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100157362/byeonguk/20260514165745140_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100157362/byeonguk/20260514165745184_6.PDF"
+      ],
+      "addr": "경기도 용인시 수지구 만현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100157362/hakruk/20260306154419704_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100157362/gyungruk/20260514165745493_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163222",
+      "name": "이유진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100163222/gicho/thumbnail.100163222.JPG?ver=2098927",
+      "birth": "19731219",
+      "gender": "여",
+      "age": 52,
+      "job": "유아 아동 미술교육 강사",
+      "edu": [
+        "성신여자대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 경기도 여성정책위원회 위원",
+        "(현)국민의힘 중앙여성위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,871만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "158만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 용인시 수지구 성복1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163222/hakruk/20260430115840075_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100163222/gyungruk/20260514114458493_7.PDF"
+      ]
+    }
+  ]
+}

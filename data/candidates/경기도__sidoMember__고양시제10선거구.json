@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "고양시제10선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163606",
+      "name": "고은정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4122/Hb100163606/gicho/thumbnail.100163606.JPG?ver=2103479",
+      "birth": "19701022",
+      "gender": "여",
+      "age": 55,
+      "job": "경기도의회의원",
+      "edu": [
+        "이화여자대학교 정책과학대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)제6,7대 고양시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,142만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "420만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산서구 현중로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163606/hakruk/20260507154654849_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163606/gyungruk/20260514150812745_3.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160046",
+      "name": "조만정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4122/Hb100160046/gicho/thumbnail.100160046.JPG?ver=2020498",
+      "birth": "19851105",
+      "gender": "여",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "대구대학교 사범대학 사회교육학부 졸업(일반사회교육 전공, 영어영문학 복수전공)"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 미래교육정책위원회 부위원장",
+        "(현)국민의힘 고양시정 당원협의회 여성정책기획위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,496만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "284만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산서구 탄중로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100160046/hakruk/20260323145124373_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100160046/gyungruk/20260513190931098_9.PDF"
+      ]
+    }
+  ]
+}

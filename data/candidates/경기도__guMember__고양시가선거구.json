@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고양시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157051",
+      "name": "김보경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100157051/gicho/thumbnail.100157051.JPG?ver=2004569",
+      "birth": "19650419",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 청소년교육복지상담학과 졸업"
+      ],
+      "career": [
+        "(전)제8대 고양시의회의원",
+        "(현)더불어민주당 경기도당 자치분권위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,880만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "386만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 덕양구 마상로57번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100157051/hakruk/20260304144351951_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100157051/gyungruk/20260515155151965_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161996",
+      "name": "임홍열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100161996/gicho/thumbnail.100161996.JPG?ver=2039820",
+      "birth": "19681213",
+      "gender": "남",
+      "age": 57,
+      "job": "제9대 고양시의회의원",
+      "edu": [
+        "한국항공대학교 항공기계공학과 졸업"
+      ],
+      "career": [
+        "(전)고양시 시장보좌관",
+        "(현)제9대 고양시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 838만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "201만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100161996/byeonguk/20260515110749182_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100161996/byeonguk/20260515110749283_2.PDF"
+      ],
+      "addr": "경기도 고양시 일산동구 숲속마을1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100161996/hakruk/20260408170030253_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100161996/gyungruk/20260515110844036_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159870",
+      "name": "오영숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100159870/gicho/thumbnail.100159870.JPG?ver=2019611",
+      "birth": "19651208",
+      "gender": "여",
+      "age": 60,
+      "job": "보람요양원 대표",
+      "edu": [
+        "한영신학대학교(현 서울한영대학교) 대학원 졸업(사회복지학 박사)"
+      ],
+      "career": [
+        "(전)제6대 고양시의회의원",
+        "(전)고양시여성단체협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 9,333만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,864만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 덕양구 마상로57번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100159870/hakruk/20260323103715857_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100159870/gyungruk/20260515112201025_7.PDF"
+      ]
+    }
+  ]
+}

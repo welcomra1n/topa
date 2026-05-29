@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "화성시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162478",
+      "name": "김영훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100162478/gicho/thumbnail.100162478.JPG?ver=2054256",
+      "birth": "19881201",
+      "gender": "남",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)전용기 국회의원 보좌관",
+        "(전)치동중학교 운영위원회 지역위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,325만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,217만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162478/byeonguk/20260513210625338_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162478/byeonguk/20260513210625438_5.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄대로24가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162478/hakruk/20260416145421983_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162478/gyungruk/20260513210625815_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160615",
+      "name": "김형남",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100160615/gicho/thumbnail.100160615.JPG?ver=2025843",
+      "birth": "19681105",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 NGO대학원 NGO정책/관리전공 졸업(시민사회학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 중앙위원회 상임고문",
+        "(전)동탄전철추진비상대책위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,179만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,908만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100160615/byeonguk/20260513221638679_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100160615/byeonguk/20260513221638783_5.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄중심상가2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100160615/hakruk/20260325160823680_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100160615/gyungruk/20260513221639081_8.PDF"
+      ]
+    }
+  ]
+}

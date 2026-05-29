@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "구리시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154674",
+      "name": "장승희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4125/Hb100154674/gicho/thumbnail.100154674.JPG?ver=1991841",
+      "birth": "19651130",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)제8대구리시의원",
+        "(현)더불어민주당 구리시 지역위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,162만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,995만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 구리시 동구릉로238번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100154674/hakruk/20260220142359337_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100154674/gyungruk/20260512201821907_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160926",
+      "name": "백현종",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4125/Hb100160926/gicho/thumbnail.100160926.JPG?ver=2028597",
+      "birth": "19651014",
+      "gender": "남",
+      "age": 60,
+      "job": "경기도의회의원",
+      "edu": [
+        "한국항공대학 항공기계공학과 졸업"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(현)경기도의회 국민의힘 대표의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 8,305만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "383만원",
+        "체납": "없음",
+        "입후보": "9회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100160926/junkwa/20260327154441360_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100160926/byeonguk/20260514121256422_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100160926/byeonguk/20260514121256527_4.PDF"
+      ],
+      "addr": "경기도 구리시 경춘로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100160926/hakruk/20260327154441473_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100160926/gyungruk/20260514121256826_7.PDF"
+      ]
+    }
+  ]
+}

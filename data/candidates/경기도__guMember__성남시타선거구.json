@@ -1,0 +1,123 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성남시타선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156060",
+      "name": "장정현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100156060/gicho/thumbnail.100156060.JPG?ver=1999259",
+      "birth": "19670316",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 대학원 교육학과 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)21대 김병욱 국회의원 선임비서관",
+        "(전)더불어민주당 분당(을)지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,493만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "356만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156060/byeonguk/20260514143807964_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156060/byeonguk/20260514143807991_4.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 금곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156060/hakruk/20260514145635122_4.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156060/gyungruk/20260514145635218_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157470",
+      "name": "백진규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100157470/gicho/thumbnail.100157470.JPG?ver=2007216",
+      "birth": "19950403",
+      "gender": "남",
+      "age": 31,
+      "job": "국민의힘 중앙당 부대변인",
+      "edu": [
+        "대만 자제대학교 신문방송학과 졸업(2014.09.~2018.06.)"
+      ],
+      "career": [
+        "(전)분당을 국회의원 김은혜 비서관",
+        "(전)제20대 대통령선거 국민의힘 중앙당 청년보좌역"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,560만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "131만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100157470/byeonguk/20260516175203299_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100157470/byeonguk/20260516175203387_4.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 성남대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100157470/hakruk/20260516175203726_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100157470/gyungruk/20260516175203816_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162590",
+      "name": "김영발",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100162590/gicho/thumbnail.100162590.JPG?ver=2061438",
+      "birth": "19660816",
+      "gender": "남",
+      "age": 59,
+      "job": "성남 중소기업 옴브즈만 위원회 위원",
+      "edu": [
+        "연세대학교 공학대학원 도시계획전공 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)성남시의회의원",
+        "(전)신분당선 미금정차역 추진위 공동대표 및 총무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "29억 787만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,650만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100162590/byeonguk/20260514181710808_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100162590/byeonguk/20260514181710888_6.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 미금로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100162590/hakruk/20260514181711310_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100162590/gyungruk/20260514181711391_12.PDF"
+      ]
+    }
+  ]
+}

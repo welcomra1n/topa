@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고양시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161727",
+      "name": "김효금",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100161727/gicho/thumbnail.100161727.JPG?ver=2037181",
+      "birth": "19630530",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 행정대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)제7,8대 고양시의회의원",
+        "(현)더불어민주당 고양시갑지역위원회 탄소중립위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 9,014만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,409만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100161727/junkwa/20260406154020296_1.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 화신로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100161727/hakruk/20260406154020396_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100161727/gyungruk/20260515110713389_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165671",
+      "name": "박기병",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100165671/gicho/thumbnail.100165671.JPG?ver=2126787",
+      "birth": "20000405",
+      "gender": "남",
+      "age": 26,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(현)고양시 청년정책조정위원회 위원장",
+        "(현)마을만들기 고양네트워크 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 441만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,357만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165671/byeonguk/20260515145346654_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165671/byeonguk/20260515145346753_5.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 화중로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165671/hakruk/20260515145347141_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165671/gyungruk/20260515145347242_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163112",
+      "name": "안중돈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100163112/gicho/thumbnail.100163112.JPG?ver=2096632",
+      "birth": "19721012",
+      "gender": "남",
+      "age": 53,
+      "job": "제9대 고양시의회의원",
+      "edu": [
+        "동국대학교 행정대학원졸업(부동산학석사)"
+      ],
+      "career": [
+        "(현)고양시의회 후반기 환경경제위원회 부위원장",
+        "(현)민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 2,736만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,474만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163112/byeonguk/20260515112557161_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163112/byeonguk/20260515112557261_5.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 권율대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163112/hakruk/20260428171103698_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163112/gyungruk/20260515112557661_9.PDF"
+      ]
+    }
+  ]
+}

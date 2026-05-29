@@ -1,0 +1,229 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성남시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156692",
+      "name": "최옥희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100156692/gicho/thumbnail.100156692.JPG?ver=2002672",
+      "birth": "19710713",
+      "gender": "여",
+      "age": 54,
+      "job": "주식회사 포이즈 이사",
+      "edu": [
+        "한양사이버대학교 사회복지서비스전공 졸업"
+      ],
+      "career": [
+        "(현)성남시 중원여성위원회 부위원장",
+        "(현)성남시 중원기본사회특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "42억 8,792만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,409만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 중원구 도촌남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100156692/hakruk/20260515135328519_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100156692/gyungruk/20260515135328618_11.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100156692/gyungruk/20260515135328720_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157547",
+      "name": "조우현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100157547/gicho/thumbnail.100157547.JPG?ver=2007749",
+      "birth": "19661023",
+      "gender": "남",
+      "age": 59,
+      "job": "성남시의회의원",
+      "edu": [
+        "가천대학교 대학원 졸업(한의학 석사)"
+      ],
+      "career": [
+        "(현)성남시의회의원",
+        "(현)사단법인 성남천사운동본부 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 7,335만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "462만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100157547/byeonguk/20260516092013938_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100157547/byeonguk/20260516092013984_2.PDF"
+      ],
+      "addr": "경기도 성남시 중원구 금광로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100157547/hakruk/20260516092014473_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100157547/gyungruk/20260516092014555_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160036",
+      "name": "김옥수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100160036/gicho/thumbnail.100160036.JPG?ver=2020444",
+      "birth": "19620915",
+      "gender": "여",
+      "age": 63,
+      "job": "무직",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)충청향우회 부회장",
+        "(현)공주향우회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 4,715만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "971만원",
+        "체납": "145만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 중원구 도촌로8번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100160036/hakruk/20260514174029604_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100160036/gyungruk/20260514174029683_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161679",
+      "name": "김정희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100161679/gicho/thumbnail.100161679.JPEG?ver=2036109",
+      "birth": "19720820",
+      "gender": "여",
+      "age": 53,
+      "job": "숲속피아노 원장",
+      "edu": [
+        "명지대학교 대학원 교육학과 석사과정 5학기 수료(1996.9.~2026.2.)"
+      ],
+      "career": [
+        "(전)성남시의회의원",
+        "(현)국민의힘 경기도당 우수 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,500만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,155만원",
+        "체납": "771만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 중원구 둔촌대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100161679/hakruk/20260515170847753_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100161679/gyungruk/20260515170847844_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100161679/gyungruk/20260515170847926_10.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100157656",
+      "name": "김병진",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100157656/gicho/thumbnail.100157656.JPEG?ver=2008176",
+      "birth": "19940706",
+      "gender": "남",
+      "age": 31,
+      "job": "직장인",
+      "edu": [
+        "한국승강기대학교 승강기공학부 설계전공 졸업"
+      ],
+      "career": [
+        "(현)개혁신당 성남시 지역발전특별위원회 부위원장",
+        "(현)한국승강기안전공단 성남지사 재직"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,224만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "22만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100157656/byeonguk/20260514172056615_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100157656/byeonguk/20260514172056715_4.PDF"
+      ],
+      "addr": "경기도 성남시 중원구 광명로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100157656/hakruk/20260514172057042_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100157656/gyungruk/20260514172057132_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155542",
+      "name": "신옥희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100155542/gicho/thumbnail.100155542.JPG?ver=1996507",
+      "birth": "19710115",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "신구대학 의상과 졸업"
+      ],
+      "career": [
+        "(전)성남시의료원 초대 이사",
+        "(현)은행책마루작은도서관 관장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "8,267만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,174만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100155542/junkwa/20260514172530814_9.PDF"
+      ],
+      "addr": "경기도 성남시 중원구 광명로361번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100155542/hakruk/20260514172530862_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100155542/gyungruk/20260514172530955_11.PDF"
+      ]
+    }
+  ]
+}

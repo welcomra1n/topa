@@ -1,0 +1,79 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "오산시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164157",
+      "name": "김민희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4127/Hb100164157/gicho/thumbnail.100164157.JPG?ver=2126286",
+      "birth": "19790321",
+      "gender": "여",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "런던정치경제대학교 개발학 석사(2005.09.-2006.08.)"
+      ],
+      "career": [
+        "(전)국회 차지호의원실 비서관",
+        "(전)(사)나눔과비움 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 8,298만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,052만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100164157/junkwa/20260515132155061_9.PDF"
+      ],
+      "addr": "경기도 오산시 운암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100164157/hakruk/20260515132155161_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100164157/gyungruk/20260515132155262_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164174",
+      "name": "임은숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4127/Hb100164174/gicho/thumbnail.100164174.JPG?ver=2118554",
+      "birth": "19640925",
+      "gender": "여",
+      "age": 61,
+      "job": "어린이집원장",
+      "edu": [
+        "대한신학교(현 안양대학교) 유아교육과 졸업"
+      ],
+      "career": [
+        "(전) 경기도 가정어린이집 연합회장",
+        "(전) 오산시 어린이집연합회 지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 3,109만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,846만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 오산시 가수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100164174/hakruk/20260514185820876_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100164174/gyungruk/20260514185820976_12.PDF"
+      ]
+    }
+  ]
+}

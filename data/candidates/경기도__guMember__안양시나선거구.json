@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안양시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163035",
+      "name": "채진기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100163035/gicho/thumbnail.100163035.JPG?ver=2094486",
+      "birth": "19900707",
+      "gender": "남",
+      "age": 35,
+      "job": "안양시의회의원",
+      "edu": [
+        "한양대학교 도시대학원 박사과정 수료 (도시재생·설계전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 안양만안 청년위원장",
+        "(현)안양시 도시계획위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,579만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "45만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100163035/byeonguk/20260514120159920_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100163035/byeonguk/20260514120200024_5.PDF"
+      ],
+      "addr": "경기도 안양시 만안구 수리산로47번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100163035/hakruk/20260514120300752_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100163035/gyungruk/20260514120200372_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157514",
+      "name": "황원영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100157514/gicho/thumbnail.100157514.JPG?ver=2008093",
+      "birth": "19660810",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "경기대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)안양시장 정무비서",
+        "(전)국민의힘 경기도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,704만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,591만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100157514/byeonguk/20260514113944587_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100157514/byeonguk/20260514113944611_5.PDF"
+      ],
+      "addr": "경기도 안양시 만안구 문예로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100157514/hakruk/20260513211600759_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100157514/gyungruk/20260514113944872_8.PDF"
+      ]
+    }
+  ]
+}

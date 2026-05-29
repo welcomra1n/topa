@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "안양시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157073",
+      "name": "최경순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100157073/gicho/thumbnail.100157073.JPG?ver=2004682",
+      "birth": "19680127",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "경인교육대학교 교육전문대학원 윤리인성교육학과 수료"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(전)더불어민주당 국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,914만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,700만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안양시 만안구 삼막로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100157073/hakruk/20260514151619179_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100157073/gyungruk/20260514111033541_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154977",
+      "name": "정영근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100154977/gicho/thumbnail.100154977.JPEG?ver=2023924",
+      "birth": "19860708",
+      "gender": "남",
+      "age": 39,
+      "job": "(주)나무손ETS 이사",
+      "edu": [
+        "아주대학교 기계공학부 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 안양시 만안구 청년위원장",
+        "(현)안양시 사회복지협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 2,830만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,685만원",
+        "체납": "15만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100154977/junkwa/20260220160859672_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100154977/byeonguk/20260514111613031_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100154977/byeonguk/20260514111613120_4.PDF"
+      ],
+      "addr": "경기도 안양시 만안구 삼봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100154977/hakruk/20260220160859868_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100154977/gyungruk/20260514111613419_8.PDF"
+      ]
+    }
+  ]
+}

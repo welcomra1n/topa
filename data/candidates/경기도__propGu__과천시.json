@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "과천시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165218",
+      "name": "남민경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4123/Hb100165218/gicho/thumbnail.100165218.JPG?ver=2119219",
+      "birth": "19670613",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "가천대학교 교육대학원 교육학과 석사과정 재학"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 과천시협의회 국민소통분과위원장",
+        "(전)과천고등학교 운영위원회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 1,806만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,493만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 과천시 별양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100165218/hakruk/20260514173907546_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100165218/gyungruk/20260514173940807_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165681",
+      "name": "유부임",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4123/Hb100165681/gicho/thumbnail.100165681.JPG?ver=2126970",
+      "birth": "19670513",
+      "gender": "여",
+      "age": 59,
+      "job": "지역사회활동가",
+      "edu": [
+        "연세대학교 행정대학원 일반행정학 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 자문위원회 부위원장",
+        "(전)과천시지속가능발전협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 815만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,993만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 과천시 양지마을로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100165681/hakruk/20260515150522747_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100165681/gyungruk/20260515150549879_1.PDF"
+      ]
+    }
+  ]
+}

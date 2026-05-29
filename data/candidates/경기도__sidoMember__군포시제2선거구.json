@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "군포시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162993",
+      "name": "성기황",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100162993/gicho/thumbnail.100162993.JPG?ver=2084562",
+      "birth": "19641220",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "관악고등학교 졸업"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)이학영국회의원보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "17억 3,471만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,398만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162993/junkwa/20260427141951143_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162993/byeonguk/20260514162538730_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162993/byeonguk/20260514162538772_2.PDF"
+      ],
+      "addr": "경기도 군포시 용호1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162993/hakruk/20260427141951246_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162993/gyungruk/20260514154958850_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158183",
+      "name": "김옥자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100158183/gicho/thumbnail.100158183.JPG?ver=2011594",
+      "birth": "19630918",
+      "gender": "여",
+      "age": 62,
+      "job": "자영업",
+      "edu": [
+        "고등학교 졸업학력 검정고시 합격"
+      ],
+      "career": [
+        "(전)안양과천의왕군포 소상공인연합회 자문위원",
+        "(현)국민의힘 군포시 당원협의회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 4,473만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,229만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 군포시 당산로19번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100158183/hakruk/20260313153424016_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100158183/gyungruk/20260515113544792_1.PDF"
+      ]
+    }
+  ]
+}

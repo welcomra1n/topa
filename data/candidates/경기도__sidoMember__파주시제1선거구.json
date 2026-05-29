@@ -1,0 +1,41 @@
+{
+  "electionType": "시·도의원",
+  "district": "파주시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162021",
+      "name": "박은주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100162021/gicho/thumbnail.100162021.JPG?ver=2039920",
+      "birth": "19671203",
+      "gender": "여",
+      "age": 58,
+      "job": "파주시의회의원",
+      "edu": [
+        "동국대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(현)파주시의회 재선의원",
+        "(현)파주시의회 더불어민주당 대표의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,106만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "33만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 파주시 해올로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100162021/hakruk/20260513211509222_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100162021/gyungruk/20260513211509309_11.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "화성시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163251",
+      "name": "최은희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100163251/gicho/thumbnail.100163251.JPG?ver=2098917",
+      "birth": "19710518",
+      "gender": "여",
+      "age": 55,
+      "job": "화성시의회의원",
+      "edu": [
+        "숭의여자전문대학(현 숭의여자대학교) 경영과(2년제) 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 화성시갑지역위원회 교육연수위원장",
+        "(전)화성서부경찰서 녹색어머니회 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 1,414만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "443만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 만세구 향남읍 행정중앙1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100163251/hakruk/20260430152710741_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100163251/gyungruk/20260514203139593_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160881",
+      "name": "이계철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100160881/gicho/thumbnail.100160881.JPG?ver=2028289",
+      "birth": "19780627",
+      "gender": "남",
+      "age": 47,
+      "job": "제9대화성시의회의원",
+      "edu": [
+        "단국대학교 법정학부(법학전공)졸업"
+      ],
+      "career": [
+        "(현)제9대화성시의회의원 도시건설위원장",
+        "(현)더불어민주당 화성시갑지역 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "29억 1,617만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 4,178만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100160881/junkwa/20260327144417834_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100160881/byeonguk/20260514202927574_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100160881/byeonguk/20260514202927678_5.PDF"
+      ],
+      "addr": "경기도 화성시 만세구 향남읍 행정중앙1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100160881/hakruk/20260327144417926_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100160881/gyungruk/20260514202928012_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156891",
+      "name": "최청환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100156891/gicho/thumbnail.100156891.JPG?ver=2148885",
+      "birth": "19700705",
+      "gender": "남",
+      "age": 55,
+      "job": "자영업",
+      "edu": [
+        "수원대학교 대학원 경영학과 졸업(경영학박사)"
+      ],
+      "career": [
+        "(전)화성시의회의원",
+        "(현)국민의힘 화성갑 당협부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "9억 8,408만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,501만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100156891/junkwa/20260303163727878_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100156891/byeonguk/20260514203721073_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100156891/byeonguk/20260514203721125_5.PDF"
+      ],
+      "addr": "경기도 화성시 만세구 향남읍 행정동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100156891/hakruk/20260303163728015_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100156891/gyungruk/20260514203721484_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161761",
+      "name": "송선영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100161761/gicho/thumbnail.100161761.JPG?ver=2037239",
+      "birth": "19660118",
+      "gender": "남",
+      "age": 60,
+      "job": "제9대화성시의원",
+      "edu": [
+        "수원대학교 생활과학사(아동가족복지학전공) 학사학위 취득"
+      ],
+      "career": [
+        "(전)제8대화성시의원",
+        "(전)화성시해병대전우회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "8억 8,275만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,152만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161761/junkwa/20260406152834198_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161761/byeonguk/20260514203354744_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161761/byeonguk/20260514203354843_5.PDF"
+      ],
+      "addr": "경기도 화성시 만세구 향남읍 평4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161761/hakruk/20260406152834293_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161761/gyungruk/20260514203355213_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155661",
+      "name": "한미경",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100155661/gicho/thumbnail.100155661.JPG?ver=1997262",
+      "birth": "19721028",
+      "gender": "여",
+      "age": 53,
+      "job": "시민사회단체활동가",
+      "edu": [
+        "국가평생학습진흥원 행정학사(사회복지학 전공)"
+      ],
+      "career": [
+        "(현)화성여성회대표",
+        "(전)윤석열즉각퇴진 사회대개혁 비상행동 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,265만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "446만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 만세구 향남읍 행정죽전로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100155661/hakruk/20260515110216764_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100155661/gyungruk/20260514204608583_9.PDF"
+      ]
+    }
+  ]
+}

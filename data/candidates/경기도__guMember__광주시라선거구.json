@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "광주시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161499",
+      "name": "박상영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100161499/gicho/thumbnail.100161499.JPEG?ver=2034742",
+      "birth": "19700405",
+      "gender": "남",
+      "age": 56,
+      "job": "광주시의회의원",
+      "edu": [
+        "충주대학교(현 국립한국교통대학교) 경영학전공 졸업"
+      ],
+      "career": [
+        "(현)제9대 광주시의회 후반기 부의장",
+        "(전)초월읍 이장협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "12억 4,866만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,500만원",
+        "체납": "477만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100161499/junkwa/20260402154945904_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100161499/byeonguk/20260513203640186_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100161499/byeonguk/20260513203640301_5.PDF"
+      ],
+      "addr": "경기도 광주시 초월읍 산수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100161499/hakruk/20260402154945999_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100161499/gyungruk/20260513203640603_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158741",
+      "name": "이강섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100158741/gicho/thumbnail.100158741.JPG?ver=2014491",
+      "birth": "19700131",
+      "gender": "남",
+      "age": 56,
+      "job": "농업",
+      "edu": [
+        "농협대학교 협동조합경영과 졸업"
+      ],
+      "career": [
+        "(전)초월읍주민자치위원장",
+        "(전)광주시자율방재단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,698만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "825만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158741/byeonguk/20260513170852243_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158741/byeonguk/20260513170852304_5.PDF"
+      ],
+      "addr": "경기도 광주시 초월읍 지월로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158741/hakruk/20260318153018861_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158741/gyungruk/20260513170852586_8.PDF"
+      ]
+    }
+  ]
+}

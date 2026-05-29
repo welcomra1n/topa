@@ -1,0 +1,196 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "파주시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157013",
+      "name": "이금옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100157013/gicho/thumbnail.100157013.JPG?ver=2004419",
+      "birth": "19601004",
+      "gender": "여",
+      "age": 65,
+      "job": "농업회사법인 다원웰푸드(주) 대표이사",
+      "edu": [
+        "농협대학교 협동조합과 졸업"
+      ],
+      "career": [
+        "(전)광탄농협상무",
+        "(현)더불어민주당 파주시(을) 지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,486만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "888만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 파주시 광탄면 양천말길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100157013/hakruk/20260515153413988_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100157013/gyungruk/20260513223014134_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158126",
+      "name": "이혜정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100158126/gicho/thumbnail.100158126.JPEG?ver=2011313",
+      "birth": "19680912",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "관광학사(관광경영학 전공)"
+      ],
+      "career": [
+        "(전)더불어민주당경기도당 파주시을지역위원회 여성위원장",
+        "(현)파주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,333만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "63만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 파주시 황골로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100158126/hakruk/20260313163655922_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100158126/gyungruk/20260514164752301_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161656",
+      "name": "이익선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100161656/gicho/thumbnail.100161656.JPEG?ver=2035921",
+      "birth": "19650718",
+      "gender": "남",
+      "age": 60,
+      "job": "파주시의회의원",
+      "edu": [
+        "국민대학교 대학원 법학과 졸업(법학박사)"
+      ],
+      "career": [
+        "(전)경민대학교 객원교수",
+        "(현)파주시의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 9,662만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,868만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161656/junkwa/20260516095401155_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161656/byeonguk/20260516095400654_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161656/byeonguk/20260516095400758_5.PDF"
+      ],
+      "addr": "경기도 파주시 평화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161656/hakruk/20260516095401257_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161656/gyungruk/20260516095401360_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155039",
+      "name": "김일철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100155039/gicho/thumbnail.100155039.JPG?ver=1992669",
+      "birth": "19780919",
+      "gender": "남",
+      "age": 47,
+      "job": "MTA태권도 관장",
+      "edu": [
+        "한국방송통신대학교 행정학과 1학년 재학중"
+      ],
+      "career": [
+        "(전)제21기 민주평화통일 자문회의 파주시협의회 간사",
+        "(현)국민의힘 파주시을 청년위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,095만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "101만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155039/byeonguk/20260512211601383_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155039/byeonguk/20260512211601468_5.PDF"
+      ],
+      "addr": "경기도 파주시 시청로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155039/hakruk/20260220174454778_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155039/gyungruk/20260512211601882_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100155645",
+      "name": "양준모",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100155645/gicho/thumbnail.100155645.JPEG?ver=1996882",
+      "birth": "19930826",
+      "gender": "남",
+      "age": 32,
+      "job": "애견미용학원 운영",
+      "edu": [
+        "중부대학교 경찰법학전공 졸업"
+      ],
+      "career": [
+        "(전)법무법인 에스엠파트너스 과장 ",
+        "(현)개혁신당 경기도당 파주시 시민생활특위 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,237만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "613만원",
+        "체납": "548만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155645/byeonguk/20260513212853149_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155645/byeonguk/20260513212853250_5.PDF"
+      ],
+      "addr": "경기도 파주시 월롱면 용상골길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155645/hakruk/20260223154814608_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155645/gyungruk/20260513212853629_9.PDF"
+      ]
+    }
+  ]
+}

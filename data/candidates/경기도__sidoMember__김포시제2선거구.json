@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "김포시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155553",
+      "name": "채신덕",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100155553/gicho/thumbnail.100155553.JPG?ver=1996403",
+      "birth": "19640310",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "서강대학교 수학과 졸업"
+      ],
+      "career": [
+        "(전)경기도의원",
+        "(전)김포시체육회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 4,740만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,419만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100155553/junkwa/20260223141844524_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100155553/byeonguk/20260514172352997_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100155553/byeonguk/20260514172353073_5.PDF"
+      ],
+      "addr": "경기도 김포시 사우중로73번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100155553/hakruk/20260223141844709_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100155553/gyungruk/20260514172353453_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157837",
+      "name": "오세풍",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100157837/gicho/thumbnail.100157837.JPG?ver=2029473",
+      "birth": "19780305",
+      "gender": "남",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 사회과학대학 사회학과 졸업"
+      ],
+      "career": [
+        "(현)경기도의원",
+        "(현)국민의힘 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 975만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "288만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100157837/byeonguk/20260514164634001_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100157837/byeonguk/20260514164634084_5.PDF"
+      ],
+      "addr": "경기도 김포시 김포한강2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100157837/hakruk/20260311103640475_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100157837/gyungruk/20260514164634483_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "화성시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163940",
+      "name": "김회철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4154/Hb100163940/gicho/thumbnail.100163940.JPG?ver=2110527",
+      "birth": "19721019",
+      "gender": "남",
+      "age": 53,
+      "job": "경기도의회의원",
+      "edu": [
+        "경희대학교 정경대학 경영학부 졸업"
+      ],
+      "career": [
+        "(현) 경기도의회의원",
+        "(전) 권칠승국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,691만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "731만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100163940/byeonguk/20260513182741566_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100163940/byeonguk/20260513182741646_5.PDF"
+      ],
+      "addr": "경기도 화성시 효행구 봉담읍 와우로15번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100163940/hakruk/20260513182742004_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100163940/gyungruk/20260513182742034_11.PDF"
+      ]
+    }
+  ]
+}

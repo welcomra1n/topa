@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "가평군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165696",
+      "name": "최훈희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4144/Hb100165696/gicho/thumbnail.100165696.JPG?ver=2127058",
+      "birth": "19720122",
+      "gender": "여",
+      "age": 54,
+      "job": "하천1리 이장",
+      "edu": [
+        "상지영서대학교 유아교육과 졸업"
+      ],
+      "career": [
+        "(전) 용문아이사랑미술보습학원 원장",
+        "(전) 아이사랑미술교육유아교육연구소 교육이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 2,052만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,000만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 가평군 청평면 버들숲로8번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100165696/hakruk/20260515151739541_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100165696/gyungruk/20260515151739667_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165438",
+      "name": "허은선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4144/Hb100165438/gicho/thumbnail.100165438.JPG?ver=2120591",
+      "birth": "19690723",
+      "gender": "여",
+      "age": 56,
+      "job": "보험설계사",
+      "edu": [
+        "경복여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(현) 보험설계사",
+        "(전) 농업 종사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 6,492만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "308만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 가평군 상면 청군로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100165438/hakruk/20260514215123384_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100165438/gyungruk/20260514215136760_1.PDF"
+      ]
+    }
+  ]
+}

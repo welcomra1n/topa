@@ -1,0 +1,150 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "화성시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163435",
+      "name": "정순영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100163435/gicho/thumbnail.100163435.JPG?ver=2100841",
+      "birth": "19801107",
+      "gender": "여",
+      "age": 45,
+      "job": "기업인",
+      "edu": [
+        "혜전대학(현 혜전대학교) 행정과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 화성시(정)지역위원회 대외협력위원회 부위원장",
+        "(전)화성시청 공무직 근무(2001년~2018년)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,090만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 1,006만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 동탄구 동탄원천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163435/hakruk/20260504183504965_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163435/gyungruk/20260514163348858_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162853",
+      "name": "이은진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100162853/gicho/thumbnail.100162853.JPEG?ver=2073475",
+      "birth": "19710219",
+      "gender": "여",
+      "age": 55,
+      "job": "화성시의회의원",
+      "edu": [
+        "동아대학교 일어일문학과 졸업"
+      ],
+      "career": [
+        "(현)화성시의회 경제환경위원회 부위원장",
+        "(전)화성시의회 기획행정위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "28억 8,000만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "11억 7,273만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 동탄구 동탄문화센터로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162853/hakruk/20260423170650137_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162853/gyungruk/20260514174602694_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160597",
+      "name": "박진희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100160597/gicho/thumbnail.100160597.JPG?ver=2025770",
+      "birth": "19630927",
+      "gender": "여",
+      "age": 62,
+      "job": "사회단체활동가",
+      "edu": [
+        "협성대학교 사회복지대학원 졸업 (사회복지학석사)"
+      ],
+      "career": [
+        "(전)화성시 읍면동 지역사회보장협의체 대표위원장",
+        "(전)동탄1동 사회단체 협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 4,196만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,432만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 동탄구 동탄시범한빛길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100160597/hakruk/20260325154438542_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100160597/gyungruk/20260513213634609_14.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100162820",
+      "name": "김성욱",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100162820/gicho/thumbnail.100162820.JPG?ver=2072925",
+      "birth": "19870203",
+      "gender": "남",
+      "age": 39,
+      "job": "디에스케이인테리어 대표",
+      "edu": [
+        "원광대학교 정보·전자상거래학부 졸업"
+      ],
+      "career": [
+        "(현)개혁신당 화성시 지역발전특별위원회 부위원장",
+        "(현)개혁신당 경기도당 화성시 주거환경혁신 특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "169만원",
+        "체납": "54만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162820/byeonguk/20260513222524270_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162820/byeonguk/20260513222524368_4.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 메타폴리스로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162820/hakruk/20260423151740480_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162820/gyungruk/20260513222524669_7.PDF"
+      ]
+    }
+  ]
+}

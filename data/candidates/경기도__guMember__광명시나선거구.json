@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "광명시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160531",
+      "name": "이형덕",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100160531/gicho/thumbnail.100160531.JPG?ver=2025406",
+      "birth": "19640521",
+      "gender": "여",
+      "age": 62,
+      "job": "광명시의회의원",
+      "edu": [
+        "이화여자대학교 정책과학대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(전)백재현국회의원 보좌관(4급상당)",
+        "(현)광명시의회의원(재선)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,883만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,130만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광명시 광명로865번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100160531/hakruk/20260325132730750_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100160531/gyungruk/20260513145933966_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165428",
+      "name": "이승희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100165428/gicho/thumbnail.100165428.JPG?ver=2126459",
+      "birth": "19920706",
+      "gender": "여",
+      "age": 33,
+      "job": "정당인",
+      "edu": [
+        "숭실대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 경기도당 광명갑지역위원회 임오경 국회의원 민원특보",
+        "(전)광명시 제2청년동 청춘곳간 센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "268만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광명시 서부샛길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100165428/hakruk/20260515132826847_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100165428/gyungruk/20260515132826923_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160399",
+      "name": "김상겸",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100160399/gicho/thumbnail.100160399.JPG?ver=2023393",
+      "birth": "19871214",
+      "gender": "남",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "KDI국제정책대학원 국가정책학 석사 졸업예정"
+      ],
+      "career": [
+        "(전) HDC현대산업개발 근무",
+        "(현) 국민의힘 광명갑 당원협의회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,152만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,279만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100160399/byeonguk/20260512092920069_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100160399/byeonguk/20260512092920170_4.PDF"
+      ],
+      "addr": "경기도 광명시 광이로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100160399/hakruk/20260324161730802_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100160399/gyungruk/20260512093352024_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158436",
+      "name": "이재한",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100158436/gicho/thumbnail.100158436.JPG?ver=2012813",
+      "birth": "19720625",
+      "gender": "남",
+      "age": 53,
+      "job": "광명시의회의원",
+      "edu": [
+        "수원대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)광명시의회 자치행정교육위원회 위원장",
+        "(현)국민의힘 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,084만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "450만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100158436/byeonguk/20260514165925263_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100158436/byeonguk/20260514165925343_5.PDF"
+      ],
+      "addr": "경기도 광명시 덕단이로9번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100158436/hakruk/20260316161538711_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100158436/gyungruk/20260514165925668_9.PDF"
+      ]
+    }
+  ]
+}

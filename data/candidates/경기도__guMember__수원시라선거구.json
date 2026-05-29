@@ -1,0 +1,129 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "수원시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158578",
+      "name": "이철승",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100158578/gicho/thumbnail.100158578.JPG?ver=2013687",
+      "birth": "19730306",
+      "gender": "남",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "아주대학교 공공정책대학원 졸업 (사회복지학 석사)"
+      ],
+      "career": [
+        "(전)백혜련 국회의원 선임비서관",
+        "(전)수원시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1,690만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "653만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158578/byeonguk/20260514171816092_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158578/byeonguk/20260514171816199_5.PDF"
+      ],
+      "addr": "경기도 수원시 권선구 탑동로57번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158578/hakruk/20260317145405479_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158578/gyungruk/20260514171816457_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163388",
+      "name": "이대선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100163388/gicho/thumbnail.100163388.JPG?ver=2100403",
+      "birth": "19870707",
+      "gender": "남",
+      "age": 38,
+      "job": "수원시의회의원",
+      "edu": [
+        "아주대학교 공공정책대학원 행정학과 석사과정 재학중"
+      ],
+      "career": [
+        "(현)수원시의회의원",
+        "(현)더불어민주당 수원시을지역위원회 청년위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 3,844만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,593만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163388/junkwa/20260504151252953_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163388/byeonguk/20260514162126514_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163388/byeonguk/20260514162126610_5.PDF"
+      ],
+      "addr": "경기도 수원시 권선구 탑동로29번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163388/hakruk/20260504151252981_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163388/gyungruk/20260514162126926_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158043",
+      "name": "유재광",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100158043/gicho/thumbnail.100158043.JPG?ver=2010784",
+      "birth": "19570530",
+      "gender": "남",
+      "age": 69,
+      "job": "수원시의회 의원",
+      "edu": [
+        "수원대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)수원시의회의원 (10대,11대,12대)",
+        "(전)수원시의회운영위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 7,003만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,158만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158043/junkwa/20260312153426998_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158043/byeonguk/20260515143231202_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158043/byeonguk/20260515143231252_4.PDF"
+      ],
+      "addr": "경기도 수원시 권선구 일월천로16번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158043/hakruk/20260312153427148_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158043/gyungruk/20260516150818153_1.PDF"
+      ]
+    }
+  ]
+}

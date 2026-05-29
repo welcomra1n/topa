@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "수원시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157162",
+      "name": "황수영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4103/Hb100157162/gicho/thumbnail.100157162.JPG?ver=2029016",
+      "birth": "19670815",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 도서관학과 졸업"
+      ],
+      "career": [
+        "(전)제10대 경기도의회의원",
+        "(전)경기도 수원월드컵경기장 관리재단 관리본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 6,525만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,304만원",
+        "체납": "23만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100157162/byeonguk/20260514180733634_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100157162/byeonguk/20260514180733730_5.PDF"
+      ],
+      "addr": "경기도 수원시 팔달구 덕영대로735번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100157162/hakruk/20260305110619714_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100157162/gyungruk/20260514180734053_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159009",
+      "name": "김재은",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4103/Hb100159009/gicho/thumbnail.100159009.JPG?ver=2015565",
+      "birth": "19850628",
+      "gender": "남",
+      "age": 40,
+      "job": "현대자동차 영업사원",
+      "edu": [
+        "동남보건대학 환경생명과학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 수원병 당원협의회 청년부장",
+        "(현)매교역푸르지오sk뷰아파트 동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 8,382만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,695만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100159009/junkwa/20260319174614808_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100159009/byeonguk/20260514171145622_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100159009/byeonguk/20260514171145695_2.PDF"
+      ],
+      "addr": "경기도 수원시 팔달구 인계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100159009/hakruk/20260319174614910_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4103/Hb100159009/gyungruk/20260514174721872_1.PDF"
+      ]
+    }
+  ]
+}

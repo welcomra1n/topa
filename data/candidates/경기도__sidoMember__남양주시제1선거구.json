@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "남양주시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155761",
+      "name": "이건희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100155761/gicho/thumbnail.100155761.JPG?ver=2111366",
+      "birth": "19881221",
+      "gender": "남",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "한국과학기술원(KAIST) 문술미래전략대학원 졸업(공학석사)"
+      ],
+      "career": [
+        "(현) 국회의원 최민희 정책특보",
+        "(전) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,224만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "516만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155761/byeonguk/20260512160424637_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155761/byeonguk/20260512160424695_7.PDF"
+      ],
+      "addr": "경기도 남양주시 수동면 비룡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155761/hakruk/20260223172134608_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155761/gyungruk/20260512160425093_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161185",
+      "name": "이석균",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100161185/gicho/thumbnail.100161185.JPG?ver=2051924",
+      "birth": "19700602",
+      "gender": "남",
+      "age": 56,
+      "job": "경기도의회의원",
+      "edu": [
+        "미국 오리건주립대학교 대학원 이학석사(2001.9.~2006.6.)"
+      ],
+      "career": [
+        "(현)제11대 경기도의회 의원",
+        "(전)남양주시 유기농박물관(코코몽팜빌리지) 관장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 542만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "562만원",
+        "체납": "85만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161185/byeonguk/20260513112945871_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161185/byeonguk/20260513112945951_7.PDF"
+      ],
+      "addr": "경기도 남양주시 화도읍 비룡로158번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161185/hakruk/20260331105644211_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161185/gyungruk/20260513112946320_11.PDF"
+      ]
+    }
+  ]
+}

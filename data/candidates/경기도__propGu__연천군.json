@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "연천군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164668",
+      "name": "최연우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4142/Hb100164668/gicho/thumbnail.100164668.JPG?ver=2121101",
+      "birth": "19810715",
+      "gender": "여",
+      "age": 44,
+      "job": "사회복지사",
+      "edu": [
+        "신한대학교 대학원 남북협력복지행정학과 졸업(사회복지학 박사)"
+      ],
+      "career": [
+        "(전)신한대학교 사회복지학과 겸임교수",
+        "(현)연천가정폭력 상담소 소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 75만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "225만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 연천군 전곡읍 전은길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4142/Hb100164668/hakruk/20260514182525536_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4142/Hb100164668/gyungruk/20260514182525706_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165268",
+      "name": "심미영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4142/Hb100165268/gicho/thumbnail.100165268.JPG?ver=2121127",
+      "birth": "19661110",
+      "gender": "여",
+      "age": 59,
+      "job": "청담공인중개사심미영사무소 대표",
+      "edu": [
+        "한국방송통신대학교 도시콘텐츠·관광학과 졸업"
+      ],
+      "career": [
+        "(현) 생명사랑연천봉사단 회장",
+        "(현) 사단법인 바르게살기운동 연천군협의회 산악회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 2,392만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,735만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 연천군 전곡읍 전곡로6번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4142/Hb100165268/hakruk/20260514183518139_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4142/Hb100165268/gyungruk/20260514183204638_6.PDF"
+      ]
+    }
+  ]
+}

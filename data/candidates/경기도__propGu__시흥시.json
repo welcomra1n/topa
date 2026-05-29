@@ -1,0 +1,150 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "시흥시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165099",
+      "name": "이재경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100165099/gicho/thumbnail.100165099.JPG?ver=2119966",
+      "birth": "19710422",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "서강대학교 공공정책대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전)거모종합사회복지관 관장",
+        "(현)국민건강보험공단 시흥지사 자문위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "30억 3,179만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,290만원",
+        "체납": "82만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 시흥시 월곶중앙로70번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100165099/hakruk/20260515093631303_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100165099/gyungruk/20260515093631323_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165104",
+      "name": "정시우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100165104/gicho/thumbnail.100165104.JPEG?ver=2119956",
+      "birth": "19970814",
+      "gender": "남",
+      "age": 28,
+      "job": "정당인",
+      "edu": [
+        "한국외국어대학교 정치외교학과 수료"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)더불어민주당 시흥시(갑) 대학생위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "289만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100165104/byeonguk/20260515094002393_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100165104/byeonguk/20260515094002475_4.PDF"
+      ],
+      "addr": "경기도 시흥시 장현장곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100165104/hakruk/20260515094002799_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100165104/gyungruk/20260515094002886_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165741",
+      "name": "정미라",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100165741/gicho/thumbnail.100165741.JPG?ver=2128165",
+      "birth": "19831011",
+      "gender": "여",
+      "age": 42,
+      "job": "미래로안경 대표",
+      "edu": [
+        "서울보건대학(3년제) 안경광학과 졸업(현.을지대학교)"
+      ],
+      "career": [
+        "(현) 미래로안경 대표원장",
+        "(현) 목감지구 학부모 연합회 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 9,392만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,047만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 시흥시 목감남서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100165741/hakruk/20260515164659636_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100165741/gyungruk/20260515164659739_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165754",
+      "name": "정경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100165754/gicho/thumbnail.100165754.JPG?ver=2128167",
+      "birth": "19671121",
+      "gender": "여",
+      "age": 58,
+      "job": "사)푸른지역아동센터(시설장)",
+      "edu": [
+        "서울한영대학교 대학원  사회복지학 박사"
+      ],
+      "career": [
+        "(현) 사단법인 더불어함께 대표",
+        "(현) 가람평생교육원 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,609만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,261만원",
+        "체납": "113만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 시흥시 정왕천로447번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100165754/hakruk/20260515164907025_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100165754/gyungruk/20260515164907104_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구리시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156169",
+      "name": "김연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4125/Hb100156169/gicho/thumbnail.100156169.JPG?ver=2000030",
+      "birth": "19680222",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "한세대학교 공공정책대학원 사회적경제학과 졸업(경영학석사 M.B.A.)"
+      ],
+      "career": [
+        "(현)한국공공ESG학회 연구회 이사",
+        "(현)더불어민주당 경기도당 구리지역위원회 사회적경제위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 9,156만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "347만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 구리시 동구릉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100156169/hakruk/20260225162334343_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100156169/gyungruk/20260513185840395_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158064",
+      "name": "양경애",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4125/Hb100158064/gicho/thumbnail.100158064.JPG?ver=2119420",
+      "birth": "19630726",
+      "gender": "여",
+      "age": 62,
+      "job": "구리시의회의원",
+      "edu": [
+        "중앙대학교 대학원 의회학과 석사과정 수료"
+      ],
+      "career": [
+        "(현)구리시의회 더불어민주당 원내대표 의원",
+        "(전)김대중재단 구리시지회 초대 지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 3,033만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 2,311만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 구리시 건원대로34번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100158064/hakruk/20260312160759255_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100158064/gyungruk/20260514180028341_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158027",
+      "name": "정은철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4125/Hb100158027/gicho/thumbnail.100158027.JPG?ver=2010746",
+      "birth": "19781116",
+      "gender": "남",
+      "age": 47,
+      "job": "구리시의회 의원",
+      "edu": [
+        "한국방송통신대학교 경제학과 졸업"
+      ],
+      "career": [
+        "(현)구리시의회 운영위원장",
+        "(전)윤호중국회의원 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 7,490만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,623만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100158027/junkwa/20260516140948260_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100158027/byeonguk/20260513183607134_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100158027/byeonguk/20260513183607243_5.PDF"
+      ],
+      "addr": "경기도 구리시 갈매순환로204번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100158027/hakruk/20260312150408631_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100158027/gyungruk/20260513183607648_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163142",
+      "name": "이경희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4125/Hb100163142/gicho/thumbnail.100163142.JPG?ver=2118875",
+      "birth": "19700516",
+      "gender": "여",
+      "age": 56,
+      "job": "구리시의회의원",
+      "edu": [
+        "한국외국어대학교 교육대학원 유아교육전공 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)구리시의회 국민의힘 원내대표",
+        "(현)구리여자고등학교 총동문회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "58억 8,180만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 6,461만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100163142/junkwa/20260429160033473_1.PDF"
+      ],
+      "addr": "경기도 구리시 체육관로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100163142/hakruk/20260429160033549_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100163142/gyungruk/20260514172924781_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162133",
+      "name": "장향숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4125/Hb100162133/gicho/thumbnail.100162133.JPG?ver=2042826",
+      "birth": "19611209",
+      "gender": "여",
+      "age": 64,
+      "job": "다드림노인주간복지센터 시설장",
+      "edu": [
+        "한국싸이버대학교(현 숭실사이버대학교) 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)제7대 구리시의회 의원",
+        "(현)구리경상도민회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 1,644만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,146만원",
+        "체납": "115만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100162133/junkwa/20260516142138412_1.PDF"
+      ],
+      "addr": "경기도 구리시 갈매순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100162133/hakruk/20260410135834588_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100162133/gyungruk/20260514174108075_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162190",
+      "name": "김보섭",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4125/Hb100162190/gicho/thumbnail.100162190.JPEG?ver=2043312",
+      "birth": "19750817",
+      "gender": "남",
+      "age": 50,
+      "job": "웅진코웨이정수기점검원",
+      "edu": [
+        "경희대학교 토목공학과 제적(1993.3.2.~1999.6.16.)"
+      ],
+      "career": [
+        "(전)구리시무상급식운동본부장",
+        "(현)진보당구리시위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "2억 9,500만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "159만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100162190/junkwa/20260410172104014_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100162190/byeonguk/20260513185039690_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100162190/byeonguk/20260513185039793_4.PDF"
+      ],
+      "addr": "경기도 구리시 건원대로34번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100162190/hakruk/20260516153154591_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100162190/gyungruk/20260513185040205_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100160732",
+      "name": "김용현",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4125/Hb100160732/gicho/thumbnail.100160732.JPG?ver=2147602",
+      "birth": "19771119",
+      "gender": "남",
+      "age": 48,
+      "job": "제9회 구리시의회 의원",
+      "edu": [
+        "원광대학교 물리·반도체학부 졸업"
+      ],
+      "career": [
+        "(전)구리갈매신도시연합회장",
+        "(현)제9대 구리시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,445만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "706만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100160732/byeonguk/20260513190241239_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100160732/byeonguk/20260513190241340_5.PDF"
+      ],
+      "addr": "경기도 구리시 갈매중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100160732/hakruk/20260508183926616_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100160732/gyungruk/20260513190241579_8.PDF"
+      ]
+    }
+  ]
+}

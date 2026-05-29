@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고양시타선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163494",
+      "name": "김정희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4122/Hb100163494/gicho/thumbnail.100163494.JPEG?ver=2101901",
+      "birth": "19740322",
+      "gender": "여",
+      "age": 52,
+      "job": "드림팜대표",
+      "edu": [
+        "경기대학교 법학부졸업(법학전공)"
+      ],
+      "career": [
+        "(전)일산대교 무료화 추진위원회 부위원장",
+        "(현)더불어민주당 고양정 홍보소통 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 5,716만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,136만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163494/junkwa/20260506125836050_1.PDF"
+      ],
+      "addr": "경기도 고양시 일산서구 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163494/hakruk/20260506125836164_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163494/gyungruk/20260514162701317_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159098",
+      "name": "오우람",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4122/Hb100159098/gicho/thumbnail.100159098.JPG?ver=2071613",
+      "birth": "19890515",
+      "gender": "남",
+      "age": 37,
+      "job": "5FTSL 대표",
+      "edu": [
+        "원광대학교 원예·애완동식물학부(애완동식물학전공) 졸업"
+      ],
+      "career": [
+        "(전)대한민국풋살국가대표 1차 소집",
+        "(현)국민의힘 경기도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,757만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "169만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100159098/byeonguk/20260513175406327_2.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100159098/byeonguk/20260513175406419_3.PDF"
+      ],
+      "addr": "경기도 고양시 일산서구 킨텍스로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100159098/hakruk/20260320160147515_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100159098/gyungruk/20260513175406808_7.PDF"
+      ]
+    }
+  ]
+}

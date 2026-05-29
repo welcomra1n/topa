@@ -1,0 +1,150 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "군포시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162162",
+      "name": "이혜승",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100162162/gicho/thumbnail.100162162.JPG?ver=2043080",
+      "birth": "19830607",
+      "gender": "여",
+      "age": 42,
+      "job": "군포시의회의원",
+      "edu": [
+        "세종대학교 경영학부 졸업(경영학전공)"
+      ],
+      "career": [
+        "(현)군포시의회의원",
+        "(현)더불어민주당 경기도당 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "684만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "265만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 군포시 대야2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162162/hakruk/20260410161135202_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162162/gyungruk/20260514162602835_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162871",
+      "name": "신금자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100162871/gicho/thumbnail.100162871.JPG?ver=2075664",
+      "birth": "19600325",
+      "gender": "여",
+      "age": 66,
+      "job": "군포시의회의원",
+      "edu": [
+        "수원여자대학(현 수원여자대학교) 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)군포시의회 더불어민주당 대표의원",
+        "(현)군포시의회부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,919만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "380만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 군포시 삼성로20번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162871/hakruk/20260424160340458_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162871/gyungruk/20260514155023344_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157912",
+      "name": "박재신",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100157912/gicho/thumbnail.100157912.JPG?ver=2010021",
+      "birth": "19761128",
+      "gender": "여",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "서정대학교 사회복지학부 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 군포시당협 도시재개발 특별위원장",
+        "(전)군포시장애인복지회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,176만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "301만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 군포시 군포로580번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100157912/hakruk/20260311165046757_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100157912/gyungruk/20260514153510164_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155472",
+      "name": "김동별",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100155472/gicho/thumbnail.100155472.JPG?ver=1996078",
+      "birth": "19650421",
+      "gender": "남",
+      "age": 61,
+      "job": "정치인",
+      "edu": [
+        "동국대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)군포시의회 의장",
+        "(전)수리고등학교 교사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 9,592만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,336만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100155472/byeonguk/20260514144204078_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100155472/byeonguk/20260514144204131_5.PDF"
+      ],
+      "addr": "경기도 군포시 용호2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100155472/hakruk/20260223131015299_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100155472/gyungruk/20260514144204370_8.PDF"
+      ]
+    }
+  ]
+}

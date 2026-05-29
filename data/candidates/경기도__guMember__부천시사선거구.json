@@ -1,0 +1,200 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부천시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155048",
+      "name": "김영기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100155048/gicho/thumbnail.100155048.JPG?ver=1992822",
+      "birth": "19661107",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "경희사이버대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)이건태국회의원 조직특별보좌역",
+        "(전)더불어민주당 부천시병지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,872만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "990만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100155048/byeonguk/20260514202225220_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100155048/byeonguk/20260514202225261_5.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 부광로35번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100155048/hakruk/20260514202225622_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100155048/gyungruk/20260514202225720_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155020",
+      "name": "유승현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100155020/gicho/thumbnail.100155020.JPG?ver=1998217",
+      "birth": "19850827",
+      "gender": "남",
+      "age": 40,
+      "job": "아이비젼주식회사 대표",
+      "edu": [
+        "한국체육대학교 사회체육학부 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 대변인단 부대변인",
+        "(현) 사단법인기본사회부천본부 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 6,405만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,526만원",
+        "체납": "121만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100155020/byeonguk/20260514202836571_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100155020/byeonguk/20260514202836666_6.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 양지남로68번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100155020/hakruk/20260507091544633_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100155020/gyungruk/20260514202837023_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160507",
+      "name": "이준영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100160507/gicho/thumbnail.100160507.JPG?ver=2025275",
+      "birth": "19570814",
+      "gender": "남",
+      "age": 68,
+      "job": "정당인",
+      "edu": [
+        "가톨릭대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)제4,7대 부천시의회의원 ",
+        "(현)국민의힘 부천시병 당원협의회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 3,180만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "363만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160507/junkwa/20260507091832382_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160507/byeonguk/20260514204500911_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160507/byeonguk/20260514204501003_4.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 안곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160507/hakruk/20260507091832426_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160507/gyungruk/20260514204501360_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162310",
+      "name": "윤병권",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100162310/gicho/thumbnail.100162310.JPG?ver=2068338",
+      "birth": "19521019",
+      "gender": "남",
+      "age": 73,
+      "job": "정당인",
+      "edu": [
+        "원광디지털대학교 부동산경영학과 졸업"
+      ],
+      "career": [
+        "(현)제9대 부천시의회의원",
+        "(전)제8대 부천시의회 부의장(후반기)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 7,765만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4억 500만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100162310/byeonguk/20260514203311591_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100162310/byeonguk/20260514203311696_5.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 안곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100162310/hakruk/20260507091734734_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100162310/gyungruk/20260514203312071_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100161785",
+      "name": "정유경",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100161785/gicho/thumbnail.100161785.JPG?ver=2037561",
+      "birth": "19610301",
+      "gender": "여",
+      "age": 65,
+      "job": "향기로운 소사를 위한 봉사회 대표",
+      "edu": [
+        "숭실대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)개혁신당 부천시 지역발전특별위원회 부위원장",
+        "(전)경기중앙신문 본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,592만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,317만원",
+        "체납": "89만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 부천시 소사구 은성로19번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161785/hakruk/20260509105321939_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161785/gyungruk/20260514204043337_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "수원시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162113",
+      "name": "사정희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100162113/gicho/thumbnail.100162113.JPG?ver=2042634",
+      "birth": "19680208",
+      "gender": "여",
+      "age": 58,
+      "job": "수원시의원",
+      "edu": [
+        "가톨릭대학교 대학원 사회복지학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)수원시의원",
+        "(전)성결대학교 사회복지학과 객원교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,424만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,241만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 영통구 동수원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100162113/hakruk/20260410110339664_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100162113/gyungruk/20260514192952811_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155988",
+      "name": "박경미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100155988/gicho/thumbnail.100155988.JPG?ver=1998921",
+      "birth": "19721023",
+      "gender": "여",
+      "age": 53,
+      "job": "자영업자",
+      "edu": [
+        "디지털서울문화예술대학교 한국어교육학과 재학중"
+      ],
+      "career": [
+        "(현)매현중학교 운영위원장",
+        "(현)더불어민주당 경기도당 수원정 지역위원회 매탄3동협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 6,573만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 4,140만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 영통구 매탄로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100155988/hakruk/20260224164824534_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100155988/gyungruk/20260514190756964_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160406",
+      "name": "배지환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100160406/gicho/thumbnail.100160406.JPG?ver=2107792",
+      "birth": "19871118",
+      "gender": "남",
+      "age": 38,
+      "job": "수원시의원",
+      "edu": [
+        "고려대학교 대학원 정치외교학과 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(전)국회의원 비서관",
+        "(전)국민의힘 혁신위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "134만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100160406/byeonguk/20260514192542007_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100160406/byeonguk/20260514192542099_5.PDF"
+      ],
+      "addr": "경기도 수원시 영통구 동수원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100160406/hakruk/20260324163735708_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100160406/gyungruk/20260514192542369_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157204",
+      "name": "신학철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100157204/gicho/thumbnail.100157204.JPG?ver=2005491",
+      "birth": "19650217",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "숭실대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 소상공인위원장",
+        "(전)매원중학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "6억 6,730만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "501만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100157204/junkwa/20260305133320082_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100157204/byeonguk/20260514192331319_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100157204/byeonguk/20260514192331409_6.PDF"
+      ],
+      "addr": "경기도 수원시 팔달구 인계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100157204/hakruk/20260305133320209_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100157204/gyungruk/20260514192331728_10.PDF"
+      ]
+    }
+  ]
+}

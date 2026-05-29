@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "포천시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165181",
+      "name": "오은경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100165181/gicho/thumbnail.100165181.JPG?ver=2120224",
+      "birth": "19740322",
+      "gender": "여",
+      "age": 52,
+      "job": "물듦교육예술문화협동조합총괄매니저",
+      "edu": [
+        "세종사이버대학교 아동가족학부 아동학과 4학년 재학중"
+      ],
+      "career": [
+        "(현) 더불어민주당 포천시가평군 사회적경제위원회 부위원장",
+        "(현) 경기교육이음포럼 경기북부본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,530만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,227만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 포천시 가산면 마전길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100165181/hakruk/20260514194346786_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100165181/gyungruk/20260514194358370_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165125",
+      "name": "권보경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100165125/gicho/thumbnail.100165125.JPG?ver=2120172",
+      "birth": "19650225",
+      "gender": "여",
+      "age": 61,
+      "job": "어린이집원장",
+      "edu": [
+        "대진대학교 대학원 박사과정 북한학과 북한학전공 졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 경기도당 수석 부대변인",
+        "(현) 포천동 청소년지도협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 5,180만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,225만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 포천시 호병골길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100165125/hakruk/20260514201806804_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100165125/gyungruk/20260514201806917_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165410",
+      "name": "김용실",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100165410/gicho/thumbnail.100165410.JPG?ver=2120077",
+      "birth": "19660315",
+      "gender": "여",
+      "age": 60,
+      "job": "조리사",
+      "edu": [
+        "안성종합고등학교(현 가온고등학교)졸업"
+      ],
+      "career": [
+        "(현) 전국학교비정규직노동조합 경기지부 포천지회지회장",
+        "(현) 포천교육청공무직 인사위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,315만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "53만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 포천시 소흘읍 태봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100165410/hakruk/20260514202110508_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100165410/gyungruk/20260514202122043_1.PDF"
+      ]
+    }
+  ]
+}

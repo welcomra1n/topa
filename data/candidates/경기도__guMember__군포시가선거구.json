@@ -1,0 +1,129 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "군포시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162801",
+      "name": "이우천",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100162801/gicho/thumbnail.100162801.JPG?ver=2072358",
+      "birth": "19740324",
+      "gender": "남",
+      "age": 52,
+      "job": "군포시의회의원",
+      "edu": [
+        "청주대학교 인문대학 철학과 졸업"
+      ],
+      "career": [
+        "(전)군포YMCA사무국장",
+        "(현)군포시의회 더불어민주당 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 7,797만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,248만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162801/junkwa/20260423132936196_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162801/byeonguk/20260514162213494_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162801/byeonguk/20260514162213572_2.PDF"
+      ],
+      "addr": "경기도 군포시 송부로291번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162801/hakruk/20260423132936295_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162801/gyungruk/20260514161424884_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158525",
+      "name": "김용철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100158525/gicho/thumbnail.100158525.JPG?ver=2013469",
+      "birth": "19550610",
+      "gender": "남",
+      "age": 70,
+      "job": "(주)안전 코리아 대표이사",
+      "edu": [
+        "한세대학교 간호복지학부 사회복지학과 2학년 제적(2014.2.~2018.5.)"
+      ],
+      "career": [
+        "(전)군포시 호남향우회 제25대회장",
+        "(전)군포시 새마을 지도자 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "8억 4,768만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "9,649만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100158525/junkwa/20260516110742947_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100158525/byeonguk/20260514151426990_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100158525/byeonguk/20260514151427087_4.PDF"
+      ],
+      "addr": "경기도 군포시 고산로539번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100158525/hakruk/20260516110757747_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100158525/gyungruk/20260514152127800_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162466",
+      "name": "장경민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100162466/gicho/thumbnail.100162466.JPG?ver=2054050",
+      "birth": "19590215",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "경기대학교 전자·기계공학부 1년제적(2001.3.~2002.8.)"
+      ],
+      "career": [
+        "(전)제8대 군포시의회 부의장",
+        "(현)군포시 수돗물 평가위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 8,427만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,961만원",
+        "체납": "83만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162466/byeonguk/20260514163009647_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162466/byeonguk/20260514163009692_2.PDF"
+      ],
+      "addr": "경기도 군포시 금정로42번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162466/hakruk/20260416132601149_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162466/gyungruk/20260514163033112_1.PDF"
+      ]
+    }
+  ]
+}

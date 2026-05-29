@@ -1,0 +1,196 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "광주시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157004",
+      "name": "오현주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100157004/gicho/thumbnail.100157004.JPG?ver=2004395",
+      "birth": "19741219",
+      "gender": "여",
+      "age": 51,
+      "job": "광주시의회의원",
+      "edu": [
+        "동국대학교 통계학과 졸업"
+      ],
+      "career": [
+        "(전)광주시청 정책비서",
+        "(현)광주시의회 행정복지위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,318만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 6,804만원",
+        "체납": "125만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광주시 역동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100157004/hakruk/20260304114338731_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100157004/gyungruk/20260513202415588_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156234",
+      "name": "이은채",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100156234/gicho/thumbnail.100156234.JPG?ver=2000265",
+      "birth": "19731225",
+      "gender": "여",
+      "age": 52,
+      "job": "광주시의회의원",
+      "edu": [
+        "중앙대학교 대학원 의회학과 박사과정 수료"
+      ],
+      "career": [
+        "(현) 제9대 광주시의회의원",
+        "(전) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 3,359만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "270만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100156234/junkwa/20260225164107684_1.PDF"
+      ],
+      "addr": "경기도 광주시 옥토골길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100156234/hakruk/20260514113244183_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100156234/gyungruk/20260512182747927_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160396",
+      "name": "조예란",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100160396/gicho/thumbnail.100160396.JPG?ver=2023686",
+      "birth": "19690910",
+      "gender": "여",
+      "age": 56,
+      "job": "광주시의회의원",
+      "edu": [
+        "세종사이버대학교 사회복지학부 노인복지학과 졸업"
+      ],
+      "career": [
+        "(현)광주시의회 도시환경위원회 위원장",
+        "(현)국민의힘 광주시갑 당원협의회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 7,527만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,689만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광주시 태전중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100160396/hakruk/20260324170633660_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100160396/gyungruk/20260514090500756_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100160396/gyungruk/20260514090500827_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163139",
+      "name": "한대희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100163139/gicho/thumbnail.100163139.JPG?ver=2097661",
+      "birth": "19710811",
+      "gender": "남",
+      "age": 54,
+      "job": "자영업",
+      "edu": [
+        "동원대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)제22대 국회의원선거 국민의힘 광주시갑 부위원장",
+        "(현)국민의힘 경기도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "10억 7,796만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,411만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100163139/junkwa/20260429153056926_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100163139/byeonguk/20260514172045038_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100163139/byeonguk/20260514172045142_2.PDF"
+      ],
+      "addr": "경기도 광주시 태전동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100163139/hakruk/20260429153057022_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100163139/gyungruk/20260514100414991_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154771",
+      "name": "신승룡",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100154771/gicho/thumbnail.100154771.JPG?ver=2011171",
+      "birth": "19920103",
+      "gender": "남",
+      "age": 34,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 전자공학과 4학년 제적(2011. 3. ~ 2020. 9.)"
+      ],
+      "career": [
+        "(현)진보당 광주시갑지역위원회 위원장",
+        "(현)진보당 경기도당 민생특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,697만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "270만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100154771/byeonguk/20260513200854608_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100154771/byeonguk/20260513200854711_4.PDF"
+      ],
+      "addr": "경기도 광주시 태봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100154771/hakruk/20260514113123580_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100154771/gyungruk/20260513200855087_8.PDF"
+      ]
+    }
+  ]
+}

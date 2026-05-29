@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "안산시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165392",
+      "name": "백승희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100165392/gicho/thumbnail.100165392.JPG?ver=2120153",
+      "birth": "19740404",
+      "gender": "여",
+      "age": 52,
+      "job": "문화세상고리협동조합 이사장",
+      "edu": [
+        "대전대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(전)안산시 사회적기업협의회 공동대표",
+        "(현)문화세상고리협동조합 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 1,694만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,720만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 단원구 안산천남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100165392/hakruk/20260516175537209_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100165392/gyungruk/20260516175537300_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165391",
+      "name": "천복희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100165391/gicho/thumbnail.100165391.JPG?ver=2120050",
+      "birth": "19711105",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "경안여자상업고등학교 졸업(현 경안여자고등학교)"
+      ],
+      "career": [
+        "(현)국민의힘 안산시병 여성위원장",
+        "(현)안산시주민참여예산위원회 분과부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "29억 3,760만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,147만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 단원구 와동로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100165391/hakruk/20260516175807660_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100165391/gyungruk/20260516175807729_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165394",
+      "name": "황순화",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100165394/gicho/thumbnail.100165394.JPG?ver=2122717",
+      "birth": "19700823",
+      "gender": "여",
+      "age": 55,
+      "job": "학교비정규직 초등보육 전담사",
+      "edu": [
+        "안산1대학 사회복지과 졸업(현 안산대학교)"
+      ],
+      "career": [
+        "(현)전국 학교비정규직 노동조합 경기지부 안산지회장",
+        "(현)민주노총 안산지역지부 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,933만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,863만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 상록구 충장로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100165394/hakruk/20260516180044604_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100165394/gyungruk/20260516180044623_10.PDF"
+      ]
+    }
+  ]
+}

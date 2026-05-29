@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "군포시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163553",
+      "name": "이동한",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100163553/gicho/thumbnail.100163553.JPG?ver=2102517",
+      "birth": "19821007",
+      "gender": "남",
+      "age": 43,
+      "job": "군포시의회 제9대 의원 (산업건설위원장)",
+      "edu": [
+        "경희대학교 테크노경영대학원 복지경영학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)군포시의회 의원(산업건설위원장)",
+        "(현)트윈 입시학원 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "6억 9,289만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,994만원",
+        "체납": "1,282만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163553/junkwa/20260506172622049_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163553/byeonguk/20260514145002533_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163553/byeonguk/20260514145002609_5.PDF"
+      ],
+      "addr": "경기도 군포시 산본로432번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163553/hakruk/20260506172622105_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163553/gyungruk/20260514150703903_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163050",
+      "name": "이호현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100163050/gicho/thumbnail.100163050.JPG?ver=2086672",
+      "birth": "19851227",
+      "gender": "남",
+      "age": 40,
+      "job": "스테이크의정석 본사 대표",
+      "edu": [
+        "중앙대학교 대학원 정치국제학과 박사과정 수료(국제정치전공)"
+      ],
+      "career": [
+        "(전)육군3사관학교 국제관계학과 조교수",
+        "(현)국제로타리 3750지구 2026-27 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 9,616만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,256만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163050/junkwa/20260427173023367_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163050/byeonguk/20260515110833824_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163050/byeonguk/20260515110833893_6.PDF"
+      ],
+      "addr": "경기도 군포시 군포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163050/hakruk/20260515110834264_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163050/gyungruk/20260515110834342_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163429",
+      "name": "신경원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100163429/gicho/thumbnail.100163429.JPG?ver=2100806",
+      "birth": "19601119",
+      "gender": "여",
+      "age": 65,
+      "job": "굿모닝컴 대표",
+      "edu": [
+        "경희대학교 대학원 행정학과 박사과정 재학중"
+      ],
+      "career": [
+        "(현)군포시의회 9대 전반기부의장(국민의힘 군포시의회 대표의원)",
+        "(현)국민의힘 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 4,958만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,879만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 군포시 광정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163429/hakruk/20260504170918997_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163429/gyungruk/20260515100920719_8.PDF"
+      ]
+    }
+  ]
+}

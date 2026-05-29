@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "구리시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164247",
+      "name": "문은영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4125/Hb100164247/gicho/thumbnail.100164247.JPG?ver=2114077",
+      "birth": "19810202",
+      "gender": "여",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 일반대학원 정치학과 졸업(정치학 박사)"
+      ],
+      "career": [
+        "(전)건국대학교 시민정치연구소 조교수",
+        "(전)중앙선거관리위원회 선거연수원 전임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 1,359만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,571만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 구리시 동구릉로129번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100164247/hakruk/20260513190450328_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100164247/gyungruk/20260513190450378_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164290",
+      "name": "김정선",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19791108",
+      "gender": "여",
+      "age": 46,
+      "job": "프리랜서",
+      "edu": [
+        "숙명여자대학교 중어중문학과 졸업"
+      ],
+      "career": [
+        "(현)구리시교육발전위원회 부위원장",
+        "(전)산마루초등학교 학부모회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

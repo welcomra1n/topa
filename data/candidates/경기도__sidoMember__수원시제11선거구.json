@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "수원시제11선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161393",
+      "name": "장정희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100161393/gicho/thumbnail.100161393.JPG?ver=2033767",
+      "birth": "19660919",
+      "gender": "여",
+      "age": 59,
+      "job": "수원시의회 의원",
+      "edu": [
+        "한국방송통신대 문화교양학과 졸업"
+      ],
+      "career": [
+        "(현)수원시의회 기획경제위원장",
+        "(전)수원시민사회단체협의회 상임대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,860만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,095만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 권선구 곡선로50번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100161393/hakruk/20260402094031196_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100161393/gyungruk/20260514114853032_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160519",
+      "name": "한광희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100160519/gicho/thumbnail.100160519.JPEG?ver=2025328",
+      "birth": "19640422",
+      "gender": "남",
+      "age": 62,
+      "job": "세무사",
+      "edu": [
+        "서울대학교 농과대학 농업교육과 졸업"
+      ],
+      "career": [
+        "(현)국세청 국선대리인",
+        "(현)한국세무사회 사회공헌위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7,732만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "835만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100160519/junkwa/20260325154601166_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100160519/byeonguk/20260514112439272_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100160519/byeonguk/20260514112439345_4.PDF"
+      ],
+      "addr": "경기도 수원시 권선구 권중로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100160519/hakruk/20260325115702436_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100160519/gyungruk/20260514112439665_8.PDF"
+      ]
+    }
+  ]
+}

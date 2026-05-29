@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부천시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155703",
+      "name": "강은주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100155703/gicho/thumbnail.100155703.JPG?ver=2131324",
+      "birth": "19710918",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "인하대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(전)김기표 국회의원 선임비서관",
+        "(현)더불어민주당 경기도당 교육발전네트워크 특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,635만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 4,393만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 부천시 원미구 상이로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100155703/hakruk/20260514153700807_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100155703/gyungruk/20260514154208539_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160385",
+      "name": "박찬희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100160385/gicho/thumbnail.100160385.JPG?ver=2023210",
+      "birth": "19711104",
+      "gender": "여",
+      "age": 54,
+      "job": "부천시의회의원",
+      "edu": [
+        "경기대학교 독어독문학과 졸업"
+      ],
+      "career": [
+        "(현)부천시의회의원",
+        "(현)더불어민주당 중앙당 국민소통위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,313만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "903만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 부천시 원미구 부흥로303번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100160385/hakruk/20260514174858143_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100160385/gyungruk/20260514174858224_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158935",
+      "name": "김건",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100158935/gicho/thumbnail.100158935.JPG?ver=2131349",
+      "birth": "19850520",
+      "gender": "남",
+      "age": 41,
+      "job": "부천시의회의원",
+      "edu": [
+        "가톨릭대학교 글로벌지식경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)부천시의원(도시교통위원회 부위원장)",
+        "(현)국민의힘 전국청년지방의원협의회 경기도 기초의원 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 1,364만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "353만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100158935/junkwa/20260514095724016_10.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100158935/byeonguk/20260514095723563_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100158935/byeonguk/20260514095723656_6.PDF"
+      ],
+      "addr": "경기도 부천시 원미구 상동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100158935/hakruk/20260514095724102_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100158935/gyungruk/20260514095724193_12.PDF"
+      ]
+    }
+  ]
+}

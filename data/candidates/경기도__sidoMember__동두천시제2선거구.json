@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "동두천시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161387",
+      "name": "심동용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4117/Hb100161387/gicho/thumbnail.100161387.JPG?ver=2033010",
+      "birth": "19710906",
+      "gender": "남",
+      "age": 54,
+      "job": "길벗서점 대표",
+      "edu": [
+        "광운대학교 화학공학과 졸업"
+      ],
+      "career": [
+        "(전)으뜸스터디학원 원장",
+        "(현)경기북부특별자치도 범도민추진위원회 공동의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "51만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161387/junkwa/20260514173018385_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161387/byeonguk/20260514201206695_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161387/byeonguk/20260514201206793_4.PDF"
+      ],
+      "addr": "경기도 동두천시 어수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161387/hakruk/20260514173018464_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161387/gyungruk/20260515134216311_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161340",
+      "name": "임상오",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4117/Hb100161340/gicho/thumbnail.100161340.JPG?ver=2032636",
+      "birth": "19590520",
+      "gender": "남",
+      "age": 67,
+      "job": "경기도의회의원",
+      "edu": [
+        "서울시립대학교 도시과학대학원 석사졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현) 경기도의회 안전행정위원장",
+        "(전) 제6대 동두천시의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 539만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,960만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161340/junkwa/20260512175935206_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161340/byeonguk/20260512175934805_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161340/byeonguk/20260512175934885_5.PDF"
+      ],
+      "addr": "경기도 동두천시 거북마루로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161340/hakruk/20260512175935315_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161340/gyungruk/20260512175935426_10.PDF"
+      ]
+    }
+  ]
+}

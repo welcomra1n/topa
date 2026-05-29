@@ -1,0 +1,75 @@
+{
+  "electionType": "시·도의원",
+  "district": "군포시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163320",
+      "name": "김미숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100163320/gicho/thumbnail.100163320.JPEG?ver=2099962",
+      "birth": "19640706",
+      "gender": "여",
+      "age": 61,
+      "job": "경기도의회의원",
+      "edu": [
+        "중앙대학교 대학원 의회학과 졸업(의회학석사)"
+      ],
+      "career": [
+        "(현)경기도의회의원(재선)",
+        "(전)군포시약사회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "50억 6,309만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3억 3,500만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 군포시 수리산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163320/hakruk/20260504102045633_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163320/gyungruk/20260514174345238_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163578",
+      "name": "김예지",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100163578/gicho/thumbnail.100163578.JPG?ver=2103159",
+      "birth": "19990911",
+      "gender": "여",
+      "age": 26,
+      "job": "정당인",
+      "edu": [
+        "나사렛대학교 태권도학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 군포시당협 지방자치 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,760만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "31만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 군포시 광정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163578/hakruk/20260507114400992_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163578/gyungruk/20260515162209162_7.PDF"
+      ]
+    }
+  ]
+}

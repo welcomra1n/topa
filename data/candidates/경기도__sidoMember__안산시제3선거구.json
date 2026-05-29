@@ -1,0 +1,79 @@
+{
+  "electionType": "시·도의원",
+  "district": "안산시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165434",
+      "name": "장윤정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4118/Hb100165434/gicho/thumbnail.100165434.JPG?ver=2120222",
+      "birth": "19930323",
+      "gender": "여",
+      "age": 33,
+      "job": "정당인",
+      "edu": [
+        "안산디자인문화고등학교 졸업"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)더불어민주당 당대표 특별보좌역 청년특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "861만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 상록구 삼태기1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100165434/hakruk/20260514184531855_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100165434/gyungruk/20260514184531884_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164101",
+      "name": "구미숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4118/Hb100164101/gicho/thumbnail.100164101.JPG?ver=2127437",
+      "birth": "19670225",
+      "gender": "여",
+      "age": 59,
+      "job": "안산시 환경교육위원회 위원",
+      "edu": [
+        "안산대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 부위원장",
+        "(전)창촌초등학교 운영위원회 지역위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 8,976만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "814만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100164101/junkwa/20260515150112453_9.PDF"
+      ],
+      "addr": "경기도 안산시 상록구 예술광장1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100164101/hakruk/20260515150112548_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100164101/gyungruk/20260515150112610_11.PDF"
+      ]
+    }
+  ]
+}

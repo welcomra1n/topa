@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남양주시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156858",
+      "name": "최문광",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100156858/gicho/thumbnail.100156858.JPG?ver=2003562",
+      "birth": "19620607",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 경영대학원 경영학과 석사과정 수료"
+      ],
+      "career": [
+        "(현) 더불어민주당 중앙당 정책위원회 부의장",
+        "(현) 더불어민주당 남양주을 지역위원회 탄소중립위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 2,399만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "546만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156858/junkwa/20260303152349116_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156858/byeonguk/20260514152413537_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156858/byeonguk/20260514152413616_4.PDF"
+      ],
+      "addr": "경기도 남양주시 별내4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156858/hakruk/20260303152406209_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156858/gyungruk/20260514152413828_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162664",
+      "name": "이수련",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100162664/gicho/thumbnail.100162664.JPG?ver=2062732",
+      "birth": "19791021",
+      "gender": "여",
+      "age": 46,
+      "job": "남양주시의원",
+      "edu": [
+        "고려대학교 정책대학원 석사과정 도시및지방행정학과 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 남양주시의회 원내대표",
+        "(현)남양주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,781만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,375만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 남양주시 진접읍 해밀예당3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162664/hakruk/20260420182157250_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162664/gyungruk/20260514092200112_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158674",
+      "name": "김희성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100158674/gicho/thumbnail.100158674.JPG?ver=2014239",
+      "birth": "19860127",
+      "gender": "남",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "경복대학 경영과 졸업(경영전문학사)"
+      ],
+      "career": [
+        "(전) 국민의힘 남양주시을 사무국장",
+        "(전) 남양주시청 시장 비서실 정무비서"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 9,529만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,172만원",
+        "체납": "141만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100158674/byeonguk/20260512113404911_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100158674/byeonguk/20260512113405000_5.PDF"
+      ],
+      "addr": "경기도 남양주시 진접읍 해밀예당3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100158674/hakruk/20260318112532876_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100158674/gyungruk/20260512113405370_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100156641",
+      "name": "김용인",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100156641/gicho/thumbnail.100156641.JPG?ver=2002483",
+      "birth": "19950923",
+      "gender": "남",
+      "age": 30,
+      "job": "정당인",
+      "edu": [
+        "오남고등학교 졸업"
+      ],
+      "career": [
+        "(전) 드림청년단 공동대표",
+        "(현) 개혁신당 경기도당 남양주시 행정안전 특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "67만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156641/byeonguk/20260514143547667_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156641/byeonguk/20260514143547749_5.PDF"
+      ],
+      "addr": "경기도 남양주시 진접읍 해밀예당3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156641/hakruk/20260227160459277_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156641/gyungruk/20260514143548003_9.PDF"
+      ]
+    }
+  ]
+}

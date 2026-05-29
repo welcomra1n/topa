@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "수원시제7선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162734",
+      "name": "최종현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100162734/gicho/thumbnail.100162734.JPG?ver=2068956",
+      "birth": "19650207",
+      "gender": "남",
+      "age": 61,
+      "job": "경기도의회 도의원",
+      "edu": [
+        "명지대학교 대학원 지방행정학과 졸업(행정학박사)"
+      ],
+      "career": [
+        "(현)경기도의회 교섭단체 더불어민주당 대표의원",
+        "(현)더불어민주당 전국광역의회의원협의회 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 2,409만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,409만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100162734/byeonguk/20260514180032397_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100162734/byeonguk/20260514180032486_7.PDF"
+      ],
+      "addr": "경기도 수원시 영통구 매봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100162734/hakruk/20260422131338358_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100162734/gyungruk/20260514180032790_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162223",
+      "name": "이재선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100162223/gicho/thumbnail.100162223.JPG?ver=2045144",
+      "birth": "19490705",
+      "gender": "여",
+      "age": 76,
+      "job": "정당인",
+      "edu": [
+        "한경대학교 아동가족복지학과 졸업"
+      ],
+      "career": [
+        "(현)수원시의회의원",
+        "(전)수원시 영통구청장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,282만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "693만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 영통구 동수원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100162223/hakruk/20260413113632175_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100162223/gyungruk/20260514190320234_7.PDF"
+      ]
+    }
+  ]
+}

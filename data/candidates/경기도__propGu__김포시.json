@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "김포시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165131",
+      "name": "박세진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100165131/gicho/thumbnail.100165131.JPG?ver=2121481",
+      "birth": "19820114",
+      "gender": "여",
+      "age": 44,
+      "job": "회사원",
+      "edu": [
+        "성공회대학교 유통정보학과 졸업(경영학사)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)더불어민주당 김포시갑 지역위원회(여성위원회 홍보단장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,597만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,203만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 김포시 풍년로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100165131/hakruk/20260514195927778_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100165131/gyungruk/20260514195818991_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165456",
+      "name": "반주영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100165456/gicho/thumbnail.100165456.JPG?ver=2121682",
+      "birth": "19751023",
+      "gender": "여",
+      "age": 50,
+      "job": "무직",
+      "edu": [
+        "계명대학교 대학원 한국문화학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)김포시청 소통관",
+        "(전)세계사이버대학 초빙교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 709만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,345만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 김포시 고촌읍 상미로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100165456/hakruk/20260514200842999_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100165456/gyungruk/20260514200855949_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165840",
+      "name": "나혜정",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100165840/gicho/thumbnail.100165840.JPG?ver=2129649",
+      "birth": "19570105",
+      "gender": "여",
+      "age": 69,
+      "job": "정당인",
+      "edu": [
+        "이화여자대학교 사범대학 교육심리학과 졸업"
+      ],
+      "career": [
+        "(전)인천대학교 초빙교수",
+        "(전)인천전문대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 김포시 고촌읍 장차로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100165840/hakruk/20260515175702548_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100165840/gyungruk/20260515175726132_1.PDF"
+      ]
+    }
+  ]
+}

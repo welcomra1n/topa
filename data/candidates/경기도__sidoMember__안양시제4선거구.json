@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "안양시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163185",
+      "name": "박준모",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100163185/gicho/thumbnail.100163185.JPG?ver=2098157",
+      "birth": "19811112",
+      "gender": "남",
+      "age": 44,
+      "job": "안양시의회의원",
+      "edu": [
+        "명지대학교 대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)안양시의회의장",
+        "(전)더불어민주당 경기도당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 7,888만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "874만원",
+        "체납": "34만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100163185/junkwa/20260429165810215_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100163185/byeonguk/20260514121007136_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100163185/byeonguk/20260514121007232_6.PDF"
+      ],
+      "addr": "경기도 안양시 동안구 시민대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100163185/hakruk/20260429165810313_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100163185/gyungruk/20260514121007510_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158099",
+      "name": "김재훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100158099/gicho/thumbnail.100158099.JPG?ver=2011032",
+      "birth": "19690721",
+      "gender": "남",
+      "age": 56,
+      "job": "경기도의회의원",
+      "edu": [
+        "용인대학교 대학원 보건복지학과 박사과정 재학중"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(현)한세대학교 특임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 7,740만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,074만원",
+        "체납": "102만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158099/byeonguk/20260515175148154_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158099/byeonguk/20260515175148233_6.PDF"
+      ],
+      "addr": "경기도 안양시 동안구 흥안대로517번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158099/hakruk/20260312172007814_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158099/gyungruk/20260515175148494_10.PDF"
+      ]
+    }
+  ]
+}

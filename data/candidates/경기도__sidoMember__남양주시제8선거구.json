@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "남양주시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163165",
+      "name": "정현미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100163165/gicho/thumbnail.100163165.JPG?ver=2106527",
+      "birth": "19770208",
+      "gender": "여",
+      "age": 49,
+      "job": "남양주시의회의원",
+      "edu": [
+        "이화여자대학교 대학원 사회학과 석사수료"
+      ],
+      "career": [
+        "(전) 더불어민주당 당대표 특별보좌역",
+        "(전) 더불어민주당 중앙당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "252만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163165/junkwa/20260429151323053_1.PDF"
+      ],
+      "addr": "경기도 남양주시 다산중앙로82번안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163165/hakruk/20260429151323122_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163165/gyungruk/20260514140319290_3.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157504",
+      "name": "이병길",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100157504/gicho/thumbnail.100157504.JPG?ver=2007541",
+      "birth": "19560426",
+      "gender": "남",
+      "age": 70,
+      "job": "경기도의회의원",
+      "edu": [
+        "경희사이버대학교 스포츠경영학과 졸업"
+      ],
+      "career": [
+        "(전) 국회의원 보좌관",
+        "(현) 경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,873만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,423만원",
+        "체납": "1,406만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157504/byeonguk/20260511165329054_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157504/byeonguk/20260511165329134_5.PDF"
+      ],
+      "addr": "경기도 남양주시 와부읍 덕소로97번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157504/hakruk/20260424192653739_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157504/gyungruk/20260511165329374_8.PDF"
+      ]
+    }
+  ]
+}

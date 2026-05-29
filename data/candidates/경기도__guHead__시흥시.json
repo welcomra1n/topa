@@ -1,0 +1,45 @@
+{
+  "electionType": "구·시·군의 장",
+  "district": "시흥시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161693",
+      "name": "임병택",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100161693/gicho/thumbnail.100161693.JPG?ver=2036700",
+      "birth": "19740729",
+      "gender": "남",
+      "age": 51,
+      "job": "시흥시장",
+      "edu": [
+        "전남대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현)시흥시장",
+        "(전)노무현 대통령비서실 청와대 행정관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 9,909만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,965만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161693/byeonguk/20260514170449579_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161693/byeonguk/20260514170449677_2.PDF"
+      ],
+      "addr": "경기도 시흥시 은계중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161693/hakruk/20260406111347589_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161693/gyungruk/20260514170606037_4.PDF"
+      ]
+    }
+  ]
+}

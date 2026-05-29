@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "용인시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157732",
+      "name": "채명신",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100157732/gicho/thumbnail.100157732.JPG?ver=2008871",
+      "birth": "19750628",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "세종대학교 대학원 무용학과 졸업(무용학박사)"
+      ],
+      "career": [
+        "(전) 세종대학교 공연예술대학원 겸임교수",
+        "(현) 더불어민주당 경기도당 용인시을 지역위원회 문화예술위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,587만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,029만원",
+        "체납": "13만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100157732/byeonguk/20260514134119790_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100157732/byeonguk/20260514134119893_5.PDF"
+      ],
+      "addr": "경기도 용인시 기흥구 용구대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100157732/hakruk/20260310144408172_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100157732/gyungruk/20260514134120171_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160721",
+      "name": "정하용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100160721/gicho/thumbnail.100160721.JPG?ver=2027087",
+      "birth": "19690823",
+      "gender": "남",
+      "age": 56,
+      "job": "경기도의회의원",
+      "edu": [
+        "명지대학교 대학원 지방행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현) 제11대 경기도의회의원",
+        "(현) 용인대학교 경영학과 객원교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "17억 1,487만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,205만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100160721/junkwa/20260326141856095_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100160721/byeonguk/20260514145304680_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100160721/byeonguk/20260514145304780_9.PDF"
+      ],
+      "addr": "경기도 용인시 기흥구 강남동로114번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100160721/hakruk/20260326141856184_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100160721/gyungruk/20260514145305072_13.PDF"
+      ]
+    }
+  ]
+}

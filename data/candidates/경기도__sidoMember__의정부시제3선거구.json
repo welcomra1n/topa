@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "의정부시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160544",
+      "name": "김지호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100160544/gicho/thumbnail.100160544.JPG?ver=2025423",
+      "birth": "19770207",
+      "gender": "남",
+      "age": 49,
+      "job": "의정부시의회의원",
+      "edu": [
+        "성균관대학교 법학전문대학원 수료(박사학위과정)"
+      ],
+      "career": [
+        "(현)제9대 의정부시의회의원",
+        "(현)더불어민주당 의정부시(을) 자치분권위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 2,841만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,085만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100160544/byeonguk/20260514184233097_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100160544/byeonguk/20260514184233212_6.PDF"
+      ],
+      "addr": "경기도 의정부시 추동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100160544/hakruk/20260325143620465_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100160544/gyungruk/20260514185018873_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161783",
+      "name": "이철호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100161783/gicho/thumbnail.100161783.JPG?ver=2107880",
+      "birth": "19670102",
+      "gender": "남",
+      "age": 59,
+      "job": "(주)오토드림 대표",
+      "edu": [
+        "인천대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전)사단법인 대한민국카투사연합회 사무총장",
+        "(현)가능초등학교 총동문회 감사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,330만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,923만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161783/byeonguk/20260514184737793_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161783/byeonguk/20260514184737905_6.PDF"
+      ],
+      "addr": "경기도 의정부시 금신로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161783/hakruk/20260406161149945_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161783/gyungruk/20260515102612904_1.PDF"
+      ]
+    }
+  ]
+}

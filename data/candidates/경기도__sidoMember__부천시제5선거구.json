@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "부천시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160217",
+      "name": "최성운",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100160217/gicho/thumbnail.100160217.JPG?ver=2021450",
+      "birth": "19641010",
+      "gender": "남",
+      "age": 61,
+      "job": "부천시의회의원",
+      "edu": [
+        "가톨릭대학교 행정대학원 재학중"
+      ],
+      "career": [
+        "(전) 대통령소속 자치분권위원회 정책자문위원",
+        "(전) 부천시의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 2,838만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "220만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160217/junkwa/20260323174230167_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160217/byeonguk/20260514203326913_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160217/byeonguk/20260514203327014_5.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 경인옛로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160217/hakruk/20260323174230242_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160217/gyungruk/20260514203327371_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161463",
+      "name": "김부미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100161463/gicho/thumbnail.100161463.JPEG?ver=2034130",
+      "birth": "19850117",
+      "gender": "여",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "수원여자대학교 멀티미디어통신과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 부천시병 당원협의회 청년위원장",
+        "(전)이트라이브 과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,648만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "62만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 부천시 소사구 경인로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161463/hakruk/20260402131211954_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161463/gyungruk/20260514202448197_9.PDF"
+      ]
+    }
+  ]
+}

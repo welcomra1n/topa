@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "용인시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156932",
+      "name": "류정원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100156932/gicho/thumbnail.100156932.JPG?ver=2114561",
+      "birth": "19641111",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "원광대학교 사범대학 교육학과 졸업"
+      ],
+      "career": [
+        "(현)민주당 용인시병 사회적경제위원장",
+        "(전)용인시 민관협치위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,017만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "656만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 용인시 수지구 상현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100156932/hakruk/20260303170826265_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100156932/gyungruk/20260514140510471_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158191",
+      "name": "김선희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100158191/gicho/thumbnail.100158191.JPG?ver=2011668",
+      "birth": "19620502",
+      "gender": "여",
+      "age": 64,
+      "job": "경기도의원",
+      "edu": [
+        "이화여자대학교 정책과학대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(현)서울대학교 총동창회 이사",
+        "(현)(사)한국여성단체협의회 중앙이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 1,224만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,227만원",
+        "체납": "511만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 용인시 수지구 성복2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100158191/hakruk/20260428181752735_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100158191/gyungruk/20260515172138532_1.PDF"
+      ]
+    }
+  ]
+}

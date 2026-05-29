@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "파주시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156045",
+      "name": "방인혜",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100156045/gicho/thumbnail.100156045.JPG?ver=1999152",
+      "birth": "19780121",
+      "gender": "여",
+      "age": 48,
+      "job": "(주)포레스트팜 대표이사",
+      "edu": [
+        "중부대학교 대학원 자연치유학과 졸업(자연치유학석사)"
+      ],
+      "career": [
+        "(전)경기도교육청 정책자문위원",
+        "(현)김대중재단 파주시지회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "15억 3,145만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "854만원",
+        "체납": "143만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100156045/junkwa/20260224170222171_1.PDF"
+      ],
+      "addr": "경기도 파주시 가람로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100156045/hakruk/20260224170222283_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100156045/gyungruk/20260514181217006_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154509",
+      "name": "윤석일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100154509/gicho/thumbnail.100154509.JPG?ver=1991115",
+      "birth": "19760301",
+      "gender": "남",
+      "age": 50,
+      "job": "푸름에코컨설팅 대표",
+      "edu": [
+        "한국열린사이버대학교 사회복지학과 졸업(시회복지학사)"
+      ],
+      "career": [
+        "(전)운정1동 주민자치회 회장",
+        "(현)더불어민주당 경기 기본사회위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "3억 4,302만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,967만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100154509/junkwa/20260220142705586_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100154509/byeonguk/20260513224312106_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100154509/byeonguk/20260513224312189_4.PDF"
+      ],
+      "addr": "경기도 파주시 와석순환로515번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100154509/hakruk/20260220142705713_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100154509/gyungruk/20260513224312520_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161878",
+      "name": "정경민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100161878/gicho/thumbnail.100161878.JPG?ver=2038350",
+      "birth": "19671015",
+      "gender": "남",
+      "age": 58,
+      "job": "사업가(금융IT)",
+      "edu": [
+        "한국공학대학교 전자제어공학과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 경기도당 부위원장",
+        "(현)국민의힘 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 971만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "768만원",
+        "체납": "2억 8,365만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161878/byeonguk/20260513212634293_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161878/byeonguk/20260513212634355_4.PDF"
+      ],
+      "addr": "경기도 파주시 와석순환로515번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161878/hakruk/20260407140416283_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161878/gyungruk/20260513212634762_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154533",
+      "name": "김찬우",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100154533/gicho/thumbnail.100154533.JPG?ver=1991153",
+      "birth": "20011127",
+      "gender": "남",
+      "age": 24,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 사회복지학과 1학년 재학중"
+      ],
+      "career": [
+        "(전)파주시 여성청소년 생리용품 보편지급 추진본부 상임본부장",
+        "(현)정의당 파주시위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,099만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100154533/byeonguk/20260512192015634_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100154533/byeonguk/20260512192015732_4.PDF"
+      ],
+      "addr": "경기도 파주시 탄현면 약산골길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100154533/hakruk/20260220130923689_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100154533/gyungruk/20260512192016030_7.PDF"
+      ]
+    }
+  ]
+}

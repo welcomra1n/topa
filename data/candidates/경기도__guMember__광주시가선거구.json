@@ -1,0 +1,150 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "광주시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153851",
+      "name": "윤기서",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100153851/gicho/thumbnail.100153851.JPG?ver=1992134",
+      "birth": "19650506",
+      "gender": "남",
+      "age": 61,
+      "job": "동진ENC 대표",
+      "edu": [
+        "단국대학교 행정법무대학원 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)더불어민주당제21대대선후보이재명직속위원회경제성장위원회경기발전위원장",
+        "(현)광주시충청향우연합회수석부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 713만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "391만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100153851/byeonguk/20260512170601314_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100153851/byeonguk/20260512170601417_5.PDF"
+      ],
+      "addr": "경기도 광주시 통미로90번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100153851/hakruk/20260220151634040_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100153851/gyungruk/20260512170601830_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155572",
+      "name": "이경선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100155572/gicho/thumbnail.100155572.JPG?ver=1996759",
+      "birth": "19780613",
+      "gender": "여",
+      "age": 47,
+      "job": "시민운동가",
+      "edu": [
+        "서울신학대학교 교회음악과 졸업"
+      ],
+      "career": [
+        "(현)퇴촌물류단지반대위원회 위원장",
+        "(전)광주시민연대 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,373만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "76만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광주시 퇴촌면 천진암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100155572/hakruk/20260514114548412_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100155572/gyungruk/20260512175145533_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158685",
+      "name": "주임록",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100158685/gicho/thumbnail.100158685.JPG?ver=2014633",
+      "birth": "19620702",
+      "gender": "여",
+      "age": 63,
+      "job": "광주시의회의원",
+      "edu": [
+        "단국대학교 행정법무대학원 행정학과 졸업(행정학석사, 지방자치행정전공)"
+      ],
+      "career": [
+        "(전)제9대 광주시의회 전반기의장",
+        "(현)제9대 광주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,903만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,928만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광주시 순암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158685/hakruk/20260318132252081_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158685/gyungruk/20260513195528065_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163419",
+      "name": "최응경",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100163419/gicho/thumbnail.100163419.JPG?ver=2100992",
+      "birth": "19750216",
+      "gender": "여",
+      "age": 51,
+      "job": "무직",
+      "edu": [
+        "성심외국어전문대학(현 영산대학교) 관광통역과 졸업"
+      ],
+      "career": [
+        "(전)민주화운동보상지원단 비서",
+        "(전)노미의료관광여행사 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,000만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광주시 남한산성면 불당길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100163419/hakruk/20260514134720262_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100163419/gyungruk/20260514144406104_7.PDF"
+      ]
+    }
+  ]
+}

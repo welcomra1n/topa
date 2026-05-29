@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "고양시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163225",
+      "name": "송규근",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100163225/gicho/thumbnail.100163225.JPG?ver=2098633",
+      "birth": "19780224",
+      "gender": "남",
+      "age": 48,
+      "job": "고양시의회의원",
+      "edu": [
+        "서울대학교 대학원 박사과정 수료(글로벌스포츠매니지먼트전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)고양시의회 재선의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,650만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,438만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163225/byeonguk/20260514173646242_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163225/byeonguk/20260514173646342_6.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 삼송로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163225/hakruk/20260516161434833_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163225/gyungruk/20260514173646673_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161220",
+      "name": "이준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100161220/gicho/thumbnail.100161220.JPG?ver=2031267",
+      "birth": "20010627",
+      "gender": "남",
+      "age": 24,
+      "job": "정당인",
+      "edu": [
+        "서일대학교 부동산법률학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 고양시(을) 대학생위원회 지회장",
+        "(현)국민의힘 고양시(을) 당원협의회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,863만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "510만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100161220/byeonguk/20260514145443813_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100161220/byeonguk/20260514145443862_4.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 세솔로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100161220/hakruk/20260428084403882_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100161220/gyungruk/20260514150046611_1.PDF"
+      ]
+    }
+  ]
+}

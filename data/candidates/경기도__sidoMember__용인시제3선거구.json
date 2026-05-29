@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "용인시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162517",
+      "name": "남종섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100162517/gicho/thumbnail.100162517.JPG?ver=2056541",
+      "birth": "19660210",
+      "gender": "남",
+      "age": 60,
+      "job": "경기도의회의원",
+      "edu": [
+        "명지대학교 대학원 지방행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)경기도의원(9 · 10 · 11대)",
+        "(현)더불어민주당 당대표 지방자치 특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,736만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "542만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162517/byeonguk/20260514165512138_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162517/byeonguk/20260514165512212_4.PDF"
+      ],
+      "addr": "경기도 용인시 기흥구 기흥로116번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162517/hakruk/20260417143739529_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162517/gyungruk/20260514165512497_7.PDF"
+      ]
+    }
+  ]
+}

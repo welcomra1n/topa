@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "이천시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155062",
+      "name": "이상목",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4134/Hb100155062/gicho/thumbnail.100155062.JPG?ver=1992731",
+      "birth": "19740105",
+      "gender": "남",
+      "age": 52,
+      "job": "회사원(오비맥주 이천공장 시설관리소장)",
+      "edu": [
+        "행정전문학사(사회복지전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 이천시지역위원회 노동위원장",
+        "(전)이천시비정규직노동자지원센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 5,784만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "152만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100155062/junkwa/20260220155413609_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100155062/byeonguk/20260514155044982_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100155062/byeonguk/20260514155045042_2.PDF"
+      ],
+      "addr": "경기도 이천시 증신로325번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100155062/hakruk/20260220155413831_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100155062/gyungruk/20260514155001463_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161840",
+      "name": "김일중",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4134/Hb100161840/gicho/thumbnail.100161840.JPG?ver=2038052",
+      "birth": "19880316",
+      "gender": "남",
+      "age": 38,
+      "job": "경기도의회의원",
+      "edu": [
+        "서울대학교 행정대학원 정책학전공 석사과정 재학중"
+      ],
+      "career": [
+        "(전)제7대 이천시의회의원",
+        "(현)제11대 경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,411만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "331만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100161840/byeonguk/20260514105200670_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100161840/byeonguk/20260514105200764_5.PDF"
+      ],
+      "addr": "경기도 이천시 양진로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100161840/hakruk/20260407103335144_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100161840/gyungruk/20260514105201178_9.PDF"
+      ]
+    }
+  ]
+}

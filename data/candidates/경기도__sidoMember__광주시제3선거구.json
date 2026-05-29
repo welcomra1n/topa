@@ -1,0 +1,81 @@
+{
+  "electionType": "시·도의원",
+  "district": "광주시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158501",
+      "name": "이자형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100158501/gicho/thumbnail.100158501.JPG?ver=2013360",
+      "birth": "19990116",
+      "gender": "여",
+      "age": 27,
+      "job": "경기도의회의원",
+      "edu": [
+        "한양대학교 공공정책대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(현)더불어민주당 당대표 특별보좌역 특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,799만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "245만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광주시 오포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158501/hakruk/20260317093758035_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158501/gyungruk/20260511100305660_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158501/gyungruk/20260511100305736_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158900",
+      "name": "오창준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100158900/gicho/thumbnail.100158900.JPEG?ver=2015379",
+      "birth": "19930308",
+      "gender": "남",
+      "age": 33,
+      "job": "경기도의회의원",
+      "edu": [
+        "한양대학교 대학원 화학과 고분자 · 재료화학전공 석 · 박사학위통합과정 수료"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(현)국민의힘 경기도당 청년위원회 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,390만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "356만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158900/byeonguk/20260511103303430_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158900/byeonguk/20260511103303530_4.PDF"
+      ],
+      "addr": "경기도 광주시 마루들길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158900/hakruk/20260319161321844_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100158900/gyungruk/20260511103303830_7.PDF"
+      ]
+    }
+  ]
+}

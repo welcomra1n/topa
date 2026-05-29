@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "광명시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156242",
+      "name": "심상록",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100156242/gicho/thumbnail.100156242.JPG?ver=2000292",
+      "birth": "19680928",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 언론정보대학원 졸업(언론학석사)"
+      ],
+      "career": [
+        "(전)더불어민주당 광명갑지역위원회  사무국장",
+        "(전)임오경 국회의원 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "12억 1,199만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,597만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100156242/junkwa/20260225171308185_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100156242/byeonguk/20260512172133882_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100156242/byeonguk/20260512172133982_5.PDF"
+      ],
+      "addr": "경기도 광명시 사성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100156242/hakruk/20260225171308282_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100156242/gyungruk/20260512172134359_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161338",
+      "name": "백종진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100161338/gicho/thumbnail.100161338.JPG?ver=2032622",
+      "birth": "19701215",
+      "gender": "남",
+      "age": 55,
+      "job": "인크레종합건설(주) 대표이사",
+      "edu": [
+        "국제사이버대학교 웰빙귀농조경학 졸업"
+      ],
+      "career": [
+        "(전) 철산3동 단체장협의회 회장",
+        "(현) 국민의힘 경기도당 중앙위연합회 교육분과부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 1,147만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,297만원",
+        "체납": "371만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100161338/junkwa/20260401114435293_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100161338/byeonguk/20260514114316796_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100161338/byeonguk/20260514114316829_4.PDF"
+      ],
+      "addr": "경기도 광명시 철산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100161338/hakruk/20260401114435397_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100161338/gyungruk/20260514114317218_8.PDF"
+      ]
+    }
+  ]
+}

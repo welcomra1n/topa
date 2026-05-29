@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "남양주시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164058",
+      "name": "정미정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100164058/gicho/thumbnail.100164058.JPG?ver=2110403",
+      "birth": "19810220",
+      "gender": "여",
+      "age": 45,
+      "job": "문화예술교육사",
+      "edu": [
+        "동국대학교 문화예술대학원 졸업(음악학석사)"
+      ],
+      "career": [
+        "(현) 문화예술교육사",
+        "(현) 한국장애인전통문화예술협회 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,062만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,790만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 남양주시 와부읍 덕소로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100164058/hakruk/20260513153826055_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100164058/gyungruk/20260513153826155_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164111",
+      "name": "김도은",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100164111/gicho/thumbnail.100164111.JPG?ver=2110515",
+      "birth": "19720830",
+      "gender": "여",
+      "age": 53,
+      "job": "도서출판 도은서가 대표",
+      "edu": [
+        "한양대학교 대학원 행정학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 대변인",
+        "(현)민주평화통일자문회의 남양주시협의회 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,870만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,325만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 남양주시 진접읍 봉현로123번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100164111/hakruk/20260513162128293_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100164111/gyungruk/20260513162128393_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164146",
+      "name": "박윤희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100164146/gicho/thumbnail.100164146.JPG?ver=2110605",
+      "birth": "19700608",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "명지대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(전) 경성아파트 작은도서관 관장",
+        "(현) 진보당남양주시위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "150만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 남양주시 화도읍 먹갓로37번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100164146/hakruk/20260513164027842_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100164146/gyungruk/20260513164027945_10.PDF"
+      ]
+    }
+  ]
+}

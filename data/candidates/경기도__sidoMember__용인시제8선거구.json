@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "용인시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162633",
+      "name": "이건한",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100162633/gicho/thumbnail.100162633.JPG?ver=2061779",
+      "birth": "19660210",
+      "gender": "남",
+      "age": 60,
+      "job": "농업인",
+      "edu": [
+        "단국대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)용인시의회 의장(제8대 전반기)",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 1,459만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,847만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162633/byeonguk/20260514182936597_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162633/byeonguk/20260514182936687_5.PDF"
+      ],
+      "addr": "경기도 용인시 수지구 신봉2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162633/hakruk/20260420155202123_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162633/gyungruk/20260514182936946_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158500",
+      "name": "이경호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100158500/gicho/thumbnail.100158500.JPG?ver=2013190",
+      "birth": "19790209",
+      "gender": "남",
+      "age": 47,
+      "job": "케이미래인재교육 대표",
+      "edu": [
+        "영국 치체스터대학교 졸업MBA과정(경영학석사)온라인 프로그램2020.09~2021.10"
+      ],
+      "career": [
+        "(현)용인시학원연합회 회장",
+        "(전)용인특례시수지구 소상공인연합회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,659만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,383만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100158500/byeonguk/20260514182302388_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100158500/byeonguk/20260514182302489_5.PDF"
+      ],
+      "addr": "경기도 용인시 수지구 신봉2로114번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100158500/hakruk/20260316190006886_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100158500/gyungruk/20260514182302857_9.PDF"
+      ]
+    }
+  ]
+}

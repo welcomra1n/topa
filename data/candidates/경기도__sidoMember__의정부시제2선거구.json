@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "의정부시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160423",
+      "name": "이영봉",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100160423/gicho/thumbnail.100160423.JPG?ver=2023749",
+      "birth": "19680118",
+      "gender": "남",
+      "age": 58,
+      "job": "경기도의회의원",
+      "edu": [
+        "조선대학교 무역학과 졸업"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)의정부시체육회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 715만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "707만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100160423/byeonguk/20260514194516242_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100160423/byeonguk/20260514194516293_5.PDF"
+      ],
+      "addr": "경기도 의정부시 회룡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100160423/hakruk/20260324165953768_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100160423/gyungruk/20260514194516711_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158496",
+      "name": "구구회",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100158496/gicho/thumbnail.100158496.JPG?ver=2013138",
+      "birth": "19610125",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 언론정보대학원 졸업(언론학석사)"
+      ],
+      "career": [
+        "(전)의정부시의회 6,7,8대 3선시의원",
+        "(전)제8회 지방선거 김동근시장후보 총괄선거대책위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 1,945만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,106만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100158496/byeonguk/20260514201410364_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100158496/byeonguk/20260514201410480_5.PDF"
+      ],
+      "addr": "경기도 의정부시 호암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100158496/hakruk/20260316180422754_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100158496/gyungruk/20260514201410771_9.PDF"
+      ]
+    }
+  ]
+}

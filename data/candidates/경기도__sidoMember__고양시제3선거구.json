@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "고양시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163594",
+      "name": "류기준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100163594/gicho/thumbnail.100163594.JPG?ver=2103378",
+      "birth": "19830225",
+      "gender": "남",
+      "age": 43,
+      "job": "대한민국 국회 선임비서관",
+      "edu": [
+        "고려대학교 정경대학 경제학과 졸업"
+      ],
+      "career": [
+        "(전) 더불어민주당 고양시갑 사무국장",
+        "(현) 김성회 국회의원 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 8,476만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,151만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163594/junkwa/20260507151022860_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163594/byeonguk/20260514214847515_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163594/byeonguk/20260514214847616_4.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 화신로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163594/hakruk/20260507151022906_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163594/gyungruk/20260514214847894_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163167",
+      "name": "여지현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100163167/gicho/thumbnail.100163167.JPG?ver=2097943",
+      "birth": "19850509",
+      "gender": "여",
+      "age": 41,
+      "job": "공인중개사",
+      "edu": [
+        "명지대학교 국제통상학과 졸업(복수전공:영어영문학과)"
+      ],
+      "career": [
+        "(전)학원운영",
+        "(현)공인중개사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 984만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,077만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 덕양구 권율대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163167/hakruk/20260429160052654_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163167/gyungruk/20260515160431791_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "부천시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165419",
+      "name": "박영원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100165419/gicho/thumbnail.100165419.JPG?ver=2120200",
+      "birth": "19870726",
+      "gender": "여",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "숙명여자대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(현)국회의원 이건태 홍보소통특보",
+        "(전)더불어민주당 홍보국 차장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 686만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,119만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 부천시 소사구 범안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100165419/hakruk/20260515132615238_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100165419/gyungruk/20260515132615319_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165427",
+      "name": "박연순",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19650615",
+      "gender": "여",
+      "age": 60,
+      "job": "오정유치원원장",
+      "edu": [
+        "백석대학교 기독교전문대학원 졸업(사회복지학 박사)"
+      ],
+      "career": [
+        "(전)더불어민주당 중앙당 교육특별위원회 부위원장",
+        "(현)더불어민주당 경기도당 부천시(갑) 지역위원회 지명직 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165413",
+      "name": "김정화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100165413/gicho/thumbnail.100165413.JPEG?ver=2120242",
+      "birth": "19611227",
+      "gender": "여",
+      "age": 64,
+      "job": "해냄건설 대표이사",
+      "edu": [
+        "밀성여자상업고등학교(현 밀성제일고등학교)졸업"
+      ],
+      "career": [
+        "(현)부천시 영남향우회 총회장",
+        "(현)해냄건설 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 5,911만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,299만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100165413/junkwa/20260515132915519_7.PDF"
+      ],
+      "addr": "경기도 부천시 원미구 부일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100165413/hakruk/20260515132915599_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100165413/gyungruk/20260515132915648_9.PDF"
+      ]
+    }
+  ]
+}

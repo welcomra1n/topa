@@ -1,0 +1,235 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "평택시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155714",
+      "name": "박은옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100155714/gicho/thumbnail.100155714.JPG?ver=1997157",
+      "birth": "19730730",
+      "gender": "여",
+      "age": 52,
+      "job": "임대업",
+      "edu": [
+        "한국방송통신대학교 청소년교육복지상담학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 부대변인",
+        "(현)더불어민주당 평택시병 지역위원회 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "17억 1,794만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 30만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155714/junkwa/20260223163956752_1.PDF"
+      ],
+      "addr": "경기도 평택시 고덕국제2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155714/hakruk/20260316181657422_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155714/gyungruk/20260515181656969_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157419",
+      "name": "김태선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100157419/gicho/thumbnail.100157419.JPG?ver=2006957",
+      "birth": "19650114",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "중앙대학교 외국어대학 중어학과 1학년 제적(1984.3.~1985.3)"
+      ],
+      "career": [
+        "(현)더불어민주당 평택시 병 교육연수위원장",
+        "(전)비전1동 주민자치위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,347만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,379만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100157419/byeonguk/20260515111132318_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100157419/byeonguk/20260515111132417_5.PDF"
+      ],
+      "addr": "경기도 평택시 소사3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100157419/hakruk/20260306175130730_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100157419/gyungruk/20260515111132636_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161350",
+      "name": "최준구",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100161350/gicho/thumbnail.100161350.JPG?ver=2032717",
+      "birth": "19770405",
+      "gender": "남",
+      "age": 49,
+      "job": "평택시의회 의원",
+      "edu": [
+        "고려대학교 정책대학원 졸업(경제학 석사)"
+      ],
+      "career": [
+        "(현)평택시의회 의원",
+        "(전)국회의장 정무기획비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 8,171만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "240만원",
+        "체납": "57만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161350/junkwa/20260401140943102_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161350/byeonguk/20260515113537385_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161350/byeonguk/20260515113537477_5.PDF"
+      ],
+      "addr": "경기도 평택시 이충로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161350/hakruk/20260401141012147_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161350/gyungruk/20260515113537767_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164973",
+      "name": "김혜영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100164973/gicho/thumbnail.100164973.JPG?ver=2119920",
+      "birth": "19640805",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "한남대학교대학원 교육학과 석사과정 수료"
+      ],
+      "career": [
+        "(현)평택시의회 의원",
+        "(전)한국가정법률상담소 성폭력 상담실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 9,107만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 6,071만원",
+        "체납": "1억 650만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 평택시 평택5로114번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100164973/hakruk/20260515200426727_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100164973/gyungruk/20260515200426827_11.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100164973/gyungruk/20260515200426927_12.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163661",
+      "name": "이재범",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100163661/gicho/thumbnail.100163661.JPG?ver=2104623",
+      "birth": "19910702",
+      "gender": "남",
+      "age": 34,
+      "job": "회사원",
+      "edu": [
+        "한국항공대학교 항공우주 및 기계공학부 졸업"
+      ],
+      "career": [
+        "(현)개혁신당 평택시 지역발전특별위원회 부위원장",
+        "(현)에프이아이코리아 반도체 분석설비 엔지니어"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,297만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "315만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100163661/byeonguk/20260515101531916_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100163661/byeonguk/20260515101532020_4.PDF"
+      ],
+      "addr": "경기도 평택시 복창로28번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100163661/hakruk/20260508161915659_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100163661/gyungruk/20260515101532279_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155618",
+      "name": "이해금",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100155618/gicho/thumbnail.100155618.JPG?ver=1997083",
+      "birth": "19590514",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "한경국립대학교 공공정책대학원 사회사업학 석사"
+      ],
+      "career": [
+        "(전)평택시의회의원",
+        "(현)평택시자영업소상공인연합회 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 9,420만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,189만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 평택시 지제동삭2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155618/hakruk/20260516085818220_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155618/gyungruk/20260516085937582_1.PDF"
+      ]
+    }
+  ]
+}

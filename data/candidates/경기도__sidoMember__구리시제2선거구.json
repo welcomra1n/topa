@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "구리시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156469",
+      "name": "임창열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4125/Hb100156469/gicho/thumbnail.100156469.JPG?ver=2001360",
+      "birth": "19611005",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "서울사이버대학교 사회복지대학 복지경영전공 졸업"
+      ],
+      "career": [
+        "(전)국회의원 윤호중 보좌관",
+        "(전)제10대 경기도의회 도시환경 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 5,661만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 9,045만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100156469/byeonguk/20260512201818906_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100156469/byeonguk/20260512201819006_6.PDF"
+      ],
+      "addr": "경기도 구리시 경춘로276번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100156469/hakruk/20260226164736594_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100156469/gyungruk/20260512201819409_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161104",
+      "name": "이은주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4125/Hb100161104/gicho/thumbnail.100161104.JPG?ver=2029937",
+      "birth": "19740520",
+      "gender": "남",
+      "age": 52,
+      "job": "경기도의회 의원(교육행정위원)",
+      "edu": [
+        "명지대학교 대학원 지방행정학과 박사과정 재학"
+      ],
+      "career": [
+        "(현)구리교육문화원 원장",
+        "(현)구리고등학교 총동문회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,750만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "226만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100161104/byeonguk/20260512201253146_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100161104/byeonguk/20260512201253246_5.PDF"
+      ],
+      "addr": "경기도 구리시 벌말로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100161104/hakruk/20260330160044627_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4125/Hb100161104/gyungruk/20260512201253526_8.PDF"
+      ]
+    }
+  ]
+}

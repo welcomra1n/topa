@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "군포시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164979",
+      "name": "박상현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100164979/gicho/thumbnail.100164979.JPG?ver=2116252",
+      "birth": "19791101",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "성결대학교 프라임대학원 뷰티메디컬비즈니스전공 석사과정 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 군포시청년위원회 수석부위원장",
+        "(현)민주평화통일 자문회의 군포시협의회 청년분과위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 1,638만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "647만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 군포시 용호1로21번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100164979/hakruk/20260516171552220_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100164979/gyungruk/20260516171552299_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165340",
+      "name": "이경옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100165340/gicho/thumbnail.100165340.JPG?ver=2119419",
+      "birth": "19610827",
+      "gender": "여",
+      "age": 64,
+      "job": "경기노인복지센터대표",
+      "edu": [
+        "한세대학교 사회복지대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)경기노인복지센터, 경기군포노인주간보호센터 대표",
+        "(현)군포시 사회복지협의회 수석부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,939만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 군포시 호수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100165340/hakruk/20260514180946008_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100165340/gyungruk/20260514180946103_11.PDF"
+      ]
+    }
+  ]
+}

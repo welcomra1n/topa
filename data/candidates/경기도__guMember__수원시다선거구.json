@@ -1,0 +1,230 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "수원시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157074",
+      "name": "김민양",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4101/Hb100157074/gicho/thumbnail.100157074.JPG?ver=2004644",
+      "birth": "19740120",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 청소년교육복지상담학과 재학중 (법학과 복수전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 수원갑지역위원회 정자1동 협의회장",
+        "(전)수원오산화성촛불행동 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 7,737만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,172만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 장안구 이목로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100157074/hakruk/20260304152756393_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100157074/gyungruk/20260514104047774_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161771",
+      "name": "김경례",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4101/Hb100161771/gicho/thumbnail.100161771.JPG?ver=2037332",
+      "birth": "19680728",
+      "gender": "여",
+      "age": 57,
+      "job": "수원시의회의원",
+      "edu": [
+        "국제사이버대학교 노인복지학과 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 경기도당 여성위원회 부위원장",
+        "(전)더불어민주당 경기도당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,366만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "211만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 권선구 금곡로102번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100161771/hakruk/20260406154457331_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100161771/gyungruk/20260515141457083_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158380",
+      "name": "김영희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4101/Hb100158380/gicho/thumbnail.100158380.JPG?ver=2124304",
+      "birth": "19781023",
+      "gender": "여",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "두원공과대학 (현 두원공과대학교) 전파통신과 졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 경기도당 여성위원회 수원시갑 지회장",
+        "(전) 수성고등학교 학부모운영위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 5,252만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,621만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 장안구 만석로20번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100158380/hakruk/20260316145604274_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100158380/gyungruk/20260515104803644_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161875",
+      "name": "이병철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4101/Hb100161875/gicho/thumbnail.100161875.JPG?ver=2117497",
+      "birth": "19790603",
+      "gender": "남",
+      "age": 47,
+      "job": "학원 대표",
+      "edu": [
+        "인하대학교 체육교육과 졸업"
+      ],
+      "career": [
+        "(전)체육교사",
+        "(현)체육학원 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,359만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "162만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100161875/byeonguk/20260514163118932_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100161875/byeonguk/20260514163119028_2.PDF"
+      ],
+      "addr": "경기도 수원시 장안구 정자천로188번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100161875/hakruk/20260407135552972_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100161875/gyungruk/20260514163145436_1.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100164821",
+      "name": "노만래",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4101/Hb100164821/gicho/thumbnail.100164821.JPG?ver=2114694",
+      "birth": "19720419",
+      "gender": "남",
+      "age": 54,
+      "job": "행정사",
+      "edu": [
+        "한경대학교(현 한경국립대학교) 법학부 졸업"
+      ],
+      "career": [
+        "(전) 수원중부경찰서 형사과 강력반 형사",
+        "(현) 수원교육지원청 학교폭력전담 조사관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 457만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "789만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100164821/junkwa/20260514135613650_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100164821/byeonguk/20260514135613320_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100164821/byeonguk/20260514135613410_4.PDF"
+      ],
+      "addr": "경기도 수원시 장안구 수일로113번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100164821/hakruk/20260514135613704_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100164821/gyungruk/20260514135613809_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154463",
+      "name": "임은지",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4101/Hb100154463/gicho/thumbnail.100154463.JPG?ver=1991022",
+      "birth": "19740412",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)수원역 성매매집결지폐쇄 수원시민행동 공동대표",
+        "(현)한부모자립지원 신나는나눔가게 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 6,312만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "274만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100154463/junkwa/20260220113552483_1.PDF"
+      ],
+      "addr": "경기도 수원시 장안구 장안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100154463/hakruk/20260220113552609_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100154463/gyungruk/20260514142225679_6.PDF"
+      ]
+    }
+  ]
+}

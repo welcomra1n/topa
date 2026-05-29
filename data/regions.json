@@ -4857,5 +4857,4207 @@
         ]
       }
     }
+  },
+  "경기도": {
+    "districts": {
+      "가평군": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__가평군.json",
+            "count": 5
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "가평군선거구",
+                "file": "경기도__sidoMember__가평군선거구.json",
+                "count": 3,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "가평군가선거구",
+                "file": "경기도__guMember__가평군가선거구.json",
+                "count": 5,
+                "seats": 2
+              },
+              {
+                "name": "가평군나선거구",
+                "file": "경기도__guMember__가평군나선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "가평군다선거구",
+                "file": "경기도__guMember__가평군다선거구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "가평군",
+                "file": "경기도__propGu__가평군.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "고양시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__고양시.json",
+            "count": 4
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "고양시제10선거구",
+                "file": "경기도__sidoMember__고양시제10선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "고양시제11선거구",
+                "file": "경기도__sidoMember__고양시제11선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "고양시제12선거구",
+                "file": "경기도__sidoMember__고양시제12선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "고양시제1선거구",
+                "file": "경기도__sidoMember__고양시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "고양시제2선거구",
+                "file": "경기도__sidoMember__고양시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "고양시제3선거구",
+                "file": "경기도__sidoMember__고양시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "고양시제4선거구",
+                "file": "경기도__sidoMember__고양시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "고양시제5선거구",
+                "file": "경기도__sidoMember__고양시제5선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "고양시제6선거구",
+                "file": "경기도__sidoMember__고양시제6선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "고양시제7선거구",
+                "file": "경기도__sidoMember__고양시제7선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "고양시제8선거구",
+                "file": "경기도__sidoMember__고양시제8선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "고양시제9선거구",
+                "file": "경기도__sidoMember__고양시제9선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "고양시가선거구",
+                "file": "경기도__guMember__고양시가선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "고양시나선거구",
+                "file": "경기도__guMember__고양시나선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "고양시다선거구",
+                "file": "경기도__guMember__고양시다선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "고양시라선거구",
+                "file": "경기도__guMember__고양시라선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "고양시마선거구",
+                "file": "경기도__guMember__고양시마선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "고양시바선거구",
+                "file": "경기도__guMember__고양시바선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "고양시사선거구",
+                "file": "경기도__guMember__고양시사선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "고양시아선거구",
+                "file": "경기도__guMember__고양시아선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "고양시자선거구",
+                "file": "경기도__guMember__고양시자선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "고양시차선거구",
+                "file": "경기도__guMember__고양시차선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "고양시카선거구",
+                "file": "경기도__guMember__고양시카선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "고양시타선거구",
+                "file": "경기도__guMember__고양시타선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "고양시파선거구",
+                "file": "경기도__guMember__고양시파선거구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "고양시",
+                "file": "경기도__propGu__고양시.json",
+                "count": 9,
+                "seats": 4
+              }
+            ],
+            "seatsRange": "4"
+          }
+        ]
+      },
+      "과천시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__과천시.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "과천시선거구",
+                "file": "경기도__sidoMember__과천시선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "과천시가선거구",
+                "file": "경기도__guMember__과천시가선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "과천시나선거구",
+                "file": "경기도__guMember__과천시나선거구.json",
+                "count": 4,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "과천시",
+                "file": "경기도__propGu__과천시.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "광명시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__광명시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "광명시제1선거구",
+                "file": "경기도__sidoMember__광명시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "광명시제2선거구",
+                "file": "경기도__sidoMember__광명시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "광명시제3선거구",
+                "file": "경기도__sidoMember__광명시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "광명시제4선거구",
+                "file": "경기도__sidoMember__광명시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "광명시가선거구",
+                "file": "경기도__guMember__광명시가선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "광명시나선거구",
+                "file": "경기도__guMember__광명시나선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "광명시다선거구",
+                "file": "경기도__guMember__광명시다선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "광명시라선거구",
+                "file": "경기도__guMember__광명시라선거구.json",
+                "count": 3,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "광명시",
+                "file": "경기도__propGu__광명시.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "광주시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__광주시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "광주시제1선거구",
+                "file": "경기도__sidoMember__광주시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "광주시제2선거구",
+                "file": "경기도__sidoMember__광주시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "광주시제3선거구",
+                "file": "경기도__sidoMember__광주시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "광주시제4선거구",
+                "file": "경기도__sidoMember__광주시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "광주시가선거구",
+                "file": "경기도__guMember__광주시가선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "광주시나선거구",
+                "file": "경기도__guMember__광주시나선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "광주시다선거구",
+                "file": "경기도__guMember__광주시다선거구.json",
+                "count": 3,
+                "seats": 3
+              },
+              {
+                "name": "광주시라선거구",
+                "file": "경기도__guMember__광주시라선거구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "광주시",
+                "file": "경기도__propGu__광주시.json",
+                "count": 4,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "구리시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__구리시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "구리시제1선거구",
+                "file": "경기도__sidoMember__구리시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "구리시제2선거구",
+                "file": "경기도__sidoMember__구리시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "구리시가선거구",
+                "file": "경기도__guMember__구리시가선거구.json",
+                "count": 7,
+                "seats": 4
+              },
+              {
+                "name": "구리시나선거구",
+                "file": "경기도__guMember__구리시나선거구.json",
+                "count": 4,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3~4"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "구리시",
+                "file": "경기도__propGu__구리시.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "군포시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__군포시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "군포시제1선거구",
+                "file": "경기도__sidoMember__군포시제1선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "군포시제2선거구",
+                "file": "경기도__sidoMember__군포시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "군포시제3선거구",
+                "file": "경기도__sidoMember__군포시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "군포시제4선거구",
+                "file": "경기도__sidoMember__군포시제4선거구.json",
+                "count": 1,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "군포시가선거구",
+                "file": "경기도__guMember__군포시가선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "군포시나선거구",
+                "file": "경기도__guMember__군포시나선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "군포시다선거구",
+                "file": "경기도__guMember__군포시다선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "군포시라선거구",
+                "file": "경기도__guMember__군포시라선거구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "군포시",
+                "file": "경기도__propGu__군포시.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "김포시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__김포시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "김포시제1선거구",
+                "file": "경기도__sidoMember__김포시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "김포시제2선거구",
+                "file": "경기도__sidoMember__김포시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "김포시제3선거구",
+                "file": "경기도__sidoMember__김포시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "김포시제4선거구",
+                "file": "경기도__sidoMember__김포시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "김포시가선거구",
+                "file": "경기도__guMember__김포시가선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "김포시나선거구",
+                "file": "경기도__guMember__김포시나선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "김포시다선거구",
+                "file": "경기도__guMember__김포시다선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "김포시라선거구",
+                "file": "경기도__guMember__김포시라선거구.json",
+                "count": 4,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "김포시",
+                "file": "경기도__propGu__김포시.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "남양주시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__남양주시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "남양주시제1선거구",
+                "file": "경기도__sidoMember__남양주시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "남양주시제2선거구",
+                "file": "경기도__sidoMember__남양주시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "남양주시제3선거구",
+                "file": "경기도__sidoMember__남양주시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "남양주시제4선거구",
+                "file": "경기도__sidoMember__남양주시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "남양주시제5선거구",
+                "file": "경기도__sidoMember__남양주시제5선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "남양주시제6선거구",
+                "file": "경기도__sidoMember__남양주시제6선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "남양주시제7선거구",
+                "file": "경기도__sidoMember__남양주시제7선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "남양주시제8선거구",
+                "file": "경기도__sidoMember__남양주시제8선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "남양주시가선거구",
+                "file": "경기도__guMember__남양주시가선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "남양주시나선거구",
+                "file": "경기도__guMember__남양주시나선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "남양주시다선거구",
+                "file": "경기도__guMember__남양주시다선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "남양주시라선거구",
+                "file": "경기도__guMember__남양주시라선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "남양주시마선거구",
+                "file": "경기도__guMember__남양주시마선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "남양주시바선거구",
+                "file": "경기도__guMember__남양주시바선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "남양주시사선거구",
+                "file": "경기도__guMember__남양주시사선거구.json",
+                "count": 10,
+                "seats": 5
+              }
+            ],
+            "seatsRange": "2~5"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "남양주시",
+                "file": "경기도__propGu__남양주시.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "동두천시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__동두천시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "동두천시제1선거구",
+                "file": "경기도__sidoMember__동두천시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "동두천시제2선거구",
+                "file": "경기도__sidoMember__동두천시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "동두천시가선거구",
+                "file": "경기도__guMember__동두천시가선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "동두천시나선거구",
+                "file": "경기도__guMember__동두천시나선거구.json",
+                "count": 4,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "동두천시",
+                "file": "경기도__propGu__동두천시.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "부천시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__부천시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "부천시제1선거구",
+                "file": "경기도__sidoMember__부천시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "부천시제2선거구",
+                "file": "경기도__sidoMember__부천시제2선거구.json",
+                "count": 1,
+                "seats": 1
+              },
+              {
+                "name": "부천시제3선거구",
+                "file": "경기도__sidoMember__부천시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "부천시제4선거구",
+                "file": "경기도__sidoMember__부천시제4선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "부천시제5선거구",
+                "file": "경기도__sidoMember__부천시제5선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "부천시제6선거구",
+                "file": "경기도__sidoMember__부천시제6선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "부천시제7선거구",
+                "file": "경기도__sidoMember__부천시제7선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "부천시제8선거구",
+                "file": "경기도__sidoMember__부천시제8선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "부천시가선거구",
+                "file": "경기도__guMember__부천시가선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "부천시나선거구",
+                "file": "경기도__guMember__부천시나선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "부천시다선거구",
+                "file": "경기도__guMember__부천시다선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "부천시라선거구",
+                "file": "경기도__guMember__부천시라선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "부천시마선거구",
+                "file": "경기도__guMember__부천시마선거구.json",
+                "count": 7,
+                "seats": 3
+              },
+              {
+                "name": "부천시바선거구",
+                "file": "경기도__guMember__부천시바선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "부천시사선거구",
+                "file": "경기도__guMember__부천시사선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "부천시아선거구",
+                "file": "경기도__guMember__부천시아선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "부천시자선거구",
+                "file": "경기도__guMember__부천시자선거구.json",
+                "count": 6,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "부천시",
+                "file": "경기도__propGu__부천시.json",
+                "count": 3,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          }
+        ]
+      },
+      "성남시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__성남시.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "성남시제1선거구",
+                "file": "경기도__sidoMember__성남시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "성남시제2선거구",
+                "file": "경기도__sidoMember__성남시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "성남시제3선거구",
+                "file": "경기도__sidoMember__성남시제3선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "성남시제4선거구",
+                "file": "경기도__sidoMember__성남시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "성남시제5선거구",
+                "file": "경기도__sidoMember__성남시제5선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "성남시제6선거구",
+                "file": "경기도__sidoMember__성남시제6선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "성남시제7선거구",
+                "file": "경기도__sidoMember__성남시제7선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "성남시제8선거구",
+                "file": "경기도__sidoMember__성남시제8선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "성남시가선거구",
+                "file": "경기도__guMember__성남시가선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "성남시나선거구",
+                "file": "경기도__guMember__성남시나선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "성남시다선거구",
+                "file": "경기도__guMember__성남시다선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "성남시라선거구",
+                "file": "경기도__guMember__성남시라선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "성남시마선거구",
+                "file": "경기도__guMember__성남시마선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "성남시바선거구",
+                "file": "경기도__guMember__성남시바선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "성남시사선거구",
+                "file": "경기도__guMember__성남시사선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "성남시아선거구",
+                "file": "경기도__guMember__성남시아선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "성남시자선거구",
+                "file": "경기도__guMember__성남시자선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "성남시차선거구",
+                "file": "경기도__guMember__성남시차선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "성남시카선거구",
+                "file": "경기도__guMember__성남시카선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "성남시타선거구",
+                "file": "경기도__guMember__성남시타선거구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "성남시",
+                "file": "경기도__propGu__성남시.json",
+                "count": 9,
+                "seats": 4
+              }
+            ],
+            "seatsRange": "4"
+          }
+        ]
+      },
+      "수원시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__수원시.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "수원시제10선거구",
+                "file": "경기도__sidoMember__수원시제10선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "수원시제11선거구",
+                "file": "경기도__sidoMember__수원시제11선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "수원시제12선거구",
+                "file": "경기도__sidoMember__수원시제12선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "수원시제1선거구",
+                "file": "경기도__sidoMember__수원시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "수원시제2선거구",
+                "file": "경기도__sidoMember__수원시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "수원시제3선거구",
+                "file": "경기도__sidoMember__수원시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "수원시제4선거구",
+                "file": "경기도__sidoMember__수원시제4선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "수원시제5선거구",
+                "file": "경기도__sidoMember__수원시제5선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "수원시제6선거구",
+                "file": "경기도__sidoMember__수원시제6선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "수원시제7선거구",
+                "file": "경기도__sidoMember__수원시제7선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "수원시제8선거구",
+                "file": "경기도__sidoMember__수원시제8선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "수원시제9선거구",
+                "file": "경기도__sidoMember__수원시제9선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "수원시가선거구",
+                "file": "경기도__guMember__수원시가선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "수원시나선거구",
+                "file": "경기도__guMember__수원시나선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "수원시다선거구",
+                "file": "경기도__guMember__수원시다선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "수원시라선거구",
+                "file": "경기도__guMember__수원시라선거구.json",
+                "count": 3,
+                "seats": 3
+              },
+              {
+                "name": "수원시마선거구",
+                "file": "경기도__guMember__수원시마선거구.json",
+                "count": 6,
+                "seats": 4
+              },
+              {
+                "name": "수원시바선거구",
+                "file": "경기도__guMember__수원시바선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "수원시사선거구",
+                "file": "경기도__guMember__수원시사선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "수원시아선거구",
+                "file": "경기도__guMember__수원시아선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "수원시자선거구",
+                "file": "경기도__guMember__수원시자선거구.json",
+                "count": 5,
+                "seats": 2
+              },
+              {
+                "name": "수원시차선거구",
+                "file": "경기도__guMember__수원시차선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "수원시카선거구",
+                "file": "경기도__guMember__수원시카선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "수원시타선거구",
+                "file": "경기도__guMember__수원시타선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "수원시파선거구",
+                "file": "경기도__guMember__수원시파선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~4"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "수원시",
+                "file": "경기도__propGu__수원시.json",
+                "count": 9,
+                "seats": 4
+              }
+            ],
+            "seatsRange": "4"
+          }
+        ]
+      },
+      "시흥시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__시흥시.json",
+            "count": 1
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "시흥시제1선거구",
+                "file": "경기도__sidoMember__시흥시제1선거구.json",
+                "count": 1,
+                "seats": 1
+              },
+              {
+                "name": "시흥시제2선거구",
+                "file": "경기도__sidoMember__시흥시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "시흥시제3선거구",
+                "file": "경기도__sidoMember__시흥시제3선거구.json",
+                "count": 1,
+                "seats": 1
+              },
+              {
+                "name": "시흥시제4선거구",
+                "file": "경기도__sidoMember__시흥시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "시흥시제5선거구",
+                "file": "경기도__sidoMember__시흥시제5선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "시흥시가선거구",
+                "file": "경기도__guMember__시흥시가선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "시흥시나선거구",
+                "file": "경기도__guMember__시흥시나선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "시흥시다선거구",
+                "file": "경기도__guMember__시흥시다선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "시흥시라선거구",
+                "file": "경기도__guMember__시흥시라선거구.json",
+                "count": 6,
+                "seats": 4
+              },
+              {
+                "name": "시흥시마선거구",
+                "file": "경기도__guMember__시흥시마선거구.json",
+                "count": 4,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~4"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "시흥시",
+                "file": "경기도__propGu__시흥시.json",
+                "count": 4,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "안산시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__안산시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "안산시제1선거구",
+                "file": "경기도__sidoMember__안산시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "안산시제2선거구",
+                "file": "경기도__sidoMember__안산시제2선거구.json",
+                "count": 1,
+                "seats": 1
+              },
+              {
+                "name": "안산시제3선거구",
+                "file": "경기도__sidoMember__안산시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "안산시제4선거구",
+                "file": "경기도__sidoMember__안산시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "안산시제5선거구",
+                "file": "경기도__sidoMember__안산시제5선거구.json",
+                "count": 1,
+                "seats": 1
+              },
+              {
+                "name": "안산시제6선거구",
+                "file": "경기도__sidoMember__안산시제6선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "안산시제7선거구",
+                "file": "경기도__sidoMember__안산시제7선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "안산시제8선거구",
+                "file": "경기도__sidoMember__안산시제8선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "안산시가선거구",
+                "file": "경기도__guMember__안산시가선거구.json",
+                "count": 7,
+                "seats": 3
+              },
+              {
+                "name": "안산시나선거구",
+                "file": "경기도__guMember__안산시나선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "안산시다선거구",
+                "file": "경기도__guMember__안산시다선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "안산시라선거구",
+                "file": "경기도__guMember__안산시라선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "안산시마선거구",
+                "file": "경기도__guMember__안산시마선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "안산시바선거구",
+                "file": "경기도__guMember__안산시바선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "안산시사선거구",
+                "file": "경기도__guMember__안산시사선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "안산시아선거구",
+                "file": "경기도__guMember__안산시아선거구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "안산시",
+                "file": "경기도__propGu__안산시.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "안성시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__안성시.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "안성시제1선거구",
+                "file": "경기도__sidoMember__안성시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "안성시제2선거구",
+                "file": "경기도__sidoMember__안성시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "안성시가선거구",
+                "file": "경기도__guMember__안성시가선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "안성시나선거구",
+                "file": "경기도__guMember__안성시나선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "안성시다선거구",
+                "file": "경기도__guMember__안성시다선거구.json",
+                "count": 7,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "안성시",
+                "file": "경기도__propGu__안성시.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "안양시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__안양시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "안양시제1선거구",
+                "file": "경기도__sidoMember__안양시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "안양시제2선거구",
+                "file": "경기도__sidoMember__안양시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "안양시제3선거구",
+                "file": "경기도__sidoMember__안양시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "안양시제4선거구",
+                "file": "경기도__sidoMember__안양시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "안양시제5선거구",
+                "file": "경기도__sidoMember__안양시제5선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "안양시제6선거구",
+                "file": "경기도__sidoMember__안양시제6선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "안양시가선거구",
+                "file": "경기도__guMember__안양시가선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "안양시나선거구",
+                "file": "경기도__guMember__안양시나선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "안양시다선거구",
+                "file": "경기도__guMember__안양시다선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "안양시라선거구",
+                "file": "경기도__guMember__안양시라선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "안양시마선거구",
+                "file": "경기도__guMember__안양시마선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "안양시바선거구",
+                "file": "경기도__guMember__안양시바선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "안양시사선거구",
+                "file": "경기도__guMember__안양시사선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "안양시아선거구",
+                "file": "경기도__guMember__안양시아선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "안양시",
+                "file": "경기도__propGu__안양시.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "양주시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__양주시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "양주시제1선거구",
+                "file": "경기도__sidoMember__양주시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "양주시제2선거구",
+                "file": "경기도__sidoMember__양주시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "양주시제3선거구",
+                "file": "경기도__sidoMember__양주시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "양주시가선거구",
+                "file": "경기도__guMember__양주시가선거구.json",
+                "count": 3,
+                "seats": 3
+              },
+              {
+                "name": "양주시나선거구",
+                "file": "경기도__guMember__양주시나선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "양주시다선거구",
+                "file": "경기도__guMember__양주시다선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "양주시",
+                "file": "경기도__propGu__양주시.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "양평군": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__양평군.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "양평군제1선거구",
+                "file": "경기도__sidoMember__양평군제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "양평군제2선거구",
+                "file": "경기도__sidoMember__양평군제2선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "양평군가선거구",
+                "file": "경기도__guMember__양평군가선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "양평군나선거구",
+                "file": "경기도__guMember__양평군나선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "양평군",
+                "file": "경기도__propGu__양평군.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "여주시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__여주시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "여주시제1선거구",
+                "file": "경기도__sidoMember__여주시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "여주시제2선거구",
+                "file": "경기도__sidoMember__여주시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "여주시가선거구",
+                "file": "경기도__guMember__여주시가선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "여주시나선거구",
+                "file": "경기도__guMember__여주시나선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "여주시",
+                "file": "경기도__propGu__여주시.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "연천군": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__연천군.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "연천군선거구",
+                "file": "경기도__sidoMember__연천군선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "연천군가선거구",
+                "file": "경기도__guMember__연천군가선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "연천군나선거구",
+                "file": "경기도__guMember__연천군나선거구.json",
+                "count": 4,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "연천군",
+                "file": "경기도__propGu__연천군.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "오산시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__오산시.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "오산시제1선거구",
+                "file": "경기도__sidoMember__오산시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "오산시제2선거구",
+                "file": "경기도__sidoMember__오산시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "오산시가선거구",
+                "file": "경기도__guMember__오산시가선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "오산시나선거구",
+                "file": "경기도__guMember__오산시나선거구.json",
+                "count": 4,
+                "seats": 4
+              }
+            ],
+            "seatsRange": "3~4"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "오산시",
+                "file": "경기도__propGu__오산시.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "용인시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__용인시.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "용인시제10선거구",
+                "file": "경기도__sidoMember__용인시제10선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "용인시제11선거구",
+                "file": "경기도__sidoMember__용인시제11선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "용인시제1선거구",
+                "file": "경기도__sidoMember__용인시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "용인시제2선거구",
+                "file": "경기도__sidoMember__용인시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "용인시제3선거구",
+                "file": "경기도__sidoMember__용인시제3선거구.json",
+                "count": 1,
+                "seats": 1
+              },
+              {
+                "name": "용인시제4선거구",
+                "file": "경기도__sidoMember__용인시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "용인시제5선거구",
+                "file": "경기도__sidoMember__용인시제5선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "용인시제6선거구",
+                "file": "경기도__sidoMember__용인시제6선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "용인시제7선거구",
+                "file": "경기도__sidoMember__용인시제7선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "용인시제8선거구",
+                "file": "경기도__sidoMember__용인시제8선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "용인시제9선거구",
+                "file": "경기도__sidoMember__용인시제9선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "용인시가선거구",
+                "file": "경기도__guMember__용인시가선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "용인시나선거구",
+                "file": "경기도__guMember__용인시나선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "용인시다선거구",
+                "file": "경기도__guMember__용인시다선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "용인시라선거구",
+                "file": "경기도__guMember__용인시라선거구.json",
+                "count": 6,
+                "seats": 4
+              },
+              {
+                "name": "용인시마선거구",
+                "file": "경기도__guMember__용인시마선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "용인시바선거구",
+                "file": "경기도__guMember__용인시바선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "용인시사선거구",
+                "file": "경기도__guMember__용인시사선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "용인시아선거구",
+                "file": "경기도__guMember__용인시아선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "용인시자선거구",
+                "file": "경기도__guMember__용인시자선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "용인시차선거구",
+                "file": "경기도__guMember__용인시차선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "용인시카선거구",
+                "file": "경기도__guMember__용인시카선거구.json",
+                "count": 5,
+                "seats": 4
+              }
+            ],
+            "seatsRange": "2~4"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "용인시",
+                "file": "경기도__propGu__용인시.json",
+                "count": 4,
+                "seats": 4
+              }
+            ],
+            "seatsRange": "4"
+          }
+        ]
+      },
+      "의왕시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__의왕시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "의왕시제1선거구",
+                "file": "경기도__sidoMember__의왕시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "의왕시제2선거구",
+                "file": "경기도__sidoMember__의왕시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "의왕시가선거구",
+                "file": "경기도__guMember__의왕시가선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "의왕시나선거구",
+                "file": "경기도__guMember__의왕시나선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "의왕시",
+                "file": "경기도__propGu__의왕시.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "의정부시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__의정부시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "의정부시제1선거구",
+                "file": "경기도__sidoMember__의정부시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "의정부시제2선거구",
+                "file": "경기도__sidoMember__의정부시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "의정부시제3선거구",
+                "file": "경기도__sidoMember__의정부시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "의정부시제4선거구",
+                "file": "경기도__sidoMember__의정부시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "의정부시가선거구",
+                "file": "경기도__guMember__의정부시가선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "의정부시나선거구",
+                "file": "경기도__guMember__의정부시나선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "의정부시다선거구",
+                "file": "경기도__guMember__의정부시다선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "의정부시라선거구",
+                "file": "경기도__guMember__의정부시라선거구.json",
+                "count": 4,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "의정부시",
+                "file": "경기도__propGu__의정부시.json",
+                "count": 4,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "이천시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__이천시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "이천시제1선거구",
+                "file": "경기도__sidoMember__이천시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "이천시제2선거구",
+                "file": "경기도__sidoMember__이천시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "이천시가선거구",
+                "file": "경기도__guMember__이천시가선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "이천시나선거구",
+                "file": "경기도__guMember__이천시나선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "이천시다선거구",
+                "file": "경기도__guMember__이천시다선거구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "이천시",
+                "file": "경기도__propGu__이천시.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "파주시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__파주시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "파주시제1선거구",
+                "file": "경기도__sidoMember__파주시제1선거구.json",
+                "count": 1,
+                "seats": 1
+              },
+              {
+                "name": "파주시제2선거구",
+                "file": "경기도__sidoMember__파주시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "파주시제3선거구",
+                "file": "경기도__sidoMember__파주시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "파주시제4선거구",
+                "file": "경기도__sidoMember__파주시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "파주시제5선거구",
+                "file": "경기도__sidoMember__파주시제5선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "파주시가선거구",
+                "file": "경기도__guMember__파주시가선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "파주시나선거구",
+                "file": "경기도__guMember__파주시나선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "파주시다선거구",
+                "file": "경기도__guMember__파주시다선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "파주시라선거구",
+                "file": "경기도__guMember__파주시라선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "파주시마선거구",
+                "file": "경기도__guMember__파주시마선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "파주시",
+                "file": "경기도__propGu__파주시.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "평택시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__평택시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "평택시제1선거구",
+                "file": "경기도__sidoMember__평택시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "평택시제2선거구",
+                "file": "경기도__sidoMember__평택시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "평택시제3선거구",
+                "file": "경기도__sidoMember__평택시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "평택시제4선거구",
+                "file": "경기도__sidoMember__평택시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "평택시제5선거구",
+                "file": "경기도__sidoMember__평택시제5선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "평택시제6선거구",
+                "file": "경기도__sidoMember__평택시제6선거구.json",
+                "count": 3,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "평택시가선거구",
+                "file": "경기도__guMember__평택시가선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "평택시나선거구",
+                "file": "경기도__guMember__평택시나선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "평택시다선거구",
+                "file": "경기도__guMember__평택시다선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "평택시라선거구",
+                "file": "경기도__guMember__평택시라선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "평택시마선거구",
+                "file": "경기도__guMember__평택시마선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "평택시바선거구",
+                "file": "경기도__guMember__평택시바선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "평택시사선거구",
+                "file": "경기도__guMember__평택시사선거구.json",
+                "count": 6,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "평택시",
+                "file": "경기도__propGu__평택시.json",
+                "count": 5,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "포천시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__포천시.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "포천시제1선거구",
+                "file": "경기도__sidoMember__포천시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "포천시제2선거구",
+                "file": "경기도__sidoMember__포천시제2선거구.json",
+                "count": 3,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "포천시가선거구",
+                "file": "경기도__guMember__포천시가선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "포천시나선거구",
+                "file": "경기도__guMember__포천시나선거구.json",
+                "count": 4,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "포천시",
+                "file": "경기도__propGu__포천시.json",
+                "count": 3,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "하남시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__하남시.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "하남시제1선거구",
+                "file": "경기도__sidoMember__하남시제1선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "하남시제2선거구",
+                "file": "경기도__sidoMember__하남시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "하남시제3선거구",
+                "file": "경기도__sidoMember__하남시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "하남시제4선거구",
+                "file": "경기도__sidoMember__하남시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "하남시가선거구",
+                "file": "경기도__guMember__하남시가선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "하남시나선거구",
+                "file": "경기도__guMember__하남시나선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "하남시다선거구",
+                "file": "경기도__guMember__하남시다선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "하남시라선거구",
+                "file": "경기도__guMember__하남시라선거구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "하남시",
+                "file": "경기도__propGu__하남시.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "화성시": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__mayor.json",
+            "count": 5
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__edu.json",
+            "count": 2
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "경기도__propSido.json",
+            "count": 62
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "경기도__guHead__화성시.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "화성시제1선거구",
+                "file": "경기도__sidoMember__화성시제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "화성시제2선거구",
+                "file": "경기도__sidoMember__화성시제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "화성시제3선거구",
+                "file": "경기도__sidoMember__화성시제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "화성시제4선거구",
+                "file": "경기도__sidoMember__화성시제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "화성시제5선거구",
+                "file": "경기도__sidoMember__화성시제5선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "화성시제6선거구",
+                "file": "경기도__sidoMember__화성시제6선거구.json",
+                "count": 1,
+                "seats": 1
+              },
+              {
+                "name": "화성시제7선거구",
+                "file": "경기도__sidoMember__화성시제7선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "화성시제8선거구",
+                "file": "경기도__sidoMember__화성시제8선거구.json",
+                "count": 1,
+                "seats": 1
+              },
+              {
+                "name": "화성시제9선거구",
+                "file": "경기도__sidoMember__화성시제9선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "화성시가선거구",
+                "file": "경기도__guMember__화성시가선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "화성시나선거구",
+                "file": "경기도__guMember__화성시나선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "화성시다선거구",
+                "file": "경기도__guMember__화성시다선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "화성시라선거구",
+                "file": "경기도__guMember__화성시라선거구.json",
+                "count": 6,
+                "seats": 4
+              },
+              {
+                "name": "화성시마선거구",
+                "file": "경기도__guMember__화성시마선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "화성시바선거구",
+                "file": "경기도__guMember__화성시바선거구.json",
+                "count": 7,
+                "seats": 5
+              },
+              {
+                "name": "화성시사선거구",
+                "file": "경기도__guMember__화성시사선거구.json",
+                "count": 3,
+                "seats": 3
+              },
+              {
+                "name": "화성시아선거구",
+                "file": "경기도__guMember__화성시아선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "화성시자선거구",
+                "file": "경기도__guMember__화성시자선거구.json",
+                "count": 4,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~5"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "화성시",
+                "file": "경기도__propGu__화성시.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          }
+        ]
+      }
+    }
   }
 }

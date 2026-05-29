@@ -1,0 +1,196 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "의정부시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161515",
+      "name": "이규헌",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100161515/gicho/thumbnail.100161515.JPG?ver=2034610",
+      "birth": "19961125",
+      "gender": "남",
+      "age": 29,
+      "job": "무직",
+      "edu": [
+        "광운대학교 법학부 졸업(과학기술법무전공)"
+      ],
+      "career": [
+        "(전)더불어민주당 의정부시갑지역위원회 사무차장",
+        "(전)더불어민주당 의정부시갑지역위원회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,955만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161515/byeonguk/20260514201947495_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161515/byeonguk/20260514201947610_6.PDF"
+      ],
+      "addr": "경기도 의정부시 호국로1135번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161515/hakruk/20260402164107507_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161515/gyungruk/20260514201947914_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156817",
+      "name": "이광수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100156817/gicho/thumbnail.100156817.JPG?ver=2003334",
+      "birth": "19640601",
+      "gender": "남",
+      "age": 62,
+      "job": "무직",
+      "edu": [
+        "한양대학교 문화인류학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 의정부갑 박지혜국회의원 선임비서관",
+        "(전)더불어민주당 의정부갑지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 3,052만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,862만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100156817/junkwa/20260514202351365_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100156817/byeonguk/20260514200220872_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100156817/byeonguk/20260514200220902_4.PDF"
+      ],
+      "addr": "경기도 의정부시 범골로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100156817/hakruk/20260514202351435_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100156817/gyungruk/20260514200221216_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158438",
+      "name": "빈미선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100158438/gicho/thumbnail.100158438.JPEG?ver=2148648",
+      "birth": "19601125",
+      "gender": "여",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "대진대학교 법무행정대학원 졸업(법학석사, 현 공공정책대학원)"
+      ],
+      "career": [
+        "(전)의정부시의회 5,6대 시의원 (6대 후반기 의장)",
+        "(현)(사)21세기 여성정치연합 경기도 지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,944만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "770만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 의정부시 둔야로45번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100158438/hakruk/20260316161554142_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100158438/gyungruk/20260514200737487_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158605",
+      "name": "전은영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100158605/gicho/thumbnail.100158605.JPG?ver=2013812",
+      "birth": "19760514",
+      "gender": "여",
+      "age": 50,
+      "job": "프리랜서(생활체육강사)",
+      "edu": [
+        "국민대학교 경영대학원 졸업(건강관리학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 의정부시 갑선거구 여성위원장",
+        "(전)국민의힘 의정부시 갑선거구 차세대여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,015만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "410만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 의정부시 의정로40번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100158605/hakruk/20260317160110063_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100158605/gyungruk/20260514202715653_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100161696",
+      "name": "권오성",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4108/Hb100161696/gicho/thumbnail.100161696.JPG?ver=2096519",
+      "birth": "19680528",
+      "gender": "남",
+      "age": 58,
+      "job": "정우프린팅 대표",
+      "edu": [
+        "성균관대학교 건축공학과 졸업"
+      ],
+      "career": [
+        "(현)의정부시 배드민턴협회 부회장",
+        "(전)호원2동 주민자치회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 265만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4,264만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161696/byeonguk/20260514200221795_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161696/byeonguk/20260514200221910_5.PDF"
+      ],
+      "addr": "경기도 의정부시 외미로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161696/hakruk/20260406103403208_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4108/Hb100161696/gyungruk/20260514200222225_9.PDF"
+      ]
+    }
+  ]
+}

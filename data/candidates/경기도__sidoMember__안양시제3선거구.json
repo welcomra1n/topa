@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "안양시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158493",
+      "name": "윤도희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100158493/gicho/thumbnail.100158493.JPG?ver=2013144",
+      "birth": "19720801",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "경인교육대학교 교육전문대학원 정치·시민교육 석사"
+      ],
+      "career": [
+        "(전)더불어민주당 국회의원 보좌관",
+        "(전)사랑의열매 경기 안양시 나눔운동본부 본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,004만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,376만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안양시 동안구 임곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158493/hakruk/20260513203106647_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158493/gyungruk/20260514090010114_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158426",
+      "name": "임철호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100158426/gicho/thumbnail.100158426.JPG?ver=2012777",
+      "birth": "19670907",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "명지대학교 대학원 지방행정학과 석사과정 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 안양시동안구갑 국민통합위원회 지회장",
+        "(전)안양시 동안구 비산3동 청소년공부방운영위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,430만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "343만원",
+        "체납": "164만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158426/byeonguk/20260512092958416_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158426/byeonguk/20260512092958496_4.PDF"
+      ],
+      "addr": "경기도 안양시 동안구 경수대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158426/hakruk/20260316161007861_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158426/gyungruk/20260512140250377_1.PDF"
+      ]
+    }
+  ]
+}

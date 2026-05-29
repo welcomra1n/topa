@@ -1,0 +1,198 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남양주시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156096",
+      "name": "유수형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100156096/gicho/thumbnail.100156096.JPG?ver=1999766",
+      "birth": "19900807",
+      "gender": "여",
+      "age": 35,
+      "job": "서정대학교 사회복지학부 겸임교수",
+      "edu": [
+        "이화여자대학교 대학원 졸업(사회적경제학 박사)"
+      ],
+      "career": [
+        "(현)더불어민주당 최민희 국회의원 특보단 복지특별보좌관",
+        "(현)서정대학교 사회복지학부 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,491만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "931만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 남양주시 화도읍 가곡로89번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156096/hakruk/20260225105444036_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100156096/gyungruk/20260512172151073_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155449",
+      "name": "이영환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100155449/gicho/thumbnail.100155449.JPG?ver=1995903",
+      "birth": "19640603",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "경복대학교 복지행정과 졸업"
+      ],
+      "career": [
+        "(전)남양주시의회의원(자치행정위원장)",
+        "(현)심석고등학교총동문회자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6,200만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "245만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155449/junkwa/20260223112903641_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155449/byeonguk/20260513095612995_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155449/byeonguk/20260513095613077_4.PDF"
+      ],
+      "addr": "경기도 남양주시 화도읍 비룡로33번안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155449/hakruk/20260223112903826_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155449/gyungruk/20260513095613357_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162717",
+      "name": "전혜연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100162717/gicho/thumbnail.100162717.JPG?ver=2066776",
+      "birth": "19911004",
+      "gender": "여",
+      "age": 34,
+      "job": "남양주시의회 의원",
+      "edu": [
+        "선문대학교 국제경제통상학부 졸업(국제경제 전공)"
+      ],
+      "career": [
+        "(현) 제9대 남양주시의회 의원(운영부위원장)",
+        "(현) 전국 청년지방의원 협의회 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,433만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,000원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 남양주시 화도읍 맷돌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162717/hakruk/20260421174442901_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162717/gyungruk/20260514095822822_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155144",
+      "name": "윤영섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100155144/gicho/thumbnail.100155144.JPEG?ver=1993030",
+      "birth": "19670523",
+      "gender": "남",
+      "age": 59,
+      "job": "남양주재생에너지협동조합이사",
+      "edu": [
+        "한국방송통신대학교 미디어영상학과 재학중"
+      ],
+      "career": [
+        "(전) 남양주시청 행정공무원 7급 명예퇴직",
+        "(전) 유낙준 22대 총선 국민의힘 남양주(갑) 국회의원후보 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 3,215만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "834만원",
+        "체납": "2,009만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155144/junkwa/20260220163017785_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155144/byeonguk/20260514115720100_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155144/byeonguk/20260514115720206_4.PDF"
+      ],
+      "addr": "경기도 남양주시 화도읍 경춘로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155144/hakruk/20260303151753176_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155144/gyungruk/20260514115720602_8.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163108",
+      "name": "박윤옥",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100163108/gicho/thumbnail.100163108.JPG?ver=2109899",
+      "birth": "19690825",
+      "gender": "여",
+      "age": 56,
+      "job": "남양주시의회의원",
+      "edu": [
+        "한국열린사이버대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)남양주시의회의원",
+        "(현)개혁신당 경기도당 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 6,302만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "400만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163108/junkwa/20260429143930640_1.PDF"
+      ],
+      "addr": "경기도 남양주시 수동면 축령산로182번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163108/hakruk/20260429143930742_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163108/gyungruk/20260513100144732_12.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "화성시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163327",
+      "name": "고병태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100163327/gicho/thumbnail.100163327.JPG?ver=2100020",
+      "birth": "19820114",
+      "gender": "남",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 화성을 동탄6동 당원협의회장",
+        "(현) 대통령 직속 민주평화통일자문회의 화성시협의회 감사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 8,447만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,700만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163327/byeonguk/20260513215138531_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163327/byeonguk/20260513215138632_4.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄대로12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163327/hakruk/20260504110748062_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163327/gyungruk/20260513215139030_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163269",
+      "name": "조정옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100163269/gicho/thumbnail.100163269.JPG?ver=2099073",
+      "birth": "19740228",
+      "gender": "여",
+      "age": 52,
+      "job": "프리랜서 심리상담사",
+      "edu": [
+        "경기대학교 행정복지상담대학원 졸업(상담심리학석사)"
+      ],
+      "career": [
+        "(현)대통령 직속 민주평화통일자문회의 화성시협의회 부회장",
+        "(전)더불어민주당 제21대 대통령선거 화성을 선대위 공동상황실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 9,319만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,296만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 동탄구 동탄대로9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163269/hakruk/20260430163143255_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163269/gyungruk/20260514152649214_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163203",
+      "name": "장동희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100163203/gicho/thumbnail.100163203.JPG?ver=2098401",
+      "birth": "19900709",
+      "gender": "남",
+      "age": 35,
+      "job": "세계가나안운동(UN 공보국 협력 NGO) 운영이사",
+      "edu": [
+        "경희대학교 경영대학원 경영학과 졸업 (경영학석사)"
+      ],
+      "career": [
+        "(전) 남해스포츠파크호텔 대표이사",
+        "(전) 국민의힘 중앙위원회 청년분과 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "378만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163203/byeonguk/20260513221455239_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163203/byeonguk/20260513221455339_5.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄신리천로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163203/hakruk/20260430101308240_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163203/gyungruk/20260513221455640_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161598",
+      "name": "김종복",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100161598/gicho/thumbnail.100161598.JPG?ver=2035578",
+      "birth": "19820430",
+      "gender": "남",
+      "age": 44,
+      "job": "화성시의회의원",
+      "edu": [
+        "명지대학교 대학원 지방행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)삼성전자 메모리사업부",
+        "(현)화성시의회 문화복지위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,175만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,688만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100161598/byeonguk/20260515145849018_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100161598/byeonguk/20260515145849125_2.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동부대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100161598/hakruk/20260403144549402_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100161598/gyungruk/20260515104659294_7.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100162826",
+      "name": "임동영",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100162826/gicho/thumbnail.100162826.JPG?ver=2072984",
+      "birth": "19931126",
+      "gender": "남",
+      "age": 32,
+      "job": "건축사",
+      "edu": [
+        "전주대학교 건축학과 졸업"
+      ],
+      "career": [
+        "(현)코드건축사사무소 대표 건축사",
+        "(현)민주평화통일자문위원회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,206만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "129만원",
+        "체납": "10만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162826/byeonguk/20260514163049100_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162826/byeonguk/20260514163049168_4.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄문화센터로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162826/hakruk/20260423150957694_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162826/gyungruk/20260514163049474_7.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100162931",
+      "name": "김기현",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100162931/gicho/thumbnail.100162931.JPG?ver=2077213",
+      "birth": "19790922",
+      "gender": "남",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "인제대학교 경영통상학과 졸업"
+      ],
+      "career": [
+        "(전) 르노코리아 중앙연구소 Technician 근무",
+        "(현) 민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "232만원",
+        "체납": "35만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162931/byeonguk/20260515140740159_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162931/byeonguk/20260515140740259_5.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄순환대로20길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162931/hakruk/20260424170609086_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162931/gyungruk/20260515140740660_9.PDF"
+      ]
+    }
+  ]
+}

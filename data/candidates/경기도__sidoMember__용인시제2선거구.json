@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "용인시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154501",
+      "name": "김성태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4135/Hb100154501/gicho/thumbnail.100154501.JPG?ver=1991109",
+      "birth": "19670613",
+      "gender": "남",
+      "age": 58,
+      "job": "경기평택항만공사 안전감사관",
+      "edu": [
+        "한신대학교 대학원 수료(국가와공공정책(협) 박사과정)"
+      ],
+      "career": [
+        "(현)한신대학교 초빙교수",
+        "(현)더불어민주당 당대표 경제특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,981만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,026만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100154501/byeonguk/20260514152853206_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100154501/byeonguk/20260514152853309_2.PDF"
+      ],
+      "addr": "경기도 용인시 처인구 포곡읍 둔전로39번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100154501/hakruk/20260422180612615_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100154501/gyungruk/20260514153714518_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162606",
+      "name": "김영민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4135/Hb100162606/gicho/thumbnail.100162606.JPG?ver=2061372",
+      "birth": "19680529",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "명지대학교 체육학 학사"
+      ],
+      "career": [
+        "(현)경기도의회 의원",
+        "(전)용인시 남사면 체육회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 2,415만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 8,983만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100162606/junkwa/20260420144215465_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100162606/byeonguk/20260515094221843_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100162606/byeonguk/20260515094221882_2.PDF"
+      ],
+      "addr": "경기도 용인시 처인구 남사읍 처인성로185번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100162606/hakruk/20260420144215567_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100162606/gyungruk/20260515094117663_1.PDF"
+      ]
+    }
+  ]
+}

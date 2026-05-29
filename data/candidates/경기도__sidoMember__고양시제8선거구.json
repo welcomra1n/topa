@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "고양시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155438",
+      "name": "이성한",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4121/Hb100155438/gicho/thumbnail.100155438.JPG?ver=1996019",
+      "birth": "19670909",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "단국대학교 문과대학 도예학과 졸업"
+      ],
+      "career": [
+        "(전)이기헌 국회의원 보좌관",
+        "(현)더불어민주당 전략기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,559만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,205만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100155438/byeonguk/20260514093334782_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100155438/byeonguk/20260514093334882_5.PDF"
+      ],
+      "addr": "경기도 고양시 일산동구 고풍로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100155438/hakruk/20260423180946904_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100155438/gyungruk/20260514093335236_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162706",
+      "name": "정형배",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4121/Hb100162706/gicho/thumbnail.100162706.JPG?ver=2066402",
+      "birth": "19630807",
+      "gender": "남",
+      "age": 62,
+      "job": "맥스웰리더쉽연구소(주) 대표이사",
+      "edu": [
+        "중앙대학교 행정대학원 복지행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 국민통합위원회 부위원장",
+        "(현)(사)한국숲사랑 총연합회 경기지역 산림보호회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "15억 6,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "192만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100162706/junkwa/20260421164610706_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100162706/byeonguk/20260515160029407_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100162706/byeonguk/20260515160029503_2.PDF"
+      ],
+      "addr": "경기도 고양시 일산동구 무궁화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100162706/hakruk/20260507150910964_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100162706/gyungruk/20260514175024089_7.PDF"
+      ]
+    }
+  ]
+}

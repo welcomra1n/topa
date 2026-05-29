@@ -1,0 +1,192 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성남시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157380",
+      "name": "강상태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4105/Hb100157380/gicho/thumbnail.100157380.JPG?ver=2007787",
+      "birth": "19550311",
+      "gender": "남",
+      "age": 71,
+      "job": "성남시의회의원",
+      "edu": [
+        "송지종합고등학교 졸업"
+      ],
+      "career": [
+        "(전)제8대 후반기 성남시의회 부의장",
+        "(현)제9대 성남시의회 더불어민주당 대표의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7억 2,938만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,028만원",
+        "체납": "34만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157380/junkwa/20260309162312142_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157380/byeonguk/20260514095547962_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157380/byeonguk/20260514095548032_4.PDF"
+      ],
+      "addr": "경기도 성남시 수정구 모란로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157380/hakruk/20260309162312365_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157380/gyungruk/20260514095548293_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159023",
+      "name": "이군수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4105/Hb100159023/gicho/thumbnail.100159023.JPG?ver=2119412",
+      "birth": "19680825",
+      "gender": "남",
+      "age": 57,
+      "job": "성남시의회의원",
+      "edu": [
+        "가천대학교 사회정책대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)더불어민주당 성남시수정구지역위원회 사무국장",
+        "(현)제9대 성남시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 6,321만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "509만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100159023/junkwa/20260508165650247_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100159023/byeonguk/20260514100238743_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100159023/byeonguk/20260514100238839_4.PDF"
+      ],
+      "addr": "경기도 성남시 수정구 논골로53번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100159023/hakruk/20260508165650325_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100159023/gyungruk/20260514100239105_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155762",
+      "name": "안광환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4105/Hb100155762/gicho/thumbnail.100155762.JPG?ver=1997486",
+      "birth": "19670302",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "경원대학교(현 가천대학교)사회정책대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)제7, 8대 성남시의회의원",
+        "(전)성남시 학원연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 7,915만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,367만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100155762/byeonguk/20260514145033549_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100155762/byeonguk/20260514145033654_5.PDF"
+      ],
+      "addr": "경기도 성남시 수정구 산성대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100155762/hakruk/20260507172949607_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100155762/gyungruk/20260514145033986_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164850",
+      "name": "장명숙",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19740130",
+      "gender": "여",
+      "age": 52,
+      "job": "아이비어린이집 원장",
+      "edu": [
+        "경원전문대학(현 가천대학교) 시각디자인과 졸업"
+      ],
+      "career": [
+        "(전)대림어린이집 담임교사",
+        "(현)아이비어린이집 원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158462",
+      "name": "현지환",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4105/Hb100158462/gicho/thumbnail.100158462.JPEG?ver=2012979",
+      "birth": "19801212",
+      "gender": "남",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 생활과학대학 식품영양학과 졸업"
+      ],
+      "career": [
+        "(전)21대 대선 더불어민주당경기도당 선대위 국민참여본부 민주수호위원회",
+        "(현)진보당 성남시수정구지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 504만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "237만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100158462/junkwa/20260512113124567_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100158462/byeonguk/20260514113750262_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100158462/byeonguk/20260514113750350_4.PDF"
+      ],
+      "addr": "경기도 성남시 수정구 수정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100158462/hakruk/20260512113124671_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100158462/gyungruk/20260514113750696_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "안산시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163987",
+      "name": "박은경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100163987/gicho/thumbnail.100163987.JPG?ver=2109840",
+      "birth": "19650924",
+      "gender": "여",
+      "age": 60,
+      "job": "안산시의회의원",
+      "edu": [
+        "전남대학교 사범대학 지리교육과 졸업"
+      ],
+      "career": [
+        "(전)안산시의회 의장",
+        "(전)더불어민주당 경기도당 기초의회원내대표협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,535만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "244만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 단원구 선부광장북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163987/hakruk/20260513115256068_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163987/gyungruk/20260515144657706_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163274",
+      "name": "정택환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100163274/gicho/thumbnail.100163274.JPG?ver=2099136",
+      "birth": "19590816",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "세한대학교 휴먼서비스학과(사회복지상담전공) 졸업"
+      ],
+      "career": [
+        "(전)김명연 국회의원 특별 보좌관",
+        "(현)국민의힘 안산병 당원협의회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "2억 680만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "130만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163274/junkwa/20260430165829145_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163274/byeonguk/20260515110529046_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163274/byeonguk/20260515110529136_4.PDF"
+      ],
+      "addr": "경기도 안산시 단원구 화정천서로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163274/hakruk/20260430165829221_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163274/gyungruk/20260515110529394_7.PDF"
+      ]
+    }
+  ]
+}

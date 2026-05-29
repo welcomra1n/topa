@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "오산시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163370",
+      "name": "전예슬",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4127/Hb100163370/gicho/thumbnail.100163370.JPG?ver=2100316",
+      "birth": "19950601",
+      "gender": "여",
+      "age": 31,
+      "job": "오산시의회의원",
+      "edu": [
+        "서울대학교 행정대학원 졸업(정책학 석사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 정책위원회 부의장",
+        "(현) 더불어민주당 전국청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,604만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "91만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 오산시 대원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100163370/hakruk/20260504143903130_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100163370/gyungruk/20260514110326682_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157574",
+      "name": "남상현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4127/Hb100157574/gicho/thumbnail.100157574.JPG?ver=2115832",
+      "birth": "19820915",
+      "gender": "남",
+      "age": 43,
+      "job": "건설기계임대업",
+      "edu": [
+        "여주대학교 건강운동재활과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 청년네트워킹위원회 수석부위원장",
+        "(현)오산시 장애인체육회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,107만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,331만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100157574/byeonguk/20260514183744667_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100157574/byeonguk/20260514183744695_5.PDF"
+      ],
+      "addr": "경기도 오산시 죽담로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100157574/hakruk/20260309152916158_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100157574/gyungruk/20260514183745076_9.PDF"
+      ]
+    }
+  ]
+}

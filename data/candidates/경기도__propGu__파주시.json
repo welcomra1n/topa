@@ -1,0 +1,114 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "파주시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164961",
+      "name": "김선미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100164961/gicho/thumbnail.100164961.JPG?ver=2115923",
+      "birth": "19670610",
+      "gender": "여",
+      "age": 58,
+      "job": "회사원",
+      "edu": [
+        "서영대학교 소방안전과 2학년 재학중"
+      ],
+      "career": [
+        "(전)더불어민주당 중앙위원회 중앙위원",
+        "(현)(재)파주시호남향우연합회 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 2,617만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,328만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100164961/junkwa/20260514162627491_8.PDF"
+      ],
+      "addr": "경기도 파주시 탄현면 소금쟁이길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100164961/hakruk/20260514162627669_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100164961/gyungruk/20260514162627850_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165440",
+      "name": "오은정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100165440/gicho/thumbnail.100165440.JPG?ver=2120553",
+      "birth": "19810125",
+      "gender": "여",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 지방자치·도시행정전공 석사과정 제1학기 재학중"
+      ],
+      "career": [
+        "(전)국민의힘 경기도당 대변인",
+        "(현)국민의힘 파주시을 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 733만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "367만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 파주시 문산읍 당동1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100165440/hakruk/20260515162740941_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100165440/gyungruk/20260515162741021_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165447",
+      "name": "오유진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100165447/gicho/thumbnail.100165447.JPEG?ver=2123193",
+      "birth": "19731209",
+      "gender": "여",
+      "age": 52,
+      "job": "파주시 여성커뮤니티센터 센터장",
+      "edu": [
+        "서영대학교 경영과(위탁) 졸업(경영전문학사)"
+      ],
+      "career": [
+        "(전)지산중학교 운영위원장",
+        "(현)파주시 여성커뮤니티센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,435만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "350만원",
+        "체납": "340만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 파주시 운정2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100165447/hakruk/20260515163021311_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100165447/gyungruk/20260515163021411_10.PDF"
+      ]
+    }
+  ]
+}

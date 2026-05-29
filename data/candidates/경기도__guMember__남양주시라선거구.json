@@ -1,0 +1,117 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남양주시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162145",
+      "name": "손정자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100162145/gicho/thumbnail.100162145.JPG?ver=2042945",
+      "birth": "19740218",
+      "gender": "여",
+      "age": 52,
+      "job": "남양주시의회 의원",
+      "edu": [
+        "건국대학교 행정대학원 사회복지학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전) 남양주시 오남읍 28리 이장(금호어울림아파트)",
+        "(전) 남양주시 오남읍 주민자치위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,998만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,019만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 남양주시 오남읍 진건오남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162145/hakruk/20260410151810419_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162145/gyungruk/20260513104658223_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162811",
+      "name": "이정애",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100162811/gicho/thumbnail.100162811.JPG?ver=2072660",
+      "birth": "19581010",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(전) 6대 남양주시의회의원 전반기 의장",
+        "(현) 남양주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 6,418만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,503만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162811/junkwa/20260423134139449_1.PDF"
+      ],
+      "addr": "경기도 남양주시 오남읍 진건오남로759번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162811/hakruk/20260423134139556_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162811/gyungruk/20260512170808958_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162481",
+      "name": "백선아",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100162481/gicho/thumbnail.100162481.JPG?ver=2054320",
+      "birth": "19630707",
+      "gender": "여",
+      "age": 62,
+      "job": "국민의힘 경기도당 부위원장",
+      "edu": [
+        "광운대학교 건설법무대학원 건설법무학과 졸업 (법학석사)"
+      ],
+      "career": [
+        "(전) 남양주시의회 산업건설 위원회 위원장",
+        "(전) 남양주시의회 시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "4억 4,398만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,158만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162481/junkwa/20260416182014951_1.PDF"
+      ],
+      "addr": "경기도 남양주시 오남읍 진건오남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162481/hakruk/20260416182015051_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162481/gyungruk/20260516145123053_1.PDF"
+      ]
+    }
+  ]
+}

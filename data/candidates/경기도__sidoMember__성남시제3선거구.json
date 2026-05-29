@@ -1,0 +1,125 @@
+{
+  "electionType": "시·도의원",
+  "district": "성남시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155603",
+      "name": "전석훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100155603/gicho/thumbnail.100155603.JPG?ver=1996718",
+      "birth": "19740731",
+      "gender": "남",
+      "age": 51,
+      "job": "경기도의회의원",
+      "edu": [
+        "경희대학교 공공대학원 정책학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)경기도의회 더불어민주당 대변인",
+        "(현)경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 9,080만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,878만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100155603/byeonguk/20260514171453854_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100155603/byeonguk/20260514171453944_5.PDF"
+      ],
+      "addr": "경기도 성남시 중원구 금상로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100155603/hakruk/20260514171454439_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100155603/gyungruk/20260514171454533_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158213",
+      "name": "모성민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100158213/gicho/thumbnail.100158213.JPG?ver=2011780",
+      "birth": "19870527",
+      "gender": "남",
+      "age": 39,
+      "job": "무직",
+      "edu": [
+        "국제사이버대학교 사회복지학 1년 중퇴(2014.3. ~ 2014.12.)"
+      ],
+      "career": [
+        "(전)성남청년회의소 내무부회장",
+        "(현)중원구 당원협의회 미래세대 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 4,400만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "275만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100158213/junkwa/20260514171015443_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100158213/byeonguk/20260514171014984_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100158213/byeonguk/20260514171015077_4.PDF"
+      ],
+      "addr": "경기도 성남시 중원구 원터로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100158213/hakruk/20260514171015523_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100158213/gyungruk/20260514171015584_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158703",
+      "name": "김병조",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100158703/gicho/thumbnail.100158703.JPG?ver=2014350",
+      "birth": "19810522",
+      "gender": "남",
+      "age": 45,
+      "job": "대여제품방문점검원",
+      "edu": [
+        "경원대학교 인문대학 4학년 제적(00.03.~08.01.)(현 가천대학교)"
+      ],
+      "career": [
+        "(현)민주노총 코웨이 코디코닥지부 경기지역본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,588만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "85만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100158703/byeonguk/20260515115430280_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100158703/byeonguk/20260515115430381_4.PDF"
+      ],
+      "addr": "경기도 성남시 중원구 원터로93번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100158703/hakruk/20260516192324275_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100158703/gyungruk/20260515115430841_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부천시자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157247",
+      "name": "박성균",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100157247/gicho/thumbnail.100157247.JPG?ver=2005800",
+      "birth": "19850617",
+      "gender": "남",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "가톨릭대학교 대학원 사회복지학과 졸업(문학석사)"
+      ],
+      "career": [
+        "(현) 이건태 국회의원 정책특보",
+        "(전) 더불어민주당 중앙당 사회복지특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,511만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "323만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100157247/byeonguk/20260514200006603_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100157247/byeonguk/20260514200006703_5.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 소사로170번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100157247/hakruk/20260513211352069_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100157247/gyungruk/20260514200007105_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161237",
+      "name": "김주삼",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100161237/gicho/thumbnail.100161237.JPG?ver=2032343",
+      "birth": "19620920",
+      "gender": "남",
+      "age": 63,
+      "job": "부천시의회의원",
+      "edu": [
+        "가톨릭대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전) 부천시의회 더불어민주당 대표",
+        "(전) 부천시의회 도시교통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 6,013만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,021만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161237/byeonguk/20260514195345564_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161237/byeonguk/20260514195345622_5.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 소사로102번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161237/hakruk/20260512193608589_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161237/gyungruk/20260514195345971_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158465",
+      "name": "조선미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100158465/gicho/thumbnail.100158465.JPG?ver=2012903",
+      "birth": "19680523",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 법학과 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 부천시병 당원협의회 배가운동본부장",
+        "(현)국민의힘 부천시병 당원협의회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 5,924만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "307만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100158465/junkwa/20260512193713350_1.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 소사로126번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100158465/hakruk/20260512193713400_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100158465/gyungruk/20260515134718429_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162075",
+      "name": "최옥순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100162075/gicho/thumbnail.100162075.JPG?ver=2126007",
+      "birth": "19710409",
+      "gender": "여",
+      "age": 55,
+      "job": "부천시의회의원",
+      "edu": [
+        "숙명여자대학교 문화예술대학원 졸업(예술학석사)"
+      ],
+      "career": [
+        "(전)안산국제비즈니스고등학교 외부강사",
+        "(현)부천시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 4,832만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,995만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 부천시 소사구 경인로304번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100162075/hakruk/20260512193905120_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100162075/gyungruk/20260514200623426_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100163583",
+      "name": "장재영",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100163583/gicho/thumbnail.100163583.JPG?ver=2103256",
+      "birth": "19800408",
+      "gender": "남",
+      "age": 46,
+      "job": "장재영세무회계 대표 회계사",
+      "edu": [
+        "연세대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)부천시장애인체육회 감사",
+        "(현)부천시 지방세심의위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 2,849만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,694만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100163583/junkwa/20260507134342664_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100163583/byeonguk/20260514201329901_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100163583/byeonguk/20260514201330005_5.PDF"
+      ],
+      "addr": "경기도 부천시 오정구 상오정로182번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100163583/hakruk/20260507134342735_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100163583/gyungruk/20260514201330373_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162665",
+      "name": "주보경",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100162665/gicho/thumbnail.100162665.JPEG?ver=2129366",
+      "birth": "19920111",
+      "gender": "여",
+      "age": 34,
+      "job": "프리랜서",
+      "edu": [
+        "계남고등학교 졸업"
+      ],
+      "career": [
+        "(전)멀티노래연습장 운영",
+        "(전)따라사샵 운영"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 부천시 원미구 신흥로22번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100162665/hakruk/20260515170555535_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100162665/gyungruk/20260515170555614_9.PDF"
+      ]
+    }
+  ]
+}

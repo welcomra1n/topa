@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "광명시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160517",
+      "name": "최민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100160517/gicho/thumbnail.100160517.JPEG?ver=2025357",
+      "birth": "19880913",
+      "gender": "남",
+      "age": 37,
+      "job": "경기도의회의원",
+      "edu": [
+        "성균관대학교 국정전문대학원 박사과정 수료(행정학과)"
+      ],
+      "career": [
+        "(전)국회의원 백재현·임오경 비서관 (5급)",
+        "(현)제11대 경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,722만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,209만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100160517/byeonguk/20260513184054659_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100160517/byeonguk/20260513184054760_4.PDF"
+      ],
+      "addr": "경기도 광명시 새터로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100160517/hakruk/20260325114702023_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100160517/gyungruk/20260513184055161_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161131",
+      "name": "이근우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100161131/gicho/thumbnail.100161131.JPG?ver=2030094",
+      "birth": "19650301",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "단국대학교 법과대학 법학과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 광명갑 당원협의회 사무국장",
+        "(현)광명시민봉사회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "1억 6,547만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100161131/junkwa/20260330163940931_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100161131/byeonguk/20260512172142256_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100161131/byeonguk/20260512172142356_4.PDF"
+      ],
+      "addr": "경기도 광명시 덕단이로9번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100161131/hakruk/20260330163941004_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100161131/gyungruk/20260512172142736_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "과천시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157052",
+      "name": "최지희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4123/Hb100157052/gicho/thumbnail.100157052.JPG?ver=2110051",
+      "birth": "19850211",
+      "gender": "여",
+      "age": 41,
+      "job": "개인사업자",
+      "edu": [
+        "순천향대학교 응용과학부 졸업(화학전공)"
+      ],
+      "career": [
+        "(전)과천율목초등학교 운영위원장",
+        "(현)대통령직속기구 민주평화통일자문회의 과천시협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,678만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,507만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 과천시 과천대로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100157052/hakruk/20260514114113708_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100157052/gyungruk/20260514114113788_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163190",
+      "name": "임지웅",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4123/Hb100163190/gicho/thumbnail.100163190.JPG?ver=2098228",
+      "birth": "19900306",
+      "gender": "남",
+      "age": 36,
+      "job": "정당인",
+      "edu": [
+        "캘리포니아 주립대학교 샌버나디노 캠퍼스 문학사 졸업(마케팅 전공, 2010.3~2014.12)"
+      ],
+      "career": [
+        "(현) 더불어민주당 의왕시과천시지역위원회 청년위원장",
+        "(전) 과천시 명예청년시장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 8,868만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,529만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100163190/byeonguk/20260514110716100_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100163190/byeonguk/20260514110716200_5.PDF"
+      ],
+      "addr": "경기도 과천시 향촌6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100163190/hakruk/20260514111453212_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100163190/gyungruk/20260514110716419_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160307",
+      "name": "지태훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4123/Hb100160307/gicho/thumbnail.100160307.JPEG?ver=2023199",
+      "birth": "19891012",
+      "gender": "남",
+      "age": 36,
+      "job": "행정사",
+      "edu": [
+        "여의도고등학교 졸업"
+      ],
+      "career": [
+        "(현) 대한행정사회 이사",
+        "(현) 과천시규제개혁위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 8,963만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,375만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100160307/byeonguk/20260514101048646_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100160307/byeonguk/20260514101048736_6.PDF"
+      ],
+      "addr": "경기도 과천시 과천대로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100160307/hakruk/20260324160333758_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100160307/gyungruk/20260514101049107_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162691",
+      "name": "황선희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4123/Hb100162691/gicho/thumbnail.100162691.JPG?ver=2066325",
+      "birth": "19700509",
+      "gender": "여",
+      "age": 56,
+      "job": "과천시의회의원",
+      "edu": [
+        "고려대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현) 과천시의회 부의장",
+        "(현) 국민의힘 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 1,911만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 5,344만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 과천시 별양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100162691/hakruk/20260421180237618_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100162691/gyungruk/20260514114812803_6.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "안성시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154919",
+      "name": "백승기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4138/Hb100154919/gicho/thumbnail.100154919.JPG?ver=1994329",
+      "birth": "19621106",
+      "gender": "남",
+      "age": 63,
+      "job": "무직",
+      "edu": [
+        "한경대학교 융합레포츠학과 졸업"
+      ],
+      "career": [
+        "(전) 제 10대 경기도의회의원",
+        "(전) 제 11대 경기도의회의장 비서실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 9,559만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,916만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100154919/junkwa/20260220181949580_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100154919/byeonguk/20260514182214378_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100154919/byeonguk/20260514182214456_7.PDF"
+      ],
+      "addr": "경기도 안성시 죽산면 죽산초교길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100154919/hakruk/20260220181739210_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100154919/gyungruk/20260514182214840_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154946",
+      "name": "윤성환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4138/Hb100154946/gicho/thumbnail.100154946.JPG?ver=1994332",
+      "birth": "19810528",
+      "gender": "남",
+      "age": 45,
+      "job": "자영업",
+      "edu": [
+        "네브라스카 주립대학교 경영학 학사 (2001.09 ~ 2009.12)"
+      ],
+      "career": [
+        "(전) 국민의힘 중앙위원회 청년분과위원장",
+        "(현) 안성시골프협회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 5,357만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7억 417만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100154946/byeonguk/20260515154900948_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100154946/byeonguk/20260515154901018_2.PDF"
+      ],
+      "addr": "경기도 안성시 보개면 서동대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100154946/hakruk/20260220181755826_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100154946/gyungruk/20260515154901416_6.PDF"
+      ]
+    }
+  ]
+}

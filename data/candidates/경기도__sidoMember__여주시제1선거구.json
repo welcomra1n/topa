@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "여주시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156755",
+      "name": "김동현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4133/Hb100156755/gicho/thumbnail.100156755.JPEG?ver=2003127",
+      "birth": "19790523",
+      "gender": "남",
+      "age": 47,
+      "job": "주식회사 세종투어 대표이사",
+      "edu": [
+        "중원대학교 한국어교육문화학과 졸업"
+      ],
+      "career": [
+        "(전)세종고등학교 학교운영위원회 위원장",
+        "(현)한국청소년육성회 여주지구회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "18억 1,524만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,403만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100156755/junkwa/20260303105409602_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100156755/byeonguk/20260514104806638_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100156755/byeonguk/20260514104806729_6.PDF"
+      ],
+      "addr": "경기도 여주시 세종로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100156755/hakruk/20260303105409752_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100156755/gyungruk/20260514130752224_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162424",
+      "name": "서광범",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4133/Hb100162424/gicho/thumbnail.100162424.JPG?ver=2052349",
+      "birth": "19640225",
+      "gender": "남",
+      "age": 62,
+      "job": "경기도의회의원",
+      "edu": [
+        "건국대학교 농학과 졸업"
+      ],
+      "career": [
+        "(전)여주시의회 부의장",
+        "(현)경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 3,623만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,567만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100162424/junkwa/20260415170151948_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100162424/byeonguk/20260514102648937_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100162424/byeonguk/20260514102649038_6.PDF"
+      ],
+      "addr": "경기도 여주시 가남읍 양화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100162424/hakruk/20260415170152043_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100162424/gyungruk/20260514130818128_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안산시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158386",
+      "name": "안두회",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100158386/gicho/thumbnail.100158386.JPG?ver=2012629",
+      "birth": "19830115",
+      "gender": "남",
+      "age": 43,
+      "job": "스포츠센터 대표",
+      "edu": [
+        "용인대학교 체육학사 (체육전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 안산시병지역위원회 청년위원장",
+        "(현)더불어민주당 중앙당 중앙위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8,695만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100158386/junkwa/20260506210241146_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100158386/byeonguk/20260515134029124_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100158386/byeonguk/20260515134029214_4.PDF"
+      ],
+      "addr": "경기도 안산시 단원구 달미로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100158386/hakruk/20260506210241237_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100158386/gyungruk/20260515134029513_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162220",
+      "name": "김재국",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100162220/gicho/thumbnail.100162220.JPG?ver=2044957",
+      "birth": "19640102",
+      "gender": "남",
+      "age": 62,
+      "job": "안산시의회의원",
+      "edu": [
+        "아주대학교 공공정책대학원 행정학과 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(전)제20대 김명연국회의원 4급 보좌관",
+        "(현)안산시의회부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 7,617만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,696만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100162220/junkwa/20260506210421586_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100162220/byeonguk/20260515134458106_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100162220/byeonguk/20260515134458208_6.PDF"
+      ],
+      "addr": "경기도 안산시 단원구 선부광장북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100162220/hakruk/20260506210421677_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100162220/gyungruk/20260515134458553_10.PDF"
+      ]
+    }
+  ]
+}

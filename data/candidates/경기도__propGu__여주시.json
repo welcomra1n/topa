@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "여주시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164655",
+      "name": "이혜원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4133/Hb100164655/gicho/thumbnail.100164655.JPG?ver=2113722",
+      "birth": "19970125",
+      "gender": "여",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "광운대학교 자산관리학과 졸업 예정"
+      ],
+      "career": [
+        "(현)더불어민주당 여주양평지역위원회 여주사무차장",
+        "(현)민주평화통일자문회의 여주시협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,092만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "29만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 여주시 여양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100164655/hakruk/20260514125745875_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100164655/gyungruk/20260514125745956_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165481",
+      "name": "정희라",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4133/Hb100165481/gicho/thumbnail.100165481.JPG?ver=2121484",
+      "birth": "19900421",
+      "gender": "여",
+      "age": 36,
+      "job": "여주대학교 조교수",
+      "edu": [
+        "연세대학교 대학원 수료(보건행정학 박사과정)"
+      ],
+      "career": [
+        "(현)여주대학교 지방자치행정과 학과장",
+        "(현)국민의힘 경기도당 여성정책기획위원회 여주양평지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "131만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 여주시 여흥로172번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100165481/hakruk/20260514202908286_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4133/Hb100165481/gyungruk/20260514202908376_10.PDF"
+      ]
+    }
+  ]
+}

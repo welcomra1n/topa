@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "성남시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154490",
+      "name": "이창임",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100154490/gicho/thumbnail.100154490.JPG?ver=1992165",
+      "birth": "19730813",
+      "gender": "남",
+      "age": 52,
+      "job": "변호사",
+      "edu": [
+        "성균관대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전)삼성E&A 주식회사 Compliance 팀장",
+        "(현)법무법인 은율 변호사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 2,652만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 3,610만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100154490/byeonguk/20260513190554972_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100154490/byeonguk/20260513190555076_6.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 정자일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100154490/hakruk/20260513190555556_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100154490/gyungruk/20260513190555654_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158833",
+      "name": "정용한",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100158833/gicho/thumbnail.100158833.JPG?ver=2015008",
+      "birth": "19720601",
+      "gender": "남",
+      "age": 54,
+      "job": "성남시의회의원",
+      "edu": [
+        "명지대학교 대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)국민의힘 경기도당 조직총괄본부 사무국장",
+        "(현)성남시의회 국민의힘협의회 대표의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 708만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "234만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158833/junkwa/20260514132852894_10.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158833/byeonguk/20260514132852394_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158833/byeonguk/20260514132852494_6.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 느티로69번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158833/hakruk/20260514132852994_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100158833/gyungruk/20260514132853083_12.PDF"
+      ]
+    }
+  ]
+}

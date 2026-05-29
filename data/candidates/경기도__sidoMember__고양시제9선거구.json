@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "고양시제9선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156534",
+      "name": "이기대",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4121/Hb100156534/gicho/thumbnail.100156534.JPG?ver=2002066",
+      "birth": "19860503",
+      "gender": "남",
+      "age": 40,
+      "job": "사회연대경제 활동가",
+      "edu": [
+        "한양대학교 공공정책대학원 졸업［시민사회학 석사(사회적임팩트)］"
+      ],
+      "career": [
+        "(현)더불어민주당 고양시병 이기헌 국회의원 청년 특보",
+        "(현)사단법인 한국사회연대경제 정책제도개선위원회 총괄위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,838만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,069만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100156534/byeonguk/20260514130424960_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100156534/byeonguk/20260514130425057_5.PDF"
+      ],
+      "addr": "경기도 고양시 일산동구 풍산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100156534/hakruk/20260227110910695_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100156534/gyungruk/20260514130425426_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161587",
+      "name": "김수환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4121/Hb100161587/gicho/thumbnail.100161587.JPG?ver=2035815",
+      "birth": "19680101",
+      "gender": "남",
+      "age": 58,
+      "job": "호원대학교 실용음악학부 시간강사",
+      "edu": [
+        "동국대학교 행정대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전) 제8대 고양시의회의원",
+        "(전) 국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 8,228만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,234만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100161587/junkwa/20260403162330478_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100161587/byeonguk/20260514162639189_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100161587/byeonguk/20260514162639268_4.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 무원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100161587/hakruk/20260403162330573_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100161587/gyungruk/20260514162639610_8.PDF"
+      ]
+    }
+  ]
+}

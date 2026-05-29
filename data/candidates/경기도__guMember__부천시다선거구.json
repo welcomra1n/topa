@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부천시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154606",
+      "name": "이강일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100154606/gicho/thumbnail.100154606.JPG?ver=2131306",
+      "birth": "19781025",
+      "gender": "남",
+      "age": 47,
+      "job": "위드파트너스 대표",
+      "edu": [
+        "한성대학교 산업및기계시스템공학부 졸업(기계시스템공학전공)"
+      ],
+      "career": [
+        "(현)더불어민주당  전략기획위원회 부위원장 ",
+        "(전)중동 팰리스카운티아파트 입주자대표회의 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 57만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,759만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100154606/byeonguk/20260514170637172_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100154606/byeonguk/20260514170637204_2.PDF"
+      ],
+      "addr": "경기도 부천시 원미구 중동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100154606/hakruk/20260513195448145_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100154606/gyungruk/20260513195448233_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159945",
+      "name": "임은분",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100159945/gicho/thumbnail.100159945.JPG?ver=2020094",
+      "birth": "19590608",
+      "gender": "여",
+      "age": 66,
+      "job": "부천시의회의원",
+      "edu": [
+        "연세대학교 행정대학원 석사과정 제2학기 재적"
+      ],
+      "career": [
+        "(현)부천시의회의원(재선)",
+        "(전)부천시의회 재정문화위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "20억 8,726만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,799만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100159945/junkwa/20260514163751825_9.PDF"
+      ],
+      "addr": "경기도 부천시 원미구 중동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100159945/hakruk/20260514163751885_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100159945/gyungruk/20260514163751924_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159083",
+      "name": "김미자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100159083/gicho/thumbnail.100159083.JPG?ver=2015883",
+      "birth": "19630110",
+      "gender": "여",
+      "age": 63,
+      "job": "부천시의회의원",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현)부천시의회의원(예산결산특별위원회 부위원장)",
+        "(전)부천시의회 국민의힘 대표의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,265만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "464만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 부천시 원미구 계남로242번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100159083/hakruk/20260513142817497_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100159083/gyungruk/20260513142817578_12.PDF"
+      ]
+    }
+  ]
+}

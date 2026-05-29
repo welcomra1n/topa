@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "수원시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161313",
+      "name": "박옥분",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4101/Hb100161313/gicho/thumbnail.100161313.JPG?ver=2032442",
+      "birth": "19660924",
+      "gender": "여",
+      "age": 59,
+      "job": "경기도의원",
+      "edu": [
+        "경기대학교 정치전문대학원 공공정책학과 졸업(행정학박사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 경기도당 대변인",
+        "(전) 경기도의회 여성가족평생교육위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 4,387만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,277만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 장안구 이목로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100161313/hakruk/20260401101927787_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100161313/gyungruk/20260514103003033_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163351",
+      "name": "남택호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4101/Hb100163351/gicho/thumbnail.100163351.JPG?ver=2100211",
+      "birth": "19780325",
+      "gender": "남",
+      "age": 48,
+      "job": "폴러스타커피 수원지사장",
+      "edu": [
+        "단국대학교 대학원 경영학과 졸업 (경영학박사)"
+      ],
+      "career": [
+        "(현)법무부 수원보호관찰소협의회 운영위원",
+        "(현)경기도장애인역도연맹 윤리위원회위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "10억 2,018만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,204만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100163351/junkwa/20260504132358129_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100163351/byeonguk/20260515152354201_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100163351/byeonguk/20260515152354280_5.PDF"
+      ],
+      "addr": "경기도 수원시 장안구 경수대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100163351/hakruk/20260504132358231_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100163351/gyungruk/20260515152354601_9.PDF"
+      ]
+    }
+  ]
+}

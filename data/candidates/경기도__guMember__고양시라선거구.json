@@ -1,0 +1,150 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고양시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162957",
+      "name": "이해림",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100162957/gicho/thumbnail.100162957.JPG?ver=2081928",
+      "birth": "19670121",
+      "gender": "여",
+      "age": 59,
+      "job": "제9대고양시의회의원",
+      "edu": [
+        "고려대학교 의과대학 간호학과 졸업"
+      ],
+      "career": [
+        "(전)고양시의회 건설교통위원회 부위원장",
+        "(현)고양시의회 환경경제위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 3,267만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "435만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 덕양구 지도로103번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100162957/hakruk/20260515133333920_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100162957/gyungruk/20260515111446765_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156752",
+      "name": "박종권",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100156752/gicho/thumbnail.100156752.JPG?ver=2003099",
+      "birth": "19660125",
+      "gender": "남",
+      "age": 60,
+      "job": "고양미래도시연구소 소장",
+      "edu": [
+        "한양대학교 환경대학원 졸업(도시계획학 석사)"
+      ],
+      "career": [
+        "(전)더불어민주당 고양시(을) 지역위원회 사회적경제위원장",
+        "(현)고양미래도시연구소 소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 1,015만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,828만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100156752/byeonguk/20260515143440510_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100156752/byeonguk/20260515143440582_4.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 토당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100156752/hakruk/20260515134854844_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100156752/gyungruk/20260515143440819_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162987",
+      "name": "장예선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100162987/gicho/thumbnail.100162987.JPG?ver=2098023",
+      "birth": "19730205",
+      "gender": "여",
+      "age": 53,
+      "job": "제9대 고양시의회의원",
+      "edu": [
+        "한양대학교 대학원 박사과정 수료(법정책전공)"
+      ],
+      "career": [
+        "(전)국민의힘 고양시의회 대표의원",
+        "(현)제9대 고양시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 1,889만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "217만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 덕양구 호수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100162987/hakruk/20260515134808049_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100162987/gyungruk/20260515110216068_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162751",
+      "name": "김미경",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100162751/gicho/thumbnail.100162751.JPG?ver=2069275",
+      "birth": "19600815",
+      "gender": "여",
+      "age": 65,
+      "job": "고양시의회의원",
+      "edu": [
+        "중부대학교 휴먼텍대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)제9대 고양시의회 후반기 건설교통위원장",
+        "(현)제9대 고양시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "36억 9,219만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,247만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산동구 강석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100162751/hakruk/20260515132738084_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100162751/gyungruk/20260515150625526_10.PDF"
+      ]
+    }
+  ]
+}

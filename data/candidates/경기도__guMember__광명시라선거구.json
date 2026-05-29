@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "광명시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155920",
+      "name": "박태영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100155920/gicho/thumbnail.100155920.JPG?ver=1998650",
+      "birth": "19870518",
+      "gender": "남",
+      "age": 39,
+      "job": "자영업자",
+      "edu": [
+        "단국대학교 경영학부 졸업(경영학 전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 광명시을 지역위원회 청년위원회 위원장",
+        "(현)더불어민주당 경기도당 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,808만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "558만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100155920/byeonguk/20260514152215029_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100155920/byeonguk/20260514152215108_4.PDF"
+      ],
+      "addr": "경기도 광명시 양지로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100155920/hakruk/20260224134147357_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100155920/gyungruk/20260514152215522_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154500",
+      "name": "최아름",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100154500/gicho/thumbnail.100154500.JPG?ver=1991255",
+      "birth": "19760301",
+      "gender": "여",
+      "age": 50,
+      "job": "사회복지사",
+      "edu": [
+        "성공회대학교 시민사회복지대학원 졸업 (사회복지학석사)"
+      ],
+      "career": [
+        "(전)소하노인종합복지관 사업부장",
+        "(전)연성대학교 사회복지학과 겸임조교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 3,507만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,549만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광명시 소하로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100154500/hakruk/20260220134444604_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100154500/gyungruk/20260513102331097_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156537",
+      "name": "김도연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100156537/gicho/thumbnail.100156537.JPG?ver=2001941",
+      "birth": "19650321",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)광명시청 공무원",
+        "(현)국민의힘 광명시을 당원협의회 여성정책위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 7,113만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,599만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100156537/junkwa/20260227102846115_1.PDF"
+      ],
+      "addr": "경기도 광명시 소하로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100156537/hakruk/20260227102846253_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100156537/gyungruk/20260513185305010_10.PDF"
+      ]
+    }
+  ]
+}

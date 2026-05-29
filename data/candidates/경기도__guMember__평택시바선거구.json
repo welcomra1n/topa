@@ -1,0 +1,199 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "평택시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156061",
+      "name": "류정화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100156061/gicho/thumbnail.100156061.JPG?ver=1999354",
+      "birth": "19831001",
+      "gender": "여",
+      "age": 42,
+      "job": "평택시의원",
+      "edu": [
+        "경기대학교 경영학사"
+      ],
+      "career": [
+        "(현)평택시의회의원",
+        "(현)더불어민주당 평택을지역위원회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,243만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,864만원",
+        "체납": "538만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 평택시 포승읍 여술로43번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100156061/hakruk/20260224174723438_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100156061/gyungruk/20260515160804603_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155726",
+      "name": "이학섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100155726/gicho/thumbnail.100155726.JPG?ver=1997310",
+      "birth": "19670817",
+      "gender": "남",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "한남대학교 토목공학과 졸업"
+      ],
+      "career": [
+        "(현)민주당중앙당 을지키는 민생실천위원회 부위원장",
+        "(전)국제로타리글럽 3750지구 총재특별대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 2,073만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 3,036만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155726/junkwa/20260223165052612_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155726/byeonguk/20260515155649537_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155726/byeonguk/20260515155649593_6.PDF"
+      ],
+      "addr": "경기도 평택시 청북읍 안청로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155726/hakruk/20260223165113505_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100155726/gyungruk/20260515155649971_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157199",
+      "name": "한윤섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100157199/gicho/thumbnail.100157199.JPG?ver=2005490",
+      "birth": "19740826",
+      "gender": "남",
+      "age": 51,
+      "job": "현대전기 대표",
+      "edu": [
+        "한국방송통신대학교 경영학과1학년 재학중"
+      ],
+      "career": [
+        "(전)안중청년회의소 JCI회장",
+        "(현)서평택발전협의회 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 2,549만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "281만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100157199/junkwa/20260305141948205_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100157199/byeonguk/20260515141345253_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100157199/byeonguk/20260515141345292_5.PDF"
+      ],
+      "addr": "경기도 평택시 안중읍 안중로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100157199/hakruk/20260305143817048_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100157199/gyungruk/20260515141345664_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156866",
+      "name": "정윤서",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100156866/gicho/thumbnail.100156866.JPG?ver=2004303",
+      "birth": "19770217",
+      "gender": "여",
+      "age": 49,
+      "job": "남서울대학교 교양대학 겸임교수",
+      "edu": [
+        "수원대학교 일반대학원 졸업(문학박사)"
+      ],
+      "career": [
+        "(현)평택여자고등학교 총동문회 회장",
+        "(현)평택시문화재단 비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 7,159만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,944만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 평택시 안중읍 송담1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100156866/hakruk/20260303165202077_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100156866/gyungruk/20260515172621892_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163146",
+      "name": "최용",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100163146/gicho/thumbnail.100163146.JPEG?ver=2097685",
+      "birth": "19831227",
+      "gender": "남",
+      "age": 42,
+      "job": "자유와혁신 중앙당 과장",
+      "edu": [
+        "동국대학교 국제통상학과 4학년 제적(2003.3~2011.8)"
+      ],
+      "career": [
+        "(전)대학입시 수학강사",
+        "(현)자유와혁신 중앙당 과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,345만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,047만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100163146/byeonguk/20260515210213011_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100163146/byeonguk/20260515210213110_4.PDF"
+      ],
+      "addr": "경기도 평택시 안중읍 안중로117번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100163146/hakruk/20260429113939429_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100163146/gyungruk/20260515210213415_7.PDF"
+      ]
+    }
+  ]
+}

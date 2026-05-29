@@ -1,0 +1,115 @@
+{
+  "electionType": "시·도의원",
+  "district": "군포시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162922",
+      "name": "성복임",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100162922/gicho/thumbnail.100162922.JPG?ver=2077087",
+      "birth": "19690708",
+      "gender": "여",
+      "age": 56,
+      "job": "정치인",
+      "edu": [
+        "아주대학교 공공정책대학원 행정학과 석사과정 재학중"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)이학영국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,519만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,574만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 군포시 송부로96번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162922/hakruk/20260506113616264_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162922/gyungruk/20260514151159570_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163453",
+      "name": "임현아",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100163453/gicho/thumbnail.100163453.JPG?ver=2101043",
+      "birth": "20041129",
+      "gender": "여",
+      "age": 21,
+      "job": "대학생",
+      "edu": [
+        "대림대학교 스포츠재활학부 3학년 재학 중"
+      ],
+      "career": [
+        "(현)국민의힘 중앙위원회  체육분과 위원",
+        "(현)국민의힘 군포시 당원협의회 차세대여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,114만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,463만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 군포시 금재로35번안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163453/hakruk/20260504175724618_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163453/gyungruk/20260515134125809_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162474",
+      "name": "조성범",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100162474/gicho/thumbnail.100162474.JPG?ver=2054225",
+      "birth": "19670525",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "총신대학(현 총신대학교) 종교교육과 졸업"
+      ],
+      "career": [
+        "(현)자유와혁신 경기도당위원장",
+        "(현)군포제일교회 성도"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,301만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,855만원",
+        "체납": "39만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162474/byeonguk/20260515155546788_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162474/byeonguk/20260515155546847_2.PDF"
+      ],
+      "addr": "경기도 군포시 군포로719번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162474/hakruk/20260416152334745_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100162474/gyungruk/20260514164517510_1.PDF"
+      ]
+    }
+  ]
+}

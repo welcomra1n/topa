@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "파주시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155476",
+      "name": "손희정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100155476/gicho/thumbnail.100155476.JPEG?ver=1995896",
+      "birth": "19671020",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "숭실대학교 대학원 회계학과 졸업(경영학박사)"
+      ],
+      "career": [
+        "(전)제10대 경기도의회 의원",
+        "(전)제 6대 파주시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,932만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,019만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 파주시 해솔로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155476/hakruk/20260223112121763_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155476/gyungruk/20260514175909715_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157123",
+      "name": "김광선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100157123/gicho/thumbnail.100157123.JPG?ver=2004918",
+      "birth": "19530319",
+      "gender": "남",
+      "age": 73,
+      "job": "정당인",
+      "edu": [
+        "강남대학교 사회복지전문대학원 졸업(사회복지학박사)"
+      ],
+      "career": [
+        "(전)GTX·3호선 파주출발범시민추진단장",
+        "(전)경기도의회의원(3선)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 1,816만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,146만원",
+        "체납": "317만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100157123/junkwa/20260304171009302_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100157123/byeonguk/20260514163542219_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100157123/byeonguk/20260514163542319_5.PDF"
+      ],
+      "addr": "경기도 파주시 파평면 파평산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100157123/hakruk/20260304171009461_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100157123/gyungruk/20260514163542639_9.PDF"
+      ]
+    }
+  ]
+}

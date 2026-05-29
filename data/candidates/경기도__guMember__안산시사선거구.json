@@ -1,0 +1,153 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안산시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163620",
+      "name": "박은정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100163620/gicho/thumbnail.100163620.JPG?ver=2103647",
+      "birth": "19720802",
+      "gender": "여",
+      "age": 53,
+      "job": "안산시의회의원",
+      "edu": [
+        "국제사이버대학교 상담심리학과 졸업"
+      ],
+      "career": [
+        "(현)안산시의회의원",
+        "(현)더불어민주당 안산시병 여성위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,518만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,138만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 단원구 원선1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163620/hakruk/20260507165345102_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163620/gyungruk/20260516171144242_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163607",
+      "name": "이진분",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100163607/gicho/thumbnail.100163607.JPG?ver=2103547",
+      "birth": "19550824",
+      "gender": "여",
+      "age": 70,
+      "job": "안산시의회의원",
+      "edu": [
+        "행정학사(사회복지학 전공)"
+      ],
+      "career": [
+        "(전)안산시의회부의장",
+        "(현)안산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 5,637만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,115만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 단원구 원일1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163607/hakruk/20260507154944824_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163607/gyungruk/20260515143758647_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162655",
+      "name": "빈호준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100162655/gicho/thumbnail.100162655.JPG?ver=2062487",
+      "birth": "19791212",
+      "gender": "남",
+      "age": 46,
+      "job": "현대자동차 단원대리점 과장",
+      "edu": [
+        "한국방송통신대학교 경영학과 3학년 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 중앙위원회 문화관광 부위원장",
+        "(현)국민의힘 경기도당 홍보위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,980만원",
+        "체납": "2,773만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100162655/junkwa/20260506210546063_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100162655/byeonguk/20260515162028648_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100162655/byeonguk/20260515162028734_4.PDF"
+      ],
+      "addr": "경기도 안산시 단원구 신길로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100162655/hakruk/20260506210546159_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100162655/gyungruk/20260515162029064_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156054",
+      "name": "정세경",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100156054/gicho/thumbnail.100156054.JPG?ver=1999225",
+      "birth": "19691230",
+      "gender": "여",
+      "age": 56,
+      "job": "회사원",
+      "edu": [
+        "선일여자고등학교 졸업"
+      ],
+      "career": [
+        "(현)안산8차푸르지오아파트 입주자대표회의회장",
+        "(현)안산시워킹스쿨버스조례제정추진위 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,836만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,159만원",
+        "체납": "58만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 단원구 원초로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100156054/hakruk/20260506210719698_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100156054/gyungruk/20260515161602217_8.PDF"
+      ]
+    }
+  ]
+}

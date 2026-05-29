@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "의왕시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156889",
+      "name": "박근철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4124/Hb100156889/gicho/thumbnail.100156889.JPG?ver=2003584",
+      "birth": "19671117",
+      "gender": "남",
+      "age": 58,
+      "job": "더불어민주당 당대표 특별보좌역 정무특보",
+      "edu": [
+        "경기대학교 대학원 수료 (행정학박사과정)"
+      ],
+      "career": [
+        "(전) 제9, 10대 경기도의회 의원",
+        "(전) 한신대학교 초빙교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 9,470만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "226만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100156889/byeonguk/20260513221907799_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100156889/byeonguk/20260513221907900_6.PDF"
+      ],
+      "addr": "경기도 의왕시 시청1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100156889/hakruk/20260303155755765_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100156889/gyungruk/20260513221908299_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161229",
+      "name": "김영기",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4124/Hb100161229/gicho/thumbnail.100161229.JPG?ver=2031105",
+      "birth": "19620918",
+      "gender": "남",
+      "age": 63,
+      "job": "경기도의회의원",
+      "edu": [
+        "서울대학교 수의학과 졸업"
+      ],
+      "career": [
+        "(현) 대한수의사회 부회장",
+        "(전) CJ제일제당 pet food 팀장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 7,275만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,201만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100161229/junkwa/20260514153444198_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100161229/byeonguk/20260513221512534_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100161229/byeonguk/20260513221512633_5.PDF"
+      ],
+      "addr": "경기도 의왕시 오매기가운데말길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100161229/hakruk/20260514153444305_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100161229/gyungruk/20260513221513030_9.PDF"
+      ]
+    }
+  ]
+}

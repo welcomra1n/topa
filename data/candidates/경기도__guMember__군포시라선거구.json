@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "군포시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158054",
+      "name": "정해동",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100158054/gicho/thumbnail.100158054.JPG?ver=2010868",
+      "birth": "19800527",
+      "gender": "남",
+      "age": 46,
+      "job": "(주)쓰리웨이트랜스 대표이사",
+      "edu": [
+        "수원대학교 운동기능학과 2년 제적(2000.3.~2005.10.)"
+      ],
+      "career": [
+        "(현)더불어민주당 군포시지역위원회 청년위원장",
+        "(현)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 6,395만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,535만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100158054/junkwa/20260312160711039_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100158054/byeonguk/20260514145950291_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100158054/byeonguk/20260514145950393_6.PDF"
+      ],
+      "addr": "경기도 군포시 번영로550번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100158054/hakruk/20260312160711261_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100158054/gyungruk/20260514145950733_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163977",
+      "name": "박상현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100163977/gicho/thumbnail.100163977.JPEG?ver=2110020",
+      "birth": "19940222",
+      "gender": "남",
+      "age": 32,
+      "job": "군포시의회 의원",
+      "edu": [
+        "연세대학교 국제학대학원 국제통상경영전공 졸업 (국제학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 중앙위원회 청년분과 위원장",
+        "(현)국민의힘 중앙청년위원회 과학기술정책분과 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,356만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163977/byeonguk/20260514171640349_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163977/byeonguk/20260514171640397_4.PDF"
+      ],
+      "addr": "경기도 군포시 산본로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163977/hakruk/20260514171640765_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163977/gyungruk/20260514171640865_9.PDF"
+      ]
+    }
+  ]
+}

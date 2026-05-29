@@ -1,0 +1,86 @@
+{
+  "electionType": "시·도의원",
+  "district": "안산시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158055",
+      "name": "김동규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4118/Hb100158055/gicho/thumbnail.100158055.JPG?ver=2010821",
+      "birth": "19671205",
+      "gender": "남",
+      "age": 58,
+      "job": "경기도의회의원",
+      "edu": [
+        "한양대학교 기업경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)경기도의회 더불어민주당 정책위원장",
+        "(전)안산시의회 의장(제8대 전반기 의장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 5,405만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "405만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100158055/junkwa/20260312154620487_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100158055/byeonguk/20260514190416735_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100158055/byeonguk/20260514190416851_6.PDF"
+      ],
+      "addr": "경기도 안산시 상록구 감골2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100158055/hakruk/20260312154620609_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100158055/gyungruk/20260514190417117_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165416",
+      "name": "이옥례",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4118/Hb100165416/gicho/thumbnail.100165416.JPG?ver=2121215",
+      "birth": "19631116",
+      "gender": "여",
+      "age": 62,
+      "job": "우리어린이집 원장",
+      "edu": [
+        "강서대학교 대학원 상담복지신학과 상담심리학전공 졸업(철학박사)"
+      ],
+      "career": [
+        "(전)안산시어린이집연합회 회장",
+        "(현)국민의힘 경기도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "16억 1,499만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 7,908만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100165416/junkwa/20260514183642004_9.PDF"
+      ],
+      "addr": "경기도 안산시 상록구 반석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100165416/hakruk/20260514183642103_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100165416/gyungruk/20260514183642192_11.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "광명시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154585",
+      "name": "유종상",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100154585/gicho/thumbnail.100154585.JPEG?ver=1991566",
+      "birth": "19670826",
+      "gender": "남",
+      "age": 58,
+      "job": "경기도의회의원",
+      "edu": [
+        "한국방송통신대학교 생활체육지도과 4학년 재학중"
+      ],
+      "career": [
+        "(전)일본대사관 행정원",
+        "(현)경기도의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "13억 9,631만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,644만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100154585/junkwa/20260220135318869_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100154585/byeonguk/20260514100341180_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100154585/byeonguk/20260514100341269_5.PDF"
+      ],
+      "addr": "경기도 광명시 사성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100154585/hakruk/20260220135319037_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100154585/gyungruk/20260514100341644_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162563",
+      "name": "이지석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100162563/gicho/thumbnail.100162563.JPG?ver=2057498",
+      "birth": "19620815",
+      "gender": "남",
+      "age": 63,
+      "job": "정치인",
+      "edu": [
+        "서정대학교 사회복지행정과 졸업"
+      ],
+      "career": [
+        "(현) 제9대 광명시의회 의장 ",
+        "(현) 경기도 시·군의회의장협의회 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 1,877만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "617만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100162563/junkwa/20260417172826194_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100162563/byeonguk/20260514100952375_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100162563/byeonguk/20260514100952467_4.PDF"
+      ],
+      "addr": "경기도 광명시 철산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100162563/hakruk/20260417172826283_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100162563/gyungruk/20260514100952690_7.PDF"
+      ]
+    }
+  ]
+}

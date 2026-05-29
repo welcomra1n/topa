@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "수원시제10선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157744",
+      "name": "조명자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100157744/gicho/thumbnail.100157744.JPG?ver=2008926",
+      "birth": "19660520",
+      "gender": "여",
+      "age": 60,
+      "job": "동남보건대 외래강사",
+      "edu": [
+        "호서대학교 대학원 졸업(철학박사)"
+      ],
+      "career": [
+        "(전)수원특례시의회 의장",
+        "(현)동남보건대 외래강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 5,482만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,259만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 권선구 경수대로261번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100157744/hakruk/20260515174457756_3.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100157744/gyungruk/20260514175224177_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160345",
+      "name": "이애형",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100160345/gicho/thumbnail.100160345.JPG?ver=2022918",
+      "birth": "19620505",
+      "gender": "여",
+      "age": 64,
+      "job": "경기도의회의원",
+      "edu": [
+        "아주대학교 글로벌제약임상대학원 졸업(약학석사)"
+      ],
+      "career": [
+        "(현)경기도의회 의원",
+        "(현)홈케어생명약국 약사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "51억 12만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4억 9,421만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 권선구 새터로23번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100160345/hakruk/20260324150923125_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100160345/gyungruk/20260514105151211_11.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안산시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163588",
+      "name": "이상우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100163588/gicho/thumbnail.100163588.JPG?ver=2103361",
+      "birth": "19690813",
+      "gender": "남",
+      "age": 56,
+      "job": "동화지앤피주식회사 직원",
+      "edu": [
+        "디지털서울문화예술대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)동화지앤피노동조합 위원장",
+        "(현)은하수청구상가관리단 관리인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 7,406만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,186만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163588/byeonguk/20260515133157413_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163588/byeonguk/20260515133157493_4.PDF"
+      ],
+      "addr": "경기도 안산시 상록구 석삼말로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163588/hakruk/20260507141636733_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163588/gyungruk/20260515133157655_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164968",
+      "name": "최진호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100164968/gicho/thumbnail.100164968.JPG?ver=2118577",
+      "birth": "19901119",
+      "gender": "남",
+      "age": 35,
+      "job": "안산시의회의원",
+      "edu": [
+        "건국대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)제9대 안산시의회 전반기 기획행정위원회 위원",
+        "(현)제9대 안산시의회 후반기 의회운영위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,059만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "152만원",
+        "체납": "34만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100164968/byeonguk/20260515142709571_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100164968/byeonguk/20260515142709670_5.PDF"
+      ],
+      "addr": "경기도 안산시 단원구 광덕서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100164968/hakruk/20260515142710106_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100164968/gyungruk/20260515142710198_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158413",
+      "name": "유민희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100158413/gicho/thumbnail.100158413.JPG?ver=2012685",
+      "birth": "19890913",
+      "gender": "여",
+      "age": 36,
+      "job": "자영업자",
+      "edu": [
+        "한양대학교 대학원 행정학과 석사과정 재학"
+      ],
+      "career": [
+        "(전)국회의원 비서",
+        "(전)고잔롯데캐슬골드파크 입주자대표회의 대표회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "761만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 단원구 적금로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100158413/hakruk/20260506210102609_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100158413/gyungruk/20260515143339317_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161356",
+      "name": "백미란",
+      "party": "기본소득당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100161356/gicho/thumbnail.100161356.JPG?ver=2032751",
+      "birth": "19640218",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "문학사(영어영문학 전공)"
+      ],
+      "career": [
+        "(전)안산시 신문 브라보안산 명예기자",
+        "(현)기본소득당 고잔동 중앙동 호수동 당협위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "178만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 단원구 당곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100161356/hakruk/20260508213212426_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100161356/gyungruk/20260515133533543_8.PDF"
+      ]
+    }
+  ]
+}

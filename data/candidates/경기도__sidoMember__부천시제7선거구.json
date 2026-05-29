@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "부천시제7선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161044",
+      "name": "유경현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4152/Hb100161044/gicho/thumbnail.100161044.JPG?ver=2029654",
+      "birth": "19820301",
+      "gender": "남",
+      "age": 44,
+      "job": "경기도의회의원",
+      "edu": [
+        "청운대학교 대학원 토목환경공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)서영석 국회의원 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 9만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "31만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100161044/junkwa/20260514170512634_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100161044/byeonguk/20260514170512263_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100161044/byeonguk/20260514170512356_5.PDF"
+      ],
+      "addr": "경기도 부천시 오정구 작동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100161044/hakruk/20260514170512726_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100161044/gyungruk/20260514170512826_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164234",
+      "name": "이학환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4152/Hb100164234/gicho/thumbnail.100164234.JPG?ver=2111130",
+      "birth": "19620828",
+      "gender": "남",
+      "age": 63,
+      "job": "부천시의회의원(부의장)",
+      "edu": [
+        "광운대학교 경영대학원 경영학과 (AI경영컨설팅전공) 석사과정 재학중"
+      ],
+      "career": [
+        "(현)부천시의회의원(부의장)",
+        "(현)중소기업중앙회 콩가공협동조합 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 8,845만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,393만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100164234/byeonguk/20260514171410797_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100164234/byeonguk/20260514171410897_5.PDF"
+      ],
+      "addr": "경기도 부천시 오정구 삼작로368번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100164234/hakruk/20260514171411239_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100164234/gyungruk/20260514171411286_10.PDF"
+      ]
+    }
+  ]
+}

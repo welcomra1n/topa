@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "성남시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158705",
+      "name": "최만식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4105/Hb100158705/gicho/thumbnail.100158705.JPG?ver=2014906",
+      "birth": "19700709",
+      "gender": "남",
+      "age": 55,
+      "job": "경기도의회의원",
+      "edu": [
+        "경희대학교 행정대학원 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(현)더불어민주당 중앙당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "10억 3,446만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,190만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100158705/junkwa/20260323114240265_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100158705/byeonguk/20260514102451000_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100158705/byeonguk/20260514102451104_5.PDF"
+      ],
+      "addr": "경기도 성남시 수정구 남문로94번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100158705/hakruk/20260323114240363_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100158705/gyungruk/20260514102451326_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157893",
+      "name": "박창순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4105/Hb100157893/gicho/thumbnail.100157893.JPG?ver=2009923",
+      "birth": "19621021",
+      "gender": "남",
+      "age": 63,
+      "job": "한국복지문화협회 부이사장",
+      "edu": [
+        "단국대학교 대학원 졸업 (행정학박사)"
+      ],
+      "career": [
+        "(전)제9대, 제10대 경기도의회의원",
+        "(전)제6대 성남시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,670만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "839만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157893/byeonguk/20260514172225908_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157893/byeonguk/20260514172225995_4.PDF"
+      ],
+      "addr": "경기도 성남시 수정구 수정북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157893/hakruk/20260311152520825_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4105/Hb100157893/gyungruk/20260514172226363_8.PDF"
+      ]
+    }
+  ]
+}

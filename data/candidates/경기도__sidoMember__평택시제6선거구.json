@@ -1,0 +1,126 @@
+{
+  "electionType": "시·도의원",
+  "district": "평택시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158381",
+      "name": "한승훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100158381/gicho/thumbnail.100158381.JPG?ver=2012601",
+      "birth": "19680801",
+      "gender": "남",
+      "age": 57,
+      "job": "자영업",
+      "edu": [
+        "수원전문대학(현, 수원과학대학교) 전자계산과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 경기도당 인공지능(AI) 교육 특별위원장",
+        "(전)평택시주민자치협의회 회장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 6,724만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,315만원",
+        "체납": "36만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100158381/junkwa/20260316152204749_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100158381/byeonguk/20260515175148995_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100158381/byeonguk/20260515175149075_5.PDF"
+      ],
+      "addr": "경기도 평택시 고덕국제6로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100158381/hakruk/20260316152221170_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100158381/gyungruk/20260515175149376_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160261",
+      "name": "김근용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100160261/gicho/thumbnail.100160261.JPG?ver=2022218",
+      "birth": "19690605",
+      "gender": "남",
+      "age": 56,
+      "job": "경기도의원",
+      "edu": [
+        "평택대학교 일반대학원 사회복지학과 박사과정 졸업"
+      ],
+      "career": [
+        "(현)경기도의원",
+        "(전)국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,571만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,213만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100160261/byeonguk/20260515181042478_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100160261/byeonguk/20260515181042569_7.PDF"
+      ],
+      "addr": "경기도 평택시 팽성읍 신흥북로49번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100160261/hakruk/20260324115201023_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100160261/gyungruk/20260515181042969_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164312",
+      "name": "김지수",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100164312/gicho/thumbnail.100164312.JPG?ver=2113877",
+      "birth": "19961212",
+      "gender": "남",
+      "age": 29,
+      "job": "자유와혁신 중앙당 과장",
+      "edu": [
+        "성균관대학교 경영대학원 석사학위과정 제적(2021.2.~2023.8.)"
+      ],
+      "career": [
+        "(전) 육군 대위",
+        "(현) 자유와혁신 중앙당 과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,546만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "158만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100164312/byeonguk/20260515182831829_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100164312/byeonguk/20260515182831936_4.PDF"
+      ],
+      "addr": "경기도 평택시 안중읍 안중로117번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100164312/hakruk/20260515182832248_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100164312/gyungruk/20260515182832278_9.PDF"
+      ]
+    }
+  ]
+}

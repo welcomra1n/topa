@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부천시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161213",
+      "name": "윤단비",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4152/Hb100161213/gicho/thumbnail.100161213.JPG?ver=2030944",
+      "birth": "19900215",
+      "gender": "여",
+      "age": 36,
+      "job": "부천시의회의원",
+      "edu": [
+        "경희대학교 대학원 공연예술학과 박사과정수료"
+      ],
+      "career": [
+        "(현)부천시의회의원",
+        "(전)경희대학교 일반대학원(서울) 총학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,356만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "99만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 부천시 원미구 원미로144번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100161213/hakruk/20260514173746683_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100161213/gyungruk/20260514173746704_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160847",
+      "name": "최은경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4152/Hb100160847/gicho/thumbnail.100160847.JPG?ver=2028213",
+      "birth": "19750818",
+      "gender": "여",
+      "age": 50,
+      "job": "부천시의회의원",
+      "edu": [
+        "한세대학교 휴먼서비스대학원 공공정책학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)부천시의회의원",
+        "(현)더불어민주당 경기도당 여성부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,283만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "899만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 부천시 오정구 성곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100160847/hakruk/20260514174146187_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100160847/gyungruk/20260514174146256_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155007",
+      "name": "노근호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4152/Hb100155007/gicho/thumbnail.100155007.JPG?ver=1992855",
+      "birth": "19621203",
+      "gender": "남",
+      "age": 63,
+      "job": "공인중개사",
+      "edu": [
+        "숭실사이버대학교 부동산학과 졸업"
+      ],
+      "career": [
+        "(현)부천시 무료법률 상담위원",
+        "(현)세종빌라외 가로주택정비사업조합장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,318만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,189만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100155007/byeonguk/20260514174741028_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100155007/byeonguk/20260514174741118_5.PDF"
+      ],
+      "addr": "경기도 부천시 오정구 역곡로482번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100155007/hakruk/20260514174741520_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100155007/gyungruk/20260514174741585_11.PDF"
+      ]
+    }
+  ]
+}

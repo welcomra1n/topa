@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "양주시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162148",
+      "name": "최수연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4116/Hb100162148/gicho/thumbnail.100162148.JPG?ver=2042959",
+      "birth": "19760505",
+      "gender": "여",
+      "age": 50,
+      "job": "양주시의회의원",
+      "edu": [
+        "고려대학교 정책대학원 행정학석사(도시및지방행정)"
+      ],
+      "career": [
+        "(현)양주시의회의원(부의장)",
+        "(현)정성호국회의원 특보(교육복지정책)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,804만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "185만원",
+        "체납": "31만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 양주시 옥정로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100162148/hakruk/20260423175656788_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100162148/gyungruk/20260512201519999_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163956",
+      "name": "강혜숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4116/Hb100163956/gicho/thumbnail.100163956.JPG?ver=2108200",
+      "birth": "19790911",
+      "gender": "여",
+      "age": 46,
+      "job": "양주시의회 의원",
+      "edu": [
+        "상명대학교 대학원 가족복지학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)양주시의회 의원",
+        "(전)은평구 가족센터 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,040만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "342만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 양주시 옥정동로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163956/hakruk/20260512145738940_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163956/gyungruk/20260514172805550_7.PDF"
+      ]
+    }
+  ]
+}

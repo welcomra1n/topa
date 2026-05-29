@@ -1,0 +1,115 @@
+{
+  "electionType": "시·도의원",
+  "district": "부천시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154639",
+      "name": "명성숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100154639/gicho/thumbnail.100154639.JPG?ver=1991367",
+      "birth": "19710517",
+      "gender": "여",
+      "age": 55,
+      "job": "감정평가사(명감정평가사사무소 대표)",
+      "edu": [
+        "세종대학교 수학과 졸업"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 부천시협의회 지회장",
+        "(현)김기표 국회의원 정책특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 6,112만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,889만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 부천시 원미구 소향로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100154639/hakruk/20260513165038814_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100154639/gyungruk/20260513165038864_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161452",
+      "name": "예승현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100161452/gicho/thumbnail.100161452.JPEG?ver=2034041",
+      "birth": "20000619",
+      "gender": "남",
+      "age": 25,
+      "job": "학원 전문강사(과학)",
+      "edu": [
+        "고려대학교 교육대학원 석사과정 재학중"
+      ],
+      "career": [
+        "(전) 부천고등학교 총동문회 사무국장",
+        "(현) 국민의힘 부천시을 당원협의회 청년부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 2,088만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "29만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100161452/byeonguk/20260514162940506_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100161452/byeonguk/20260514162940595_4.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 중동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100161452/hakruk/20260514162940895_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100161452/gyungruk/20260514162940999_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154664",
+      "name": "조선희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4150/Hb100154664/gicho/thumbnail.100154664.JPG?ver=1991581",
+      "birth": "19750115",
+      "gender": "여",
+      "age": 51,
+      "job": "초등학교내 방과후 초등보육전담사",
+      "edu": [
+        "한국방송통신대학교 교육과 졸업"
+      ],
+      "career": [
+        "(현)진보당 부천시위원회 공동지역위원장",
+        "(현)전국학교비정규직노동조합 경기지부 부지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 7,680만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,430만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광명시 새터로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100154664/hakruk/20260514164709175_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4150/Hb100154664/gyungruk/20260514164709265_12.PDF"
+      ]
+    }
+  ]
+}

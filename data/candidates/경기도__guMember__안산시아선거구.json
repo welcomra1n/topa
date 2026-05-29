@@ -1,0 +1,129 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안산시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163604",
+      "name": "선현우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100163604/gicho/thumbnail.100163604.JPG?ver=2103449",
+      "birth": "19900201",
+      "gender": "남",
+      "age": 36,
+      "job": "안산시의회의원",
+      "edu": [
+        "백제예술대학교 모델과 졸업"
+      ],
+      "career": [
+        "(전) 더불어민주당 전국청년위원회 운영위원",
+        "(현) 안산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "6억 1,816만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,965만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163604/junkwa/20260507152602791_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163604/byeonguk/20260515134939013_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163604/byeonguk/20260515134939104_5.PDF"
+      ],
+      "addr": "경기도 안산시 단원구 화랑로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163604/hakruk/20260507152602886_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100163604/gyungruk/20260515134939377_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161419",
+      "name": "김태성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100161419/gicho/thumbnail.100161419.JPG?ver=2124585",
+      "birth": "19780102",
+      "gender": "남",
+      "age": 48,
+      "job": "주식회사 도도환경 대표이사",
+      "edu": [
+        "건양대학교 생활체육학과 졸업"
+      ],
+      "career": [
+        "(전)안산시 주민자치협의회 회장",
+        "(전)대부동 주민자치회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,014만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "474만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100161419/byeonguk/20260515144204007_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100161419/byeonguk/20260515144204097_5.PDF"
+      ],
+      "addr": "경기도 안산시 단원구 부흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100161419/hakruk/20260401171839744_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100161419/gyungruk/20260515144204396_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156832",
+      "name": "김병철",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4119/Hb100156832/gicho/thumbnail.100156832.JPEG?ver=2003407",
+      "birth": "19670728",
+      "gender": "남",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "경희대학교 법과대학 행정학과 졸업"
+      ],
+      "career": [
+        "(전)초지동 그린빌 11단지 입주자대표회의 회장",
+        "(현)조국혁신당 경기도당 안산시지역위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 8,709만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,142만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100156832/junkwa/20260508213412726_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100156832/byeonguk/20260515135212034_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100156832/byeonguk/20260515135212113_5.PDF"
+      ],
+      "addr": "경기도 안산시 단원구 화정천서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100156832/hakruk/20260516173727342_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4119/Hb100156832/gyungruk/20260515135212435_9.PDF"
+      ]
+    }
+  ]
+}

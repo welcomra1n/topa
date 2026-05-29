@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "시흥시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160835",
+      "name": "김진영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100160835/gicho/thumbnail.100160835.JPG?ver=2027949",
+      "birth": "19890910",
+      "gender": "남",
+      "age": 36,
+      "job": "시흥시의회의원",
+      "edu": [
+        "동아인재대학 애완동물미용학부(마술전공) 졸업(현 동아보건대학교)"
+      ],
+      "career": [
+        "(현)시흥시의회의원",
+        "(현)시흥시의회 교육복지위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,328만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "148만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160835/byeonguk/20260514210910979_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160835/byeonguk/20260514210911068_5.PDF"
+      ],
+      "addr": "경기도 시흥시 시흥대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160835/hakruk/20260327105857770_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160835/gyungruk/20260514210911446_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162585",
+      "name": "김수연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100162585/gicho/thumbnail.100162585.JPEG?ver=2060520",
+      "birth": "19821229",
+      "gender": "여",
+      "age": 43,
+      "job": "시흥시의회의원",
+      "edu": [
+        "연세대학교 행정대학원 지방자치 · 도시행정전공 석사과정 재학"
+      ],
+      "career": [
+        "(현)시흥시의회의원",
+        "(현)시흥시의회 의회운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,134만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "192만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 시흥시 목감남서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100162585/hakruk/20260420111939996_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100162585/gyungruk/20260514221559227_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163595",
+      "name": "안돈의",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100163595/gicho/thumbnail.100163595.JPG?ver=2112115",
+      "birth": "19621011",
+      "gender": "남",
+      "age": 63,
+      "job": "시흥시의회의원",
+      "edu": [
+        "부천대학교 유아교육과(3년제) 졸업"
+      ],
+      "career": [
+        "(현)시흥시의회의원",
+        "(전)시흥시 생활체육회 제8대 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "14억 4,581만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 5,749만원",
+        "체납": "115만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100163595/junkwa/20260507151103956_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100163595/byeonguk/20260514221418521_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100163595/byeonguk/20260514221418623_6.PDF"
+      ]
+    }
+  ]
+}

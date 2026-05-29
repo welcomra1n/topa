@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성남시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156876",
+      "name": "오종길",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100156876/gicho/thumbnail.100156876.JPG?ver=2003545",
+      "birth": "19820519",
+      "gender": "남",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 교육대학원 졸업(국어교육학석사)"
+      ],
+      "career": [
+        "(전)서현중학교 국어교사",
+        "(전)박선원 국회의원 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 4,877만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "955만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156876/byeonguk/20260514174828165_2.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156876/byeonguk/20260514174828218_3.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 판교역로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156876/hakruk/20260515201039695_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156876/gyungruk/20260515201039786_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155753",
+      "name": "김건우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100155753/gicho/thumbnail.100155753.JPG?ver=1997455",
+      "birth": "19900222",
+      "gender": "남",
+      "age": 36,
+      "job": "정당인",
+      "edu": [
+        "가톨릭대학교 국제관계학과 졸업"
+      ],
+      "career": [
+        "(전)분당갑 국회의원 안철수 선임비서관",
+        "(현)국회의원 안철수 교육특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,929만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "15만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100155753/byeonguk/20260513184659766_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100155753/byeonguk/20260513184659874_4.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 서현로393번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100155753/hakruk/20260513184700184_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100155753/gyungruk/20260513184700285_9.PDF"
+      ]
+    }
+  ]
+}

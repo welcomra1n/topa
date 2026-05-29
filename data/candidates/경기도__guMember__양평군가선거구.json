@@ -1,0 +1,241 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "양평군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159996",
+      "name": "권수연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100159996/gicho/thumbnail.100159996.JPG?ver=2020271",
+      "birth": "19700108",
+      "gender": "여",
+      "age": 56,
+      "job": "디지털강사",
+      "edu": [
+        "세종대학교 공공정책대학원 졸업(시니어산업학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(현)더불어민주당 경기도당 디지털혁신특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,492만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "559만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 양평군 용문면 장대1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100159996/hakruk/20260323140507149_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100159996/gyungruk/20260514144455119_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159792",
+      "name": "최영보",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100159792/gicho/thumbnail.100159792.JPG?ver=2018289",
+      "birth": "19810826",
+      "gender": "남",
+      "age": 44,
+      "job": "양평군의회의원",
+      "edu": [
+        "경영전문학사(경영 전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 경기도당 양평군의회 원내대표",
+        "(전)양평공사 노조위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,915만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "469만원",
+        "체납": "11만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100159792/byeonguk/20260514165703866_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100159792/byeonguk/20260514165703959_5.PDF"
+      ],
+      "addr": "경기도 양평군 양평읍 시민로24번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100159792/hakruk/20260322162924191_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100159792/gyungruk/20260514165704296_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158811",
+      "name": "오혜자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100158811/gicho/thumbnail.100158811.JPG?ver=2111322",
+      "birth": "19640410",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 경영대학원 EMBA학과 석사과정 재학중"
+      ],
+      "career": [
+        "(현)양평군의회 의장",
+        "(전)양평농협경영전략실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 4,398만원",
+        "병역": "병적기록이 없는 사람",
+        "세금납부": "9,000만원",
+        "체납": "14만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158811/junkwa/20260324095144216_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158811/byeonguk/20260514170329074_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158811/byeonguk/20260514170329176_5.PDF"
+      ],
+      "addr": "경기도 양평군 양평읍 양근로137번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158811/hakruk/20260324095144322_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158811/gyungruk/20260514170329384_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158306",
+      "name": "조근수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100158306/gicho/thumbnail.100158306.JPG?ver=2012486",
+      "birth": "19680403",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "경기대학교 행정·사회복지대학원 졸업(부동산학석사)"
+      ],
+      "career": [
+        "(전)양평군농업기술센터소장",
+        "(전)양평읍장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 9,425만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,919만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158306/junkwa/20260322104657083_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158306/byeonguk/20260514170010736_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158306/byeonguk/20260514170010826_6.PDF"
+      ],
+      "addr": "경기도 양평군 양평읍 중앙로167번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158306/hakruk/20260322104657130_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100158306/gyungruk/20260514170011147_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163528",
+      "name": "조진숙",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100163528/gicho/thumbnail.100163528.JPG?ver=2102302",
+      "birth": "19620122",
+      "gender": "여",
+      "age": 64,
+      "job": "자영업",
+      "edu": [
+        "한국교원대학교 대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)(사)전국자연보호중앙회 양평군지부 부회장",
+        "(전)용문고등학교 학부모회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "80만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 양평군 서종면 서차남2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100163528/hakruk/20260506175316928_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100163528/gyungruk/20260514170144325_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100161031",
+      "name": "홍도찬",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100161031/gicho/thumbnail.100161031.JPG?ver=2029597",
+      "birth": "19720216",
+      "gender": "남",
+      "age": 54,
+      "job": "기업인",
+      "edu": [
+        "국수고등학교(현 양평전자과학고등학교) 졸업"
+      ],
+      "career": [
+        "(현)한국순환자원유통지원센타 회수,선별 위원회 부위원장",
+        "(현)한국재활용수집선별협동조합 부이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "24억 361만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,711만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100161031/junkwa/20260330132234190_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100161031/byeonguk/20260514144737249_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100161031/byeonguk/20260514144737288_6.PDF"
+      ],
+      "addr": "경기도 양평군 양서면 이문리고갯길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100161031/hakruk/20260330132234283_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100161031/gyungruk/20260514144737589_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "의왕시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154941",
+      "name": "장태환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4124/Hb100154941/gicho/thumbnail.100154941.JPG?ver=1992258",
+      "birth": "19611022",
+      "gender": "남",
+      "age": 64,
+      "job": "정치인",
+      "edu": [
+        "안양대학교 대학원 졸업 (교육학박사)"
+      ],
+      "career": [
+        "(전) 제8대,제10대 경기도의회의원",
+        "(전) 백운고등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 8,354만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,396만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100154941/byeonguk/20260513222527641_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100154941/byeonguk/20260513222527742_4.PDF"
+      ],
+      "addr": "경기도 의왕시 갈미로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100154941/hakruk/20260514153851044_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100154941/gyungruk/20260513222528024_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160804",
+      "name": "김학기",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4124/Hb100160804/gicho/thumbnail.100160804.JPG?ver=2027480",
+      "birth": "19671007",
+      "gender": "남",
+      "age": 58,
+      "job": "의왕시의회의원",
+      "edu": [
+        "연세대학교 행정대학원 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(현) 제9대 의왕시의회 의장(전.후반기)",
+        "(전) 제8대 의왕시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 1,988만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 3,879만원",
+        "체납": "49만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100160804/byeonguk/20260513222326550_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100160804/byeonguk/20260513222326655_7.PDF"
+      ],
+      "addr": "경기도 의왕시 원터아랫길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100160804/hakruk/20260327153540289_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4124/Hb100160804/gyungruk/20260513222327142_11.PDF"
+      ]
+    }
+  ]
+}

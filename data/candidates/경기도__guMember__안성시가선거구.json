@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안성시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156201",
+      "name": "김승택",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4138/Hb100156201/gicho/thumbnail.100156201.JPG?ver=2000206",
+      "birth": "19760117",
+      "gender": "남",
+      "age": 50,
+      "job": "김박사천마연구소 대표",
+      "edu": [
+        "경희대학교 대학원 졸업(이학박사)"
+      ],
+      "career": [
+        "(현)더불어민주당 윤종군국회의원 교육특보",
+        "(현)더불어민주당 경기도당 농어민위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 1,178만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 400만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100156201/junkwa/20260225163547929_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100156201/byeonguk/20260514171454083_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100156201/byeonguk/20260514171454147_2.PDF"
+      ],
+      "addr": "경기도 안성시 공도읍 공도로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100156201/hakruk/20260225163622589_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100156201/gyungruk/20260514171701975_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163914",
+      "name": "양승진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4138/Hb100163914/gicho/thumbnail.100163914.JPEG?ver=2108332",
+      "birth": "19921103",
+      "gender": "남",
+      "age": 33,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 이공계열전공 2학년 제적(2011.03~2025.02)"
+      ],
+      "career": [
+        "(현)더불어민주당 경기도당 안성지역위원회 직능위원장",
+        "(현)안성시 민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,578만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "200만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100163914/byeonguk/20260514182455668_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100163914/byeonguk/20260514182455749_4.PDF"
+      ],
+      "addr": "경기도 안성시 공도읍 도화길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100163914/hakruk/20260511163124043_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100163914/gyungruk/20260514182456067_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154953",
+      "name": "이용성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4138/Hb100154953/gicho/thumbnail.100154953.JPG?ver=1993883",
+      "birth": "19910526",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 정치대학원 졸업 (정치학 석사)"
+      ],
+      "career": [
+        "(현) 국민의힘 안성시당원협의회 조직부장",
+        "(전) 제2기 안성시 청년정책위원회 공동위원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 647만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5,008만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100154953/byeonguk/20260514182600386_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100154953/byeonguk/20260514182600446_6.PDF"
+      ],
+      "addr": "경기도 안성시 공도읍 도화길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100154953/hakruk/20260220181844944_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100154953/gyungruk/20260514182600806_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "파주시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154491",
+      "name": "유장무",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100154491/gicho/thumbnail.100154491.JPG?ver=1991105",
+      "birth": "19660617",
+      "gender": "남",
+      "age": 59,
+      "job": "태경 부사장",
+      "edu": [
+        "명지대학교 대학원 경영학과 졸업(경영학박사)"
+      ],
+      "career": [
+        "(전)운정3동 체육회장",
+        "(현)더불어민주당 기후위기대응환경특별위원회 부위원장(중앙당)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 777만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "7,482만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100154491/byeonguk/20260514175509368_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100154491/byeonguk/20260514175509448_5.PDF"
+      ],
+      "addr": "경기도 파주시 교하로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100154491/hakruk/20260310092121046_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100154491/gyungruk/20260514175509748_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155478",
+      "name": "김환중",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100155478/gicho/thumbnail.100155478.JPG?ver=1995973",
+      "birth": "19700608",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인(더불어민주당 파주갑지역위원회 지역대의원)",
+      "edu": [
+        "동국대학교 행정대학원 행정학과 지방자치전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)운정3동주민자치회 부회장",
+        "(전)더불어민주당 경기도당 공동체특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 23만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "314만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155478/junkwa/20260223112200495_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155478/byeonguk/20260513222950297_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155478/byeonguk/20260513222950393_5.PDF"
+      ],
+      "addr": "경기도 파주시 송학2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155478/hakruk/20260223112200699_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100155478/gyungruk/20260513222950689_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161924",
+      "name": "이진아",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100161924/gicho/thumbnail.100161924.JPG?ver=2039009",
+      "birth": "19840907",
+      "gender": "여",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "숙명여자대학교 의류학과 졸업(이학사)"
+      ],
+      "career": [
+        "(전)국민의힘 파주갑 당원협의회 사무국장",
+        "(현)파주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,554만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "225만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 파주시 금바위로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161924/hakruk/20260407165133294_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161924/gyungruk/20260511201242365_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164800",
+      "name": "한종갑",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100164800/gicho/thumbnail.100164800.JPG?ver=2114653",
+      "birth": "19610801",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "한성대학교 문헌정보학과 졸업"
+      ],
+      "career": [
+        "(전)대우자동차판매(주) 노동조합 대의원 운영위원",
+        "(현)조국혁신당 파주지역위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,345만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "80만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100164800/byeonguk/20260514140032353_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100164800/byeonguk/20260514140032454_4.PDF"
+      ],
+      "addr": "경기도 파주시 송학1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100164800/hakruk/20260514140032863_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100164800/gyungruk/20260514140032963_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157056",
+      "name": "안소희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100157056/gicho/thumbnail.100157056.JPEG?ver=2004592",
+      "birth": "19791212",
+      "gender": "여",
+      "age": 46,
+      "job": "진보당 파주시갑 지역위원장",
+      "edu": [
+        "한신대학교 문예창작학과 4학년 재학중"
+      ],
+      "career": [
+        "(전)파주시의회의원(3선)",
+        "(현)파주673시민자치연구소 소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "490만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100157056/junkwa/20260515153301007_1.PDF"
+      ],
+      "addr": "경기도 파주시 심학산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100157056/hakruk/20260515153301108_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100157056/gyungruk/20260513223414599_8.PDF"
+      ]
+    }
+  ]
+}

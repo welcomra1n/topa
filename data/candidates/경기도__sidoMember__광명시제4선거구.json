@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "광명시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157241",
+      "name": "김용성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100157241/gicho/thumbnail.100157241.JPG?ver=2005717",
+      "birth": "19681117",
+      "gender": "남",
+      "age": 57,
+      "job": "경기도의회의원",
+      "edu": [
+        "연세대학교 행정대학원 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,174만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "149만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100157241/byeonguk/20260514113542573_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100157241/byeonguk/20260514113542673_5.PDF"
+      ],
+      "addr": "경기도 광명시 오리로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100157241/hakruk/20260305152122040_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100157241/gyungruk/20260514113543004_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162660",
+      "name": "정정자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100162660/gicho/thumbnail.100162660.JPG?ver=2062534",
+      "birth": "19610416",
+      "gender": "여",
+      "age": 65,
+      "job": "걸스 페인트 대표",
+      "edu": [
+        "대한신학교 기독교교육과 졸업(현 안양대학교)"
+      ],
+      "career": [
+        "(전)안서초등학교 운영위원장",
+        "(현)국민의힘 광명(을)당원협의회 문화예술자문위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,400만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,395만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광명시 충현로20번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100162660/hakruk/20260420173826029_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100162660/gyungruk/20260515131154241_8.PDF"
+      ]
+    }
+  ]
+}

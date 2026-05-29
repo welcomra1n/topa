@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안양시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162528",
+      "name": "곽동윤",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100162528/gicho/thumbnail.100162528.JPG?ver=2056989",
+      "birth": "19930707",
+      "gender": "남",
+      "age": 32,
+      "job": "안양시의회의원",
+      "edu": [
+        "서강대학교 대학원 영어영문학과 영어교육전공 석사과정 수료"
+      ],
+      "career": [
+        "(현)안양시의회의원",
+        "(현)더불어민주당 전국청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,001만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "41만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100162528/byeonguk/20260513210256583_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100162528/byeonguk/20260513210256670_5.PDF"
+      ],
+      "addr": "경기도 안양시 만안구 경수대로1166번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100162528/hakruk/20260417143252800_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100162528/gyungruk/20260513210257029_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155929",
+      "name": "허희준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100155929/gicho/thumbnail.100155929.JPG?ver=1998660",
+      "birth": "19710429",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "부안고등학교 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전국소상공인위원회 부위원장",
+        "(현)안양시 규제개혁위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 2,703만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4,613만원",
+        "체납": "450만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100155929/junkwa/20260224135518894_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100155929/byeonguk/20260515215523795_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100155929/byeonguk/20260515215523840_2.PDF"
+      ],
+      "addr": "경기도 안양시 만안구 예술공원로103번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100155929/hakruk/20260224135519056_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100155929/gyungruk/20260513203150107_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155134",
+      "name": "윤순섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100155134/gicho/thumbnail.100155134.JPG?ver=1993073",
+      "birth": "19620525",
+      "gender": "여",
+      "age": 64,
+      "job": "교육업",
+      "edu": [
+        "중앙신학대학원대학교(현 온석대학원대학교) 교육학과 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)한국치매예방협회 안양시지부장",
+        "(현)주민자치위원회 위원장(안양2동)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,588만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,287만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안양시 만안구 안양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100155134/hakruk/20260220172639777_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100155134/gyungruk/20260514114324753_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165311",
+      "name": "이광수",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100165311/gicho/thumbnail.100165311.JPG?ver=2119309",
+      "birth": "19660316",
+      "gender": "남",
+      "age": 60,
+      "job": "건축사",
+      "edu": [
+        "한경대학교 건축공학과 졸업"
+      ],
+      "career": [
+        "(현)건축사사무소 세인앤유 대표",
+        "(현)안양시 사회복지협의회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "2억 3,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,461만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100165311/junkwa/20260514175934810_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100165311/byeonguk/20260514175934508_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100165311/byeonguk/20260514175934577_5.PDF"
+      ],
+      "addr": "경기도 안양시 만안구 박달로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100165311/hakruk/20260515155016344_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100165311/gyungruk/20260514175934984_10.PDF"
+      ]
+    }
+  ]
+}

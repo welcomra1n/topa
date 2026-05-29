@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "이천시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154434",
+      "name": "김인영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4134/Hb100154434/gicho/thumbnail.100154434.JPG?ver=1990941",
+      "birth": "19580310",
+      "gender": "남",
+      "age": 68,
+      "job": "정당인",
+      "edu": [
+        "동원대학교 보건운동관리전공 졸업(자연과학전문학사)"
+      ],
+      "career": [
+        "(전)제5대 이천시의회 의장",
+        "(전)제10대 경기도의회 의원(농정해양위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "27억 862만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,529만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154434/byeonguk/20260514090649406_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154434/byeonguk/20260514090649507_5.PDF"
+      ],
+      "addr": "경기도 이천시 부발읍 부발중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154434/hakruk/20260220102337069_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100154434/gyungruk/20260514090649907_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161337",
+      "name": "허원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4134/Hb100161337/gicho/thumbnail.100161337.JPG?ver=2032631",
+      "birth": "19600319",
+      "gender": "남",
+      "age": 66,
+      "job": "경기도의회의원",
+      "edu": [
+        "한경대학교 공공정책대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)경기도의회 건설교통위원회 위원장",
+        "(전)한국노총 경기지역본부 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 297만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,683만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100161337/junkwa/20260401113430080_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100161337/byeonguk/20260514093525909_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100161337/byeonguk/20260514093526008_5.PDF"
+      ],
+      "addr": "경기도 이천시 부발읍 황무로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100161337/hakruk/20260401113430180_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4134/Hb100161337/gyungruk/20260514093526259_8.PDF"
+      ]
+    }
+  ]
+}

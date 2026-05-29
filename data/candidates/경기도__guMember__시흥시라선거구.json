@@ -1,0 +1,235 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "시흥시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157733",
+      "name": "이옥비",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100157733/gicho/thumbnail.100157733.JPG?ver=2165917",
+      "birth": "19740303",
+      "gender": "여",
+      "age": 52,
+      "job": "개인지도 수학 강사",
+      "edu": [
+        "고려대학교 수학교육과 졸업"
+      ],
+      "career": [
+        "(전)바르게살기운동 시흥시협의회 사무국장",
+        "(현)시흥시 민선8기 공약이행평가단 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,241만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "264만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 시흥시 월곶중앙로14번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157733/hakruk/20260310154402211_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157733/gyungruk/20260514200651839_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157872",
+      "name": "장인호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100157872/gicho/thumbnail.100157872.JPG?ver=2009774",
+      "birth": "19941205",
+      "gender": "남",
+      "age": 31,
+      "job": "교육사업",
+      "edu": [
+        "경기과학기술대학교 스마트경영학과 졸업"
+      ],
+      "career": [
+        "(현)시흥시장애인축구협회 회장",
+        "(현)더불어민주당 시흥시(을) 청년위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,710만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "463만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157872/byeonguk/20260514215242878_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157872/byeonguk/20260514215242972_6.PDF"
+      ],
+      "addr": "경기도 시흥시 능곡서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157872/hakruk/20260311152617511_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157872/gyungruk/20260514215243358_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157566",
+      "name": "김덕용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100157566/gicho/thumbnail.100157566.JPG?ver=2007806",
+      "birth": "19810428",
+      "gender": "남",
+      "age": 45,
+      "job": "용기획 대표",
+      "edu": [
+        "한서대학교 영상연출학과 중퇴(2000년3월 ~ 2004년 4월)"
+      ],
+      "career": [
+        "(전)정왕2동주민자치회 회장",
+        "(전)정왕2동주민자치회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,564만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "409만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157566/byeonguk/20260514210407739_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157566/byeonguk/20260514210407786_4.PDF"
+      ],
+      "addr": "경기도 시흥시 옥구천동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157566/hakruk/20260309180154254_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157566/gyungruk/20260514210408159_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163678",
+      "name": "안기호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100163678/gicho/thumbnail.100163678.JPG?ver=2104704",
+      "birth": "19650217",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "호원대학교 경영학과 4학년 재학중"
+      ],
+      "career": [
+        "(전)시흥시주민자치협의회 회장",
+        "(현)시화영남향우회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6,433만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "422만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100163678/junkwa/20260508165111757_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100163678/byeonguk/20260514220259298_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100163678/byeonguk/20260514220259388_5.PDF"
+      ],
+      "addr": "경기도 시흥시 능곡중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100163678/hakruk/20260508165111851_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100163678/gyungruk/20260514220259680_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162607",
+      "name": "윤석경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100162607/gicho/thumbnail.100162607.JPG?ver=2061335",
+      "birth": "19690510",
+      "gender": "여",
+      "age": 57,
+      "job": "시흥시의회 의원",
+      "edu": [
+        "경기공업대학(현 경기과학기술대학교) 아동보육복지과 졸업"
+      ],
+      "career": [
+        "(현)시흥시의회 의원",
+        "(현)한국공인중개사협회 시흥시지회  자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,367만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,616만원",
+        "체납": "22만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 시흥시 도일로135번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100162607/hakruk/20260420143949745_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100162607/gyungruk/20260514205605494_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100161885",
+      "name": "박춘호",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100161885/gicho/thumbnail.100161885.JPEG?ver=2038394",
+      "birth": "19691230",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현)시흥시의회의원",
+        "(현)조국혁신당 시흥시 지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 7,991만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "426만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161885/byeonguk/20260514210039789_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161885/byeonguk/20260514210039885_5.PDF"
+      ],
+      "addr": "경기도 시흥시 중심상가로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161885/hakruk/20260407150356856_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161885/gyungruk/20260514210040265_9.PDF"
+      ]
+    }
+  ]
+}

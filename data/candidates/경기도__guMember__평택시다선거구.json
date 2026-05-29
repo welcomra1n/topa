@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "평택시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161596",
+      "name": "윤희중",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100161596/gicho/thumbnail.100161596.JPG?ver=2119255",
+      "birth": "19860501",
+      "gender": "남",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 서울캠퍼스 독어독문학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 평택시(갑) 청년위원장",
+        "(현) 민주평화통일자문회의 평택시 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 1,400만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,800만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161596/byeonguk/20260515204227156_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161596/byeonguk/20260515204227261_6.PDF"
+      ],
+      "addr": "경기도 평택시 평택로163번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161596/hakruk/20260403143828072_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161596/gyungruk/20260515204227586_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159937",
+      "name": "이향숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100159937/gicho/thumbnail.100159937.JPG?ver=2020076",
+      "birth": "19761215",
+      "gender": "여",
+      "age": 49,
+      "job": "주부",
+      "edu": [
+        "한경국립대학교 산업대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 여성정책기획위원회 평택시 지회장",
+        "(전)공무원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 2,897만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,099만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 평택시 영신1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100159937/hakruk/20260323163912207_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100159937/gyungruk/20260515153843005_10.PDF"
+      ]
+    }
+  ]
+}

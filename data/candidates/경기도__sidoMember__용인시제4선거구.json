@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "용인시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162490",
+      "name": "전자영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100162490/gicho/thumbnail.100162490.JPG?ver=2118927",
+      "birth": "19790816",
+      "gender": "여",
+      "age": 46,
+      "job": "경기도의회의원",
+      "edu": [
+        "강남대학교 경제통상학부 졸업(경제학전공)"
+      ],
+      "career": [
+        "(현)제11대 경기도의회의원",
+        "(현)더불어민주당 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,532만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "901만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 용인시 기흥구 금화로11번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162490/hakruk/20260416161021397_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162490/gyungruk/20260514165601007_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162057",
+      "name": "윤정희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4137/Hb100162057/gicho/thumbnail.100162057.JPG?ver=2040959",
+      "birth": "19901014",
+      "gender": "남",
+      "age": 35,
+      "job": "(주)무동건축사사무소 대표",
+      "edu": [
+        "경기대학교 공학대학원 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)고용노동부 경기지청,안산지청 설계평가 위원",
+        "(현)대한건축사협회 경기남부 국민건축정책 추진단"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 5,788만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "540만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162057/junkwa/20260409144201554_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162057/byeonguk/20260514142258693_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162057/byeonguk/20260514142258792_4.PDF"
+      ],
+      "addr": "경기도 용인시 기흥구 강남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162057/hakruk/20260409144201581_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4137/Hb100162057/gyungruk/20260514142259029_7.PDF"
+      ]
+    }
+  ]
+}

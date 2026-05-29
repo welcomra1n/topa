@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "용인시자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162981",
+      "name": "이교우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100162981/gicho/thumbnail.100162981.JPG?ver=2083159",
+      "birth": "19680712",
+      "gender": "남",
+      "age": 57,
+      "job": "용인시의회의원",
+      "edu": [
+        "단국대학교 문과대학 사학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 용인시의회의원",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "24억 7,879만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,909만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162981/junkwa/20260427120012927_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162981/byeonguk/20260514201854287_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162981/byeonguk/20260514201854381_7.PDF"
+      ],
+      "addr": "경기도 용인시 수지구 성복2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162981/hakruk/20260427120013027_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100162981/gyungruk/20260515141842116_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158020",
+      "name": "김주환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100158020/gicho/thumbnail.100158020.JPG?ver=2010684",
+      "birth": "19740922",
+      "gender": "남",
+      "age": 51,
+      "job": "동일기획 대표",
+      "edu": [
+        "서원대학교 사범대학 수학교육과 졸업"
+      ],
+      "career": [
+        "(현)수지구축구협회 전무이사",
+        "(현)풍덕천2동 체육회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 8,798만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "482만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100158020/byeonguk/20260514201942897_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100158020/byeonguk/20260514201942995_5.PDF"
+      ],
+      "addr": "경기도 용인시 수지구 풍덕천로30번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100158020/hakruk/20260508192507887_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100158020/gyungruk/20260515141915777_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160966",
+      "name": "정선일",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4136/Hb100160966/gicho/thumbnail.100160966.JPG?ver=2028917",
+      "birth": "19941115",
+      "gender": "남",
+      "age": 31,
+      "job": "연구원",
+      "edu": [
+        "서강대학교 대학원 졸업 부동산학 석사"
+      ],
+      "career": [
+        "(현)자유연구원 정책연구실 실물경제분석팀장",
+        "(전)비바리퍼블리카(토스)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,477만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "367만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100160966/byeonguk/20260514202144157_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100160966/byeonguk/20260514202144261_4.PDF"
+      ],
+      "addr": "경기도 용인시 수지구 신봉2로114번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100160966/hakruk/20260327170314280_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4136/Hb100160966/gyungruk/20260515141944792_1.PDF"
+      ]
+    }
+  ]
+}

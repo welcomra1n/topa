@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "시흥시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161513",
+      "name": "최동식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100161513/gicho/thumbnail.100161513.JPG?ver=2034581",
+      "birth": "19700810",
+      "gender": "남",
+      "age": 55,
+      "job": "국회의원 문정복 보좌관",
+      "edu": [
+        "한남대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전) 국회의원 백원우 보좌관",
+        "(전)문재인대통령 비서실 행정관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 4,156만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,704만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161513/byeonguk/20260514202613959_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161513/byeonguk/20260514202614057_6.PDF"
+      ],
+      "addr": "경기도 시흥시 매화산단2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161513/hakruk/20260402165330259_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161513/gyungruk/20260514202614397_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160068",
+      "name": "장민우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100160068/gicho/thumbnail.100160068.JPG?ver=2020620",
+      "birth": "20021031",
+      "gender": "남",
+      "age": 23,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 경영학과 3학년 휴학"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 홍보위원회 부위원장",
+        "(현)국민의힘 시흥갑 대학생 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,000만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160068/byeonguk/20260514201353423_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160068/byeonguk/20260514201353524_4.PDF"
+      ],
+      "addr": "경기도 시흥시 비둘기공원7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160068/hakruk/20260323160905696_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160068/gyungruk/20260514201353817_7.PDF"
+      ]
+    }
+  ]
+}

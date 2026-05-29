@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "성남시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156105",
+      "name": "국중범",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100156105/gicho/thumbnail.100156105.JPG?ver=1999849",
+      "birth": "19690217",
+      "gender": "남",
+      "age": 57,
+      "job": "경기도의회의원",
+      "edu": [
+        "송림고등학교 졸업"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)더불어민주당 교육특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 6,297만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "69만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100156105/junkwa/20260514173300225_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100156105/byeonguk/20260514173259743_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100156105/byeonguk/20260514173259858_5.PDF"
+      ],
+      "addr": "경기도 성남시 중원구 광명로347번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100156105/hakruk/20260514173300285_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100156105/gyungruk/20260514173300397_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162675",
+      "name": "이승진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100162675/gicho/thumbnail.100162675.JPG?ver=2065174",
+      "birth": "19640408",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "서울벤처대학원대학교 부동산학과 졸업(부동산학박사)"
+      ],
+      "career": [
+        "(전)가천대학교 겸임교수",
+        "(현)국민의힘 경기도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "36억 7,622만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 8,695만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100162675/byeonguk/20260514190428729_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100162675/byeonguk/20260514190428804_6.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 산운로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100162675/hakruk/20260514190429190_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100162675/gyungruk/20260514190429291_11.PDF"
+      ]
+    }
+  ]
+}

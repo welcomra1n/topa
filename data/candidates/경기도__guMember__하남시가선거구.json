@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "하남시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157750",
+      "name": "최승태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4131/Hb100157750/gicho/thumbnail.100157750.JPG?ver=2008970",
+      "birth": "19790103",
+      "gender": "남",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)민선7기 하남시장 비서",
+        "(전)제9대 하남시의회 의장 비서"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,104만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "273만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100157750/byeonguk/20260513202317854_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100157750/byeonguk/20260513202317925_4.PDF"
+      ],
+      "addr": "경기도 하남시 신장로48번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100157750/hakruk/20260310154321359_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100157750/gyungruk/20260513202318211_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155212",
+      "name": "조창민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4131/Hb100155212/gicho/thumbnail.100155212.JPG?ver=1993756",
+      "birth": "19890929",
+      "gender": "남",
+      "age": 36,
+      "job": "청춘커뮤니티 대표",
+      "edu": [
+        "중앙대학교 예술대학원 예술경영학과 석사과정 2학기 재학중"
+      ],
+      "career": [
+        "(전)하남시 청년명예시장",
+        "(전)감일청소년문화의집 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,882만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,327만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100155212/byeonguk/20260514153110754_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100155212/byeonguk/20260514153110794_6.PDF"
+      ],
+      "addr": "경기도 하남시 감일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100155212/hakruk/20260514162557298_4.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100155212/gyungruk/20260514162557358_5.PDF"
+      ]
+    }
+  ]
+}

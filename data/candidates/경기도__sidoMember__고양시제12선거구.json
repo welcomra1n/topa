@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "고양시제12선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156791",
+      "name": "이윤승",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4122/Hb100156791/gicho/thumbnail.100156791.JPG?ver=2003244",
+      "birth": "19640605",
+      "gender": "여",
+      "age": 61,
+      "job": "예원예술대학교 객원교수",
+      "edu": [
+        "동국대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)고양시의회 의장",
+        "(전)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,900만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,084만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산서구 강선로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100156791/hakruk/20260303171713139_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100156791/gyungruk/20260513190651780_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161641",
+      "name": "김완규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4122/Hb100161641/gicho/thumbnail.100161641.JPG?ver=2035874",
+      "birth": "19700924",
+      "gender": "남",
+      "age": 55,
+      "job": "경기도의회의원",
+      "edu": [
+        "동국대학교 대학원 정치학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)제6,7,8대 고양시의회의원",
+        "(현)제11대 경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 8,843만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "724만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100161641/junkwa/20260403163751418_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100161641/byeonguk/20260513192750402_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100161641/byeonguk/20260513192750480_5.PDF"
+      ],
+      "addr": "경기도 고양시 일산서구 하이파크3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100161641/hakruk/20260403163751530_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100161641/gyungruk/20260513192750840_9.PDF"
+      ]
+    }
+  ]
+}

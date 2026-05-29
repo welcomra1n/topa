@@ -1,0 +1,214 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안양시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161910",
+      "name": "장경술",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100161910/gicho/thumbnail.100161910.JPEG?ver=2038866",
+      "birth": "19700103",
+      "gender": "여",
+      "age": 56,
+      "job": "안양시의회의원",
+      "edu": [
+        "중앙대학교 대학원 졸업 (의회학석사)"
+      ],
+      "career": [
+        "(현)안양시의회의원",
+        "(전)더불어민주당 국회의원 5급 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,333만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 3,997만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안양시 동안구 관평로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100161910/hakruk/20260407160650386_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100161910/gyungruk/20260514155200820_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163323",
+      "name": "윤해동",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100163323/gicho/thumbnail.100163323.JPG?ver=2100018",
+      "birth": "19710328",
+      "gender": "남",
+      "age": 55,
+      "job": "안양시의회의원",
+      "edu": [
+        "원광대학교 대학원 건축공학과 졸업(공학박사)"
+      ],
+      "career": [
+        "(현)안양시의회의원",
+        "(전)원광대학교 건축공학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "57억 9,550만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 5,761만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100163323/byeonguk/20260514081215477_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100163323/byeonguk/20260514081215576_5.PDF"
+      ],
+      "addr": "경기도 안양시 동안구 시민대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100163323/hakruk/20260504105016489_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100163323/gyungruk/20260514081215974_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160412",
+      "name": "설다영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100160412/gicho/thumbnail.100160412.JPG?ver=2023826",
+      "birth": "19880723",
+      "gender": "여",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "장안대학(현 장안대학교) 환경보건과 졸업"
+      ],
+      "career": [
+        "(전)법무부보호관찰위원 안양보호관찰소협의회 사무국장",
+        "(현)국민의힘 안양시동안구갑 차세대지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,641만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안양시 동안구 학의로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100160412/hakruk/20260324165129255_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100160412/gyungruk/20260512093351475_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158096",
+      "name": "김주석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100158096/gicho/thumbnail.100158096.JPG?ver=2011067",
+      "birth": "19660903",
+      "gender": "남",
+      "age": 59,
+      "job": "안양시의회의원",
+      "edu": [
+        "중앙대학교 산업·창업경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)관양중학교 총동문회장",
+        "(현)국민의힘 안양시동안구갑 중앙위원회 지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,294만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,707만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158096/byeonguk/20260514164602447_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158096/byeonguk/20260516134003499_1.PDF"
+      ],
+      "addr": "경기도 안양시 동안구 동편로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158096/hakruk/20260312181033544_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100158096/gyungruk/20260514164602875_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100154891",
+      "name": "이천은",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100154891/gicho/thumbnail.100154891.JPG?ver=1992774",
+      "birth": "19860730",
+      "gender": "남",
+      "age": 39,
+      "job": "회사원",
+      "edu": [
+        "한국외국어대학교 아랍어과 졸업(방송.영상 부전공)"
+      ],
+      "career": [
+        "(현) 개혁신당 경기도당 안양시 AI미래전략특별위원회 위원장",
+        "(현) 개혁신당 안양시 지역발전특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1,182만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,021만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100154891/byeonguk/20260512094853304_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100154891/byeonguk/20260512094853390_5.PDF"
+      ],
+      "addr": "경기도 안양시 동안구 관평로212번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100154891/hakruk/20260220145154424_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100154891/gyungruk/20260512094853677_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165844",
+      "name": "김기성",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19630910",
+      "gender": "남",
+      "age": 62,
+      "job": "건설업",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)평촌아이파크 관리단장",
+        "(현)덕원산업건설 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

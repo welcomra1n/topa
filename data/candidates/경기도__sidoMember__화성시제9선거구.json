@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "화성시제9선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158989",
+      "name": "오진택",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100158989/gicho/thumbnail.100158989.JPG?ver=2015498",
+      "birth": "19580729",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "수원대학교 고용서비스대학원 졸업 (경영학석사, HR서비스)"
+      ],
+      "career": [
+        "(전) 제10대 경기도의원",
+        "(전) 더불어민주당 화성갑지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,566만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "479만원",
+        "체납": "935만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100158989/byeonguk/20260514200756663_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100158989/byeonguk/20260514200756742_6.PDF"
+      ],
+      "addr": "경기도 화성시 만세구 남양읍 시청로102번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100158989/hakruk/20260429170314287_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100158989/gyungruk/20260514200757034_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161874",
+      "name": "정흥범",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100161874/gicho/thumbnail.100161874.JPG?ver=2038326",
+      "birth": "19650430",
+      "gender": "남",
+      "age": 61,
+      "job": "화성시의회 부의장",
+      "edu": [
+        "장안대학교 유통물류학부(세무회계과) 졸업"
+      ],
+      "career": [
+        "(전)화성시의회 도시건설위원회(8대)",
+        "(현)화성시의회 부의장(9대하반기)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "23억 7,746만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,383만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161874/junkwa/20260428193647259_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161874/byeonguk/20260514200335676_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161874/byeonguk/20260514200335764_7.PDF"
+      ],
+      "addr": "경기도 화성시 만세구 남양읍 남양로451번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161874/hakruk/20260428193647353_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100161874/gyungruk/20260514200335993_10.PDF"
+      ]
+    }
+  ]
+}

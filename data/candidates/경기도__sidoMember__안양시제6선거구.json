@@ -1,0 +1,86 @@
+{
+  "electionType": "시·도의원",
+  "district": "안양시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162045",
+      "name": "이채명",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100162045/gicho/thumbnail.100162045.JPG?ver=2040770",
+      "birth": "19691009",
+      "gender": "여",
+      "age": 56,
+      "job": "경기도의회의원",
+      "edu": [
+        "고려대학교 정책대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(현)경기도의회 더불어민주당 소통협력수석",
+        "(현)더불어민주당 전국여성위원회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 7,569만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,039만원",
+        "체납": "27만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100162045/junkwa/20260409114919545_1.PDF"
+      ],
+      "addr": "경기도 안양시 동안구 동안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100162045/hakruk/20260409114919644_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100162045/gyungruk/20260514141721918_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161096",
+      "name": "오인용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100161096/gicho/thumbnail.100161096.JPG?ver=2029905",
+      "birth": "19860716",
+      "gender": "남",
+      "age": 39,
+      "job": "오월의산책 동물병원 원장",
+      "edu": [
+        "건국대학교 수의학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 안양시동안구을 당원협의회 부위원장",
+        "(현)오월의산책 동물병원 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 9,263만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,435만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100161096/junkwa/20260330154731409_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100161096/byeonguk/20260514083057388_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100161096/byeonguk/20260514083057493_5.PDF"
+      ],
+      "addr": "경기도 안양시 동안구 엘에스로45번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100161096/hakruk/20260330154731451_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100161096/gyungruk/20260514083057885_9.PDF"
+      ]
+    }
+  ]
+}

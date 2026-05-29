@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "과천시선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160107",
+      "name": "박주리",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4123/Hb100160107/gicho/thumbnail.100160107.JPG?ver=2020723",
+      "birth": "19850429",
+      "gender": "여",
+      "age": 41,
+      "job": "과천시의회의원",
+      "edu": [
+        "한양대학교 간호학과 졸업"
+      ],
+      "career": [
+        "(현) 행정안전부 정책자문위원회 국민안전분과 위원",
+        "(현) 더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 3,088만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,861만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 과천시 과천대로12가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100160107/hakruk/20260323161500551_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100160107/gyungruk/20260514174110133_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162799",
+      "name": "김현석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4123/Hb100162799/gicho/thumbnail.100162799.JPG?ver=2072256",
+      "birth": "19830111",
+      "gender": "남",
+      "age": 43,
+      "job": "경기도의회의원",
+      "edu": [
+        "한국과학기술원(KAIST) 미래전략대학원프로그램 석사과정 휴학 중"
+      ],
+      "career": [
+        "(현) 제11대 경기도의회의원",
+        "(전) 제8대 과천시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 5,975만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 2,232만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100162799/byeonguk/20260514163109132_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100162799/byeonguk/20260514163120252_1.PDF"
+      ],
+      "addr": "경기도 과천시 향촌6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100162799/hakruk/20260423173125236_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100162799/gyungruk/20260514182727488_4.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "용인시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155165",
+      "name": "김종억",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4135/Hb100155165/gicho/thumbnail.100155165.JPG?ver=1993129",
+      "birth": "19580928",
+      "gender": "남",
+      "age": 67,
+      "job": "행정사 대표(김종억 행정사)",
+      "edu": [
+        "서울벤처대학원대학교 졸업 (경영학박사)"
+      ],
+      "career": [
+        "(전)용인시 공무원",
+        "(현)용인시 새마을회명예회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "31억 1,074만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,927만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100155165/byeonguk/20260514170723693_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100155165/byeonguk/20260514170723798_5.PDF"
+      ],
+      "addr": "경기도 용인시 처인구 남사읍 어진로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100155165/hakruk/20260220164033764_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100155165/gyungruk/20260514170724093_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158212",
+      "name": "권병손",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4135/Hb100158212/gicho/thumbnail.100158212.JPEG?ver=2011779",
+      "birth": "19780416",
+      "gender": "남",
+      "age": 48,
+      "job": "(주)수성산업개발 대표",
+      "edu": [
+        "수원과학대학교 실내건축디자인학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 부위원장",
+        "(현)국민의힘 용인시갑 당원협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,288만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,618만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100158212/byeonguk/20260514112704388_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100158212/byeonguk/20260514112704488_7.PDF"
+      ],
+      "addr": "경기도 용인시 처인구 고림로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100158212/hakruk/20260313161941589_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4135/Hb100158212/gyungruk/20260514112704849_11.PDF"
+      ]
+    }
+  ]
+}

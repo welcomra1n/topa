@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "남양주시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157765",
+      "name": "유병수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100157765/gicho/thumbnail.100157765.JPG?ver=2009021",
+      "birth": "19701015",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 교육대학원 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(전)더불어민주당 최민희 국회의원 보좌관",
+        "(전)흥사단 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,838만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "246만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157765/byeonguk/20260511154704727_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157765/byeonguk/20260511154704835_4.PDF"
+      ],
+      "addr": "경기도 남양주시 경춘로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157765/hakruk/20260310155153479_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157765/gyungruk/20260511154705236_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163236",
+      "name": "김미리",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100163236/gicho/thumbnail.100163236.JPG?ver=2098730",
+      "birth": "19640529",
+      "gender": "여",
+      "age": 62,
+      "job": "경기도의회의원",
+      "edu": [
+        "행정학사(사회복지학 전공)"
+      ],
+      "career": [
+        "(전) 경기도의회의원(9대, 10대)",
+        "(현) 경기도의회의원(11대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,938만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,861만원",
+        "체납": "38만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 남양주시 늘을3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163236/hakruk/20260430141829655_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163236/gyungruk/20260514112942920_7.PDF"
+      ]
+    }
+  ]
+}

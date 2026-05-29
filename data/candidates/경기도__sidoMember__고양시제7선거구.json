@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "고양시제7선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163071",
+      "name": "김해련",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4121/Hb100163071/gicho/thumbnail.100163071.JPG?ver=2094720",
+      "birth": "19710418",
+      "gender": "여",
+      "age": 55,
+      "job": "고양특례시의원",
+      "edu": [
+        "세종대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(현)고양특례시의회 재선 시의원",
+        "(전)고양특례시의회 건설교통상임위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 4,068만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,906만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산동구 경의로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100163071/hakruk/20260428101608930_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100163071/gyungruk/20260514163556034_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162965",
+      "name": "이호배",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4121/Hb100162965/gicho/thumbnail.100162965.JPG?ver=2082796",
+      "birth": "20011008",
+      "gender": "남",
+      "age": 24,
+      "job": "헬스트레이너",
+      "edu": [
+        "우석대학교 에너지전기공학과 중퇴 (2020.03~2021.12)"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 자문위원",
+        "(현)고양시 청년정책협의체 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,296만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "43만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100162965/byeonguk/20260514150428061_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100162965/byeonguk/20260514150428115_2.PDF"
+      ],
+      "addr": "경기도 고양시 일산서구 탄중로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100162965/hakruk/20260427143927024_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100162965/gyungruk/20260514150620285_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "하남시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161037",
+      "name": "방미숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4131/Hb100161037/gicho/thumbnail.100161037.JPG?ver=2030031",
+      "birth": "19660616",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 정치대학원 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(전)하남시의회 제8대 전,후반기 의장",
+        "(전)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 8,857만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,158만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 하남시 세미로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100161037/hakruk/20260423095324970_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100161037/gyungruk/20260515212223743_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163673",
+      "name": "윤태길",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4131/Hb100163673/gicho/thumbnail.100163673.JPEG?ver=2104656",
+      "birth": "19680124",
+      "gender": "남",
+      "age": 58,
+      "job": "경기도의회의원",
+      "edu": [
+        "경희대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)경기도의회 의원(3선)",
+        "(전)경기도의회 교육위원회 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "29억 2,340만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,173만원",
+        "체납": "1,808만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100163673/junkwa/20260508162359794_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100163673/byeonguk/20260514150355983_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100163673/byeonguk/20260514150356069_5.PDF"
+      ],
+      "addr": "경기도 하남시 아리수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100163673/hakruk/20260508162359863_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100163673/gyungruk/20260514150356374_8.PDF"
+      ]
+    }
+  ]
+}

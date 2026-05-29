@@ -1,0 +1,171 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "화성시자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158677",
+      "name": "이남근",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100158677/gicho/thumbnail.100158677.JPG?ver=2123209",
+      "birth": "19660927",
+      "gender": "남",
+      "age": 59,
+      "job": "축산인",
+      "edu": [
+        "장안대학교 보건복지학부(사회복지과) 재학(2학년)"
+      ],
+      "career": [
+        "(현)더불어민주당 경기도당 화성갑 남양읍 협의회장",
+        "(현)화성특례시 장애인 체육회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "12억 8,908만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 3,459만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100158677/junkwa/20260508175621126_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100158677/byeonguk/20260515093640312_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100158677/byeonguk/20260515093640341_5.PDF"
+      ],
+      "addr": "경기도 화성시 만세구 남양읍 고향의봄길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100158677/hakruk/20260508175621176_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100158677/gyungruk/20260515093640711_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157085",
+      "name": "이민희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100157085/gicho/thumbnail.100157085.JPG?ver=2004712",
+      "birth": "19701020",
+      "gender": "남",
+      "age": 55,
+      "job": "서신스크린골프 대표",
+      "edu": [
+        "송산종합고등학교(현 송산고등학교)졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 화성갑 서신면 협의회장",
+        "(전)서신초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "41억 2,878만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 5,705만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100157085/junkwa/20260507182057296_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100157085/byeonguk/20260515102633378_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100157085/byeonguk/20260515102633404_6.PDF"
+      ],
+      "addr": "경기도 화성시 만세구 서신면 궁평항로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100157085/hakruk/20260507182057390_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100157085/gyungruk/20260515102633715_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158417",
+      "name": "권영학",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100158417/gicho/thumbnail.100158417.JPG?ver=2012727",
+      "birth": "19641002",
+      "gender": "남",
+      "age": 61,
+      "job": "영신씨앤씨대표",
+      "edu": [
+        "한신대학(현 한신대학교)경영학과 졸업(경영학사)"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 부위원장",
+        "(현)국민의힘 화성갑 당협 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "42억 4,100만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,659만원",
+        "체납": "3,228만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100158417/byeonguk/20260514210034118_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100158417/byeonguk/20260514210034158_5.PDF"
+      ],
+      "addr": "경기도 화성시 만세구 남양읍 남양중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100158417/hakruk/20260507182204498_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100158417/gyungruk/20260514210034428_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156230",
+      "name": "정덕범",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4153/Hb100156230/gicho/thumbnail.100156230.JPG?ver=2123215",
+      "birth": "19690810",
+      "gender": "남",
+      "age": 56,
+      "job": "(주)나래환경 대표이사",
+      "edu": [
+        "수원대학교 사회복지대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전)화성시장 정무비서",
+        "(현)국민의힘 화성갑 당원협의회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,151만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100156230/junkwa/20260507182256310_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100156230/byeonguk/20260515093501862_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100156230/byeonguk/20260515093501941_6.PDF"
+      ],
+      "addr": "경기도 화성시 만세구 남양읍 신남안길129번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100156230/hakruk/20260507182256374_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4153/Hb100156230/gyungruk/20260515093502211_9.PDF"
+      ]
+    }
+  ]
+}

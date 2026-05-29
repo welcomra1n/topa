@@ -1,0 +1,199 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "화성시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163141",
+      "name": "유지혜",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100163141/gicho/thumbnail.100163141.JPG?ver=2097687",
+      "birth": "19750713",
+      "gender": "여",
+      "age": 50,
+      "job": "중소기업 더마코리아 대표",
+      "edu": [
+        "한국방송통신대학교 교육학과 3학년 재학중"
+      ],
+      "career": [
+        "(현) 더불어민주당 화성을지역위원회 소상공인위원장",
+        "(현) 제22기 민주평화통일 자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,565만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,082만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 동탄구 동탄대로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163141/hakruk/20260429112407977_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163141/gyungruk/20260514173830982_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161930",
+      "name": "김상균",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100161930/gicho/thumbnail.100161930.JPG?ver=2039055",
+      "birth": "19801113",
+      "gender": "남",
+      "age": 45,
+      "job": "화성시의회의원",
+      "edu": [
+        "용인대학교 대학원 경호학과 졸업(경호학석사)"
+      ],
+      "career": [
+        "(현)화성시의회의원",
+        "(전)화성시 시정자문위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 5,906만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,288만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100161930/byeonguk/20260513214629888_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100161930/byeonguk/20260513214629967_5.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄대로시범길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100161930/hakruk/20260513215210116_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100161930/gyungruk/20260513215321200_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164518",
+      "name": "김상수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100164518/gicho/thumbnail.100164518.JPG?ver=2113175",
+      "birth": "19711125",
+      "gender": "남",
+      "age": 54,
+      "job": "화성시의회의원",
+      "edu": [
+        "숭실대학교 복지경영학과 졸업"
+      ],
+      "career": [
+        "(전)화성시 해동검도협회 회장",
+        "(현)화성시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "33억 7,785만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,666만원",
+        "체납": "711만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100164518/junkwa/20260514094110040_10.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100164518/byeonguk/20260514094109602_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100164518/byeonguk/20260514094109707_6.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄신리천로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100164518/hakruk/20260514094110130_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100164518/gyungruk/20260514094110160_12.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100162835",
+      "name": "이우주",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100162835/gicho/thumbnail.100162835.JPG?ver=2073075",
+      "birth": "19821005",
+      "gender": "여",
+      "age": 43,
+      "job": "조형디자이너",
+      "edu": [
+        "경희대학교 대학원 조형디자인학과 졸업(디자인학박사)"
+      ],
+      "career": [
+        "(현)리프앤라인 대표",
+        "(현)경희대학교 산업디자인학과 강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "81만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 동탄구 동탄신리천로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162835/hakruk/20260423153519030_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162835/gyungruk/20260514135421935_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158102",
+      "name": "김식",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100158102/gicho/thumbnail.100158102.JPG?ver=2011078",
+      "birth": "19830109",
+      "gender": "남",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "경기대학교 국제통상학과 졸업"
+      ],
+      "career": [
+        "(현)손솔 국회의원 지역특별보좌관",
+        "(전)이재명 대통령후보 선대위'다시만들세계2030위원회' 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "4억 1,457만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "107만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100158102/junkwa/20260312183933435_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100158102/byeonguk/20260514110129609_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100158102/byeonguk/20260514110129709_4.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 여울로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100158102/hakruk/20260312174253285_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100158102/gyungruk/20260514110130049_8.PDF"
+      ]
+    }
+  ]
+}

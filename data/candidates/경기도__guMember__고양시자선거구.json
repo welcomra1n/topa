@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고양시자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159991",
+      "name": "신인선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4121/Hb100159991/gicho/thumbnail.100159991.JPG?ver=2020222",
+      "birth": "19670422",
+      "gender": "여",
+      "age": 59,
+      "job": "고양시의회의원",
+      "edu": [
+        "영남대학교 공과대학 전산공학과 졸업(공학사)"
+      ],
+      "career": [
+        "(현) 고양시의회의원",
+        "(전) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 8,131만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "366만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산동구 강석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100159991/hakruk/20260323163621181_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100159991/gyungruk/20260514113041680_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162895",
+      "name": "이홍규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4121/Hb100162895/gicho/thumbnail.100162895.JPG?ver=2076558",
+      "birth": "19670501",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)고양시의회 부의장",
+        "(전)대한민국 국회 보좌관(4급상당)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "31억 8,256만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,345만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100162895/byeonguk/20260514185220617_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100162895/byeonguk/20260514185220680_2.PDF"
+      ],
+      "addr": "경기도 고양시 일산동구 경의로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100162895/hakruk/20260514184934456_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100162895/gyungruk/20260514185220777_3.PDF"
+      ]
+    }
+  ]
+}

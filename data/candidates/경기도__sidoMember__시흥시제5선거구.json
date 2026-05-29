@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "시흥시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157725",
+      "name": "이성원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100157725/gicho/thumbnail.100157725.JPG?ver=2008805",
+      "birth": "19711221",
+      "gender": "남",
+      "age": 54,
+      "job": "건축사",
+      "edu": [
+        "한양대학교대학원 건축시스템공학과 박사수료"
+      ],
+      "career": [
+        "(현)(주)창조종합건축사사무소 대표이사",
+        "(현)더불어민주당 경기도당 시흥시을 지역위원회 교육연수위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "62억 5,685만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,061만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157725/byeonguk/20260514205145988_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157725/byeonguk/20260514205146084_8.PDF"
+      ],
+      "addr": "경기도 시흥시 배곧3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157725/hakruk/20260310151703504_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100157725/gyungruk/20260514205146339_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158629",
+      "name": "송승화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100158629/gicho/thumbnail.100158629.JPEG?ver=2013894",
+      "birth": "19980401",
+      "gender": "남",
+      "age": 28,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 글로벌창업대학원 창업학과 석사과정 재학"
+      ],
+      "career": [
+        "(현)국민의힘 시흥시을 디지털정당위원장",
+        "(전)21대 대선 국민의힘 중앙선대위 조직특보단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100158629/byeonguk/20260514220807358_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100158629/byeonguk/20260514220807457_4.PDF"
+      ],
+      "addr": "경기도 시흥시 서울대학로278번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100158629/hakruk/20260317171549275_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100158629/gyungruk/20260514220807727_7.PDF"
+      ]
+    }
+  ]
+}

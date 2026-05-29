@@ -1,0 +1,234 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "수원시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158670",
+      "name": "박혜연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100158670/gicho/thumbnail.100158670.JPG?ver=2014235",
+      "birth": "19781220",
+      "gender": "여",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "경상여자상업고등학교(현.대구제일고등학교) 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 수원시을지역 소상공인위원회 부위원장",
+        "(현)노무현대통령 수원시민추모위원회 집행위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,508만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "293만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 권선구 금곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158670/hakruk/20260318112452285_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100158670/gyungruk/20260514103952028_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162291",
+      "name": "조미옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100162291/gicho/thumbnail.100162291.JPG?ver=2046501",
+      "birth": "19660123",
+      "gender": "여",
+      "age": 60,
+      "job": "수원시의회의원",
+      "edu": [
+        "아주대학교 공공정책대학원 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(현)수원시의회의원(제11, 12대)",
+        "(전)한국교육문화재단 경기도지부 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "6억 131만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,557만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100162291/junkwa/20260414142250895_1.PDF"
+      ],
+      "addr": "경기도 수원시 권선구 금곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100162291/hakruk/20260414142250995_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100162291/gyungruk/20260514153243154_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162875",
+      "name": "김정렬",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100162875/gicho/thumbnail.100162875.JPG?ver=2076218",
+      "birth": "19690212",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "아주대학교 공공정책대학원졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)수원시의회 부의장",
+        "(현)10대,11대,12대 수원시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,194만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "11만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100162875/byeonguk/20260514170845056_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100162875/byeonguk/20260514170845154_4.PDF"
+      ],
+      "addr": "경기도 수원시 권선구 오목천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100162875/hakruk/20260515134522496_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100162875/gyungruk/20260514170845523_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155582",
+      "name": "이동엽",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100155582/gicho/thumbnail.100155582.JPG?ver=1997392",
+      "birth": "19860812",
+      "gender": "남",
+      "age": 39,
+      "job": "기업인",
+      "edu": [
+        "성균관대학교 국정전문대학원 행정학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)주식회사 벤톤 대표이사",
+        "(현)국민의힘 수원시을 정책위의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 8,502만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,354만원",
+        "체납": "10만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100155582/byeonguk/20260513175703484_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100155582/byeonguk/20260513175703585_6.PDF"
+      ],
+      "addr": "경기도 수원시 권선구 금호로15번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100155582/hakruk/20260513175703987_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100155582/gyungruk/20260513175704085_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163334",
+      "name": "박현수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100163334/gicho/thumbnail.100163334.JPG?ver=2100204",
+      "birth": "19740823",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "상지대학교 대학원 경영학과 졸업(경영학 박사)"
+      ],
+      "career": [
+        "(현)수원시의회 국민의힘 대표의원",
+        "(현)국민의힘 경기도당 기초의원협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "4억 5,362만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "428만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163334/junkwa/20260504113706480_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163334/byeonguk/20260514123042495_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163334/byeonguk/20260514123042596_5.PDF"
+      ],
+      "addr": "경기도 수원시 권선구 당진로14번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163334/hakruk/20260504113706518_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100163334/gyungruk/20260514123043005_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154411",
+      "name": "윤경선",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4102/Hb100154411/gicho/thumbnail.100154411.JPG?ver=1990908",
+      "birth": "19650418",
+      "gender": "여",
+      "age": 61,
+      "job": "수원시의회의원",
+      "edu": [
+        "서울대학교 역사교육학과 졸업"
+      ],
+      "career": [
+        "(현)수원시의회의원",
+        "(전)금곡 LG빌리지 입주자대표회의 대표회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,114만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "150만원",
+        "체납": "없음",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 권선구 금곡로73번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100154411/hakruk/20260516132803911_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4102/Hb100154411/gyungruk/20260516130830709_3.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "양평군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159947",
+      "name": "김주남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100159947/gicho/thumbnail.100159947.JPG?ver=2020071",
+      "birth": "19650201",
+      "gender": "남",
+      "age": 61,
+      "job": "롯데칠성(주)양평대리점 대표",
+      "edu": [
+        "사이버한국외국어대학교 졸업(지방의정전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 경기도당 직능위원회 자문위원",
+        "(전)양평군지속가능 발전협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 1,940만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,220만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100159947/byeonguk/20260514172118524_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100159947/byeonguk/20260514172118625_5.PDF"
+      ],
+      "addr": "경기도 양평군 용문면 다문중앙1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100159947/hakruk/20260323140413356_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100159947/gyungruk/20260514172118935_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155009",
+      "name": "이혜원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100155009/gicho/thumbnail.100155009.JPG?ver=2107907",
+      "birth": "19740330",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "명지대학교 대학원 지방행정학과 박사과정 재학중"
+      ],
+      "career": [
+        "(현)제11대 경기도의회의원",
+        "(전)제8대 양평군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,624만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "655만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 양평군 강상면 독배길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100155009/hakruk/20260220165133745_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100155009/gyungruk/20260514143242138_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "과천시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161881",
+      "name": "이주연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4123/Hb100161881/gicho/thumbnail.100161881.JPG?ver=2038436",
+      "birth": "19700506",
+      "gender": "여",
+      "age": 56,
+      "job": "과천시의회의원",
+      "edu": [
+        "이화여자대학교 과학교육과 졸업"
+      ],
+      "career": [
+        "(현)과천시의회 더불어민주당 대표의원",
+        "(현)더불어민주당  중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "55억 2,029만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 2,659만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 과천시 관문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100161881/hakruk/20260407151043095_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100161881/gyungruk/20260514172110548_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157236",
+      "name": "정혜숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4123/Hb100157236/gicho/thumbnail.100157236.JPG?ver=2118828",
+      "birth": "19730323",
+      "gender": "여",
+      "age": 53,
+      "job": "강사(어린이문학과 독서, 인권, 환경분야)",
+      "edu": [
+        "경희대학교 사회학과 졸업"
+      ],
+      "career": [
+        "(전) 청계초등학교 운영위원장",
+        "(전) 어린이도서연구회 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,569만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "12만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 과천시 향교말1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100157236/hakruk/20260305162708413_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100157236/gyungruk/20260514170417612_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158830",
+      "name": "김동현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4123/Hb100158830/gicho/thumbnail.100158830.JPG?ver=2123651",
+      "birth": "19970311",
+      "gender": "남",
+      "age": 29,
+      "job": "무직",
+      "edu": [
+        "성균관대학교 국정전문대학원 행정학과 석사과정 휴학"
+      ],
+      "career": [
+        "(현) 국민의힘 경기도당 의왕과천 당원협의회 과천시 청년위원회 위원장",
+        "(현) 국민의힘 중앙대학생위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,348만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,664만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100158830/byeonguk/20260514162157308_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100158830/byeonguk/20260514162223619_1.PDF"
+      ],
+      "addr": "경기도 과천시 과천대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100158830/hakruk/20260319163828879_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100158830/gyungruk/20260514162329386_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162518",
+      "name": "김동진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4123/Hb100162518/gicho/thumbnail.100162518.JPG?ver=2056654",
+      "birth": "19710606",
+      "gender": "남",
+      "age": 54,
+      "job": "시민활동가",
+      "edu": [
+        "호서고등학교 졸업"
+      ],
+      "career": [
+        "(현) 과천 경마공원 이전반대 비상대책위원회 비대위원장",
+        "(현) 국민의힘 의왕과천당원협의회 디지털정당위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,443만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100162518/byeonguk/20260514170957055_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100162518/byeonguk/20260514170957163_2.PDF"
+      ],
+      "addr": "경기도 과천시 뒷골로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100162518/hakruk/20260417170238743_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4123/Hb100162518/gyungruk/20260514170835563_5.PDF"
+      ]
+    }
+  ]
+}

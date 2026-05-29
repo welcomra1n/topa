@@ -1,0 +1,259 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "화성시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164163",
+      "name": "최태양",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4154/Hb100164163/gicho/thumbnail.100164163.JPEG?ver=2111302",
+      "birth": "19900118",
+      "gender": "여",
+      "age": 36,
+      "job": "정당인",
+      "edu": [
+        "숙명여자대학교 정치외교학과 졸업(정치학사)"
+      ],
+      "career": [
+        "(현)더불어민주당 화성시병지역위원회 청년위원회 위원",
+        "(전)화성시어린이문화센터 홍보담당"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,333만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,476만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 효행구 봉담읍 수영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100164163/hakruk/20260513190059990_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100164163/gyungruk/20260513190100081_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164426",
+      "name": "배현경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4154/Hb100164426/gicho/thumbnail.100164426.JPG?ver=2112143",
+      "birth": "19701217",
+      "gender": "여",
+      "age": 55,
+      "job": "화성시의원",
+      "edu": [
+        "전북대학교 생물학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 경기도당 디지털 혁신위원회 부위원장",
+        "(전)화성시 학원연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,753만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 1,559만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 효행구 융건로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100164426/hakruk/20260514134102927_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100164426/gyungruk/20260514134103033_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162747",
+      "name": "위영란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4154/Hb100162747/gicho/thumbnail.100162747.JPG?ver=2126353",
+      "birth": "19670709",
+      "gender": "여",
+      "age": 58,
+      "job": "화성시의회의원",
+      "edu": [
+        "수원대학교 사회복지대학원 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현) 화성시의회 의원",
+        "(전) 화성재가노인지원서비스센터 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,982만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,305만원",
+        "체납": "183만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 효행구 봉담읍 와우로34번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100162747/hakruk/20260422142153169_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100162747/gyungruk/20260514174421724_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162800",
+      "name": "김미영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4154/Hb100162800/gicho/thumbnail.100162800.JPG?ver=2123117",
+      "birth": "19630417",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "아주대학교 공공정책대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)제9대 화성시의원",
+        "(전)국민의힘 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 5,835만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,803만원",
+        "체납": "394만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 효행구 봉담읍 상리3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100162800/hakruk/20260423111319775_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100162800/gyungruk/20260514165918914_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163690",
+      "name": "박진섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4154/Hb100163690/gicho/thumbnail.100163690.JPG?ver=2106592",
+      "birth": "19630328",
+      "gender": "남",
+      "age": 63,
+      "job": "화성특례시의원",
+      "edu": [
+        "수원대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현) 화성특례시의회 의원",
+        "(전) 화성시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,633만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2억 4,447만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100163690/byeonguk/20260514211909102_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100163690/byeonguk/20260514211909193_2.PDF"
+      ],
+      "addr": "경기도 화성시 효행구 봉담읍 고시길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100163690/hakruk/20260508173544734_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100163690/gyungruk/20260513184342032_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100160296",
+      "name": "권정숙",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4154/Hb100160296/gicho/thumbnail.100160296.JPG?ver=2023040",
+      "birth": "19720220",
+      "gender": "여",
+      "age": 54,
+      "job": "VK-링커스 협력지원센터장",
+      "edu": [
+        "수원대학교 교육대학원 졸업(석사)"
+      ],
+      "career": [
+        "(전) (사)대한청소년육성회 화성지회장",
+        "(전) 화성시어린이집연합회 가정분과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,280만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,294만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 효행구 봉담읍 동화새터길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100160296/hakruk/20260324153728316_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100160296/gyungruk/20260513191713015_1.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100154811",
+      "name": "오태석",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4154/Hb100154811/gicho/thumbnail.100154811.JPG?ver=1991891",
+      "birth": "19880613",
+      "gender": "남",
+      "age": 37,
+      "job": "뉴케이팝댄스학원 원장",
+      "edu": [
+        "서울시립대학교 일반대학원 공간정보공학과 박사과정수료"
+      ],
+      "career": [
+        "(전) 주식회사 이도 서부고속도로 과장",
+        "(전) 주식회사 유신 도시철도부 대리"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 6,331만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,096만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100154811/byeonguk/20260514135721062_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100154811/byeonguk/20260514135721146_6.PDF"
+      ],
+      "addr": "경기도 화성시 봉담읍 와우로34번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100154811/hakruk/20260220144141881_3.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4154/Hb100154811/gyungruk/20260514135721505_10.PDF"
+      ]
+    }
+  ]
+}

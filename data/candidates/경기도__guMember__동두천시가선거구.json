@@ -1,0 +1,200 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동두천시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161437",
+      "name": "김재수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4117/Hb100161437/gicho/thumbnail.100161437.JPG?ver=2033743",
+      "birth": "19610728",
+      "gender": "남",
+      "age": 64,
+      "job": "동두천시의회의원",
+      "edu": [
+        "관동대학 무역학과 졸업(현 가톨릭관동대학교)"
+      ],
+      "career": [
+        "(현) 동두천시의회 의원",
+        "(전) 정성호 국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,654만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,008만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161437/byeonguk/20260514134505941_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161437/byeonguk/20260514134506048_2.PDF"
+      ],
+      "addr": "경기도 동두천시 동두천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161437/hakruk/20260512093328719_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100161437/gyungruk/20260512093328812_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157028",
+      "name": "김동원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4117/Hb100157028/gicho/thumbnail.100157028.JPG?ver=2004484",
+      "birth": "19750315",
+      "gender": "남",
+      "age": 51,
+      "job": "회사원",
+      "edu": [
+        "인덕대학(현 인덕대학교) 기계설계과 졸업"
+      ],
+      "career": [
+        "(현) (주)무궁화 대외협력 본부장",
+        "(현) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,500만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,111만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100157028/byeonguk/20260514215330119_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100157028/byeonguk/20260514215330228_2.PDF"
+      ],
+      "addr": "경기도 동두천시 지행로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100157028/hakruk/20260511195522187_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100157028/gyungruk/20260514164335269_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160013",
+      "name": "이은경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4117/Hb100160013/gicho/thumbnail.100160013.JPG?ver=2020333",
+      "birth": "19641028",
+      "gender": "여",
+      "age": 61,
+      "job": "동두천시의회의원",
+      "edu": [
+        "신한대학교대학원 박사과정 수료(사회복지학과)"
+      ],
+      "career": [
+        "(전)노인의료나눔재단 동두천시지부장",
+        "(현)한빛누리중학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 484만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "643만원",
+        "체납": "22만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 동두천시 큰시장로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100160013/hakruk/20260512093936252_6.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100160013/gyungruk/20260512093936361_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160922",
+      "name": "김승호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4117/Hb100160922/gicho/thumbnail.100160922.JPG?ver=2028573",
+      "birth": "19581015",
+      "gender": "남",
+      "age": 67,
+      "job": "동두천시의회 시의원",
+      "edu": [
+        "한양대학교 공공정책대학원 지방자치학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현) 제16대 경기도시군의장협의회 회장",
+        "(현) 제9대 동두천시의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7억 6,775만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,252만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100160922/junkwa/20260511194929843_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100160922/byeonguk/20260514162406838_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100160922/byeonguk/20260514162406908_6.PDF"
+      ],
+      "addr": "경기도 동두천시 생연로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100160922/hakruk/20260511194929931_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100160922/gyungruk/20260511194930013_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162888",
+      "name": "황주룡",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4117/Hb100162888/gicho/thumbnail.100162888.JPG?ver=2076412",
+      "birth": "19671109",
+      "gender": "남",
+      "age": 58,
+      "job": "동두천시의회의원",
+      "edu": [
+        "한북대학교(현 신한대학교) 지식복지대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전) 서정대학교 인터넷정보과 겸임교수",
+        "(현) 제9대 동두천시의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,334만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "470만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100162888/byeonguk/20260514162712682_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100162888/byeonguk/20260514162712791_2.PDF"
+      ],
+      "addr": "경기도 동두천시 동두천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100162888/hakruk/20260511193502440_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4117/Hb100162888/gyungruk/20260511193502550_3.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "포천시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156043",
+      "name": "윤경례",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100156043/gicho/thumbnail.100156043.JPG?ver=1999156",
+      "birth": "19660324",
+      "gender": "여",
+      "age": 60,
+      "job": "더드림재가노인복지센터 대표",
+      "edu": [
+        "대진대학교 휴먼케어평생교육학과 졸업"
+      ],
+      "career": [
+        "(전) 포천소방서 의용소방대연합회 여성회장",
+        "(현) 더불어민주당 포천시가평군 지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 7,723만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "657만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 포천시 왕방로118번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100156043/hakruk/20260224170312782_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100156043/gyungruk/20260514192114843_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155910",
+      "name": "송지우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100155910/gicho/thumbnail.100155910.JPEG?ver=1998623",
+      "birth": "20020627",
+      "gender": "남",
+      "age": 23,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 농학과 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 포천시가평군 지역위원회 대학생위원장",
+        "(현)더불어민주당 전국대학생위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,765만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "36만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155910/byeonguk/20260514175443933_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155910/byeonguk/20260514175443992_2.PDF"
+      ],
+      "addr": "경기도 포천시 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155910/hakruk/20260224132740849_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155910/gyungruk/20260514175512348_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156089",
+      "name": "박윤경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100156089/gicho/thumbnail.100156089.JPG?ver=1999701",
+      "birth": "19670113",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 경영학 (경영학사)"
+      ],
+      "career": [
+        "(전) 농협중앙회 포천시 지부장",
+        "(전) 포천시선거관리위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 4,201만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 336만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 포천시 원모루로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100156089/hakruk/20260225102902757_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100156089/gyungruk/20260514172325671_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161974",
+      "name": "서과석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100161974/gicho/thumbnail.100161974.JPG?ver=2039681",
+      "birth": "19650219",
+      "gender": "남",
+      "age": 61,
+      "job": "포천시의회의원",
+      "edu": [
+        "대진대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현)제6회 포천시의회 의원 (전반기 의장)",
+        "(전)제4회 포천시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "8억 2,035만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,152만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100161974/junkwa/20260408153350626_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100161974/byeonguk/20260514180140602_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100161974/byeonguk/20260514180140687_2.PDF"
+      ],
+      "addr": "경기도 포천시 해룡로37번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100161974/hakruk/20260408153350694_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100161974/gyungruk/20260514180237687_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155612",
+      "name": "김보성",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100155612/gicho/thumbnail.100155612.JPG?ver=1996733",
+      "birth": "19670320",
+      "gender": "남",
+      "age": 59,
+      "job": "회사원",
+      "edu": [
+        "경원대학교 전자계산학과 (現 가천대학교) 제적 (1985.03.02.~1988.02.19.)"
+      ],
+      "career": [
+        "(전)포천시지역사회보장협의체 장애인분과 위원",
+        "(현)포천도시공사 노동조합 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 2,502만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,787만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155612/junkwa/20260223151508655_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155612/byeonguk/20260514182007683_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155612/byeonguk/20260514182007784_4.PDF"
+      ],
+      "addr": "경기도 포천시 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155612/hakruk/20260223151508884_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155612/gyungruk/20260514182007962_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100161833",
+      "name": "임종훈",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100161833/gicho/thumbnail.100161833.JPG?ver=2037985",
+      "birth": "19770204",
+      "gender": "남",
+      "age": 49,
+      "job": "포천시의회 의장",
+      "edu": [
+        "고려대학교 정책대학원 석사과정 도시및지방행정학과 수료"
+      ],
+      "career": [
+        "(현)제6대 포천시의회 후반기 의장",
+        "(전)제5대 포천시의회 후반기 운영위원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 2,396만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,814만원",
+        "체납": "279만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100161833/junkwa/20260407100125478_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100161833/byeonguk/20260514193120021_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100161833/byeonguk/20260514193120118_2.PDF"
+      ],
+      "addr": "경기도 포천시 군내면 호국로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100161833/hakruk/20260407100125580_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100161833/gyungruk/20260514193155459_1.PDF"
+      ]
+    }
+  ]
+}

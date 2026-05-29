@@ -1,0 +1,157 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "광주시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164533",
+      "name": "김옥주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100164533/gicho/thumbnail.100164533.JPG?ver=2115201",
+      "birth": "19751030",
+      "gender": "여",
+      "age": 50,
+      "job": "국회의원비서관",
+      "edu": [
+        "충청전문대학(현 충청대학교)경영과 졸업"
+      ],
+      "career": [
+        "(현)국회의원안태준의원실 비서관(9급상당)",
+        "(전)더불어민주당 경기광주시을지역위원회사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,585만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광주시 새말길167번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100164533/hakruk/20260514132509359_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100164533/gyungruk/20260514132509439_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164104",
+      "name": "김상덕",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100164104/gicho/thumbnail.100164104.JPG?ver=2115230",
+      "birth": "19840912",
+      "gender": "남",
+      "age": 41,
+      "job": "광주시서핑협회 사무국장",
+      "edu": [
+        "경희대학교 관광대학원 관광학과 졸업(관광학석사)"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 경기광주시협의회 국민소통분과위원장 ",
+        "(현)광주시서핑협회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 7,311만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "239만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100164104/junkwa/20260514150734996_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100164104/byeonguk/20260514150031439_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100164104/byeonguk/20260514150031539_4.PDF"
+      ],
+      "addr": "경기도 광주시 광주역5로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100164104/hakruk/20260514150735056_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100164104/gyungruk/20260514150735118_3.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164113",
+      "name": "김시은",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100164113/gicho/thumbnail.100164113.JPG?ver=2115085",
+      "birth": "19880324",
+      "gender": "여",
+      "age": 38,
+      "job": "디자이너(디자인팩토리 대표)",
+      "edu": [
+        "남서울대학교 시각정보디자인학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 청년벤처네트워킹위원회 부위원장",
+        "(현)광주시 청년정책위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,635만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "510만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광주시 경충대로1461번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100164113/hakruk/20260514181426133_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100164113/gyungruk/20260514181426179_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165369",
+      "name": "정대영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100165369/gicho/thumbnail.100165369.JPG?ver=2119684",
+      "birth": "19910221",
+      "gender": "남",
+      "age": 35,
+      "job": "프리랜서",
+      "edu": [
+        "상명대학교 스포츠산업학과 졸업"
+      ],
+      "career": [
+        "(현)광주(갑)차세대청년위원장",
+        "(현)경기도당 홍보위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "453만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "407만원",
+        "체납": "37만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100165369/byeonguk/20260514181613777_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100165369/byeonguk/20260514181613860_4.PDF"
+      ],
+      "addr": "경기도 광주시 퇴촌면 광동로52번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100165369/hakruk/20260514181614188_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100165369/gyungruk/20260514181614286_9.PDF"
+      ]
+    }
+  ]
+}

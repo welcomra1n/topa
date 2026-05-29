@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "평택시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161998",
+      "name": "김명숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100161998/gicho/thumbnail.100161998.JPG?ver=2039784",
+      "birth": "19680722",
+      "gender": "여",
+      "age": 57,
+      "job": "평택시의원",
+      "edu": [
+        "국제대학교 미래융합교육학부 졸업"
+      ],
+      "career": [
+        "(현)평택시의회 부의장",
+        "(현)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,766만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 1,115만원",
+        "체납": "1억 801만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 평택시 서재로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161998/hakruk/20260408162846437_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161998/gyungruk/20260515180033788_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157708",
+      "name": "백정일",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100157708/gicho/thumbnail.100157708.JPG?ver=2113857",
+      "birth": "19730816",
+      "gender": "남",
+      "age": 52,
+      "job": "문화기획자",
+      "edu": [
+        "고려대학교 대학원 문화콘텐츠학과 졸업(문학박사)"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 문화예술특별위원장",
+        "(현)문화예술콘텐츠진흥원 전문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,810만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "29만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100157708/byeonguk/20260511112412272_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100157708/byeonguk/20260511112412378_4.PDF"
+      ],
+      "addr": "경기도 평택시 추담로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100157708/hakruk/20260310115020410_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100157708/gyungruk/20260511112412704_8.PDF"
+      ]
+    }
+  ]
+}

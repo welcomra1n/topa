@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "안성시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155704",
+      "name": "이주현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4138/Hb100155704/gicho/thumbnail.100155704.JPG?ver=1997102",
+      "birth": "19701107",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 정책위원회 부의장",
+        "(현) 더불어민주당 안성시지역위원회 윤종군 국회의원 정책특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "26억 1,535만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,382만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100155704/junkwa/20260223163010513_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100155704/byeonguk/20260514175327566_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100155704/byeonguk/20260514175327666_6.PDF"
+      ],
+      "addr": "경기도 안성시 당목길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100155704/hakruk/20260223163035334_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100155704/gyungruk/20260514175327915_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159995",
+      "name": "박근배",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4138/Hb100159995/gicho/thumbnail.100159995.JPG?ver=2021533",
+      "birth": "19690325",
+      "gender": "남",
+      "age": 57,
+      "job": "안성시의회 의원",
+      "edu": [
+        "가톨릭대학교 신학과 졸업"
+      ],
+      "career": [
+        "(현)안성시의회의원",
+        "(현)경기도안성교육지원청 학생통학지원심의회위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 642만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,273만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100159995/byeonguk/20260514190709664_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100159995/byeonguk/20260514190709741_2.PDF"
+      ],
+      "addr": "경기도 안성시 당목길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100159995/hakruk/20260323165138722_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4138/Hb100159995/gyungruk/20260514190753262_1.PDF"
+      ]
+    }
+  ]
+}

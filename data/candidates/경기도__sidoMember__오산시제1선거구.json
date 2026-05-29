@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "오산시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163424",
+      "name": "김영희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4127/Hb100163424/gicho/thumbnail.100163424.JPG?ver=2100747",
+      "birth": "19620305",
+      "gender": "여",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "국립공주대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)오산시의회 7대, 8대 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 3,759만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,397만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 오산시 여계산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100163424/hakruk/20260504164922417_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100163424/gyungruk/20260514183846836_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157040",
+      "name": "박현명",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4127/Hb100157040/gicho/thumbnail.100157040.JPG?ver=2004501",
+      "birth": "19670802",
+      "gender": "남",
+      "age": 58,
+      "job": "자영업자",
+      "edu": [
+        "세한대학교 사회복지상담학과 3학년 재학중"
+      ],
+      "career": [
+        "(전)오산시푸른봉사회 회장",
+        "(현)국민의힘 경기도당 자문위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 5,651만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,985만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100157040/junkwa/20260304140737836_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100157040/byeonguk/20260514104854714_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100157040/byeonguk/20260514104854798_5.PDF"
+      ],
+      "addr": "경기도 오산시 오산대역로132번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100157040/hakruk/20260304144623218_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4127/Hb100157040/gyungruk/20260514104855135_9.PDF"
+      ]
+    }
+  ]
+}

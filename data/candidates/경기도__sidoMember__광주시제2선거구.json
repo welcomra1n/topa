@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "광주시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156787",
+      "name": "임창휘",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100156787/gicho/thumbnail.100156787.JPG?ver=2003285",
+      "birth": "19810216",
+      "gender": "남",
+      "age": 45,
+      "job": "경기도의회의원",
+      "edu": [
+        "서울시립대학교 일반대학원 도시공학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)광주시 경안동 도시재생현장지원센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,242만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "180만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100156787/byeonguk/20260513194457245_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100156787/byeonguk/20260513194457305_4.PDF"
+      ],
+      "addr": "경기도 광주시 태봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100156787/hakruk/20260303134751931_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100156787/gyungruk/20260513194457645_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163976",
+      "name": "김민석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100163976/gicho/thumbnail.100163976.JPG?ver=2113254",
+      "birth": "19740524",
+      "gender": "남",
+      "age": 52,
+      "job": "조경업",
+      "edu": [
+        "한양대학교 공학대학원 건축 · 토목 · 조경공학과 석사과정 휴학중"
+      ],
+      "career": [
+        "(현)국민의힘 광주시갑 당원협의회 사무국장",
+        "(전)민주평화통일자문회의 경기광주시협의회 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,040만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "398만원",
+        "체납": "163만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100163976/byeonguk/20260513182216419_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100163976/byeonguk/20260513182216524_4.PDF"
+      ],
+      "addr": "경기도 광주시 장지1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100163976/hakruk/20260513182216918_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100163976/gyungruk/20260513182217018_9.PDF"
+      ]
+    }
+  ]
+}

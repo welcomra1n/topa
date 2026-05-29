@@ -1,0 +1,207 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고양시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164487",
+      "name": "문재호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100164487/gicho/thumbnail.100164487.JPG?ver=2112476",
+      "birth": "19720929",
+      "gender": "남",
+      "age": 53,
+      "job": "제9대 고양시의회의원",
+      "edu": [
+        "연세대 정경대학원졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)경기도사회복지사협회 정책위원회위원",
+        "(현)제9대 고양시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,010만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,456만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164487/byeonguk/20260515142129264_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164487/byeonguk/20260515142129334_4.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 통일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164487/hakruk/20260515142129744_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164487/gyungruk/20260515142129840_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164957",
+      "name": "이종덕",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100164957/gicho/thumbnail.100164957.JPG?ver=2117367",
+      "birth": "19620701",
+      "gender": "남",
+      "age": 63,
+      "job": "제9대 고양시의회의원",
+      "edu": [
+        "한양대학교 경영학과 재적(1983.03.~1986.10.)"
+      ],
+      "career": [
+        "(전)고양시주민참여예산위원회 기획위원장",
+        "(현)제9대 고양시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 166만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "760만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164957/junkwa/20260515114331744_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164957/byeonguk/20260515114118689_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164957/byeonguk/20260515114118790_5.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 호국로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164957/hakruk/20260515114331850_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164957/gyungruk/20260515114119083_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158560",
+      "name": "황선경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100158560/gicho/thumbnail.100158560.JPG?ver=2013668",
+      "birth": "19740605",
+      "gender": "남",
+      "age": 51,
+      "job": "직장인",
+      "edu": [
+        "경일대학교 대학원 건축공학과 졸업(공학박사)"
+      ],
+      "career": [
+        "(현)국민의힘 고양시(갑) 당원협의회 지역경제활성화 위원장",
+        "(현)사단법인 경기도 야구소프트볼협회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4,500만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "14만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100158560/junkwa/20260515152738917_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100158560/byeonguk/20260515152738427_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100158560/byeonguk/20260515152738530_4.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 고양대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100158560/hakruk/20260515152739018_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100158560/gyungruk/20260515152739117_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158387",
+      "name": "김영식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100158387/gicho/thumbnail.100158387.JPG?ver=2012616",
+      "birth": "19580221",
+      "gender": "남",
+      "age": 68,
+      "job": "고양시의회의원",
+      "edu": [
+        "동국대학교 대학원 행정학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)고양시의회의원",
+        "(전)고양시의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,066만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,521만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100158387/byeonguk/20260515110032521_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100158387/byeonguk/20260515110032620_5.PDF"
+      ],
+      "addr": "경기도 고양시 일산동구 위시티4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100158387/hakruk/20260316151020902_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100158387/gyungruk/20260515110032911_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156925",
+      "name": "장영학",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100156925/gicho/thumbnail.100156925.JPG?ver=2003764",
+      "birth": "19841009",
+      "gender": "남",
+      "age": 41,
+      "job": "건설노동자",
+      "edu": [
+        "고양송암고등학교 졸업"
+      ],
+      "career": [
+        "(현)진보당 고양지역위원회 공동위원장",
+        "(현)민주노총 고양파주지부 교육위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,768만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "455만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100156925/byeonguk/20260515143330423_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100156925/byeonguk/20260515143330523_4.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 마상로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100156925/hakruk/20260515133516774_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100156925/gyungruk/20260515143330743_8.PDF"
+      ]
+    }
+  ]
+}

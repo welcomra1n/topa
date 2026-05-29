@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성남시자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156618",
+      "name": "이세미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100156618/gicho/thumbnail.100156618.JPG?ver=2002335",
+      "birth": "19880114",
+      "gender": "여",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 컴퓨터학부 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)더불어민주당 분당갑 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 5,321만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,774만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 분당구 판교원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156618/hakruk/20260513210326796_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100156618/gyungruk/20260513210326888_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161305",
+      "name": "김종환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100161305/gicho/thumbnail.100161305.JPG?ver=2127632",
+      "birth": "19670820",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 대학원 행정학과 박사과정 2학기 휴학중"
+      ],
+      "career": [
+        "(전)제21대 대통령선거 국민의힘김문수후보 홍보특보",
+        "(현)성남시의회의원(예산결산특별위원회 위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 1,236만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,758만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100161305/byeonguk/20260515155205547_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100161305/byeonguk/20260515155205644_6.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 서판교로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100161305/hakruk/20260515155206005_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100161305/gyungruk/20260515155206105_12.PDF"
+      ]
+    }
+  ]
+}

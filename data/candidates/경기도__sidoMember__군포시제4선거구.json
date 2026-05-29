@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "군포시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163433",
+      "name": "김귀근",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4130/Hb100163433/gicho/thumbnail.100163433.JPG?ver=2100797",
+      "birth": "19650110",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 테크노경영대학원 복지경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)군포시의회 의장",
+        "(전)더불어민주당 중앙당 중앙위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "9억 7,392만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,701만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163433/junkwa/20260504171148386_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163433/byeonguk/20260514163600278_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163433/byeonguk/20260514163600311_2.PDF"
+      ],
+      "addr": "경기도 군포시 오금로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163433/hakruk/20260504171148460_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4130/Hb100163433/gyungruk/20260514163321261_1.PDF"
+      ]
+    }
+  ]
+}

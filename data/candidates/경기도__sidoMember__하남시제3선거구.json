@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "하남시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161242",
+      "name": "오지훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4131/Hb100161242/gicho/thumbnail.100161242.JPG?ver=2031805",
+      "birth": "19810604",
+      "gender": "남",
+      "age": 45,
+      "job": "경기도의회의원",
+      "edu": [
+        "서울대학교 농경제사회학부 졸업(농경제사회학 전공)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,777만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "701만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100161242/byeonguk/20260514144540562_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100161242/byeonguk/20260514144540639_4.PDF"
+      ],
+      "addr": "경기도 하남시 미사강변동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100161242/hakruk/20260331152737187_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100161242/gyungruk/20260514144541012_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162386",
+      "name": "최용근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4131/Hb100162386/gicho/thumbnail.100162386.JPG?ver=2054510",
+      "birth": "19550202",
+      "gender": "남",
+      "age": 71,
+      "job": "미사강변요양보호사교육원장",
+      "edu": [
+        "서울시립대학교 도시과학대학원 사회복지학과 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전)서울시 공무원",
+        "(전)미사2동 초대 주민자치위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 8,028만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,691만원",
+        "체납": "40만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100162386/byeonguk/20260514145538022_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100162386/byeonguk/20260514145538101_4.PDF"
+      ],
+      "addr": "경기도 하남시 미사강변북로115번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100162386/hakruk/20260415103143301_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100162386/gyungruk/20260514145538489_8.PDF"
+      ]
+    }
+  ]
+}

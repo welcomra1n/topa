@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "김포시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155152",
+      "name": "최명진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100155152/gicho/thumbnail.100155152.JPG?ver=1993101",
+      "birth": "19640920",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 대학원 의회학과 박사과정 재학중"
+      ],
+      "career": [
+        "(전)김포시의회 의원",
+        "(전)김주영국회의원 특별보좌역"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 517만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,917만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 김포시 걸포2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100155152/hakruk/20260220165706080_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100155152/gyungruk/20260514140622586_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160936",
+      "name": "홍원길",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100160936/gicho/thumbnail.100160936.JPG?ver=2028863",
+      "birth": "19601121",
+      "gender": "남",
+      "age": 65,
+      "job": "경기도의회의원",
+      "edu": [
+        "경기대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)김포시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 2,663만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,780만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160936/byeonguk/20260515113913510_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160936/byeonguk/20260515113913572_5.PDF"
+      ],
+      "addr": "경기도 김포시 사우로63번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160936/hakruk/20260327155700472_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100160936/gyungruk/20260515113913965_9.PDF"
+      ]
+    }
+  ]
+}

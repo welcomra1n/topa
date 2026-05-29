@@ -1,0 +1,129 @@
+{
+  "electionType": "시·도의원",
+  "district": "화성시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163172",
+      "name": "김태형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100163172/gicho/thumbnail.100163172.JPG?ver=2097970",
+      "birth": "19701003",
+      "gender": "남",
+      "age": 55,
+      "job": "경기도의회의원",
+      "edu": [
+        "아주대학교 공공정책대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)더불어민주당 중앙당 조직국 부국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 1,254만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,031만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163172/junkwa/20260429154542861_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163172/byeonguk/20260514101454290_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163172/byeonguk/20260514101454387_5.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄대로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163172/hakruk/20260429154542895_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163172/gyungruk/20260514101454724_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163209",
+      "name": "배춘봉",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100163209/gicho/thumbnail.100163209.JPEG?ver=2098468",
+      "birth": "19571108",
+      "gender": "남",
+      "age": 68,
+      "job": "정당인",
+      "edu": [
+        "서울시립대학교 대학원 교통공학과 수료(교통공학박사)"
+      ],
+      "career": [
+        "(전) 한국교통연구원 연구위원",
+        "(전) 남서울대학교 연구교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 6,304만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,058만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163209/junkwa/20260430104250633_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163209/byeonguk/20260515132923931_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163209/byeonguk/20260515132924023_4.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄신리천로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163209/hakruk/20260430174444811_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163209/gyungruk/20260515132924264_7.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100162550",
+      "name": "양시훈",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100162550/gicho/thumbnail.100162550.JPG?ver=2057247",
+      "birth": "19941212",
+      "gender": "남",
+      "age": 31,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 대학원 건축공학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)삼성물산 건설부문 (건축)",
+        "(전)현대건설 주택사업본부 (건축)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,798만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "644만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162550/byeonguk/20260513214928749_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162550/byeonguk/20260513214928849_5.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄신리천로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162550/hakruk/20260417160930946_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100162550/gyungruk/20260513214929081_8.PDF"
+      ]
+    }
+  ]
+}

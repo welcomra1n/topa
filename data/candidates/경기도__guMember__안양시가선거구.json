@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안양시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161435",
+      "name": "장명희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100161435/gicho/thumbnail.100161435.JPG?ver=2033769",
+      "birth": "19850925",
+      "gender": "여",
+      "age": 40,
+      "job": "정치인",
+      "edu": [
+        "런던정치경제대학교(LSE) 비교정치학 석사(2014.10~2015.09)"
+      ],
+      "career": [
+        "(현)안양시의회의원",
+        "(현)더불어민주당 중소기업특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,405만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,027만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안양시 만안구 안양천서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100161435/hakruk/20260403154823067_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100161435/gyungruk/20260514113619522_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155552",
+      "name": "이호건",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100155552/gicho/thumbnail.100155552.JPG?ver=1996324",
+      "birth": "19620618",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "인하대학교 행정학과 중퇴(1982.3~1986.9)"
+      ],
+      "career": [
+        "(전)제8대 안양시의회의원",
+        "(현)더불어민주당 안양시만안구지역위원회 사회통합위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "4억 1,676만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,460만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100155552/junkwa/20260515093925883_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100155552/byeonguk/20260514113349733_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100155552/byeonguk/20260514113349822_5.PDF"
+      ],
+      "addr": "경기도 안양시 만안구 박달로578번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100155552/hakruk/20260515093925982_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100155552/gyungruk/20260514113350182_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162164",
+      "name": "김정중",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100162164/gicho/thumbnail.100162164.JPG?ver=2043163",
+      "birth": "19631001",
+      "gender": "남",
+      "age": 62,
+      "job": "안양시의회의원",
+      "edu": [
+        "안양대학교 경영행정대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)안양시청소년재단 동안청소년수련관 관장",
+        "(현)안양시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,731만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "394만원",
+        "체납": "37만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100162164/byeonguk/20260514115622199_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100162164/byeonguk/20260514115622281_7.PDF"
+      ],
+      "addr": "경기도 안양시 만안구 병목안로130번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100162164/hakruk/20260410172127458_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100162164/gyungruk/20260514115622586_10.PDF"
+      ]
+    }
+  ]
+}

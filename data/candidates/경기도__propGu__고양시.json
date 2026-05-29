@@ -1,0 +1,339 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "고양시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165470",
+      "name": "최은주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100165470/gicho/thumbnail.100165470.JPG?ver=2121933",
+      "birth": "19750108",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "원광대학교 고고미술사학과 졸업"
+      ],
+      "career": [
+        "(전)고양시 학교운영협의회 기획분과위원장",
+        "(현)더불어민주당 고양시(정) 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,160만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 7,902만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산서구 대산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165470/hakruk/20260515144231275_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165470/gyungruk/20260515144231361_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164351",
+      "name": "한주연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100164351/gicho/thumbnail.100164351.JPG?ver=2121985",
+      "birth": "19750202",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "경희사이버대학교 졸업(스포츠경영전공)"
+      ],
+      "career": [
+        "(전)고양시(을)한준호국회의원사무국장",
+        "(전)더불어민주당 중앙위원회 중앙위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "9억 9,053만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "268만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164351/junkwa/20260515142749740_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164351/byeonguk/20260515142749448_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164351/byeonguk/20260515142749517_4.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 고양대로1395번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164351/hakruk/20260515142749826_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164351/gyungruk/20260515142749928_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165472",
+      "name": "함윤희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100165472/gicho/thumbnail.100165472.JPG?ver=2122349",
+      "birth": "19761130",
+      "gender": "여",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 사회복지대학원 사회복지학과 1학차 재학"
+      ],
+      "career": [
+        "(전)(사)고양YWCA 사무총장",
+        "(현)더불어민주당 고양시(정) 주엽1동 동협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,928만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "202만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산서구 대산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165472/hakruk/20260515143711711_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165472/gyungruk/20260515143711794_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164335",
+      "name": "김영선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100164335/gicho/thumbnail.100164335.JPG?ver=2120672",
+      "birth": "19670814",
+      "gender": "여",
+      "age": 58,
+      "job": "재단법인 문화나눔재단 이사장",
+      "edu": [
+        "이화여자대학교 정책과학대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(전)고양시의원",
+        "(전)숙명여자대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 1,593만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "500만원",
+        "체납": "57만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164335/junkwa/20260515133306843_9.PDF"
+      ],
+      "addr": "경기도 고양시 일산동구 강촌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164335/hakruk/20260515133306917_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164335/gyungruk/20260515133307002_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165452",
+      "name": "양승주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100165452/gicho/thumbnail.100165452.JPG?ver=2120752",
+      "birth": "19680614",
+      "gender": "남",
+      "age": 57,
+      "job": "윤송기획 대표",
+      "edu": [
+        "동국대 법무대학원 법학과 석사과정 2학기 재학"
+      ],
+      "career": [
+        "(전)일산서구 소상공인연합회 부회장",
+        "(현)경기도당 소상공인위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,230만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "242만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165452/byeonguk/20260515133925430_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165452/byeonguk/20260515133925478_4.PDF"
+      ],
+      "addr": "경기도 고양시 일산서구 일현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165452/hakruk/20260515133925942_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165452/gyungruk/20260515133926001_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165460",
+      "name": "정연숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100165460/gicho/thumbnail.100165460.JPG?ver=2120668",
+      "birth": "19640116",
+      "gender": "여",
+      "age": 62,
+      "job": "파랑새시민연대 대표",
+      "edu": [
+        "순천제일대학교 사회복지과졸업"
+      ],
+      "career": [
+        "(전)2014년 새누리당 고양시장 후보선거 회계책임자",
+        "(현)파랑새시민연대 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,245만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "988만원",
+        "체납": "15만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 덕양구 호수로96번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165460/hakruk/20260515134832646_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165460/gyungruk/20260515134832746_10.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100164346",
+      "name": "서범석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100164346/gicho/thumbnail.100164346.JPG?ver=2120738",
+      "birth": "19860914",
+      "gender": "남",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)송포동 주민자치위원회 위원",
+        "(현)고양정 청년위원회 수석 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,223만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "609만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164346/byeonguk/20260515140047039_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164346/byeonguk/20260515140047101_4.PDF"
+      ],
+      "addr": "경기도 고양시 일산서구 대화1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164346/hakruk/20260515140047457_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100164346/gyungruk/20260515140047549_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165454",
+      "name": "편선화",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100165454/gicho/thumbnail.100165454.JPG?ver=2121855",
+      "birth": "19820124",
+      "gender": "여",
+      "age": 44,
+      "job": "객실승무원",
+      "edu": [
+        "인하공업전문대학 항공운항과 졸업"
+      ],
+      "career": [
+        "(현)대한항공직원연대지부 여성부장",
+        "(현)조국혁신당 고양시지역위원회 노동위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,295만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "812만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산서구 일현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165454/hakruk/20260515131140527_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165454/gyungruk/20260515131140573_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165467",
+      "name": "윤행연",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100165467/gicho/thumbnail.100165467.JPG?ver=2121931",
+      "birth": "19690823",
+      "gender": "여",
+      "age": 56,
+      "job": "교육공무직",
+      "edu": [
+        "장흥여자중학교 졸업"
+      ],
+      "career": [
+        "(현)전국학교비정규직노동조합 고양지회장",
+        "(전)전국학교비정규직노동조합 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,566만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "42만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 덕양구 행당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165467/hakruk/20260517142731774_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100165467/gyungruk/20260515131611629_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남양주시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160752",
+      "name": "임영신",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100160752/gicho/thumbnail.100160752.JPG?ver=2027270",
+      "birth": "19711103",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 수학과 제적(1990.03.02.~1995.02.27.)"
+      ],
+      "career": [
+        "(현) 더불어민주당 남양주시갑 지역위원회 여성위원장",
+        "(현) 판곡중학교 운영위원회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,751만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,492만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 남양주시 호평로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100160752/hakruk/20260326153951237_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100160752/gyungruk/20260511173512563_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161201",
+      "name": "오승환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100161201/gicho/thumbnail.100161201.JPEG?ver=2030808",
+      "birth": "20000814",
+      "gender": "남",
+      "age": 25,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 졸업(공공행정 전공)"
+      ],
+      "career": [
+        "(전)최민희 국회의원 인턴",
+        "(현)더불어민주당 남양주갑 지역위원회 대학생위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,629만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161201/byeonguk/20260513104122732_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161201/byeonguk/20260513104122832_4.PDF"
+      ],
+      "addr": "경기도 남양주시 평내로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161201/hakruk/20260331115459998_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161201/gyungruk/20260513104123101_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163023",
+      "name": "한근수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100163023/gicho/thumbnail.100163023.JPG?ver=2085420",
+      "birth": "19720401",
+      "gender": "남",
+      "age": 54,
+      "job": "남양주시의회의원",
+      "edu": [
+        "한국체육대학교 사회체육대학원 졸업(체육학석사)"
+      ],
+      "career": [
+        "(전)판곡고등학교운영위원장",
+        "(현)남양주시의회 자치행정위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 8,855만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,219만원",
+        "체납": "10만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163023/junkwa/20260427160052300_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163023/byeonguk/20260514094122852_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163023/byeonguk/20260514094122955_5.PDF"
+      ],
+      "addr": "경기도 남양주시 호평로67번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163023/hakruk/20260427160052407_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100163023/gyungruk/20260514094123361_9.PDF"
+      ]
+    }
+  ]
+}

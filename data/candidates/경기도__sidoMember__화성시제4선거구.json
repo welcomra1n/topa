@@ -1,0 +1,79 @@
+{
+  "electionType": "시·도의원",
+  "district": "화성시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164637",
+      "name": "신미숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100164637/gicho/thumbnail.100164637.JPG?ver=2113138",
+      "birth": "19680714",
+      "gender": "여",
+      "age": 57,
+      "job": "경기도의회의원",
+      "edu": [
+        "경희대학교 경영대학원 3기 재학중(석사과정)"
+      ],
+      "career": [
+        "(현)경기도의회 교육기획위원회 의원",
+        "(전)화성시의회 경제환경위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 7,773만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,194만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100164637/junkwa/20260514100056702_8.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄순환대로26길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100164637/hakruk/20260514100056791_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100164637/gyungruk/20260514100056881_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163218",
+      "name": "이은희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4156/Hb100163218/gicho/thumbnail.100163218.JPG?ver=2098566",
+      "birth": "19730910",
+      "gender": "여",
+      "age": 52,
+      "job": "자영업자",
+      "edu": [
+        "삼일상업고등학교(현 삼일고등학교) 졸업"
+      ],
+      "career": [
+        "(현) 주식회사 앰앰아이대표이사",
+        "(현) 화성 해동검도협회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 8,581만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6억 1,587만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 화성시 동탄구 금곡로249번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163218/hakruk/20260430113231006_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4156/Hb100163218/gyungruk/20260513212748019_9.PDF"
+      ]
+    }
+  ]
+}

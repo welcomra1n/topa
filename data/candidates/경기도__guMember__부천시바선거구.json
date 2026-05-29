@@ -1,0 +1,129 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부천시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160388",
+      "name": "최의열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100160388/gicho/thumbnail.100160388.JPG?ver=2023306",
+      "birth": "19621127",
+      "gender": "남",
+      "age": 63,
+      "job": "부천시의회의원",
+      "edu": [
+        "홍익대학교 대학원 졸업(미술학 석사)"
+      ],
+      "career": [
+        "(현) 제9대 부천시의회 하반기 도시교통위원장",
+        "(전)부천대학교 강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 2,802만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,089만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160388/byeonguk/20260514200504183_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160388/byeonguk/20260514200504232_4.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 경인로29번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160388/hakruk/20260324160557986_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100160388/gyungruk/20260514200504612_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154557",
+      "name": "김영규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100154557/gicho/thumbnail.100154557.JPG?ver=1991877",
+      "birth": "19640802",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "인하대학교 대학원 졸업(행정학박사)"
+      ],
+      "career": [
+        "(전)부천시 주민자치회 회장 협의회 회장",
+        "(현)부천시 자연보호협의회 소사구 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "51억 4,987만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 7,918만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100154557/junkwa/20260220135621476_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100154557/byeonguk/20260514194604675_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100154557/byeonguk/20260514194604773_5.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 경인로53번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100154557/hakruk/20260220200332459_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100154557/gyungruk/20260514194605062_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161962",
+      "name": "정창곤",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100161962/gicho/thumbnail.100161962.JPG?ver=2125145",
+      "birth": "19750802",
+      "gender": "남",
+      "age": 50,
+      "job": "부천시의회의원",
+      "edu": [
+        "강릉대학교 화학과 졸업"
+      ],
+      "career": [
+        "(현)부천시의회 의원",
+        "(전)민주평화통일자문회의 부천시협의회 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 6,398만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "140만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161962/junkwa/20260507174456473_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161962/byeonguk/20260514195425132_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161962/byeonguk/20260514195425237_2.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 경인로134번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161962/hakruk/20260507174456570_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100161962/gyungruk/20260514195512512_4.PDF"
+      ]
+    }
+  ]
+}

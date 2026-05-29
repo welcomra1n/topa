@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "양주시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163331",
+      "name": "한상민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4116/Hb100163331/gicho/thumbnail.100163331.JPG?ver=2100062",
+      "birth": "19790920",
+      "gender": "남",
+      "age": 46,
+      "job": "양주시의회의원",
+      "edu": [
+        "서정대학교 휴먼케어서비스과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 양주시 청년위원장",
+        "(현)양주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "13억 1,079만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "516만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163331/junkwa/20260504113127510_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163331/byeonguk/20260513213739122_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163331/byeonguk/20260513213739192_4.PDF"
+      ],
+      "addr": "경기도 양주시 광적면 부흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163331/hakruk/20260504113127552_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163331/gyungruk/20260513213739611_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163512",
+      "name": "이지연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4116/Hb100163512/gicho/thumbnail.100163512.JPG?ver=2110272",
+      "birth": "19760517",
+      "gender": "여",
+      "age": 50,
+      "job": "양주시의회의원",
+      "edu": [
+        "대진대학교 미래평생교육융합대학 사회복지상담학과 4학년 재학 중"
+      ],
+      "career": [
+        "(현)제9대 양주시의회의원",
+        "(현)더불어민주당 양주시의회 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "539만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 양주시 삼숭로58번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163512/hakruk/20260506145815836_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163512/gyungruk/20260513104728572_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163853",
+      "name": "정현호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4116/Hb100163853/gicho/thumbnail.100163853.JPG?ver=2106377",
+      "birth": "19731023",
+      "gender": "남",
+      "age": 52,
+      "job": "양주시의원",
+      "edu": [
+        "경민전문대학(현 경민대학교) 건축과 졸업"
+      ],
+      "career": [
+        "(현)양주시의회 의원",
+        "(현)양주시의회 국민의힘 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "33억 850만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7억 1,616만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163853/junkwa/20260511105406981_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163853/byeonguk/20260513204956293_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163853/byeonguk/20260513204956399_5.PDF"
+      ],
+      "addr": "경기도 양주시 부흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163853/hakruk/20260511105407086_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4116/Hb100163853/gyungruk/20260513204956651_8.PDF"
+      ]
+    }
+  ]
+}

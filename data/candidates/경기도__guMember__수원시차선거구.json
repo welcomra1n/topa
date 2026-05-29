@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "수원시차선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155999",
+      "name": "서형미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100155999/gicho/thumbnail.100155999.JPG?ver=1998948",
+      "birth": "19751020",
+      "gender": "여",
+      "age": 50,
+      "job": "지역사회 활동가",
+      "edu": [
+        "경상대학교(현 경상국립대학교)자연과학대학 생물학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 교육특별위원회 부위원장",
+        "(현)더불어민주당 수원정지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "37억 8,619만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,028만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 영통구 센트럴파크로127번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100155999/hakruk/20260224164856207_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100155999/gyungruk/20260514185513324_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158456",
+      "name": "금가현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4104/Hb100158456/gicho/thumbnail.100158456.JPG?ver=2012928",
+      "birth": "19790922",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "수원대학교 대학원 행정학과 박사과정 휴학중"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 여성정책기획위원회 수원지회장",
+        "(전)수원시 어린이집 연합회 민간분과 영통구회 지역장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "946만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "751만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 수원시 영통구 센트럴파크로127번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100158456/hakruk/20260316165521654_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4104/Hb100158456/gyungruk/20260514190901045_8.PDF"
+      ]
+    }
+  ]
+}

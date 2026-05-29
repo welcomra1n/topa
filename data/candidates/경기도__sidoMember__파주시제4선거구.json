@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "파주시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158168",
+      "name": "김순현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100158168/gicho/thumbnail.100158168.JPG?ver=2011522",
+      "birth": "19600601",
+      "gender": "남",
+      "age": 66,
+      "job": "북파주발전포럼상임대표",
+      "edu": [
+        "국민대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)파주시 대외협력관",
+        "(전)파주미디어그룹(파주신문)대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6,076만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,115만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100158168/junkwa/20260313145703703_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100158168/byeonguk/20260513094747815_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100158168/byeonguk/20260513094747847_4.PDF"
+      ],
+      "addr": "경기도 파주시 문산읍 사임당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100158168/hakruk/20260313145703884_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100158168/gyungruk/20260513094748196_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158339",
+      "name": "이한국",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100158339/gicho/thumbnail.100158339.JPG?ver=2012444",
+      "birth": "19710301",
+      "gender": "남",
+      "age": 55,
+      "job": "경기도의회의원",
+      "edu": [
+        "국민대학교 정치대학원 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(현)경기도의회 국민의힘 정책위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 3,127만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "420만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100158339/junkwa/20260316132844673_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100158339/byeonguk/20260514132413662_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100158339/byeonguk/20260514132413763_9.PDF"
+      ],
+      "addr": "경기도 파주시 문산읍 당동1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100158339/hakruk/20260316132844863_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100158339/gyungruk/20260514132414242_14.PDF"
+      ]
+    }
+  ]
+}

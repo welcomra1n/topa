@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "수원시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155139",
+      "name": "최상규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4101/Hb100155139/gicho/thumbnail.100155139.JPG?ver=1993026",
+      "birth": "19641201",
+      "gender": "남",
+      "age": 61,
+      "job": "행정사(행정사법인 느티나무)",
+      "edu": [
+        "아주대학교 공공정책대학원 정책학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)수원특례시 장안구청장",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 1,341만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 1,197만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100155139/byeonguk/20260514111013613_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100155139/byeonguk/20260514111013713_5.PDF"
+      ],
+      "addr": "경기도 수원시 장안구 경수대로976번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100155139/hakruk/20260220163101591_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100155139/gyungruk/20260514111013963_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165783",
+      "name": "이필근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4101/Hb100165783/gicho/thumbnail.100165783.JPG?ver=2128031",
+      "birth": "19650310",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "아주대학교 공공정책대학원 정책학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전) 제10대 경기도의회 의원",
+        "(전) 경기주택도시공사 기획홍보처장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 2,432만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,226만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100165783/byeonguk/20260515162737247_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100165783/byeonguk/20260515162737334_4.PDF"
+      ],
+      "addr": "경기도 수원시 장안구 파장천로119번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100165783/hakruk/20260515162737757_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4101/Hb100165783/gyungruk/20260515162737857_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고양시카선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163487",
+      "name": "최성원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4122/Hb100163487/gicho/thumbnail.100163487.JPG?ver=2101790",
+      "birth": "19900906",
+      "gender": "남",
+      "age": 35,
+      "job": "고양시의회의원",
+      "edu": [
+        "숭실대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(전)국회의원 비서관",
+        "(현)제9대 고양시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,276만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "277만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163487/byeonguk/20260515132619116_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163487/byeonguk/20260515132619180_2.PDF"
+      ],
+      "addr": "경기도 고양시 일산서구 대산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163487/hakruk/20260515132850729_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163487/gyungruk/20260515132913811_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163434",
+      "name": "전희정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4122/Hb100163434/gicho/thumbnail.100163434.JPEG?ver=2165765",
+      "birth": "19680510",
+      "gender": "여",
+      "age": 58,
+      "job": "무직",
+      "edu": [
+        "연세대학교 행정대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(전)감사원 부감사관",
+        "(전)고양시 감사관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,211만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,139만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산서구 킨텍스로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163434/hakruk/20260504171551627_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163434/gyungruk/20260514125814703_3.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162710",
+      "name": "김희섭",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4122/Hb100162710/gicho/thumbnail.100162710.JPG?ver=2066414",
+      "birth": "19681003",
+      "gender": "남",
+      "age": 57,
+      "job": "고양시의회의원",
+      "edu": [
+        "광운대학교 전자통신공학과 졸업"
+      ],
+      "career": [
+        "(현)고양시의회의원",
+        "(현)고양시의회 문화복지위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "51억 6,619만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 5,416만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100162710/byeonguk/20260513175731213_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100162710/byeonguk/20260513175731293_8.PDF"
+      ],
+      "addr": "경기도 고양시 일산서구 강선로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100162710/hakruk/20260421165118878_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100162710/gyungruk/20260514134351016_1.PDF"
+      ]
+    }
+  ]
+}

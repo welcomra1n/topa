@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "남양주시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155147",
+      "name": "김승기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100155147/gicho/thumbnail.100155147.JPG?ver=1993023",
+      "birth": "19721031",
+      "gender": "남",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "서강대학교 교육대학원 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 남양주을 지역위원회 직능위원장",
+        "(전)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,874만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,460만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155147/byeonguk/20260513163511547_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155147/byeonguk/20260513163511644_8.PDF"
+      ],
+      "addr": "경기도 남양주시 오남읍 양지로278번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155147/hakruk/20260220162829537_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100155147/gyungruk/20260513163511945_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162927",
+      "name": "김지훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100162927/gicho/thumbnail.100162927.JPG?ver=2077181",
+      "birth": "19631102",
+      "gender": "남",
+      "age": 62,
+      "job": "남양주시의회의원",
+      "edu": [
+        "광운대학교 대학원 도시계획부동산학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전) 제8대 남양주시의회의원",
+        "(현) 제9대 남양주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "112억 6,705만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5억 8,660만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162927/byeonguk/20260511160303535_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162927/byeonguk/20260511160303633_9.PDF"
+      ],
+      "addr": "경기도 남양주시 진접읍 장현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162927/hakruk/20260424165930220_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162927/gyungruk/20260511160304013_13.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "양평군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154865",
+      "name": "정인봉",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100154865/gicho/thumbnail.100154865.JPG?ver=1992503",
+      "birth": "19650109",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "명지대학교 대학원 행정학과 졸업(행정학 박사)"
+      ],
+      "career": [
+        "(전)제4, 5대 경기도의원",
+        "(전)하우징스토리 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 2,375만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,460만원",
+        "체납": "113만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100154865/junkwa/20260220155228183_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100154865/byeonguk/20260514142829238_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100154865/byeonguk/20260514142829348_7.PDF"
+      ],
+      "addr": "경기도 양평군 양서면 두물머리길68번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100154865/hakruk/20260220155228350_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100154865/gyungruk/20260514142829705_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159205",
+      "name": "윤순옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100159205/gicho/thumbnail.100159205.JPG?ver=2016141",
+      "birth": "19680216",
+      "gender": "여",
+      "age": 58,
+      "job": "양평군의회의원",
+      "edu": [
+        "행정전문학사(사회복지전공)"
+      ],
+      "career": [
+        "(전) 한국생활개선 양평군연합회장",
+        "(전) 양평축산농협대의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 906만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "219만원",
+        "체납": "10만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 양평군 서종면 서능로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100159205/hakruk/20260320145524941_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100159205/gyungruk/20260514143034437_10.PDF"
+      ]
+    }
+  ]
+}

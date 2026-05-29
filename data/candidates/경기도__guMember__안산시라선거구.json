@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안산시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163886",
+      "name": "이재복",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4118/Hb100163886/gicho/thumbnail.100163886.JPG?ver=2118944",
+      "birth": "19751124",
+      "gender": "남",
+      "age": 50,
+      "job": "다연테크 대표",
+      "edu": [
+        "한양사이버대학교 사회복지학과 재학중"
+      ],
+      "career": [
+        "(전)더불어민주당 경기도당 교육위원회 부위원장",
+        "(현)사단법인 청년창업가협회 경기지부 지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,438만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,564만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100163886/byeonguk/20260514173636814_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100163886/byeonguk/20260514173636903_5.PDF"
+      ],
+      "addr": "경기도 안산시 상록구 청룡4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100163886/hakruk/20260514173637305_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100163886/gyungruk/20260514173637404_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162572",
+      "name": "설호영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4118/Hb100162572/gicho/thumbnail.100162572.JPG?ver=2070234",
+      "birth": "19870329",
+      "gender": "남",
+      "age": 39,
+      "job": "안산시의회의원",
+      "edu": [
+        "선문대학교 언론광고학부 졸업"
+      ],
+      "career": [
+        "(전)제9대 안산시의회 전반기 문화복지위원",
+        "(현)제9대 안산시의회 후반기 문화복지위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 256만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "474만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100162572/junkwa/20260420111840523_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100162572/byeonguk/20260514173506372_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100162572/byeonguk/20260514173506417_5.PDF"
+      ],
+      "addr": "경기도 안산시 상록구 수암2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100162572/hakruk/20260420111840567_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100162572/gyungruk/20260514173506777_9.PDF"
+      ]
+    }
+  ]
+}

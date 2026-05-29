@@ -255,24 +255,44 @@ function renderBallot(sido, gu) {
   const dongLabel = (saved && saved !== '__skip__') ? saved : '';
   setTitle(`${sido} ${gu}${dongLabel ? ` · ${dongLabel}` : ''}`);
 
-  const rows = races.map((r) => {
-    const o = OFFICE[r.key] || {};
-    return `
-    <button class="race-row" data-go="${r.key}">
-      <span class="race-label">${r.label}${o.term ? `<span class="term">임기 ${o.term} (2026.7 ~ 2030.6)</span>` : ''}</span>
-      <span class="race-role">${o.role || ''}</span>
-      <span class="race-sum">${raceSummary(r)}</span>
-      <span class="race-arrow">›</span>
+  // 3×3 위계 그리드 — 컬럼별 위계 유지
+  // 컬럼 1: 시·도지사 → 시·도의원 → 시·도의원 비례
+  // 컬럼 2: 구·시·군장 → 구·시·군의원 → 구·시·군의원 비례
+  // 컬럼 3: 교육감 → (빈칸) → (빈칸)
+  const GRID = [
+    ['mayor',      'guHead',   'edu'],
+    ['sidoMember', 'guMember', null],
+    ['propSido',   'propGu',   null],
+  ];
+  const raceByKey = Object.fromEntries(races.map((r) => [r.key, r]));
+  const slotIcon = `<svg class="slot-icon" viewBox="0 0 60 60" aria-hidden="true">
+    <circle cx="30" cy="22" r="9" fill="none" stroke="currentColor" stroke-width="2.5"/>
+    <path d="M12 52 Q12 36 30 36 Q48 36 48 52" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="30" y="28" text-anchor="middle" font-size="14" font-weight="800" fill="currentColor">?</text>
+  </svg>`;
+  const renderSlot = (k) => {
+    if (!k) return `<div class="ballot-slot-empty" aria-hidden="true"></div>`;
+    const r = raceByKey[k];
+    if (!r) return `<div class="ballot-slot-empty" aria-hidden="true"></div>`;
+    const o = OFFICE[k] || {};
+    return `<button class="ballot-slot" data-go="${k}">
+      <div class="slot-top">${slotIcon}<span class="slot-label">${r.label}</span></div>
+      ${o.role ? `<span class="slot-role">${o.role}</span>` : ''}
+      <span class="slot-sum">${raceSummary(r)}</span>
+      ${o.term ? `<span class="slot-term">임기 ${o.term} (2026.7~2030.6)</span>` : ''}
     </button>`;
-  }).join('');
+  };
+  const slotsHtml = GRID.map((row) => `<div class="ballot-row">${row.map(renderSlot).join('')}</div>`).join('');
 
   app.innerHTML = `
     <div class="ballot-intro">
       <p class="ballot-lead">이번 6월 지방선거에서<br><b>${gu}${dongLabel ? ` ${dongLabel}` : ''} 유권자</b>가 뽑는 자리</p>
-      <p class="ballot-count">총 <b>${races.length}표</b></p>
       <p class="ballot-note">아래 자리를 누르면 해당 후보가 나옵니다.${dongLabel ? ` <button class="dong-change-btn" id="dongReset">동 변경</button>` : ''}</p>
     </div>
-    <div class="race-list">${rows}</div>`;
+    <div class="ballot-board">
+      <div class="ballot-board-h">뽑는 자리 <span class="ballot-count-inline">총 <b>${races.length}표</b></span></div>
+      ${slotsHtml}
+    </div>`;
   bindGo([sido, gu]);
   const resetBtn = document.getElementById('dongReset');
   if (resetBtn) resetBtn.addEventListener('click', () => {
@@ -313,6 +333,46 @@ async function renderRace(sido, gu, raceKey) {
     html += `<p class="vote-note">정당에 투표합니다. 아래는 정당별 비례대표 명부 순번입니다.</p>`;
   }
 
+  // 다중선거구 race에서 동 미선택시 picker 강제 표시 (D안: 동 강제선택)
+  if (race.subs && race.subs.length > 1) {
+    const savedDong = localStorage.getItem(`dong:${sido}:${gu}`);
+    if (!savedDong || savedDong === '__skip__') {
+      // 동 풀 수집
+      const dongSet = new Set();
+      for (const sub of race.subs) {
+        (sub.dong || '').split(/[,，]\s*/).map((d) => d.trim()).filter(Boolean).forEach((d) => dongSet.add(d));
+      }
+      const dongs = [...dongSet].sort();
+      if (dongs.length > 1) {
+        setTitle(`${gu} · ${race.label}`);
+        const lsKey = `dong:${sido}:${gu}`;
+        app.innerHTML = `
+          <div class="ballot-intro">
+            <p class="ballot-lead"><b>${gu} 거주 동</b>을 선택하세요</p>
+            <p class="ballot-note">${race.label} = 선거구 ${race.subs.length}곳. 본인 동의 선거구만 보입니다.</p>
+          </div>
+          ${groupDongs(dongs).map((g) => `<div class="dong-group"><div class="list dong-list">${g.map((d) => `<button class="list-item dong-pick" data-dong="${d}">${d}</button>`).join('')}</div></div>`).join('')}
+          <p class="ballot-note" style="text-align:center;margin-top:14px;">
+            <button class="dong-clear" id="dongSkipRace">동 선택 없이 전체보기</button>
+          </p>`;
+        app.querySelectorAll('.dong-pick').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const d = btn.dataset.dong;
+            animateToTitle(btn, () => {
+              localStorage.setItem(lsKey, d);
+              renderRace(sido, gu, raceKey);
+            });
+          });
+        });
+        document.getElementById('dongSkipRace').addEventListener('click', () => {
+          localStorage.setItem(lsKey, '__skip__');
+          renderRace(sido, gu, raceKey);
+        });
+        return;
+      }
+    }
+  }
+
   try {
     let allCands = [];
     const groups = [];
@@ -321,7 +381,7 @@ async function renderRace(sido, gu, raceKey) {
     if (race.subs) {
       // 구 단위 동 설정 → 현 race에서 해당 sub 찾기
       const savedDong = localStorage.getItem(`dong:${sido}:${gu}`);
-      if (savedDong) {
+      if (savedDong && savedDong !== '__skip__') {
         const matched = race.subs.find((sub) => (sub.dong || '').split(/[,，]\s*/).map((d) => d.trim()).includes(savedDong));
         if (matched) {
           autoSecId = `sec-${cssId(matched.name)}`;

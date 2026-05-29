@@ -1,0 +1,157 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성남시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161581",
+      "name": "김소희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100161581/gicho/thumbnail.100161581.JPEG?ver=2136221",
+      "birth": "19730130",
+      "gender": "여",
+      "age": 53,
+      "job": "무직",
+      "edu": [
+        "한남대학교 불어불문학과 졸업"
+      ],
+      "career": [
+        "(전)대한항공 객실승무직",
+        "(현)더불어민주당 분당갑 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 2,298만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,024만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 분당구 야탑로271번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100161581/hakruk/20260515171840005_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100161581/gyungruk/20260515171840053_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159305",
+      "name": "민영미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100159305/gicho/thumbnail.100159305.JPG?ver=2019360",
+      "birth": "19640920",
+      "gender": "여",
+      "age": 61,
+      "job": "성남시의회의원",
+      "edu": [
+        "단국대학교 행정법무대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 부위원장",
+        "(현)성남시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "31억 8,796만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3억 8,343만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100159305/junkwa/20260514173231206_9.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 양현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100159305/hakruk/20260514173231248_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100159305/gyungruk/20260514173231326_11.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100155701",
+      "name": "오정대",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100155701/gicho/thumbnail.100155701.JPEG?ver=1997106",
+      "birth": "19880321",
+      "gender": "남",
+      "age": 38,
+      "job": "도로교통사고감정사",
+      "edu": [
+        "광운대학교 화학과 졸업"
+      ],
+      "career": [
+        "(전)주식회사 쏘카 근무",
+        "(현)개혁신당 경기도당 성남시 스마트모빌리티 혁신위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,139만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100155701/byeonguk/20260514182320409_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100155701/byeonguk/20260514182320509_4.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 이매로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100155701/hakruk/20260514182320837_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100155701/gyungruk/20260514182320877_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164735",
+      "name": "박종각",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4107/Hb100164735/gicho/thumbnail.100164735.JPG?ver=2113993",
+      "birth": "19641126",
+      "gender": "남",
+      "age": 61,
+      "job": "성남시의회의원",
+      "edu": [
+        "가천대학교 대학원 졸업 (경영학 박사)"
+      ],
+      "career": [
+        "(현)성남시의회의원",
+        "(현)가천대 객원교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "29억 4,100만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 558만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100164735/byeonguk/20260514175110306_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100164735/byeonguk/20260514175110398_7.PDF"
+      ],
+      "addr": "경기도 성남시 분당구 양현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100164735/hakruk/20260514175110864_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4107/Hb100164735/gyungruk/20260514175110964_13.PDF"
+      ]
+    }
+  ]
+}

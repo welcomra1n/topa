@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안산시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163879",
+      "name": "김진숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4118/Hb100163879/gicho/thumbnail.100163879.JPG?ver=2119976",
+      "birth": "19650717",
+      "gender": "여",
+      "age": 60,
+      "job": "안산시의회의원",
+      "edu": [
+        "호원대학교 호텔관광.항공학부 졸업 (호텔관광경영, 사회복지학 복수 전공)"
+      ],
+      "career": [
+        "(현) 안산시의회의원",
+        "(전) 더불어민주당 경기도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1,989만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,335만원",
+        "체납": "3,182만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안산시 상록구 반석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100163879/hakruk/20260514181957654_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100163879/gyungruk/20260514181957756_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156319",
+      "name": "박영근",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4118/Hb100156319/gicho/thumbnail.100156319.JPG?ver=2000779",
+      "birth": "19600717",
+      "gender": "남",
+      "age": 65,
+      "job": "안산농산물(주) 고문",
+      "edu": [
+        "숭실사이버대학교 융합정보보안학과 졸업"
+      ],
+      "career": [
+        "(전) 제6,7대 안산시의회의원",
+        "(전) 안산도시공사 건설사업본부 임원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 4,220만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,726만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100156319/byeonguk/20260515141831877_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100156319/byeonguk/20260515141831971_5.PDF"
+      ],
+      "addr": "경기도 안산시 상록구 반석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100156319/hakruk/20260227152516857_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100156319/gyungruk/20260515141832240_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154138",
+      "name": "윤성영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4118/Hb100154138/gicho/thumbnail.100154138.JPG?ver=1990847",
+      "birth": "19870703",
+      "gender": "남",
+      "age": 38,
+      "job": "SPC 파리바게뜨 안산반월점 대표",
+      "edu": [
+        "장안대학(현 장안대학교) 사회복지행정계열(법률/행정전공) 졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 경기도당 부위원장",
+        "(현) 국민의힘 중앙위원회 청년분과 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,620만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,106만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100154138/byeonguk/20260515131421562_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100154138/byeonguk/20260515131421651_4.PDF"
+      ],
+      "addr": "경기도 안산시 상록구 반월새싹길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100154138/hakruk/20260303110357545_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4118/Hb100154138/gyungruk/20260515131422052_8.PDF"
+      ]
+    }
+  ]
+}

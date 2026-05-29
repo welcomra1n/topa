@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "부천시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163186",
+      "name": "박순희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100163186/gicho/thumbnail.100163186.JPG?ver=2098176",
+      "birth": "19680815",
+      "gender": "여",
+      "age": 57,
+      "job": "부천시의회의원",
+      "edu": [
+        "서울한영대학교 대학원 졸업(상담심리학박사)"
+      ],
+      "career": [
+        "(현)더불어민주당 부천시의회 대표의원",
+        "(전)부천시어린이집연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 596만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,967만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 부천시 원미구 부일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100163186/hakruk/20260429175529216_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100163186/gyungruk/20260515102142452_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163204",
+      "name": "황계호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4151/Hb100163204/gicho/thumbnail.100163204.JPG?ver=2098419",
+      "birth": "19590121",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 언론대학원 졸업(문학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 중앙위원회 문화관광위원회 부위원장",
+        "(전)국민의힘 경기도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "3,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,462만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100163204/junkwa/20260430103525152_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100163204/byeonguk/20260514193117716_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100163204/byeonguk/20260514193117741_4.PDF"
+      ],
+      "addr": "경기도 부천시 소사구 심곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100163204/hakruk/20260430103525240_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4151/Hb100163204/gyungruk/20260514193118002_8.PDF"
+      ]
+    }
+  ]
+}

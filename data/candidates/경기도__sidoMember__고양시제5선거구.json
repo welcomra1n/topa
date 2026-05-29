@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "고양시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163210",
+      "name": "정연일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100163210/gicho/thumbnail.100163210.JPG?ver=2098449",
+      "birth": "19800719",
+      "gender": "남",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 건축학과 졸업"
+      ],
+      "career": [
+        "(전)한준호 국회의원 보좌관",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 299만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,399만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163210/junkwa/20260430105120074_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163210/byeonguk/20260514192141491_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163210/byeonguk/20260514192141592_5.PDF"
+      ],
+      "addr": "경기도 고양시 덕양구 대덕산2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163210/hakruk/20260430105120176_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100163210/gyungruk/20260514192141936_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158568",
+      "name": "이은직",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4120/Hb100158568/gicho/thumbnail.100158568.JPG?ver=2028519",
+      "birth": "19671120",
+      "gender": "여",
+      "age": 58,
+      "job": "사업",
+      "edu": [
+        "중앙대학교 대학원 졸업(의회학석사)"
+      ],
+      "career": [
+        "(전)제21대 대선 김문수대통령후보 국가미래전략본부 여성총괄본부장",
+        "(현)국민의힘 중앙위원회 상임고문"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,166만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 덕양구 신평길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100158568/hakruk/20260317163335847_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4120/Hb100158568/gyungruk/20260514201249517_8.PDF"
+      ]
+    }
+  ]
+}

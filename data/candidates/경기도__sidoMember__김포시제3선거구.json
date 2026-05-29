@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "김포시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155648",
+      "name": "신명순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100155648/gicho/thumbnail.100155648.JPG?ver=1996873",
+      "birth": "19730623",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "이화여자대학교 정책과학대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(전)김포시의회 5, 6, 7대의원",
+        "(전)김포시의회 7대 의장(전, 후반기)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 7,002만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,584만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 김포시 김포한강11로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100155648/hakruk/20260223174518771_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100155648/gyungruk/20260514141720693_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158751",
+      "name": "김시용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4139/Hb100158751/gicho/thumbnail.100158751.JPG?ver=2014547",
+      "birth": "19541124",
+      "gender": "남",
+      "age": 71,
+      "job": "경기도의회의원",
+      "edu": [
+        "김포대학교 부동산자산경영과[산업] 졸업"
+      ],
+      "career": [
+        "(전)9대 경기도의회의원",
+        "(현)11대 경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 3,096만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,090만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100158751/junkwa/20260318160631180_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100158751/byeonguk/20260514164759894_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100158751/byeonguk/20260514164759950_5.PDF"
+      ],
+      "addr": "경기도 김포시 양촌읍 김포한강4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100158751/hakruk/20260318160631208_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4139/Hb100158751/gyungruk/20260514164800333_9.PDF"
+      ]
+    }
+  ]
+}

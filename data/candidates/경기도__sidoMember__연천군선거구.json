@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "연천군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155614",
+      "name": "서희정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4142/Hb100155614/gicho/thumbnail.100155614.JPG?ver=2121352",
+      "birth": "19691019",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "한성대학교 대학원 사학과 박사과정 수료"
+      ],
+      "career": [
+        "(전) 제8대 연천군의회의원",
+        "(전) 연천지역아동센터 시설장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,758만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "268만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 연천군 연천읍 차옥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4142/Hb100155614/hakruk/20260223153110871_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4142/Hb100155614/gyungruk/20260514174210097_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160633",
+      "name": "윤종영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4142/Hb100160633/gicho/thumbnail.100160633.JPEG?ver=2025982",
+      "birth": "19710523",
+      "gender": "남",
+      "age": 55,
+      "job": "경기도의회의원",
+      "edu": [
+        "광운대학교 대학원 범죄학과 졸업 (범죄학박사)"
+      ],
+      "career": [
+        "(현) 경기도의회 농정해양위원회 부위원장",
+        "(전) 경기도의회 예산정책위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,316만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,999만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4142/Hb100160633/byeonguk/20260514153227138_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4142/Hb100160633/byeonguk/20260514153227229_7.PDF"
+      ],
+      "addr": "경기도 연천군 전곡읍 전은길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4142/Hb100160633/hakruk/20260325164115402_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4142/Hb100160633/gyungruk/20260514153227619_11.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "시흥시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160675",
+      "name": "김영훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100160675/gicho/thumbnail.100160675.JPG?ver=2026556",
+      "birth": "19690228",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "한국공학대학교 산업기술·경영대학원 기술보호경영학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(전)문정복 국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 9,220만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "797만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160675/junkwa/20260326101941915_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160675/byeonguk/20260514204405990_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160675/byeonguk/20260514204406086_6.PDF"
+      ],
+      "addr": "경기도 시흥시 수인로3247번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160675/hakruk/20260326101941952_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100160675/gyungruk/20260514204406382_10.PDF"
+      ]
+    }
+  ]
+}

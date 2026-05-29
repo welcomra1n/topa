@@ -1,0 +1,196 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "파주시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163103",
+      "name": "김경옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100163103/gicho/thumbnail.100163103.JPG?ver=2096330",
+      "birth": "19610615",
+      "gender": "여",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "완도금일고등학교 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 파주갑여성위원회 부위원장",
+        "(현)더불어민주당 파주갑지역위원회 상무위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,013만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "565만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100163103/junkwa/20260428153144054_1.PDF"
+      ],
+      "addr": "경기도 파주시 운정중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100163103/hakruk/20260428153144135_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100163103/gyungruk/20260514182311379_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165144",
+      "name": "이정은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100165144/gicho/thumbnail.100165144.JPG?ver=2118152",
+      "birth": "19840228",
+      "gender": "여",
+      "age": 42,
+      "job": "파주시의회의원",
+      "edu": [
+        "이화여자대학교 사회복지대학원 석사학위과정 3학기 재학중"
+      ],
+      "career": [
+        "(전)파주시의회 예산결산특별위원장",
+        "(현)파주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 2,236만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "240만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 파주시 청암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100165144/hakruk/20260514174112527_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100165144/gyungruk/20260514174112607_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162227",
+      "name": "옥승철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100162227/gicho/thumbnail.100162227.JPG?ver=2045155",
+      "birth": "19860220",
+      "gender": "남",
+      "age": 40,
+      "job": "회사원",
+      "edu": [
+        "옥스포드대학교 졸업(공공정책학 석사과정, 2017.9.~2018.9., 공공정책학 석사) "
+      ],
+      "career": [
+        "(전)국민의힘 여의도연구원 트렌드분석 및 빅데이터실 실장",
+        "(전)공군학사장교 파주 3관제대 기지중대장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,592만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "834만원",
+        "체납": "19만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100162227/byeonguk/20260512191409711_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100162227/byeonguk/20260512191409810_5.PDF"
+      ],
+      "addr": "경기도 파주시 가람로116번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100162227/hakruk/20260413115628344_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100162227/gyungruk/20260512191410152_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161952",
+      "name": "최창호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100161952/gicho/thumbnail.100161952.JPG?ver=2039467",
+      "birth": "19610720",
+      "gender": "남",
+      "age": 64,
+      "job": "파주시의회의원",
+      "edu": [
+        "경희사이버대학교 관광레저경영학과 졸업"
+      ],
+      "career": [
+        "(전)교하중학교 총동문회장",
+        "(전)적십자운정봉사회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 8,398만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "989만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161952/byeonguk/20260514134227347_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161952/byeonguk/20260514134227382_5.PDF"
+      ],
+      "addr": "경기도 파주시 돌곶이길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161952/hakruk/20260408104723860_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100161952/gyungruk/20260514134227561_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156597",
+      "name": "소경준",
+      "party": "노동당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100156597/gicho/thumbnail.100156597.JPEG?ver=2002255",
+      "birth": "19960427",
+      "gender": "남",
+      "age": 30,
+      "job": "정당인",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(전)파주시 여성청소년 생리용품 보편지원 추진본부 공동본부장",
+        "(현)노동당 고양파주위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "916만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "559만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100156597/byeonguk/20260513204015517_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100156597/byeonguk/20260513204015617_4.PDF"
+      ],
+      "addr": "경기도 파주시 청암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100156597/hakruk/20260227141812246_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100156597/gyungruk/20260513204015875_7.PDF"
+      ]
+    }
+  ]
+}

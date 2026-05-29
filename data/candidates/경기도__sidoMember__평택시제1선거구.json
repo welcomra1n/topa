@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "평택시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161212",
+      "name": "양경석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100161212/gicho/thumbnail.100161212.JPG?ver=2119204",
+      "birth": "19670615",
+      "gender": "남",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "국제대학교 정보통신공학과 졸업"
+      ],
+      "career": [
+        "(전)제7대 전반기 평택시의회부의장",
+        "(전)제10대 경기도의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "18억 2,730만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "819만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161212/junkwa/20260331162325596_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161212/byeonguk/20260515163938308_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161212/byeonguk/20260515163938352_5.PDF"
+      ],
+      "addr": "경기도 평택시 진위면 봉남4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161212/hakruk/20260331162344107_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161212/gyungruk/20260515163938668_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161462",
+      "name": "김상곤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4115/Hb100161462/gicho/thumbnail.100161462.JPG?ver=2034109",
+      "birth": "19610226",
+      "gender": "남",
+      "age": 65,
+      "job": "경기도의회의원",
+      "edu": [
+        "한경국립대학교 교육대학원 석사학위과정 1학기 재학중"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 평택시협의회 자문위원",
+        "(전)JCI송탄청년회의소 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,486만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,546만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161462/byeonguk/20260515160026117_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161462/byeonguk/20260515160026220_6.PDF"
+      ],
+      "addr": "경기도 평택시 장당길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161462/hakruk/20260402131201100_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4115/Hb100161462/gyungruk/20260515160026570_10.PDF"
+      ]
+    }
+  ]
+}

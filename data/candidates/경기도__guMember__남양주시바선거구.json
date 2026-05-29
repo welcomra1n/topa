@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남양주시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160951",
+      "name": "최정혜",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100160951/gicho/thumbnail.100160951.JPG?ver=2028824",
+      "birth": "19821017",
+      "gender": "여",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "숭실대학교 영어영문학전공 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전국청년위원회 부위원장",
+        "(현)더불어민주당 경기도당 한반도평화특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,417만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "453만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 남양주시 미금로57번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100160951/hakruk/20260327163618762_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100160951/gyungruk/20260513191735852_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160646",
+      "name": "이진환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100160646/gicho/thumbnail.100160646.JPG?ver=2026109",
+      "birth": "19800719",
+      "gender": "남",
+      "age": 45,
+      "job": "남양주시의회의원",
+      "edu": [
+        "동아방송대학(현 동아방송예술대학교) 방송보도과 졸업"
+      ],
+      "career": [
+        "(전) 제9대 남양주시의회 더불어민주당 원내대표(전반기)",
+        "(현) 제9대 남양주시의회의원(운영위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,814만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "495만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100160646/byeonguk/20260513191158923_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100160646/byeonguk/20260513191159037_4.PDF"
+      ],
+      "addr": "경기도 남양주시 다산순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100160646/hakruk/20260325171747510_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100160646/gyungruk/20260513191159485_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162482",
+      "name": "원주영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100162482/gicho/thumbnail.100162482.JPG?ver=2054363",
+      "birth": "19810223",
+      "gender": "남",
+      "age": 45,
+      "job": "남양주시의회의원",
+      "edu": [
+        "고려대학교 정책대학원 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(현) 남양주시의회 예산결산특별위원회위원장",
+        "(현) 국민의힘전국청년지방의원협의회 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,367만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162482/byeonguk/20260514090319573_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162482/byeonguk/20260514090319663_5.PDF"
+      ],
+      "addr": "경기도 남양주시 미금로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162482/hakruk/20260416153200316_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100162482/gyungruk/20260514090320020_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161292",
+      "name": "윤미숙",
+      "party": "자유통일당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100161292/gicho/thumbnail.100161292.JPG?ver=2031754",
+      "birth": "19650703",
+      "gender": "여",
+      "age": 60,
+      "job": "비전건설 대표",
+      "edu": [
+        "행정전문학사(사회복지전공)"
+      ],
+      "career": [
+        "(전)남양주시청 직업상담사",
+        "(현)비전건설 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 352만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,336만원",
+        "체납": "26만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 남양주시 진접읍 해밀예당1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161292/hakruk/20260331172427466_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161292/gyungruk/20260513105313090_8.PDF"
+      ]
+    }
+  ]
+}

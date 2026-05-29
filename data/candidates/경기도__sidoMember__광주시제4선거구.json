@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "광주시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157830",
+      "name": "김미경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100157830/gicho/thumbnail.100157830.JPG?ver=2009489",
+      "birth": "19690324",
+      "gender": "여",
+      "age": 57,
+      "job": "벧엘보습학원장",
+      "edu": [
+        "경기대학교 대학원 사회복지학과 석사과정 수료"
+      ],
+      "career": [
+        "(현)벧엘보습학원장",
+        "(현)더불어민주당 경기도당 광주시을지역위원회 사회적경제위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "656만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,276만원",
+        "체납": "25만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광주시 도척면 도척로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100157830/hakruk/20260514120644667_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100157830/gyungruk/20260514083006352_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160560",
+      "name": "이주훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4140/Hb100160560/gicho/thumbnail.100160560.JPG?ver=2026593",
+      "birth": "19810216",
+      "gender": "남",
+      "age": 45,
+      "job": "광주시의회의원",
+      "edu": [
+        "연세대학교 행정대학원 지방자치·도시행정전공 석사 과정 졸업"
+      ],
+      "career": [
+        "(현)광주시의회의원",
+        "(전)광주시청 공무원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 973만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,563만원",
+        "체납": "119만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100160560/junkwa/20260325145157076_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100160560/byeonguk/20260511103455746_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100160560/byeonguk/20260511103455848_5.PDF"
+      ],
+      "addr": "경기도 광주시 초월읍 독고개길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100160560/hakruk/20260325145157182_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4140/Hb100160560/gyungruk/20260511103456189_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "포천시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156426",
+      "name": "박혜옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100156426/gicho/thumbnail.100156426.JPG?ver=2001197",
+      "birth": "19650825",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "대진대학교 통일대학원 정치학석사(군상담심리학) 졸업"
+      ],
+      "career": [
+        "(전) 포천시의원",
+        "(현) 더불어민주당 당대표 특별보좌역 환경특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 400만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,649만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 포천시 영중면 물안5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100156426/hakruk/20260226160403665_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100156426/gyungruk/20260514181136188_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160485",
+      "name": "윤충식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100160485/gicho/thumbnail.100160485.JPG?ver=2025073",
+      "birth": "19701109",
+      "gender": "남",
+      "age": 55,
+      "job": "경기도의회 의원",
+      "edu": [
+        "대진대학교 공공정책대학원 공공인재법학과 졸업(법학석사)"
+      ],
+      "career": [
+        "(현)경기도의회 의원",
+        "(현)국민의힘 경기도당 수석대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 507만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "392만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100160485/byeonguk/20260514185627527_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100160485/byeonguk/20260514185627605_2.PDF"
+      ],
+      "addr": "경기도 포천시 용정경제로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100160485/hakruk/20260325104742106_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100160485/gyungruk/20260514191443840_1.PDF"
+      ]
+    }
+  ]
+}

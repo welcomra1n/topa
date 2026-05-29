@@ -1,0 +1,335 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "성남시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164936",
+      "name": "순선영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100164936/gicho/thumbnail.100164936.JPG?ver=2118153",
+      "birth": "19741012",
+      "gender": "여",
+      "age": 51,
+      "job": "성남시 공무직",
+      "edu": [
+        "수원여자대학교 피부관리과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 성남시분당구(갑) 노동위원장",
+        "(현)한국노총 전공산노 성남시청공무직지부 부지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 931만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 분당구 야탑로271번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100164936/hakruk/20260514185549877_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100164936/gyungruk/20260514185549979_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164938",
+      "name": "장일남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100164938/gicho/thumbnail.100164938.JPG?ver=2118157",
+      "birth": "19880927",
+      "gender": "남",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "베이징중의약대학교 중의학과 졸업(2007.09-2014.06)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)더불어민주당 성남수정구 청년위원회 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,527만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5억 1,188만원",
+        "체납": "3억 7,112만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100164938/byeonguk/20260514185751758_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100164938/byeonguk/20260514185751858_4.PDF"
+      ],
+      "addr": "경기도 성남시 수정구 수정로251번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100164938/hakruk/20260514185752282_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100164938/gyungruk/20260514185752384_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164939",
+      "name": "서애라",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100164939/gicho/thumbnail.100164939.JPG?ver=2118147",
+      "birth": "19710423",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "동원대학교 사회복지학과 2학년 재학중"
+      ],
+      "career": [
+        "(현)참좋은지방정부위원회 상임위원",
+        "(전)국회의원 김태년사무소 행정실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 933만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,375만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 수정구 산성대로173번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100164939/hakruk/20260514185924318_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100164939/gyungruk/20260514185924417_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165768",
+      "name": "추선미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100165768/gicho/thumbnail.100165768.JPG?ver=2128102",
+      "birth": "19801002",
+      "gender": "여",
+      "age": 45,
+      "job": "성남시의회의원",
+      "edu": [
+        "동서울대학교 호텔경영정보 졸업"
+      ],
+      "career": [
+        "(현)성남시의회의원",
+        "(전)성남중원 녹색어머니회 연합회 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 367만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,089만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 중원구 시민로77번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165768/hakruk/20260515165533204_14.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165768/gyungruk/20260515165533316_15.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165770",
+      "name": "임원규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100165770/gicho/thumbnail.100165770.JPG?ver=2128104",
+      "birth": "19580219",
+      "gender": "남",
+      "age": 68,
+      "job": "쎄레노 스키랜탈샵 대표",
+      "edu": [
+        "상지대학병설실업전문대학 경영과 졸업 ((현)상지영서대학교)"
+      ],
+      "career": [
+        "(현)국민의힘 경기도당 부위원장",
+        "(현)국민의힘 성남시 중원구 당협수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 6,906만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,485만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165770/byeonguk/20260515171526767_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165770/byeonguk/20260515171526864_5.PDF"
+      ],
+      "addr": "경기도 성남시 중원구 광명로94번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165770/hakruk/20260515171527253_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165770/gyungruk/20260515171527361_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165772",
+      "name": "최희선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100165772/gicho/thumbnail.100165772.JPEG?ver=2128152",
+      "birth": "19680928",
+      "gender": "여",
+      "age": 57,
+      "job": "강사(활동인지시니어)",
+      "edu": [
+        "창원전문대학 유아교육과 졸업"
+      ],
+      "career": [
+        "(현)성남시수정구 당원협의회 부위원장",
+        "(전)수정구 학부모 폴리스 연합단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,262만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,849만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 수정구 복정로32번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165772/hakruk/20260515171935933_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165772/gyungruk/20260515171936029_10.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100165774",
+      "name": "김두일",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100165774/gicho/thumbnail.100165774.JPG?ver=2128213",
+      "birth": "19581123",
+      "gender": "남",
+      "age": 67,
+      "job": "(주)두리디앤아이 두리잡인력 대표",
+      "edu": [
+        "경원전문대학 공업경영과 졸업"
+      ],
+      "career": [
+        "(전)성남시 시의회의원 (제1, 2대)",
+        "(현)성남시 의정동우회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "21억 5,798만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 9,166만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165774/junkwa/20260515172628433_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165774/byeonguk/20260515172628135_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165774/byeonguk/20260515172628214_5.PDF"
+      ],
+      "addr": "경기도 성남시 중원구 도촌남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165774/hakruk/20260515172628534_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165774/gyungruk/20260515172628648_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164908",
+      "name": "최진아",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100164908/gicho/thumbnail.100164908.JPG?ver=2118298",
+      "birth": "19721218",
+      "gender": "여",
+      "age": 53,
+      "job": "간호사",
+      "edu": [
+        "단국대학교 행정법무대학원 보건행정학과 보건행정 졸업(보건행정학 석사)"
+      ],
+      "career": [
+        "(전)분당서울대학교병원 노동조합부위원장",
+        "(전)용인예술과학대학교 간호학과 겸직교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 539만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 225만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 분당구 미금로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100164908/hakruk/20260514175248303_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100164908/gyungruk/20260514175248403_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165418",
+      "name": "김미라",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4106/Hb100165418/gicho/thumbnail.100165418.JPG?ver=2120310",
+      "birth": "19731024",
+      "gender": "여",
+      "age": 52,
+      "job": "학교 조리실무사",
+      "edu": [
+        "경원대학교 의상학과 졸업"
+      ],
+      "career": [
+        "(현)전국학교비정규직 노동조합 성남지회 노동안전국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,600만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "740만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 성남시 분당구 발이봉남로39번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165418/hakruk/20260514190813571_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4106/Hb100165418/gyungruk/20260514190813642_10.PDF"
+      ]
+    }
+  ]
+}

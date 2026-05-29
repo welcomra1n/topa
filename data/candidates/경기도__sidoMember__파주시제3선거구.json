@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "파주시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162744",
+      "name": "손성익",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100162744/gicho/thumbnail.100162744.JPG?ver=2069185",
+      "birth": "19870522",
+      "gender": "남",
+      "age": 39,
+      "job": "파주시의회의원",
+      "edu": [
+        "성균관대학교 국정전문대학원 행정학과 박사학위과정 제4학기 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 당대표 특보단(특별보좌역)",
+        "(전)한국열린사이버대학교 사회복지학과 특임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,740만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,193만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100162744/byeonguk/20260513224554914_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100162744/byeonguk/20260513224555015_4.PDF"
+      ],
+      "addr": "경기도 파주시 심학산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100162744/hakruk/20260422135756926_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100162744/gyungruk/20260513224555317_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165675",
+      "name": "정국진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4132/Hb100165675/gicho/thumbnail.100165675.JPEG?ver=2126865",
+      "birth": "19860303",
+      "gender": "남",
+      "age": 40,
+      "job": "대학원생",
+      "edu": [
+        "북한대학원대학교 정치통일전공 졸업(북한학석사)"
+      ],
+      "career": [
+        "(전)중부일보 기자",
+        "(전)대한민국 국회 비서관(5급)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "10만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100165675/byeonguk/20260515193228644_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100165675/byeonguk/20260515193228714_4.PDF"
+      ],
+      "addr": "경기도 파주시 청석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100165675/hakruk/20260515193229061_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4132/Hb100165675/gyungruk/20260515193229144_9.PDF"
+      ]
+    }
+  ]
+}

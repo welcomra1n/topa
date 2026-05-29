@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "부천시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160801",
+      "name": "박상현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4152/Hb100160801/gicho/thumbnail.100160801.JPEG?ver=2028206",
+      "birth": "19770909",
+      "gender": "남",
+      "age": 48,
+      "job": "경기도의회의원",
+      "edu": [
+        "서울대학교 대학원 졸업(이학박사)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(전)카이스트 연구부교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 9,901만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,625만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100160801/byeonguk/20260514165458116_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100160801/byeonguk/20260514165458195_5.PDF"
+      ],
+      "addr": "경기도 부천시 오정구 성오로101번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100160801/hakruk/20260514165458546_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4152/Hb100160801/gyungruk/20260514165458574_11.PDF"
+      ]
+    }
+  ]
+}

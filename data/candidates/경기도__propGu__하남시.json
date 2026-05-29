@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "하남시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165512",
+      "name": "김어진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4131/Hb100165512/gicho/thumbnail.100165512.JPG?ver=2132477",
+      "birth": "20020307",
+      "gender": "여",
+      "age": 24,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 국제스포츠학부 스포츠비즈니스전공 수료"
+      ],
+      "career": [
+        "(전)제1,2대 하남시청소년수련관 청소년관장",
+        "(전)더불어민주당 정당혁신위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,449만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "316만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 하남시 하남대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100165512/hakruk/20260515102301604_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100165512/gyungruk/20260515102301704_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165628",
+      "name": "지혜민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4131/Hb100165628/gicho/thumbnail.100165628.JPG?ver=2132478",
+      "birth": "19931001",
+      "gender": "여",
+      "age": 32,
+      "job": "국민의힘 하남시(갑) 청년여성위원장",
+      "edu": [
+        "연세대학교 행정대학원 사회복지전공 4학기 휴학"
+      ],
+      "career": [
+        "(현)국민의힘 하남시(갑) 청년여성위원장",
+        "(전)하남시 청소년수련관 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,321만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "125만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 하남시 미사강변한강로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100165628/hakruk/20260515134625686_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4131/Hb100165628/gyungruk/20260515134625787_9.PDF"
+      ]
+    }
+  ]
+}

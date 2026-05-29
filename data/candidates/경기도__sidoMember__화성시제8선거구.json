@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "화성시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163181",
+      "name": "김영수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4155/Hb100163181/gicho/thumbnail.100163181.JPG?ver=2098071",
+      "birth": "19791205",
+      "gender": "남",
+      "age": 46,
+      "job": "화성시의회의원",
+      "edu": [
+        "동신대학교 도시계획, 조경학부 졸업(환경조경학전공)"
+      ],
+      "career": [
+        "(현)화성시의회의원",
+        "(현)화성시의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 5,142만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,550만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100163181/junkwa/20260429164028798_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100163181/byeonguk/20260515114904680_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100163181/byeonguk/20260515114904771_6.PDF"
+      ],
+      "addr": "경기도 화성시 동탄구 동탄순환대로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100163181/hakruk/20260429164028831_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4155/Hb100163181/gyungruk/20260515114905119_10.PDF"
+      ]
+    }
+  ]
+}

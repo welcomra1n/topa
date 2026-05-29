@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "광명시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164097",
+      "name": "박미정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100164097/gicho/thumbnail.100164097.JPG?ver=2110504",
+      "birth": "19771205",
+      "gender": "여",
+      "age": 48,
+      "job": "장애인단체시민활동가",
+      "edu": [
+        "중부대학교 원격대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전) 경기장애인부모연대 광명시지회 회장",
+        "(현) 더불어민주당 광명시(을) 장애인위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 4,352만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,958만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광명시 영우로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100164097/hakruk/20260513160817703_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100164097/gyungruk/20260513160817732_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164102",
+      "name": "최미영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100164102/gicho/thumbnail.100164102.JPG?ver=2110555",
+      "birth": "19790917",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "한성대학교 경상학부 졸업(경영학 전공)"
+      ],
+      "career": [
+        "(현) 국민의힘 경기도당 여성정책기획위원회 광명시지회 부지회장",
+        "(현) 국민의힘 광명(을)당협 차세대위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "68억 6,598만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,300만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 광명시 충현로4번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100164102/hakruk/20260513161459104_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100164102/gyungruk/20260513161459196_9.PDF"
+      ]
+    }
+  ]
+}

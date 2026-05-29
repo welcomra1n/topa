@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "광명시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161364",
+      "name": "최미정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100161364/gicho/thumbnail.100161364.JPG?ver=2032821",
+      "birth": "19730426",
+      "gender": "여",
+      "age": 53,
+      "job": "하담사회적협동조합 이사장",
+      "edu": [
+        "광명상업고등학교 졸업"
+      ],
+      "career": [
+        "(전)하안4동 주민자치회 회장",
+        "(현)하담사회적협동조합 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 6,950만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,485만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100161364/junkwa/20260401143106988_1.PDF"
+      ],
+      "addr": "경기도 광명시 하안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100161364/hakruk/20260401143107026_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100161364/gyungruk/20260512141549273_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163048",
+      "name": "강찬호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100163048/gicho/thumbnail.100163048.JPG?ver=2086534",
+      "birth": "19701213",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 국제학대학원 졸업(국제학 석사)"
+      ],
+      "career": [
+        "(전) 가습기살균제사건과4·16세월호참사특별조사위원회 가습기살균제안전과장",
+        "(현) 더불어민주당 광명시을당원협의회 기본사회위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 1,301만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4,705만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100163048/byeonguk/20260512094917430_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100163048/byeonguk/20260512094917535_4.PDF"
+      ],
+      "addr": "경기도 광명시 가림로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100163048/hakruk/20260427172224556_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100163048/gyungruk/20260512094917849_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158630",
+      "name": "설진서",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4114/Hb100158630/gicho/thumbnail.100158630.JPG?ver=2013889",
+      "birth": "19650729",
+      "gender": "남",
+      "age": 60,
+      "job": "광명시의회의원",
+      "edu": [
+        "서강대학교 공공정책대학원 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(현)광명시의회 복지문화건설위원회 위원장",
+        "(현)국민의힘 광명을 당원협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "31억 7,705만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,094만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100158630/byeonguk/20260514115212516_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100158630/byeonguk/20260514115212625_5.PDF"
+      ],
+      "addr": "경기도 광명시 가학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100158630/hakruk/20260317170319212_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4114/Hb100158630/gyungruk/20260514115212913_8.PDF"
+      ]
+    }
+  ]
+}

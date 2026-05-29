@@ -1,0 +1,114 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고양시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163883",
+      "name": "공소자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4121/Hb100163883/gicho/thumbnail.100163883.JPG?ver=2106620",
+      "birth": "19641112",
+      "gender": "여",
+      "age": 61,
+      "job": "고양시의회의원",
+      "edu": [
+        "명지대학교 사회복지대학원 졸업 (사회복지학 석사)"
+      ],
+      "career": [
+        "(현) 고양시의회 제9대 후반기 기획행정위원회 위원장",
+        "(전) 더불어민주당 중앙당 사회복지특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "90억 52만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4억 1,042만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산동구 하늘마을로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100163883/hakruk/20260514144150360_3.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100163883/gyungruk/20260514142236971_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156805",
+      "name": "최신명",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4121/Hb100156805/gicho/thumbnail.100156805.JPG?ver=2016175",
+      "birth": "19730809",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "조선대학교 서반아어과 졸업"
+      ],
+      "career": [
+        "(현) 중산마을1단지 동대표",
+        "(현) 사단법인 기본사회 고양지부 상임대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,558만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "126만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산동구 고봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100156805/hakruk/20260508162349560_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100156805/gyungruk/20260515102402683_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163229",
+      "name": "고덕희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4121/Hb100163229/gicho/thumbnail.100163229.JPG?ver=2098696",
+      "birth": "19600202",
+      "gender": "여",
+      "age": 66,
+      "job": "고양시의회의원",
+      "edu": [
+        "제주대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현)고양시의회의원",
+        "(전)경기도장애인골프협회 고양시지회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 496만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,871만원",
+        "체납": "20만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100163229/junkwa/20260430140216082_1.PDF"
+      ],
+      "addr": "경기도 고양시 일산동구 성석로146번안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100163229/hakruk/20260430140216126_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4121/Hb100163229/gyungruk/20260515132617965_5.PDF"
+      ]
+    }
+  ]
+}

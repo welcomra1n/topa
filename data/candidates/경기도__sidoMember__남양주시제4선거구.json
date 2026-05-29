@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "남양주시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157863",
+      "name": "이대한",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100157863/gicho/thumbnail.100157863.JPG?ver=2009722",
+      "birth": "19801214",
+      "gender": "남",
+      "age": 45,
+      "job": "지금비료 영업상무",
+      "edu": [
+        "동덕여자대학교 공연예술대학원 방송연예과(모델전공) 졸업 (예술학석사)"
+      ],
+      "career": [
+        "(전) 대경대학교 모델전공 전임교수",
+        "(현) 더불어민주당 남양주을 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 1,022만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "171만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157863/junkwa/20260311132107833_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157863/byeonguk/20260513192741293_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157863/byeonguk/20260513192741400_4.PDF"
+      ],
+      "addr": "경기도 남양주시 오남읍 진건오남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157863/hakruk/20260514145456478_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100157863/gyungruk/20260513192741770_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161296",
+      "name": "이재형",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4126/Hb100161296/gicho/thumbnail.100161296.JPG?ver=2031786",
+      "birth": "19970219",
+      "gender": "남",
+      "age": 29,
+      "job": "루오타 대표",
+      "edu": [
+        "영등포고등학교 졸업"
+      ],
+      "career": [
+        "(전) 제21대 대선 국민의힘 경기 수원갑 선대위 청년분과 마케팅특보단장",
+        "(전) 최정헌 수원시의원 후보 선거사무소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "6,649만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "99만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161296/junkwa/20260331174819887_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161296/byeonguk/20260513173155269_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161296/byeonguk/20260513173155385_4.PDF"
+      ],
+      "addr": "경기도 남양주시 오남읍 진건오남로580번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161296/hakruk/20260331174819993_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4126/Hb100161296/gyungruk/20260513173155738_7.PDF"
+      ]
+    }
+  ]
+}

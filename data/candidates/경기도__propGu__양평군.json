@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "양평군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164041",
+      "name": "조소연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100164041/gicho/thumbnail.100164041.JPG?ver=2110601",
+      "birth": "19760612",
+      "gender": "여",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "수원전문대학 건축과 졸업"
+      ],
+      "career": [
+        "(전)샛별어린이집 담임교사",
+        "(전)서종면주민자치위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,635만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,571만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 양평군 서종면 중미산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100164041/hakruk/20260514170517373_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100164041/gyungruk/20260514170517474_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164165",
+      "name": "구문경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4143/Hb100164165/gicho/thumbnail.100164165.JPG?ver=2119716",
+      "birth": "19660213",
+      "gender": "여",
+      "age": 60,
+      "job": "무직",
+      "edu": [
+        "국민대학교 행정대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전)양평군청 문화복지국장",
+        "(전)양평군청 청운면장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 5,089만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,537만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 양평군 양평읍 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100164165/hakruk/20260514181020113_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4143/Hb100164165/gyungruk/20260514181020263_13.PDF"
+      ]
+    }
+  ]
+}

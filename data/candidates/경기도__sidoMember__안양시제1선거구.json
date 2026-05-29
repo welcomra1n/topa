@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "안양시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161600",
+      "name": "김성수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100161600/gicho/thumbnail.100161600.JPG?ver=2036860",
+      "birth": "19661210",
+      "gender": "남",
+      "age": 59,
+      "job": "경기도의회의원",
+      "edu": [
+        "한국방송통신대학교 경제학과 1학년 제적(2010.03.01.~2025.09.24.)"
+      ],
+      "career": [
+        "(현)경기도의회의원",
+        "(현)더불어민주당 경기도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 6,310만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "638만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100161600/junkwa/20260403144431046_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100161600/byeonguk/20260513190320289_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100161600/byeonguk/20260513190320388_5.PDF"
+      ],
+      "addr": "경기도 안양시 만안구 문예로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100161600/hakruk/20260403144431141_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100161600/gyungruk/20260513190320784_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161661",
+      "name": "정완기",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4109/Hb100161661/gicho/thumbnail.100161661.JPG?ver=2035986",
+      "birth": "19680710",
+      "gender": "남",
+      "age": 57,
+      "job": "안양시의회의원",
+      "edu": [
+        "명지대학교 대학원 지방행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)안양시의회의원",
+        "(현)안양시의회 도시교통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "15억 1,128만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 1,090만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100161661/junkwa/20260512194701024_10.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100161661/byeonguk/20260512194700554_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100161661/byeonguk/20260512194700652_6.PDF"
+      ],
+      "addr": "경기도 안양시 만안구 안양천서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100161661/hakruk/20260512194701120_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4109/Hb100161661/gyungruk/20260514152128895_1.PDF"
+      ]
+    }
+  ]
+}

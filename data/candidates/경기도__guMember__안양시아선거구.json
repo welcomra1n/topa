@@ -1,0 +1,178 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안양시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155306",
+      "name": "노수남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100155306/gicho/thumbnail.100155306.JPG?ver=1993788",
+      "birth": "19740830",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "성결대학교 사회복지 대학원 졸업 (사회복지학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 인권위원회 부위원장",
+        "(전)더불어민주당 안양시동안구을 지역위원회 사무부국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 5,325만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,753만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안양시 동안구 동안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100155306/hakruk/20260220174701525_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100155306/gyungruk/20260514082015037_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162346",
+      "name": "조지영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100162346/gicho/thumbnail.100162346.JPG?ver=2049029",
+      "birth": "19781213",
+      "gender": "여",
+      "age": 47,
+      "job": "안양시의회의원",
+      "edu": [
+        "홍익대학교 산업미술대학원 졸업(미술학석사(공공디자인))"
+      ],
+      "career": [
+        "(현)안양시 공공디자인진흥위원회 위원",
+        "(현)부흥고등학교 학부모 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,100만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,564만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 안양시 동안구 경수대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100162346/hakruk/20260414135535124_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100162346/gyungruk/20260514081657230_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161376",
+      "name": "이창성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100161376/gicho/thumbnail.100161376.JPG?ver=2032918",
+      "birth": "19830108",
+      "gender": "남",
+      "age": 43,
+      "job": "주식회사 벨로벨라 대표이사",
+      "edu": [
+        "한양대학교 공공정책대학원 졸업 (행정학석사 (지역거버넌스))"
+      ],
+      "career": [
+        "(현)평촌센텀퍼스트 입주자대표회의 회장",
+        "(현)국민의힘 안양시동안구을 당원협의회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 1,598만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,276만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100161376/junkwa/20260401151223234_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100161376/byeonguk/20260514160545179_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100161376/byeonguk/20260514160924176_1.PDF"
+      ],
+      "addr": "경기도 안양시 동안구 갈산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100161376/hakruk/20260401151223328_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100161376/gyungruk/20260514162501429_2.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165106",
+      "name": "송지민",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19910511",
+      "gender": "여",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "오산대학(현 오산대학교) 패션코디네이션과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 안양시동안구을 차세대여성위원장",
+        "(전)국민의힘 경기도당 청년위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 4,
+      "cnddtId": "100154822",
+      "name": "박원길",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4110/Hb100154822/gicho/thumbnail.100154822.JPG?ver=2107704",
+      "birth": "19600406",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)현대산업개발(주) 개발부",
+        "(전)대주건설(주) 경기개발본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 7,700만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "872만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100154822/byeonguk/20260512094518411_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100154822/byeonguk/20260512094518505_5.PDF"
+      ],
+      "addr": "경기도 안양시 동안구 경수대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100154822/hakruk/20260220142636943_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4110/Hb100154822/gyungruk/20260512094518895_9.PDF"
+      ]
+    }
+  ]
+}

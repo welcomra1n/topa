@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "시흥시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161234",
+      "name": "안광률",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4129/Hb100161234/gicho/thumbnail.100161234.JPG?ver=2031235",
+      "birth": "19710421",
+      "gender": "남",
+      "age": 55,
+      "job": "경기도의회의원",
+      "edu": [
+        "한양대학교 융합산업대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)경기도의회 더불어민주당 정책위원장",
+        "(현)경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 7,893만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "482만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161234/byeonguk/20260514204010754_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161234/byeonguk/20260514204010840_5.PDF"
+      ],
+      "addr": "경기도 시흥시 은계중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161234/hakruk/20260331151833066_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4129/Hb100161234/gyungruk/20260514204011131_9.PDF"
+      ]
+    }
+  ]
+}

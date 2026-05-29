@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "고양시제11선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163506",
+      "name": "김운남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4122/Hb100163506/gicho/thumbnail.100163506.JPEG?ver=2102086",
+      "birth": "19680622",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)고양시의회 의장",
+        "(전)고양시기업유치특위 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 2,768만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,623만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163506/byeonguk/20260514165028086_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163506/byeonguk/20260514165028121_2.PDF"
+      ],
+      "addr": "경기도 고양시 일산서구 일산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163506/hakruk/20260506141624216_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100163506/gyungruk/20260515091740987_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161233",
+      "name": "심홍순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4122/Hb100161233/gicho/thumbnail.100161233.JPG?ver=2031252",
+      "birth": "19580622",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "이화여자대학교 정책과학대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(전)하나은행(구,서울은행) 20년 근무",
+        "(현)경기도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 4,885만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 2,212만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 고양시 일산서구 성저로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100161233/hakruk/20260331151216376_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4122/Hb100161233/gyungruk/20260514133824487_7.PDF"
+      ]
+    }
+  ]
+}

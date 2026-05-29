@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "가평군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159801",
+      "name": "양재성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4144/Hb100159801/gicho/thumbnail.100159801.JPG?ver=2018595",
+      "birth": "19740208",
+      "gender": "남",
+      "age": 52,
+      "job": "가평군의회의원",
+      "edu": [
+        "서울사이버대학교 사회복지대학 복지경영전공 졸업"
+      ],
+      "career": [
+        "(전) 조종면주민자치위원장",
+        "(현) 가평군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 8,191만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "534만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100159801/byeonguk/20260514203618084_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100159801/byeonguk/20260514203618191_6.PDF"
+      ],
+      "addr": "경기도 가평군 조종면 청군로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100159801/hakruk/20260322161809411_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100159801/gyungruk/20260514203700492_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160505",
+      "name": "유재혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4144/Hb100160505/gicho/thumbnail.100160505.JPG?ver=2025222",
+      "birth": "19630530",
+      "gender": "남",
+      "age": 63,
+      "job": "무직",
+      "edu": [
+        "안성농업전문대학(현 한경국립대학교) 농업경영과 졸업"
+      ],
+      "career": [
+        "(전) 국민의힘 김용태국회의원 비서관",
+        "(전) 가평군 정책소통관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 2,643만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,041만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100160505/byeonguk/20260514202320394_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100160505/byeonguk/20260514202320437_2.PDF"
+      ],
+      "addr": "경기도 가평군 상면 수목원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100160505/hakruk/20260429155502656_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100160505/gyungruk/20260514202320861_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159813",
+      "name": "이진옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4144/Hb100159813/gicho/thumbnail.100159813.JPG?ver=2018450",
+      "birth": "19610909",
+      "gender": "여",
+      "age": 64,
+      "job": "가평군의회의원",
+      "edu": [
+        "심석종합고등학교(현 심석고등학교) 졸업"
+      ],
+      "career": [
+        "(전) 가평군농협 지점장(M급)",
+        "(현) 가평군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 1,940만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,510만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 가평군 조종면 조종내길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100159813/hakruk/20260322163121220_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4144/Hb100159813/gyungruk/20260514212940363_1.PDF"
+      ]
+    }
+  ]
+}

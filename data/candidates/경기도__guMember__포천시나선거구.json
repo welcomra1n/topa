@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "포천시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155518",
+      "name": "이미숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100155518/gicho/thumbnail.100155518.JPG?ver=1996102",
+      "birth": "19680209",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "백제여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(전) 소흘읍 주민자치위원장",
+        "(현) 더불어민주당 경기도당 농어민위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 4,049만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "506만원",
+        "체납": "104만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경기도 포천시 소흘읍 아랫용상1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155518/hakruk/20260223131517812_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155518/gyungruk/20260514202646318_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158666",
+      "name": "김현규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100158666/gicho/thumbnail.100158666.JPG?ver=2014331",
+      "birth": "19920924",
+      "gender": "남",
+      "age": 33,
+      "job": "포천시의회 의원",
+      "edu": [
+        "고려대학교 정책대학원 석사과정 재학중"
+      ],
+      "career": [
+        "(현) 포천시의회 의원",
+        "(현) 더불어민주당 경기도당 포천시의회 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 9,502만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "734만원",
+        "체납": "169만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100158666/junkwa/20260318112723153_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100158666/byeonguk/20260514201333501_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100158666/byeonguk/20260514201333633_2.PDF"
+      ],
+      "addr": "경기도 포천시 소흘읍 송우로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100158666/hakruk/20260318112723262_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100158666/gyungruk/20260514201406503_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155908",
+      "name": "최홍화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100155908/gicho/thumbnail.100155908.JPG?ver=1998628",
+      "birth": "19660727",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "경복대학교 유통경영전공 졸업"
+      ],
+      "career": [
+        "(전) 포천시읍면동체육연합회 회장",
+        "(현) 국민의힘 경기도당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 7,763만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,068만원",
+        "체납": "176만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155908/junkwa/20260224132936194_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155908/byeonguk/20260514193324215_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155908/byeonguk/20260514193324313_5.PDF"
+      ],
+      "addr": "경기도 포천시 가산면 가산로147번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155908/hakruk/20260224132950255_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100155908/gyungruk/20260514193324601_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159215",
+      "name": "윤상훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4141/Hb100159215/gicho/thumbnail.100159215.JPG?ver=2016181",
+      "birth": "19720428",
+      "gender": "남",
+      "age": 54,
+      "job": "자영업",
+      "edu": [
+        "일동종합고등학교 졸업"
+      ],
+      "career": [
+        "(현)The포천가든 대표",
+        "(현)국민의힘 경기도당 저출산 고령화 사회위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 4,441만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,619만원",
+        "체납": "1,830만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100159215/byeonguk/20260514174314210_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100159215/byeonguk/20260514174314271_2.PDF"
+      ],
+      "addr": "경기도 포천시 일동면 화동로1050번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100159215/hakruk/20260320152424680_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4141/Hb100159215/gyungruk/20260514174404889_1.PDF"
+      ]
+    }
+  ]
+}
