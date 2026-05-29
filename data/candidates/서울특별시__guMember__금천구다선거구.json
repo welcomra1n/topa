@@ -1,0 +1,123 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "금천구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154594",
+      "name": "박대웅",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100154594/gicho/thumbnail.100154594.JPG?ver=2110335",
+      "birth": "19640526",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "부산기계공업고등학교 기계과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 금천구 체육특별위원장",
+        "(전)제21대 대통령선거후보 총괄특보단 서울특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 5,692만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,887만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100154594/byeonguk/20260514163241722_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100154594/byeonguk/20260514163241761_5.PDF"
+      ],
+      "addr": "서울특별시 금천구 독산로50길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100154594/hakruk/20260220132352609_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100154594/gyungruk/20260514163804879_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156372",
+      "name": "정재동",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100156372/gicho/thumbnail.100156372.JPG?ver=2001003",
+      "birth": "19700727",
+      "gender": "남",
+      "age": 55,
+      "job": "금천구의회 의원",
+      "edu": [
+        "한국체육대학교 사회체육대학원 체육학석사"
+      ],
+      "career": [
+        "(현)금천구의원",
+        "(전)이재명 대통령후보 조직본부민생소통추진단 서울부단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 3,398만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,795만원",
+        "체납": "160만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100156372/byeonguk/20260514133730258_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100156372/byeonguk/20260514133730342_10.PDF"
+      ],
+      "addr": "서울특별시 금천구 시흥대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100156372/hakruk/20260226134312289_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100156372/gyungruk/20260514133730631_14.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156843",
+      "name": "장규권",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100156843/gicho/thumbnail.100156843.JPG?ver=2003435",
+      "birth": "19620515",
+      "gender": "남",
+      "age": 64,
+      "job": "금천구의회 의원",
+      "edu": [
+        "태안고등학교 졸업"
+      ],
+      "career": [
+        "(현)금천구 충청향우회 회장",
+        "(현)금천구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 3,424만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "609만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100156843/byeonguk/20260513210221328_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100156843/byeonguk/20260513210221422_7.PDF"
+      ],
+      "addr": "서울특별시 금천구 시흥대로47길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100156843/hakruk/20260303150912709_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100156843/gyungruk/20260514132431860_1.PDF"
+      ]
+    }
+  ]
+}

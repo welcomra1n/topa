@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서초구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161208",
+      "name": "정순용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100161208/gicho/thumbnail.100161208.JPG?ver=2030931",
+      "birth": "19610416",
+      "gender": "남",
+      "age": 65,
+      "job": "(주)하이예스 대표이사",
+      "edu": [
+        "일본 니혼대학교(국제관계학부 국제관계학과) 졸업 문학사(1990.04.~1994.03.)"
+      ],
+      "career": [
+        "(현)더불어민주당 서울특별시당 서초구갑 지역위원회 조직국장",
+        "(전)더불어민주당 서울특별시당 서초구갑 지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,141만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,544만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100161208/byeonguk/20260514165556693_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100161208/byeonguk/20260514165556761_2.PDF"
+      ],
+      "addr": "서울특별시 서초구 신반포로45길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100161208/hakruk/20260331132135718_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100161208/gyungruk/20260514165617889_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156048",
+      "name": "김안숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100156048/gicho/thumbnail.100156048.JPG?ver=2109512",
+      "birth": "19591118",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 일반대학원 정치외교학과 졸업 (정치학박사)"
+      ],
+      "career": [
+        "(전) 서초구의회 제8대 후반기 의장",
+        "(현) 더불어민주당 서울특별시당 서초갑 지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,080만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,097만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 방배중앙로15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100156048/hakruk/20260224170158049_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100156048/gyungruk/20260512185635036_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162313",
+      "name": "박성준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100162313/gicho/thumbnail.100162313.JPG?ver=2046666",
+      "birth": "19650103",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 부동산대학원 부동산건설개발전공 부동산학 석사"
+      ],
+      "career": [
+        "(전)서초구청 문화행정국장",
+        "(전)서초구청 밝은미래국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "102억 7,725만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4억 3,988만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162313/byeonguk/20260511204309922_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162313/byeonguk/20260511204310004_9.PDF"
+      ],
+      "addr": "서울특별시 서초구 방배로25길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162313/hakruk/20260413172937112_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162313/gyungruk/20260511204310292_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162221",
+      "name": "이화성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100162221/gicho/thumbnail.100162221.JPG?ver=2045095",
+      "birth": "19780209",
+      "gender": "여",
+      "age": 48,
+      "job": "방배본동 푸른환경실천단장",
+      "edu": [
+        "건양대학교 의상학과 의상학(이학사) 졸업"
+      ],
+      "career": [
+        "(현) 방배본동 푸른환경실천단장",
+        "(현) 서초안단테 단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "90만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 동광로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162221/hakruk/20260413112515609_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162221/gyungruk/20260512190426750_7.PDF"
+      ]
+    }
+  ]
+}

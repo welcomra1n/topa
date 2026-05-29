@@ -1,0 +1,158 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강동구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163857",
+      "name": "이재란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100163857/gicho/thumbnail.100163857.JPG?ver=2106459",
+      "birth": "19670713",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "부산여자상업고등학교(현 해연여자고등학교)졸업"
+      ],
+      "career": [
+        "(현)강동구의회명예의회 사무행정관",
+        "(현)강동구장애인체육회감사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 5,291만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,811만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강동구 천중로43길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100163857/hakruk/20260511113220990_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100163857/gyungruk/20260515135347445_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156214",
+      "name": "김종범",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100156214/gicho/thumbnail.100156214.JPG?ver=2000226",
+      "birth": "19620907",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "사이버한국외국어대학교 경영학부 졸업"
+      ],
+      "career": [
+        "(전)제7대 강동구의회의원",
+        "(전)국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 9,623만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "135만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100156214/byeonguk/20260514170650282_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100156214/byeonguk/20260514170650358_4.PDF"
+      ],
+      "addr": "서울특별시 강동구 구천면로42길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100156214/hakruk/20260225162001707_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100156214/gyungruk/20260515141009291_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162279",
+      "name": "이강해",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100162279/gicho/thumbnail.100162279.JPG?ver=2130550",
+      "birth": "19900918",
+      "gender": "남",
+      "age": 35,
+      "job": "회사원",
+      "edu": [
+        "고려대학교 사회체육학과 졸업예정"
+      ],
+      "career": [
+        "(전)여의도연구원 위촉연구원",
+        "(전)국민의힘 디지털정당위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,287만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "437만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162279/byeonguk/20260515135438886_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162279/byeonguk/20260515135438976_5.PDF"
+      ],
+      "addr": "서울특별시 강동구 아리수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162279/hakruk/20260516133531897_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162279/gyungruk/20260515135439276_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162774",
+      "name": "제갑섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100162774/gicho/thumbnail.100162774.JPG?ver=2069888",
+      "birth": "19611023",
+      "gender": "남",
+      "age": 64,
+      "job": "강동구의회의원",
+      "edu": [
+        "중부대학교 인문산업대학원 도시행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)제9대 강동구의회의원",
+        "(현)강동구공직자윤리위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 8,286만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "892만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162774/byeonguk/20260515135539806_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162774/byeonguk/20260515135539896_5.PDF"
+      ],
+      "addr": "서울특별시 강동구 진황도로31길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162774/hakruk/20260422171550208_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162774/gyungruk/20260515135540135_8.PDF"
+      ]
+    }
+  ]
+}

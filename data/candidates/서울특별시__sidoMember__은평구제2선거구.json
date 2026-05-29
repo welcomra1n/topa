@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "은평구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163120",
+      "name": "이병도",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100163120/gicho/thumbnail.100163120.JPG?ver=2096801",
+      "birth": "19730110",
+      "gender": "남",
+      "age": 53,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "홍익대학교 교육대학원 교육학과 석사수료"
+      ],
+      "career": [
+        "(현) 서울시특별시의회의원",
+        "(전) 서울특별시의회 예산결산특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,021만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "234만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163120/byeonguk/20260513194950604_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163120/byeonguk/20260513194950695_4.PDF"
+      ],
+      "addr": "서울특별시 은평구 증산로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163120/hakruk/20260428174219651_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163120/gyungruk/20260513194950993_8.PDF"
+      ]
+    }
+  ]
+}

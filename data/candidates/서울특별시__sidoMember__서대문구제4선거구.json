@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "서대문구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155130",
+      "name": "이용구",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100155130/gicho/thumbnail.100155130.JPG?ver=1993253",
+      "birth": "19721024",
+      "gender": "남",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 공학대학원 공학 석사"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)남가좌1동 청소년지도협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "30억 5,069만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,895만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100155130/byeonguk/20260511110302498_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100155130/byeonguk/20260511110302568_6.PDF"
+      ],
+      "addr": "서울특별시 서대문구 가재울미래로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100155130/hakruk/20260220175112759_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100155130/gyungruk/20260511110302887_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158338",
+      "name": "전예은",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100158338/gicho/thumbnail.100158338.JPG?ver=2012477",
+      "birth": "19960419",
+      "gender": "여",
+      "age": 30,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 공공정책대학원 지방자치학과 휴학"
+      ],
+      "career": [
+        "(현)국민의힘 서울시당 대변인",
+        "(전)서울장학재단 경영지원부"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 157만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "88만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 증가로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100158338/hakruk/20260504174248742_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100158338/gyungruk/20260513173023317_8.PDF"
+      ]
+    }
+  ]
+}

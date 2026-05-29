@@ -1,0 +1,85 @@
+{
+  "electionType": "시·도의원",
+  "district": "은평구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163322",
+      "name": "성흠제",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100163322/gicho/thumbnail.100163322.JPG?ver=2100002",
+      "birth": "19650311",
+      "gender": "남",
+      "age": 61,
+      "job": "서울특별시의원",
+      "edu": [
+        "연세대학교 공학대학원 도시계획 공학석사"
+      ],
+      "career": [
+        "(현)서울특별시의회 더불어민주당 원내대표",
+        "(전)대통령직속 국가균형발전위원회 전문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 6,663만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,770만원",
+        "체납": "178만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163322/byeonguk/20260514171906818_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163322/byeonguk/20260514171906910_8.PDF"
+      ],
+      "addr": "서울특별시 은평구 응암로20길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163322/hakruk/20260504125521732_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163322/gyungruk/20260514171907220_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162350",
+      "name": "박등규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100162350/gicho/thumbnail.100162350.JPG?ver=2049167",
+      "birth": "19601220",
+      "gender": "남",
+      "age": 65,
+      "job": "정치인",
+      "edu": [
+        "한국방송통신대학교 법학과 졸업 (법학사)"
+      ],
+      "career": [
+        "(전)제7대은평구의회의원",
+        "(현)국조전 홍익대사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,286만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "735만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162350/byeonguk/20260514173404749_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162350/byeonguk/20260514173404829_4.PDF"
+      ],
+      "addr": "서울특별시 은평구 연서로20길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162350/hakruk/20260414140055316_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162350/gyungruk/20260514173405060_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162350/gyungruk/20260514173405149_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "계양구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161151",
+      "name": "조성환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100161151/gicho/thumbnail.100161151.JPG?ver=2030275",
+      "birth": "19680318",
+      "gender": "남",
+      "age": 58,
+      "job": "인천광역시의회의원",
+      "edu": [
+        "유원대학교 산업정보대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)인천광역시의회의원",
+        "(현)더불어민주당 중앙당  정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 7,786만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "374만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161151/byeonguk/20260514180148071_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161151/byeonguk/20260514180148172_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161151/hakruk/20260330171444743_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161151/gyungruk/20260514180249549_1.PDF"
+      ],
+      "addr": "인천광역시 계양구 길마로78번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156952",
+      "name": "김보성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100156952/gicho/thumbnail.100156952.JPG?ver=2003918",
+      "birth": "19611201",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "서정대학교 사회복지행정학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 인천시당 민원소통특별위원장",
+        "(현)계양구 영남향우회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "1억 3,553만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "780만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100156952/junkwa/20260303173322828_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100156952/byeonguk/20260514181038290_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100156952/byeonguk/20260514181038381_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100156952/hakruk/20260303173322941_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100156952/gyungruk/20260514181038617_7.PDF"
+      ],
+      "addr": "인천광역시 계양구 새벌로112번길"
+    }
+  ]
+}

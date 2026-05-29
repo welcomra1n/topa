@@ -1,0 +1,79 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "도봉구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165072",
+      "name": "경정화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100165072/gicho/thumbnail.100165072.JPG?ver=2117801",
+      "birth": "19721209",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 정보통계학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 도봉구갑 지역위원회 운영위원",
+        "(현)민주평화통일 자문회의 도봉구협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 7,341만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "73만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 도봉구 노해로70길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100165072/hakruk/20260515143624471_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100165072/gyungruk/20260515143624554_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165318",
+      "name": "하금연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100165318/gicho/thumbnail.100165318.JPG?ver=2120886",
+      "birth": "19640505",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "청풍고등학교 졸업"
+      ],
+      "career": [
+        "(현)법무부보호복지공단협의회 여성회장",
+        "(현)국민의힘 도봉을 당원협의회 조직본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 8,528만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,550만원",
+        "체납": "954만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100165318/junkwa/20260515143815011_8.PDF"
+      ],
+      "addr": "서울특별시 도봉구 도봉로150길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100165318/hakruk/20260515143815091_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100165318/gyungruk/20260515143815180_10.PDF"
+      ]
+    }
+  ]
+}

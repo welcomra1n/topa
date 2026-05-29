@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "미추홀구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156965",
+      "name": "이수현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100156965/gicho/thumbnail.100156965.JPG?ver=2004012",
+      "birth": "19670826",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "가톨릭대학교 대학원 사회복지학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)제9대 미추홀구의회의원",
+        "(전)허종식 국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 7,946만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,670만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156965/byeonguk/20260512194317380_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156965/byeonguk/20260512194317480_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156965/hakruk/20260303181229615_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156965/gyungruk/20260512194317869_9.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 석정로456번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156960",
+      "name": "최백규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100156960/gicho/thumbnail.100156960.JPG?ver=2003945",
+      "birth": "19680110",
+      "gender": "남",
+      "age": 58,
+      "job": "효담채 주야간보호센터 대표",
+      "edu": [
+        "인천대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)제6대 미추홀구의회의원",
+        "(현)장애인미디어인권협회 인천협회 미추홀구 지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "8억 8,574만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,142만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156960/junkwa/20260303181255939_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156960/byeonguk/20260513203554375_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156960/byeonguk/20260513203554475_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156960/hakruk/20260303181256093_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156960/gyungruk/20260513203554807_9.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 경인로"
+    }
+  ]
+}

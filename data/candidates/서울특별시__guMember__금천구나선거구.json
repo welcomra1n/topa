@@ -1,0 +1,135 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "금천구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162276",
+      "name": "도병두",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100162276/gicho/thumbnail.100162276.JPEG?ver=2045928",
+      "birth": "19820224",
+      "gender": "남",
+      "age": 44,
+      "job": "금천구의회 의원",
+      "edu": [
+        "동국대학교 법학과 졸업(법학사)"
+      ],
+      "career": [
+        "(현)금천구의회 의원",
+        "(전)최기상 국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,113만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "192만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100162276/byeonguk/20260512202227677_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100162276/byeonguk/20260512202227764_5.PDF"
+      ],
+      "addr": "서울특별시 금천구 시흥대로100길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100162276/hakruk/20260413154240092_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100162276/gyungruk/20260514145029334_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156920",
+      "name": "김효섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100156920/gicho/thumbnail.100156920.JPG?ver=2003737",
+      "birth": "19740814",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "덕성여자대학교 문학사(사회복지학전공)"
+      ],
+      "career": [
+        "(전) 금천구 지역위원회 여성위원장",
+        "(현) 금천구 지역위원회 사회복지 정책위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,540만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 금천구 독산로87길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100156920/hakruk/20260303165848508_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100156920/gyungruk/20260514121025754_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157820",
+      "name": "박오임",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100157820/gicho/thumbnail.100157820.JPG?ver=2010820",
+      "birth": "19630103",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "부천대학교 경영학과 경영학사"
+      ],
+      "career": [
+        "(현)금천구 국민의힘 여성위원장",
+        "(현)해바라기회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 3,127만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,228만원",
+        "체납": "311만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 금천구 독산로85길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100157820/hakruk/20260310173010574_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100157820/gyungruk/20260514132344421_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165714",
+      "name": "김선주",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19650611",
+      "gender": "남",
+      "age": 60,
+      "job": "봉재 플랜트",
+      "edu": [
+        "고흥녹동고등학교 졸업"
+      ],
+      "career": [
+        "미기재"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

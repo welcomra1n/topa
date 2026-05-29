@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156811",
+      "name": "문영희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100156811/gicho/thumbnail.100156811.JPG?ver=2008997",
+      "birth": "19600106",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 생활과학부 졸업"
+      ],
+      "career": [
+        "(전)한국방송통신대학교 생활과학부 학생회장",
+        "(현)더불어민주당 중구성동(을) 동화동 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,481만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "161만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중구 청구로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100156811/hakruk/20260303150002090_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100156811/gyungruk/20260512165121873_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161759",
+      "name": "김태희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100161759/gicho/thumbnail.100161759.JPG?ver=2037218",
+      "birth": "19851108",
+      "gender": "여",
+      "age": 40,
+      "job": "주부",
+      "edu": [
+        "동원대학 레저스포츠학과 졸업"
+      ],
+      "career": [
+        "(전)광희초등하교 학부모회장",
+        "(현)더불어민주당 황학동여성회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,228만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "843만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중구 난계로11길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100161759/hakruk/20260512171418975_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100161759/gyungruk/20260512171419056_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162073",
+      "name": "박창배",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100162073/gicho/thumbnail.100162073.JPG?ver=2041157",
+      "birth": "19690724",
+      "gender": "남",
+      "age": 56,
+      "job": "자영업",
+      "edu": [
+        "국민대학교 행정대학원 행정학과 재학(석사과정)"
+      ],
+      "career": [
+        "(전)서울 중구성동을 국민의힘 당원협의회 사무국장",
+        "(현)국민의힘 중앙위원회 환경분과위 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 9,386만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,415만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162073/junkwa/20260409164605789_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162073/byeonguk/20260513173408719_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162073/byeonguk/20260513173408814_5.PDF"
+      ],
+      "addr": "서울특별시 중구 퇴계로88가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162073/hakruk/20260409164605881_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162073/gyungruk/20260513173409155_9.PDF"
+      ]
+    }
+  ]
+}

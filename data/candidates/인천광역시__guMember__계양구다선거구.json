@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "계양구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157641",
+      "name": "박지상",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100157641/gicho/thumbnail.100157641.JPG?ver=2008168",
+      "birth": "19840325",
+      "gender": "남",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 정책대학원 정치외교학과 재학중(석사과정 제3차)"
+      ],
+      "career": [
+        "(현)더불어민주당 계양구을 청년위원장",
+        "(현)민주평화통일자문회의 계양구협의회 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,423만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "568만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100157641/byeonguk/20260514174637621_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100157641/byeonguk/20260514174637731_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100157641/hakruk/20260309170744038_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100157641/gyungruk/20260514174637949_7.PDF"
+      ],
+      "addr": "인천광역시 계양구 주부토로532번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165234",
+      "name": "이상호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100165234/gicho/thumbnail.100165234.JPG?ver=2119522",
+      "birth": "19850515",
+      "gender": "남",
+      "age": 41,
+      "job": "전진교역(주) 부사장",
+      "edu": [
+        "인하대학교 경영대학원 경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)인천광역시 계양구의회 부의장",
+        "(전)국민의힘 인천 계양을 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "25억 6,503만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,968만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100165234/junkwa/20260514172343079_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100165234/byeonguk/20260514172342755_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100165234/byeonguk/20260514172342814_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100165234/hakruk/20260514172343178_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100165234/gyungruk/20260514172343275_11.PDF"
+      ],
+      "addr": "인천광역시 계양구 계양문화로"
+    }
+  ]
+}

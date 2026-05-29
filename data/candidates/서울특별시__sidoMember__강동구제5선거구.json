@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "강동구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157857",
+      "name": "황인구",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100157857/gicho/thumbnail.100157857.JPG?ver=2010338",
+      "birth": "19660907",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "가천대학교 대학원 행정학과 국가안전관리전공 박사과정 수료"
+      ],
+      "career": [
+        "(전)서울시의원",
+        "(현)더불어민주당 정책위부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "9억 7,158만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "318만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157857/junkwa/20260311132024828_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157857/byeonguk/20260514163901963_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157857/byeonguk/20260514163902057_4.PDF"
+      ],
+      "addr": "서울특별시 강동구 천호대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157857/hakruk/20260311132025040_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157857/gyungruk/20260515120905192_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162886",
+      "name": "김영철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100162886/gicho/thumbnail.100162886.JPG?ver=2123570",
+      "birth": "19510401",
+      "gender": "남",
+      "age": 75,
+      "job": "정치인(지방의원)",
+      "edu": [
+        "명지대학교 대학원 토목환경공학과 석사과정 수료"
+      ],
+      "career": [
+        "(전) 제2,3,4,7대 강동구의원(3대후반기의장)",
+        "(현) 서울시의원 (제11대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,209만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,356만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162886/byeonguk/20260514163951883_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162886/byeonguk/20260514163951979_5.PDF"
+      ],
+      "addr": "서울특별시 강동구 천호대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162886/hakruk/20260427160524493_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162886/gyungruk/20260515120934447_1.PDF"
+      ]
+    }
+  ]
+}

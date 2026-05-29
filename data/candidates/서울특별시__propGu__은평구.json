@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "은평구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164971",
+      "name": "김송희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100164971/gicho/thumbnail.100164971.JPG?ver=2116706",
+      "birth": "19651209",
+      "gender": "여",
+      "age": 60,
+      "job": "무직",
+      "edu": [
+        "한양대학교 융합산업대학원 동양문화학과 석사 재학"
+      ],
+      "career": [
+        "(현)더불어민주당 은평구 (갑) 지역위원회 여성위원회 위원장",
+        "(전)민주평화통일자문회의자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 8,679만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,571만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 은평구 응암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100164971/hakruk/20260515104303528_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100164971/gyungruk/20260515104303618_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164977",
+      "name": "이경희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100164977/gicho/thumbnail.100164977.JPG?ver=2116777",
+      "birth": "19810813",
+      "gender": "여",
+      "age": 44,
+      "job": "자영업",
+      "edu": [
+        "한양여자대학 관광과 졸업"
+      ],
+      "career": [
+        "(현) 홈인 대표",
+        "(전) 서울갈현초등학교학부모회회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,550만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,064만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 은평구 갈현로33길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100164977/hakruk/20260515104602647_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100164977/gyungruk/20260515104602706_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165579",
+      "name": "이효주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100165579/gicho/thumbnail.100165579.JPG?ver=2127425",
+      "birth": "19970818",
+      "gender": "여",
+      "age": 28,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 정책대학원 국토경제학과 석사과정 재학"
+      ],
+      "career": [
+        "(전) 금융위원회 청년보좌역",
+        "(전) 국민의힘 정책위원회 청년부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,849만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "600만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 은평구 은평로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100165579/hakruk/20260515132003816_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100165579/gyungruk/20260515132003918_11.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "강화군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157418",
+      "name": "강창훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2809/Hb100157418/gicho/thumbnail.100157418.JPG?ver=2006909",
+      "birth": "19820516",
+      "gender": "남",
+      "age": 44,
+      "job": "농업인",
+      "edu": [
+        "숭실대학교대학원 정치외교학과 석사과정 수료"
+      ],
+      "career": [
+        "(현) 예비역 해군 대위",
+        "(현) 강화군 청년창업형 후계농업경영인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "27만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100157418/byeonguk/20260513201811439_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100157418/byeonguk/20260513201811539_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100157418/hakruk/20260306161201099_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100157418/gyungruk/20260513201811843_8.PDF"
+      ],
+      "addr": "인천광역시 강화군 불은면 중앙로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162006",
+      "name": "윤재상",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2809/Hb100162006/gicho/thumbnail.100162006.JPEG?ver=2039810",
+      "birth": "19581115",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "삼량종합고등학교(현 한국글로벌셰프고등학교) 졸업"
+      ],
+      "career": [
+        "(현) 제9대 인천광역시의회의원",
+        "(전) 제7대 강화군의회 후반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,883만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,705만원",
+        "체납": "없음",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100162006/byeonguk/20260513202036900_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100162006/byeonguk/20260513202036977_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100162006/hakruk/20260408163139901_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100162006/gyungruk/20260513202037329_9.PDF"
+      ],
+      "addr": "인천광역시 강화군 내가면 고비고개로771번길"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강남구아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160953",
+      "name": "오온누리",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100160953/gicho/thumbnail.100160953.JPEG?ver=2028873",
+      "birth": "19890210",
+      "gender": "여",
+      "age": 37,
+      "job": "강남구의회 의원",
+      "edu": [
+        "홍익대학교 대학원 미술학과 회화전공 졸업(미술학 박사)"
+      ],
+      "career": [
+        "(현)강남구의회 의원",
+        "(전)더불어민주당 강남구병 지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 7,237만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,237만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 강남대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100160953/hakruk/20260516100932221_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100160953/gyungruk/20260513094758696_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162305",
+      "name": "윤수혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100162305/gicho/thumbnail.100162305.JPG?ver=2046573",
+      "birth": "19980216",
+      "gender": "남",
+      "age": 28,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 건축대학 건축학부 건축학전공 (재학)"
+      ],
+      "career": [
+        "(전)국민의힘 강남(병) 지역사무국장",
+        "(현)국민의힘 강남(병) 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,500만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162305/byeonguk/20260514175458362_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162305/byeonguk/20260514175458448_4.PDF"
+      ],
+      "addr": "서울특별시 강남구 도곡로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162305/hakruk/20260413170946878_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162305/gyungruk/20260514175458726_8.PDF"
+      ]
+    }
+  ]
+}

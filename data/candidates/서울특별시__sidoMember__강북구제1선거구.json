@@ -1,0 +1,86 @@
+{
+  "electionType": "시·도의원",
+  "district": "강북구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162340",
+      "name": "김명희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100162340/gicho/thumbnail.100162340.JPG?ver=2048981",
+      "birth": "19750114",
+      "gender": "여",
+      "age": 51,
+      "job": "강북구의회의원",
+      "edu": [
+        "이화여자대학교 정책과학대학원 공공정책학 졸업(정치학석사)"
+      ],
+      "career": [
+        "(현)강북구의회 의장",
+        "(현)더불어민주당 중앙위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 5,386만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,432만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162340/junkwa/20260414131241674_1.PDF"
+      ],
+      "addr": "서울특별시 강북구 오현로31길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162340/hakruk/20260414131241761_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162340/gyungruk/20260513104738704_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162533",
+      "name": "이종환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100162533/gicho/thumbnail.100162533.JPG?ver=2056980",
+      "birth": "19561211",
+      "gender": "남",
+      "age": 69,
+      "job": "두미집 대표",
+      "edu": [
+        "청주상업고등학교(현 청주대성고등학교) 졸업"
+      ],
+      "career": [
+        "(현)서울특별시의회 부의장",
+        "(현)두미집 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "6억 4,447만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,940만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162533/junkwa/20260417144907502_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162533/byeonguk/20260513104707806_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162533/byeonguk/20260513104707897_5.PDF"
+      ],
+      "addr": "서울특별시 강북구 한천로140길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162533/hakruk/20260417144907579_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162533/gyungruk/20260513104708195_9.PDF"
+      ]
+    }
+  ]
+}

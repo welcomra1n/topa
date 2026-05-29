@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "관악구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159081",
+      "name": "주무열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100159081/gicho/thumbnail.100159081.JPG?ver=2015954",
+      "birth": "19850120",
+      "gender": "남",
+      "age": 41,
+      "job": "관악구의회의원",
+      "edu": [
+        "서울대학교 자연과학대학 물리·천문학부(천문학전공), 인문대학 철학과 4학년 수료"
+      ],
+      "career": [
+        "(현)관악구의회 행정재경위원장",
+        "(전)서울대학교 총학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,460만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "98만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100159081/byeonguk/20260515180517886_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100159081/byeonguk/20260515180517966_5.PDF"
+      ],
+      "addr": "서울특별시 관악구 낙성대역10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100159081/hakruk/20260320111447204_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100159081/gyungruk/20260515180518344_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157012",
+      "name": "강현미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100157012/gicho/thumbnail.100157012.JPG?ver=2004429",
+      "birth": "19761105",
+      "gender": "여",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "이화여자대학교 정책과학대학원 공공정책학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전)서울시교육청 미래교육정책자문 특별보좌관",
+        "(현)더불어민주당 서울중구성동구을지역 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 276만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 3,027만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중구 다산로36길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100157012/hakruk/20260304151609581_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100157012/gyungruk/20260512165500057_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157451",
+      "name": "양연순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100157451/gicho/thumbnail.100157451.JPG?ver=2110237",
+      "birth": "19670506",
+      "gender": "여",
+      "age": 59,
+      "job": "자영업",
+      "edu": [
+        "건양사이버대학교 요양시설경영학(경영학사) 졸업"
+      ],
+      "career": [
+        "(현)다산동 바르게살기운동협의회 위원장",
+        "(현)더불어민주당 중구성동을 소상공인위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,267만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "137만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중구 동호로11다길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100157451/hakruk/20260306173436906_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100157451/gyungruk/20260513141758194_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162174",
+      "name": "양은미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100162174/gicho/thumbnail.100162174.JPG?ver=2043130",
+      "birth": "19730210",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "경희사이버대학교 상담심리학과 졸업"
+      ],
+      "career": [
+        "(전)제7대 서울중구의회 후반기 행정보건위원장",
+        "(현)제9대 서울중구의회 후반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "791만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "133만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중구 동호로25가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162174/hakruk/20260410164518421_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162174/gyungruk/20260513173537627_9.PDF"
+      ]
+    }
+  ]
+}

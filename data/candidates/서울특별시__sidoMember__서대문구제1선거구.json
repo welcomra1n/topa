@@ -1,0 +1,161 @@
+{
+  "electionType": "시·도의원",
+  "district": "서대문구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160113",
+      "name": "이동화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100160113/gicho/thumbnail.100160113.JPG?ver=2020753",
+      "birth": "19611109",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "경기대학교 무역학과 졸업"
+      ],
+      "career": [
+        "(현)제8,9대 서대문구의회의원",
+        "(전)민주평화통일자문회의 서대문구협의회 1지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 2,656만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 2,280만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160113/byeonguk/20260514204527252_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160113/byeonguk/20260514204527343_10.PDF"
+      ],
+      "addr": "서울특별시 서대문구 연세로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160113/hakruk/20260323160356779_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160113/gyungruk/20260514204527666_14.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157723",
+      "name": "정지웅",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100157723/gicho/thumbnail.100157723.JPG?ver=2117024",
+      "birth": "19930205",
+      "gender": "남",
+      "age": 33,
+      "job": "서울시의원",
+      "edu": [
+        "연세대학교 행정대학원 공공정책전공 석사과정 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)서울시의원",
+        "(현)서울시의회 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 6,176만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "454만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100157723/byeonguk/20260512153632765_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100157723/byeonguk/20260512153632854_2.PDF"
+      ],
+      "addr": "서울특별시 서대문구 이화여대8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100157723/hakruk/20260310135829666_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100157723/gyungruk/20260512155056279_1.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100160198",
+      "name": "주이삭",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100160198/gicho/thumbnail.100160198.JPEG?ver=2021260",
+      "birth": "19880216",
+      "gender": "남",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현) 제 8,9대 서대문구의회의원",
+        "(현) 개혁신당 최고위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,688만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "201만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160198/byeonguk/20260511105726354_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160198/byeonguk/20260511105726444_5.PDF"
+      ],
+      "addr": "서울특별시 서대문구 북아현로19길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160198/hakruk/20260323172047369_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160198/gyungruk/20260511105726807_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157366",
+      "name": "이해지",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100157366/gicho/thumbnail.100157366.JPG?ver=2165330",
+      "birth": "19941124",
+      "gender": "여",
+      "age": 31,
+      "job": "정당인",
+      "edu": [
+        "이화여자대학교 인문과학대학 사학과 졸업 (경영대학 경영학 부전공)"
+      ],
+      "career": [
+        "(전)이화여자대학교 부총학생회장",
+        "(현)진보당 버스공영화추진특별위원회 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1,749만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100157366/junkwa/20260306141529388_1.PDF"
+      ],
+      "addr": "서울특별시 서대문구 북아현로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100157366/hakruk/20260306141529509_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100157366/gyungruk/20260513192708810_7.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "마포구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157477",
+      "name": "김기덕",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100157477/gicho/thumbnail.100157477.JPG?ver=2007392",
+      "birth": "19541226",
+      "gender": "남",
+      "age": 71,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "중앙대학교 교육대학원 교육학과 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)제11대 서울시의회의원",
+        "(전)제5·8·10대 서울시의회의원 (제10대 서울시의회 부의장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "52억 2,247만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,540만원",
+        "체납": "없음",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100157477/byeonguk/20260514191832797_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100157477/byeonguk/20260514191832857_6.PDF"
+      ],
+      "addr": "서울특별시 마포구 새터산16길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100157477/hakruk/20260309094915610_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100157477/gyungruk/20260514191833139_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163400",
+      "name": "한정민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100163400/gicho/thumbnail.100163400.JPG?ver=2131954",
+      "birth": "19700912",
+      "gender": "여",
+      "age": 55,
+      "job": "국민의힘 마포구을 당원협의회 사무국장",
+      "edu": [
+        "경희사이버대학교 호텔관광대학원 호텔외식MBA전공졸업 (경영학 석사)"
+      ],
+      "career": [
+        "(현)국민의힘 마포구을 당원협의회 사무국장",
+        "(현)(주)마음의식탁 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,591만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 마포구 월드컵로32길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100163400/hakruk/20260504154642901_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100163400/gyungruk/20260515144050288_8.PDF"
+      ]
+    }
+  ]
+}

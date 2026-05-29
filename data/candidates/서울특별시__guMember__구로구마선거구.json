@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구로구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160920",
+      "name": "김철수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100160920/gicho/thumbnail.100160920.JPG?ver=2028563",
+      "birth": "19570326",
+      "gender": "남",
+      "age": 69,
+      "job": "제9대 구로구의회의원",
+      "edu": [
+        "국민대학교 졸업(경영학 학사)"
+      ],
+      "career": [
+        "(전) 제8대 구로구의회의원",
+        "(현)더불어민주당 서울특별시당 부위원장단"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 5,423만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,180만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100160920/junkwa/20260327152404334_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100160920/byeonguk/20260515144843044_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100160920/byeonguk/20260515144843133_6.PDF"
+      ],
+      "addr": "서울특별시 구로구 구로중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100160920/hakruk/20260327152404355_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100160920/gyungruk/20260515144843331_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162196",
+      "name": "김철수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100162196/gicho/thumbnail.100162196.JPG?ver=2043327",
+      "birth": "19590106",
+      "gender": "남",
+      "age": 67,
+      "job": "구로구의회의원",
+      "edu": [
+        "백석대학교 기독교전문대학원 졸업(교육학 박사)"
+      ],
+      "career": [
+        "(전)국민의힘 서울시당 법률자문위원회 부위원장",
+        "(현)구로구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 9,473만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "986만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162196/byeonguk/20260516095943939_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162196/byeonguk/20260514121601360_5.PDF"
+      ],
+      "addr": "서울특별시 구로구 구일로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162196/hakruk/20260410171646066_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162196/gyungruk/20260514121601625_8.PDF"
+      ]
+    }
+  ]
+}

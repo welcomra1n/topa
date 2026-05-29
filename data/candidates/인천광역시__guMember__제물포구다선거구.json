@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "제물포구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156316",
+      "name": "이정휘",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2812/Hb100156316/gicho/thumbnail.100156316.JPG?ver=2000772",
+      "birth": "19750615",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "청운대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현) 동구미추홀구갑 동구여성위원장",
+        "(현) 인천시당 여성위원회 교육복지특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 9,729만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,695만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100156316/hakruk/20260508163227008_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100156316/gyungruk/20260515125004596_8.PDF"
+      ],
+      "addr": "인천광역시 동구 샛골로162번길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162634",
+      "name": "송광식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2812/Hb100162634/gicho/thumbnail.100162634.JPG?ver=2123539",
+      "birth": "19561221",
+      "gender": "남",
+      "age": 69,
+      "job": "정당인",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(전) 7대, 8대 동구의회의원",
+        "(전) 인천시 군·구의회 의장협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 1,870만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "635만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100162634/byeonguk/20260515125202472_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100162634/byeonguk/20260515125202526_2.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100162634/hakruk/20260508162832328_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100162634/gyungruk/20260515125202925_6.PDF"
+      ],
+      "addr": "인천광역시 동구 금창로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160935",
+      "name": "오수연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2812/Hb100160935/gicho/thumbnail.100160935.JPG?ver=2028908",
+      "birth": "19650715",
+      "gender": "여",
+      "age": 60,
+      "job": "선출직공무원",
+      "edu": [
+        "청운대학교 대학원 졸업 (사회복지학석사)"
+      ],
+      "career": [
+        "(전) 국민의힘 인천시당 저출산분과위원장",
+        "(현) 동구의회 구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,946만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "986만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100160935/hakruk/20260508163532178_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100160935/gyungruk/20260515124759674_7.PDF"
+      ],
+      "addr": "인천광역시 동구 재능로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165727",
+      "name": "원태근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2812/Hb100165727/gicho/thumbnail.100165727.JPG?ver=2127611",
+      "birth": "19610329",
+      "gender": "남",
+      "age": 65,
+      "job": "인천 동구의회 의원",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전) 제9대 인천 동구의회 전반기 부의장",
+        "(전) 인천 동구청 자치행정국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,218만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,708만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100165727/byeonguk/20260515154313591_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100165727/byeonguk/20260515154313702_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100165727/hakruk/20260515154314171_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100165727/gyungruk/20260515154314213_11.PDF"
+      ],
+      "addr": "인천광역시 동구 송미로"
+    }
+  ]
+}

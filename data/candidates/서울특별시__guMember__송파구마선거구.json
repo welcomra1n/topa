@@ -1,0 +1,156 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "송파구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156616",
+      "name": "이희승",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100156616/gicho/thumbnail.100156616.JPG?ver=2120195",
+      "birth": "19770602",
+      "gender": "여",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "서울시립대학교 도시과학대학원 도시행정학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전)송파아이쿱소비자생활협동조합 이사장",
+        "(현)더불어민주당 서울시당 탄소중립위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 166만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,117만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 동남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100156616/hakruk/20260304143136263_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100156616/gyungruk/20260514205852673_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165366",
+      "name": "이성자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100165366/gicho/thumbnail.100165366.JPG?ver=2120448",
+      "birth": "19560820",
+      "gender": "여",
+      "age": 69,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 공공정책대학원 지방자치학과(행정학 석사) 졸업"
+      ],
+      "career": [
+        "(전)송파구의회 제8대 의장",
+        "(현)더불어민주당 당대표 특별보좌역"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 4,260만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,616만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 백제고분로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100165366/hakruk/20260514203423152_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100165366/gyungruk/20260514203423236_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162492",
+      "name": "이혜숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100162492/gicho/thumbnail.100162492.JPG?ver=2054535",
+      "birth": "19670323",
+      "gender": "여",
+      "age": 59,
+      "job": "송파구의회의원",
+      "edu": [
+        "한양대학교 공공정책대학원 지방자치학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)송파구의회 의원",
+        "(현)국민의힘 서울시당 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "3억 5,461만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,476만원",
+        "체납": "10만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100162492/junkwa/20260416162516682_1.PDF"
+      ],
+      "addr": "서울특별시 송파구 석촌호수로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100162492/hakruk/20260416162516769_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100162492/gyungruk/20260514141529241_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159973",
+      "name": "이원우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100159973/gicho/thumbnail.100159973.JPG?ver=2125764",
+      "birth": "19600607",
+      "gender": "남",
+      "age": 65,
+      "job": "법무법인 이안(법률사무소) 사무장",
+      "edu": [
+        "연세대학교 행정대학원 정치행정리더십전공 석사과정졸업(정치학석사)"
+      ],
+      "career": [
+        "(현)사단법인 한국예술문화단체총연합회 송파구지회 회장",
+        "(현)재단법인 송파문화재단 비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 9,929만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "556만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100159973/junkwa/20260327164351700_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100159973/byeonguk/20260513173506105_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100159973/byeonguk/20260513173506188_4.PDF"
+      ],
+      "addr": "서울특별시 송파구 백제고분로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100159973/hakruk/20260327164351791_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100159973/gyungruk/20260513173506456_8.PDF"
+      ]
+    }
+  ]
+}

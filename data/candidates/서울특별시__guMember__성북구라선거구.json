@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성북구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157706",
+      "name": "권영숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100157706/gicho/thumbnail.100157706.JPG?ver=2011519",
+      "birth": "19690910",
+      "gender": "여",
+      "age": 56,
+      "job": "대흥문화사 대표",
+      "edu": [
+        "국민대학교 정치대학원 졸업(정치학석사),한성대학교 행정대학원 졸업(사회복지학석사"
+      ],
+      "career": [
+        "(현) 더불어민주당 서울시당 성북을 지역위원회 돈암1동 협의회장",
+        "(현) 사단법인 열린사회시민연합 북부시민회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 5,224만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,941만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 동소문로34길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100157706/hakruk/20260508134455696_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100157706/gyungruk/20260515133327854_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162302",
+      "name": "권영애",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100162302/gicho/thumbnail.100162302.JPG?ver=2046456",
+      "birth": "19590901",
+      "gender": "여",
+      "age": 66,
+      "job": "성북구의원",
+      "edu": [
+        "신구실업전문대학(현.신구대학교) 치과위생과 졸업"
+      ],
+      "career": [
+        "(현) 성북구의원(3선)",
+        "(현) 민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 7,175만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "262만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 정릉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162302/hakruk/20260508135508577_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162302/gyungruk/20260515132001829_7.PDF"
+      ]
+    }
+  ]
+}

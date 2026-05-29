@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "금천구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155947",
+      "name": "유지영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100155947/gicho/thumbnail.100155947.JPG?ver=1998886",
+      "birth": "19710822",
+      "gender": "여",
+      "age": 54,
+      "job": "우리회계법인 컨설턴트",
+      "edu": [
+        "숭실대학교 대학원 벤처중소기업학과 졸업(경영학박사)"
+      ],
+      "career": [
+        "(현)중소벤처기업진흥공단 전문위원",
+        "(현)우리회계법인 제1본부 컨설턴트"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,446만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,625만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 금천구 금하로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100155947/hakruk/20260224152139704_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100155947/gyungruk/20260514163619108_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158978",
+      "name": "우상원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100158978/gicho/thumbnail.100158978.JPG?ver=2165688",
+      "birth": "19850423",
+      "gender": "남",
+      "age": 41,
+      "job": "피트니스 대표",
+      "edu": [
+        "성균관대학교 스포츠과학과 졸업(체육학사)"
+      ],
+      "career": [
+        "(전)제22대 총선 국민의힘 금천구 국회의원후보 수행팀장",
+        "(현)국민의힘 금천구 당원협의회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,892만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,290만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100158978/byeonguk/20260514165020713_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100158978/byeonguk/20260514165020782_2.PDF"
+      ],
+      "addr": "서울특별시 금천구 벚꽃로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100158978/hakruk/20260319164432020_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100158978/gyungruk/20260514165021061_6.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165173",
+      "name": "김민종",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100165173/gicho/thumbnail.100165173.JPG?ver=2118671",
+      "birth": "19710606",
+      "gender": "남",
+      "age": 54,
+      "job": "공간기획 창조 대표",
+      "edu": [
+        "중앙대학교 건설대학원 미래건설산업학과 스마트빌딩 및 도시설계전공 4학차"
+      ],
+      "career": [
+        "(현)금천소방서 의용소방대 지역대장",
+        "(현)중앙대학교 건설대학원 원우회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "7건",
+        "재산": "4억 3,091만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "214만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100165173/junkwa/20260514201035977_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100165173/byeonguk/20260516155649073_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100165173/byeonguk/20260516155649093_2.PDF"
+      ],
+      "addr": "서울특별시 금천구 독산로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100165173/hakruk/20260514201036063_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100165173/gyungruk/20260514201036155_10.PDF"
+      ]
+    }
+  ]
+}

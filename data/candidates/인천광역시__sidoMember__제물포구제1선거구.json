@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "제물포구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155545",
+      "name": "윤희정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2812/Hb100155545/gicho/thumbnail.100155545.JPG?ver=1997450",
+      "birth": "19700829",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 경영대학원 졸업 (경영학석사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 중구·강화·옹진지역위원회 중구연락소장",
+        "(전) 인천주민참여예산지원센타 민관지원관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,910만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "313만원",
+        "체납": "32만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100155545/byeonguk/20260514172907553_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100155545/byeonguk/20260514172907633_2.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100155545/hakruk/20260423135454369_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100155545/gyungruk/20260514172907930_5.PDF"
+      ],
+      "addr": "인천광역시 중구 신포로39번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159300",
+      "name": "임관만",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2812/Hb100159300/gicho/thumbnail.100159300.JPG?ver=2016461",
+      "birth": "19610315",
+      "gender": "남",
+      "age": 65,
+      "job": "인천광역시의회의원",
+      "edu": [
+        "한국열린사이버대학교 사회복지학과 2학년재학중"
+      ],
+      "career": [
+        "(현) 인천광역시의회의원",
+        "(전) 중구의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,871만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,506만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100159300/byeonguk/20260514185055268_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100159300/byeonguk/20260514185055330_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100159300/hakruk/20260514185055687_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100159300/gyungruk/20260514185055773_11.PDF"
+      ],
+      "addr": "인천광역시 중구 개항로96번길"
+    }
+  ]
+}

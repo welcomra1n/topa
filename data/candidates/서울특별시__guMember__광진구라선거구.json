@@ -1,0 +1,202 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "광진구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157215",
+      "name": "최규철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100157215/gicho/thumbnail.100157215.JPG?ver=2128904",
+      "birth": "19650723",
+      "gender": "남",
+      "age": 60,
+      "job": "화양제일골목시장 상인회장",
+      "edu": [
+        "고려대학교 문과대학 동양사학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)화양제일골목시장 상인회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "36억 5,674만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,848만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157215/junkwa/20260305150240879_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157215/byeonguk/20260513100604478_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157215/byeonguk/20260513100604558_4.PDF"
+      ],
+      "addr": "서울특별시 광진구 아차산로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157215/hakruk/20260305150309637_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157215/gyungruk/20260513100604849_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160845",
+      "name": "서민우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100160845/gicho/thumbnail.100160845.JPG?ver=2028084",
+      "birth": "19911109",
+      "gender": "여",
+      "age": 34,
+      "job": "광진구의회의원",
+      "edu": [
+        "용인송담대학(현 용인예술과학대학교) 방송연예뮤지컬학과 졸업"
+      ],
+      "career": [
+        "(현)광진구의회 의원",
+        "(현)더불어민주당 광진구의회 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,541만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 광진구 구의로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100160845/hakruk/20260327112451063_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100160845/gyungruk/20260515093313838_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157793",
+      "name": "최상규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100157793/gicho/thumbnail.100157793.JPG?ver=2010165",
+      "birth": "19941106",
+      "gender": "남",
+      "age": 31,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 행정대학원 도시및지역계획학과 석사과정 4학기 재학중"
+      ],
+      "career": [
+        "(전)광진구의회 비서실장",
+        "(현)국민의힘 광진을 당원협의회 청년지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,634만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "143만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157793/byeonguk/20260513191751263_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157793/byeonguk/20260513191751355_4.PDF"
+      ],
+      "addr": "서울특별시 광진구 자양번영로11길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157793/hakruk/20260310165213999_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157793/gyungruk/20260513191751635_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162991",
+      "name": "김상배",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100162991/gicho/thumbnail.100162991.JPG?ver=2086883",
+      "birth": "19610602",
+      "gender": "남",
+      "age": 65,
+      "job": "광진구의회 의원",
+      "edu": [
+        "건국대학교 부동산학사학위 취득"
+      ],
+      "career": [
+        "(현)광진구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "29억 719만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,733만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100162991/junkwa/20260427173947571_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100162991/byeonguk/20260513191419092_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100162991/byeonguk/20260513191419182_8.PDF"
+      ],
+      "addr": "서울특별시 광진구 뚝섬로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100162991/hakruk/20260427173947606_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100162991/gyungruk/20260513191419543_12.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100159105",
+      "name": "이진현",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100159105/gicho/thumbnail.100159105.JPG?ver=2128846",
+      "birth": "19980330",
+      "gender": "남",
+      "age": 28,
+      "job": "정당인",
+      "edu": [
+        "설화고등학교 졸업"
+      ],
+      "career": [
+        "(현)개혁신당 서울시당 대변인",
+        "(전)개혁신당 중앙당 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,000원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100159105/byeonguk/20260513191957802_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100159105/byeonguk/20260513191957893_4.PDF"
+      ],
+      "addr": "서울특별시 광진구 아차산로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100159105/hakruk/20260320132800796_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100159105/gyungruk/20260513191958253_8.PDF"
+      ]
+    }
+  ]
+}

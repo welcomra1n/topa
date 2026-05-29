@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "옹진군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164226",
+      "name": "서은미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2810/Hb100164226/gicho/thumbnail.100164226.JPG?ver=2111266",
+      "birth": "19671104",
+      "gender": "여",
+      "age": 58,
+      "job": "무직",
+      "edu": [
+        "대헌공업전문대학(현 재능대학교) 유아교육과 2년 졸업"
+      ],
+      "career": [
+        "(전)옹진군청 농정과 농촌지원담당",
+        "(전)옹진군 연평면사무소 복지민원담당"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 97만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,750만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100164226/hakruk/20260513181009927_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100164226/gyungruk/20260513181010028_11.PDF"
+      ],
+      "addr": "인천광역시 옹진군 연평면 연평로167번길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165353",
+      "name": "서희경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2810/Hb100165353/gicho/thumbnail.100165353.JPG?ver=2120295",
+      "birth": "19870422",
+      "gender": "여",
+      "age": 39,
+      "job": "건설업",
+      "edu": [
+        "청운대학교 건축공학과 졸업"
+      ],
+      "career": [
+        "(현) (주)도리건설 대표이사",
+        "(현) 대한전문건설협회 인천시회 지역분과 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,420만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "345만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100165353/hakruk/20260514180441988_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100165353/gyungruk/20260514180442087_9.PDF"
+      ],
+      "addr": "인천광역시 옹진군 자월면 자월서로174번길"
+    }
+  ]
+}

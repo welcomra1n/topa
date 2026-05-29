@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "강동구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160167",
+      "name": "이희동",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100160167/gicho/thumbnail.100160167.JPG?ver=2021436",
+      "birth": "19780826",
+      "gender": "남",
+      "age": 47,
+      "job": "강동구의회의원",
+      "edu": [
+        "동국대학교 대학원 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(전)강동구사회적경제지원센터 센터장",
+        "(현)강동구의회 더불어민주당 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 8,061만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,234만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100160167/byeonguk/20260515115908248_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100160167/byeonguk/20260515115908338_6.PDF"
+      ],
+      "addr": "서울특별시 강동구 고덕로19길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100160167/hakruk/20260323170231939_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100160167/gyungruk/20260515115908698_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160300",
+      "name": "남효선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100160300/gicho/thumbnail.100160300.JPG?ver=2022696",
+      "birth": "19600401",
+      "gender": "남",
+      "age": 66,
+      "job": "강동구의회의원",
+      "edu": [
+        "건국대학교 행정대학원 졸업 (사회복지학 석사)"
+      ],
+      "career": [
+        "(전)국민의힘 강동갑 당원협의회 사무국장",
+        "(현)제9대 강동구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 3,991만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "423만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100160300/junkwa/20260324141611659_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100160300/byeonguk/20260514162912104_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100160300/byeonguk/20260514162912164_5.PDF"
+      ],
+      "addr": "서울특별시 강동구 고덕로27길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100160300/hakruk/20260324141611708_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100160300/gyungruk/20260515115948235_1.PDF"
+      ]
+    }
+  ]
+}

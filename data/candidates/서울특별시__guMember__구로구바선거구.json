@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구로구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156253",
+      "name": "김효림",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100156253/gicho/thumbnail.100156253.JPG?ver=2000328",
+      "birth": "19691201",
+      "gender": "여",
+      "age": 56,
+      "job": "예절강사",
+      "edu": [
+        "한국방송통신대학교 가정관리학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 구로구(을) 여성위원장",
+        "(전)더불어민주당 구로구(을) 민원실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 831만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "297만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 구로구 구로동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100156253/hakruk/20260225170346230_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100156253/gyungruk/20260514080310033_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160176",
+      "name": "노경숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100160176/gicho/thumbnail.100160176.JPG?ver=2021186",
+      "birth": "19610119",
+      "gender": "여",
+      "age": 65,
+      "job": "구로구의회의원",
+      "edu": [
+        "중앙대학교 대학원졸업(의회학 석사)"
+      ],
+      "career": [
+        "(현)구로구의회의원",
+        "(현)더불어민주당 서울시당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 7,286만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "502만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 구로구 구로동로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100160176/hakruk/20260323170737049_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100160176/gyungruk/20260514080617780_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160369",
+      "name": "곽노혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100160369/gicho/thumbnail.100160369.JPEG?ver=2023015",
+      "birth": "19590322",
+      "gender": "남",
+      "age": 67,
+      "job": "뉴탑클래스 학원 원장",
+      "edu": [
+        "가톨릭대학교 문화영성대학원 졸업(석사)"
+      ],
+      "career": [
+        "(현)뉴탑클래스 학원 원장",
+        "(현)구로구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 8,973만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "735만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100160369/byeonguk/20260514081146304_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100160369/byeonguk/20260514081146391_5.PDF"
+      ],
+      "addr": "서울특별시 구로구 새말로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100160369/hakruk/20260324152023699_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100160369/gyungruk/20260514081146755_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100157078",
+      "name": "최성진",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100157078/gicho/thumbnail.100157078.JPG?ver=2004662",
+      "birth": "19950828",
+      "gender": "남",
+      "age": 30,
+      "job": "국제개발협력가",
+      "edu": [
+        "부산장신대학교 사회복지상담학과 졸업"
+      ],
+      "career": [
+        "(전)국제개발협력NGO 근무",
+        "(현)개혁신당 구로구 지역발전특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "941만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157078/byeonguk/20260515131101629_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157078/byeonguk/20260515131101725_4.PDF"
+      ],
+      "addr": "서울특별시 구로구 도림로12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157078/hakruk/20260304154811888_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157078/gyungruk/20260514081451092_7.PDF"
+      ]
+    }
+  ]
+}

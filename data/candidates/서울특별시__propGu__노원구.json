@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "노원구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164950",
+      "name": "한은영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100164950/gicho/thumbnail.100164950.JPG?ver=2116041",
+      "birth": "19741225",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)미래산업과학 고등학교 운영위원회 제14기 부위원장",
+        "(현)더불어민주당 노원구(을)지역위원회 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "292만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 노원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100164950/hakruk/20260514190707916_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100164950/gyungruk/20260514190708003_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164958",
+      "name": "허윤회",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100164958/gicho/thumbnail.100164958.JPG?ver=2116121",
+      "birth": "19661231",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 행정대학원 행정학 석사 졸업"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의자문위원",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 5,608만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,842만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100164958/byeonguk/20260514190837524_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100164958/byeonguk/20260514190837543_4.PDF"
+      ],
+      "addr": "서울특별시 노원구 섬밭로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100164958/hakruk/20260514190837834_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100164958/gyungruk/20260514190837930_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165143",
+      "name": "김서연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100165143/gicho/thumbnail.100165143.JPG?ver=2118057",
+      "birth": "20000509",
+      "gender": "여",
+      "age": 26,
+      "job": "무직",
+      "edu": [
+        "삼육대학교 일본어학과 졸업(경영학과 복수전공)"
+      ],
+      "career": [
+        "(현) 국민의힘 노원구(갑) 청년위원회 위원",
+        "(전) 자라리테일코리아 인사부 C&B Assistant"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "500만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "20만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 공릉로32길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100165143/hakruk/20260514191408383_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100165143/gyungruk/20260514191408475_11.PDF"
+      ]
+    }
+  ]
+}

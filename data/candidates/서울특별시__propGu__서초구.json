@@ -1,0 +1,145 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "서초구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165383",
+      "name": "이슬기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100165383/gicho/thumbnail.100165383.JPG?ver=2120409",
+      "birth": "19910922",
+      "gender": "여",
+      "age": 34,
+      "job": "정당인",
+      "edu": [
+        "상명대학교 음악학부 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 서울특별시당 부위원장",
+        "(현) 더불어민주당 서초구(갑)지역위원회 청년위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,365만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "129만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 효령로25길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100165383/hakruk/20260514181041430_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100165383/gyungruk/20260514181055720_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165752",
+      "name": "정민우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100165752/gicho/thumbnail.100165752.JPG?ver=2127815",
+      "birth": "19820324",
+      "gender": "여",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 간호학과 졸업"
+      ],
+      "career": [
+        "(전) 연세의료원 간호사",
+        "(전) 원촌중학교 선거관리위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "32억 8,583만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,145만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 고무래로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100165752/hakruk/20260515161336937_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100165752/gyungruk/20260515161348594_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165776",
+      "name": "김태림",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100165776/gicho/thumbnail.100165776.JPG?ver=2127971",
+      "birth": "19690814",
+      "gender": "여",
+      "age": 56,
+      "job": "자영업",
+      "edu": [
+        "숭실대학교 대학원 경영학 박사"
+      ],
+      "career": [
+        "(현) 잠원하길 상인회장",
+        "(현) 서초구 아동협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "81억 7,250만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4억 4,370만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 강남대로99길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100165776/hakruk/20260515163057437_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100165776/gyungruk/20260515163111505_1.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165797",
+      "name": "김연정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100165797/gicho/thumbnail.100165797.JPG?ver=2128172",
+      "birth": "19940117",
+      "gender": "여",
+      "age": 32,
+      "job": "대학원생",
+      "edu": [
+        "동국대학교 언론정보대학원 미디어저널리즘학과 석사과정 재학중(디지털컨버전스전공)"
+      ],
+      "career": [
+        "(전) ON PR&CREATIVE PR AE"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "33만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 서초중앙로20길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100165797/hakruk/20260515173817060_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100165797/gyungruk/20260515173817099_9.PDF"
+      ]
+    }
+  ]
+}

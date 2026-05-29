@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "구로구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164269",
+      "name": "김현지",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100164269/gicho/thumbnail.100164269.JPG?ver=2111284",
+      "birth": "19871012",
+      "gender": "여",
+      "age": 38,
+      "job": "프리랜서 아나운서",
+      "edu": [
+        "고려대학교 교육대학원 석사과정 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 서울시당 대변인",
+        "(현)더불어민주당 구로구을 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 7,155만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,267만원",
+        "체납": "430만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 구로구 경인로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100164269/hakruk/20260514081946619_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100164269/gyungruk/20260514081946709_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164718",
+      "name": "고경희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100164718/gicho/thumbnail.100164718.JPG?ver=2113752",
+      "birth": "19750103",
+      "gender": "여",
+      "age": 51,
+      "job": "건축사",
+      "edu": [
+        "경희대학교 건축공학과 졸업"
+      ],
+      "career": [
+        "(전)(주)희림종합건축사사무소 근무",
+        "(현)(주)신예이엔씨건축사사무소 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 561만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "690만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 구로구 오리로9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100164718/hakruk/20260514114756716_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100164718/gyungruk/20260514114756805_9.PDF"
+      ]
+    }
+  ]
+}

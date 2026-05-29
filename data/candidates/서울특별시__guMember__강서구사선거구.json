@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강서구사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158801",
+      "name": "오용석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100158801/gicho/thumbnail.100158801.JPG?ver=2014758",
+      "birth": "19780125",
+      "gender": "남",
+      "age": 48,
+      "job": "고성명태한수위 영어조합법인 대표이사",
+      "edu": [
+        "충남대학교 문과대학 언어학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 서울강서병지역위원회 탄소중립위원장",
+        "(현)강서뇌성마비복지관 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,763만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "353만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100158801/byeonguk/20260513213735070_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100158801/byeonguk/20260513213735161_5.PDF"
+      ],
+      "addr": "서울특별시 강서구 곰달래로31마길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100158801/hakruk/20260318173757917_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100158801/gyungruk/20260513213735518_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162252",
+      "name": "지주용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100162252/gicho/thumbnail.100162252.JPEG?ver=2045495",
+      "birth": "19901120",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 신소재화학과 졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 서울 강서병 청년위원장",
+        "(전) 국민의힘 서울시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,782만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "763만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162252/byeonguk/20260514144216550_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162252/byeonguk/20260514144216612_5.PDF"
+      ],
+      "addr": "서울특별시 강서구 등촌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162252/hakruk/20260413171007336_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162252/gyungruk/20260514144216971_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165700",
+      "name": "정수연",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100165700/gicho/thumbnail.100165700.JPG?ver=2127155",
+      "birth": "19801024",
+      "gender": "여",
+      "age": 45,
+      "job": "한국온국민크루즈관광협회 해외사업부위원장",
+      "edu": [
+        "고려대학교 사회학과 졸업"
+      ],
+      "career": [
+        "(전) 아시아투데이 신문, 뉴데일리 신문, 브릿지경제 신문 취재 기자",
+        "(현) 한국온국민크루즈관광협회 해외사업부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,127만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "12만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 남부순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165700/hakruk/20260515164728540_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165700/gyungruk/20260515164728631_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "강서구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164998",
+      "name": "나혜심",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100164998/gicho/thumbnail.100164998.JPG?ver=2119011",
+      "birth": "19720329",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "명지대학교 사회복지대학원 사회복지학과 졸업(노인복지전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 강서병 직능위원장",
+        "(전)대한적십자등촌2동회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 7,392만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,252만원",
+        "체납": "24만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 공항대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100164998/hakruk/20260514204328569_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100164998/gyungruk/20260514204328655_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165004",
+      "name": "문영식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100165004/gicho/thumbnail.100165004.JPG?ver=2119006",
+      "birth": "19660109",
+      "gender": "남",
+      "age": 60,
+      "job": "교직원",
+      "edu": [
+        "명지대학교 대학원 건축공학과 공학박사"
+      ],
+      "career": [
+        "(전)서울호서직업전문학교 교수",
+        "(현)민주평화통일자문회의서울강서구협의회간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "9억 9,172만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 6,214만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165004/junkwa/20260514204459276_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165004/byeonguk/20260514204458934_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165004/byeonguk/20260514204459047_5.PDF"
+      ],
+      "addr": "서울특별시 강서구 양천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165004/hakruk/20260514204459366_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165004/gyungruk/20260514204532512_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165328",
+      "name": "전혜영",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19680522",
+      "gender": "여",
+      "age": 58,
+      "job": "공인중개사",
+      "edu": [
+        "인하대학교 일어일본학과(문학사) 졸업"
+      ],
+      "career": [
+        "(전)강서구 혁신교육운영협의회 위원",
+        "(현)강서구 주민참여예산위원회 도시교통분과 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165329",
+      "name": "김치곤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100165329/gicho/thumbnail.100165329.JPG?ver=2119433",
+      "birth": "19820724",
+      "gender": "남",
+      "age": 43,
+      "job": "건설회사 과장",
+      "edu": [
+        "강서대학교 산업경영학과 졸업(경영학사)"
+      ],
+      "career": [
+        "(현)국민의힘 서울시당 부대변인",
+        "(전)국민의힘 강서갑 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,105만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,876만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165329/byeonguk/20260515162043219_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165329/byeonguk/20260515162043240_5.PDF"
+      ],
+      "addr": "서울특별시 강서구 가로공원로80길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165329/hakruk/20260515162043561_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165329/gyungruk/20260515162043640_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165333",
+      "name": "강하림",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100165333/gicho/thumbnail.100165333.JPG?ver=2119470",
+      "birth": "19820928",
+      "gender": "여",
+      "age": 43,
+      "job": "사회복지연구원",
+      "edu": [
+        "이화여자대학교 사회복지대학원 석사과정 재학"
+      ],
+      "career": [
+        "(현)국민의힘 약자와의동행위원회 위원",
+        "(현)서울시사회복지사협회 대의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,944만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,901만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 양천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165333/hakruk/20260515162343521_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165333/gyungruk/20260515162343609_10.PDF"
+      ]
+    }
+  ]
+}

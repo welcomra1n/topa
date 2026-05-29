@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "강남구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163483",
+      "name": "조유란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100163483/gicho/thumbnail.100163483.JPG?ver=2101739",
+      "birth": "19820928",
+      "gender": "여",
+      "age": 43,
+      "job": "식품기술사",
+      "edu": [
+        "건국대학교 일반대학원 생물공학과 졸업(공학박사)"
+      ],
+      "career": [
+        "(현)경성식품기술사사무소 소장",
+        "(현)성균관대학교 식품생명공학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,076만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "192만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 개포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163483/hakruk/20260506110252465_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163483/gyungruk/20260514201806464_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155766",
+      "name": "이인화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100155766/gicho/thumbnail.100155766.JPG?ver=1997432",
+      "birth": "19680720",
+      "gender": "여",
+      "age": 57,
+      "job": "건축사(도원건축사사무소 대표)",
+      "edu": [
+        "호서대학교 벤처대학원 졸업(경영학박사)"
+      ],
+      "career": [
+        "(현)도원건축사사무소 대표",
+        "(전)대통령소속 국가건축정책위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 4,919만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 8,682만원",
+        "체납": "34만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 개포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100155766/hakruk/20260223174352060_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100155766/gyungruk/20260514202306814_11.PDF"
+      ]
+    }
+  ]
+}

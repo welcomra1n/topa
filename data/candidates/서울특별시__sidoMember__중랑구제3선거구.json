@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "중랑구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161738",
+      "name": "박승진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100161738/gicho/thumbnail.100161738.JPG?ver=2037193",
+      "birth": "19690820",
+      "gender": "남",
+      "age": 56,
+      "job": "서울시의회 의원",
+      "edu": [
+        "서울시립대학교 도시과학대학원 도시행정학과 졸업(도시행정학석사)"
+      ],
+      "career": [
+        "(현)제11대 서울시의회 의원",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 3,317만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,807만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161738/byeonguk/20260514180707332_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161738/byeonguk/20260514180707416_6.PDF"
+      ],
+      "addr": "서울특별시 중랑구 중랑천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161738/hakruk/20260406150821996_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161738/gyungruk/20260514180707715_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158827",
+      "name": "김미연",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100158827/gicho/thumbnail.100158827.JPG?ver=2014987",
+      "birth": "19761223",
+      "gender": "여",
+      "age": 49,
+      "job": "초등학교 늘봄실무사",
+      "edu": [
+        "경기대학교 서양어문학부 영어영문학과 졸업"
+      ],
+      "career": [
+        "(현)중랑민생상담소 부소장",
+        "(전)경기대학교 부총학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,032만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "462만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 봉우재로20가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100158827/hakruk/20260319105034865_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100158827/gyungruk/20260514092500465_8.PDF"
+      ]
+    }
+  ]
+}

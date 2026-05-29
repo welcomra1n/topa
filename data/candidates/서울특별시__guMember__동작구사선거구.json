@@ -1,0 +1,192 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동작구사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156416",
+      "name": "나현희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100156416/gicho/thumbnail.100156416.JPG?ver=2104594",
+      "birth": "19700320",
+      "gender": "여",
+      "age": 56,
+      "job": "번역가",
+      "edu": [
+        "일본대학 대학원 예술학연구과 예술전공 박사 후기 과정 수료(2002.4.1.~2005.3.31.)"
+      ],
+      "career": [
+        "(전) 동작구청 공무원",
+        "(전) 국회의원 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "31억 1,440만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,012만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동작구 서달로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100156416/hakruk/20260313104838523_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100156416/gyungruk/20260515133956596_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157431",
+      "name": "강한옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100157431/gicho/thumbnail.100157431.JPG?ver=2006977",
+      "birth": "19670928",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 일반대학원 의회학과 졸업(의회학 석사)"
+      ],
+      "career": [
+        "(현) 한국여성의정 서울정치학교 운영위원",
+        "(전) 제8대 동작구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 9,501만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,434만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100157431/junkwa/20260306164444786_1.PDF"
+      ],
+      "addr": "서울특별시 동작구 서달로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100157431/hakruk/20260306164445071_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100157431/gyungruk/20260515133842706_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160866",
+      "name": "이미연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100160866/gicho/thumbnail.100160866.JPG?ver=2028179",
+      "birth": "19670610",
+      "gender": "여",
+      "age": 58,
+      "job": "동작구의회 의원",
+      "edu": [
+        "경희대학교 테크노경영대학원 글로벌경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현) 제9대 동작구의회 의원",
+        "(전) 제9대 동작구의회 전반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "64억 5,876만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 2,089만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동작구 동작대로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100160866/hakruk/20260327133251212_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100160866/gyungruk/20260515134138676_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161114",
+      "name": "변종득",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100161114/gicho/thumbnail.100161114.JPG?ver=2030801",
+      "birth": "19611124",
+      "gender": "남",
+      "age": 64,
+      "job": "동작구의회 의원",
+      "edu": [
+        "중앙대학교 행정대학원 지방행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현) 동작구의회 복지건설위원장",
+        "(전) 사당1동마을계획단 단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "35억 3,799만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,088만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161114/byeonguk/20260515134047725_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161114/byeonguk/20260515134047820_8.PDF"
+      ],
+      "addr": "서울특별시 동작구 남부순환로261길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161114/hakruk/20260330163221423_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161114/gyungruk/20260515134048077_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162390",
+      "name": "최민석",
+      "party": "미래연대",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100162390/gicho/thumbnail.100162390.JPG?ver=2107286",
+      "birth": "19901229",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 학점은행제 전자계산학학사과정 2학기 이수"
+      ],
+      "career": [
+        "(현) 미래연대 총무국장",
+        "(전) 사단법인 대한민국원로복지원 복지정책 본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "48만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162390/byeonguk/20260515134241790_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162390/byeonguk/20260515134241867_4.PDF"
+      ],
+      "addr": "서울특별시 동작구 흑석로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162390/hakruk/20260421174956180_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162390/gyungruk/20260515134242116_7.PDF"
+      ]
+    }
+  ]
+}

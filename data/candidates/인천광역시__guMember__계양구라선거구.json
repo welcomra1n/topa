@@ -1,0 +1,150 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "계양구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162335",
+      "name": "문미혜",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100162335/gicho/thumbnail.100162335.JPG?ver=2049765",
+      "birth": "19681021",
+      "gender": "여",
+      "age": 57,
+      "job": "계양구의회의원",
+      "edu": [
+        "서울한영대학교 대학원 박사과정 수료(사회복지학 전공)"
+      ],
+      "career": [
+        "(현)계양구의회의원",
+        "(현)더불어민주당 인천광역시당 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 2,150만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 6,181만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100162335/hakruk/20260414113741799_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100162335/gyungruk/20260514113026324_10.PDF"
+      ],
+      "addr": "인천광역시 계양구 오조산로62번길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156852",
+      "name": "김재성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100156852/gicho/thumbnail.100156852.JPG?ver=2003532",
+      "birth": "19791219",
+      "gender": "남",
+      "age": 46,
+      "job": "사회복지사",
+      "edu": [
+        "인하대학교 정책대학원 사회복지학과 졸업(석사과정)"
+      ],
+      "career": [
+        "(현)경인교대 입법학센터 연구원",
+        "(현)더불어민주당 인천시당 사회복지특위 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,470만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "23만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100156852/byeonguk/20260515111606864_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100156852/byeonguk/20260515111606954_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100156852/hakruk/20260507182251353_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100156852/gyungruk/20260515111607175_7.PDF"
+      ],
+      "addr": "인천광역시 계양구 안산로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161331",
+      "name": "김숙의",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100161331/gicho/thumbnail.100161331.JPG?ver=2121363",
+      "birth": "19680208",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 도시시스템공학과 졸업(공학사)"
+      ],
+      "career": [
+        "(전)제8대 계양구의회 의원",
+        "(현)계양교육혁신지구 운영협의회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "61억 5,313만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 4,266만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161331/hakruk/20260401111105121_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161331/gyungruk/20260514182023568_9.PDF"
+      ],
+      "addr": "인천광역시 계양구 형제봉길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162672",
+      "name": "표명자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100162672/gicho/thumbnail.100162672.JPG?ver=2066563",
+      "birth": "19650403",
+      "gender": "여",
+      "age": 61,
+      "job": "사회복지사",
+      "edu": [
+        "사이버한국외국어대학교 지방행정·의회학부(현:경영학부)졸업(행정학사)"
+      ],
+      "career": [
+        "(현)국민의힘 인천광역시당 여성위원회 계양구(을) 지회장",
+        "(전)계양구 자율방범연합대 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 789만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,626만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100162672/hakruk/20260421113607084_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100162672/gyungruk/20260514174046701_10.PDF"
+      ],
+      "addr": "인천광역시 계양구 황어로115번길"
+    }
+  ]
+}

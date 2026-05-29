@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "부평구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164719",
+      "name": "고화숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100164719/gicho/thumbnail.100164719.JPG?ver=2113808",
+      "birth": "19690424",
+      "gender": "여",
+      "age": 57,
+      "job": "무직",
+      "edu": [
+        "한국방송통신대학교대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)부평구청 주민자치지원관",
+        "(현)인천시당을 지키는 민생실천위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 4,463만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,297만원",
+        "체납": "10만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100164719/junkwa/20260514114117528_8.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100164719/hakruk/20260514114117606_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100164719/gyungruk/20260514114117698_10.PDF"
+      ],
+      "addr": "인천광역시 부평구 경원대로"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165233",
+      "name": "박시현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100165233/gicho/thumbnail.100165233.JPG?ver=2119078",
+      "birth": "19750302",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 청소년교육과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 부평구갑 당원협의회 대변인",
+        "(전)부평녹색어머니연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,445만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "694만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100165233/hakruk/20260514174212050_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100165233/gyungruk/20260514174212091_12.PDF"
+      ],
+      "addr": "인천광역시 부평구 경원대로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165245",
+      "name": "지태훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100165245/gicho/thumbnail.100165245.JPG?ver=2119109",
+      "birth": "20060512",
+      "gender": "남",
+      "age": 20,
+      "job": "개인사업자",
+      "edu": [
+        "부평고등학교 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 부평구갑 당원협의회 청년위원회 수석부위원장",
+        "(현)티에이치(TH)공방대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,157만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "328만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100165245/byeonguk/20260514174337374_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100165245/byeonguk/20260514174337471_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100165245/hakruk/20260514174337853_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100165245/gyungruk/20260514174337951_9.PDF"
+      ],
+      "addr": "인천광역시 부평구 부흥북로41번길"
+    }
+  ]
+}

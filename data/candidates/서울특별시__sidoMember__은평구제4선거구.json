@@ -1,0 +1,119 @@
+{
+  "electionType": "시·도의원",
+  "district": "은평구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155911",
+      "name": "이현찬",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100155911/gicho/thumbnail.100155911.JPG?ver=2113563",
+      "birth": "19610530",
+      "gender": "남",
+      "age": 65,
+      "job": "정치인",
+      "edu": [
+        "한양대학교 공공정책대학원 지방자치학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전) 제9대,10대 서울시의원",
+        "(전) 제6대 은평구의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 3,046만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,229만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100155911/byeonguk/20260515092244338_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100155911/byeonguk/20260515092244429_5.PDF"
+      ],
+      "addr": "서울특별시 은평구 불광로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100155911/hakruk/20260224133327817_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100155911/gyungruk/20260514175528926_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161898",
+      "name": "신봉규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100161898/gicho/thumbnail.100161898.JPG?ver=2038623",
+      "birth": "19771225",
+      "gender": "남",
+      "age": 48,
+      "job": "은평구의회의원",
+      "edu": [
+        "경희대학교 언론정보대학원 졸업 (언론학석사)"
+      ],
+      "career": [
+        "(현) 은평구의회의원",
+        "(전) (주)올리브나인 방송 제작 PD"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 1,804만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,967만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161898/byeonguk/20260514180552957_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161898/byeonguk/20260514180553041_5.PDF"
+      ],
+      "addr": "서울특별시 은평구 불광로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161898/hakruk/20260407152244413_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161898/gyungruk/20260514180553324_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161447",
+      "name": "백은지",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100161447/gicho/thumbnail.100161447.JPEG?ver=2033900",
+      "birth": "19940402",
+      "gender": "여",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "인제대학교 제약공학과 졸업"
+      ],
+      "career": [
+        "(현) 진보당 원내행정국장",
+        "(전) 현장언론 민플러스 기자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,756만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 은평구 연서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161447/hakruk/20260402110623530_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161447/gyungruk/20260513105152885_7.PDF"
+      ]
+    }
+  ]
+}

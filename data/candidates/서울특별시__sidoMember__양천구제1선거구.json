@@ -1,0 +1,81 @@
+{
+  "electionType": "시·도의원",
+  "district": "양천구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157576",
+      "name": "최재란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100157576/gicho/thumbnail.100157576.JPG?ver=2126744",
+      "birth": "19690725",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 대학원 의회학과 석사 수료"
+      ],
+      "career": [
+        "(현)서울시의회의원",
+        "(현)더불어민주당 서울시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,608만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "88만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 양천구 목동중앙북로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100157576/hakruk/20260309160742221_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100157576/gyungruk/20260515210020596_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100157576/gyungruk/20260515210020680_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160593",
+      "name": "이재식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100160593/gicho/thumbnail.100160593.JPG?ver=2025955",
+      "birth": "19590517",
+      "gender": "남",
+      "age": 67,
+      "job": "양천구의회의원",
+      "edu": [
+        "연세대학교 산업대학원 기계설계전공 석사과정졸업(공학석사)"
+      ],
+      "career": [
+        "(전)제9대 전반기 양천구의회 의장",
+        "(전)목동아파트 연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,834만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100160593/byeonguk/20260514211117080_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100160593/byeonguk/20260514211117173_9.PDF"
+      ],
+      "addr": "서울특별시 양천구 목동서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100160593/hakruk/20260325154457821_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100160593/gyungruk/20260514211117360_12.PDF"
+      ]
+    }
+  ]
+}

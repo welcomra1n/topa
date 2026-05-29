@@ -1,0 +1,239 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성동구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162773",
+      "name": "유영희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100162773/gicho/thumbnail.100162773.JPG?ver=2070242",
+      "birth": "19610226",
+      "gender": "여",
+      "age": 65,
+      "job": "영희한복 대표",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)더불어민주당 중구성동구갑 지역위원회 여성위원장",
+        "(현)뚝도시장 번영회 회장(31, 32대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,402만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,340만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성동구 성덕정15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162773/hakruk/20260422171311162_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162773/gyungruk/20260515175025518_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157501",
+      "name": "박형석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100157501/gicho/thumbnail.100157501.JPG?ver=2124086",
+      "birth": "19610423",
+      "gender": "남",
+      "age": 65,
+      "job": "자영업",
+      "edu": [
+        "한국방송통신대학교 국어국문학과 3학년 재학"
+      ],
+      "career": [
+        "(현)더불어민주당 중구성동구갑지역위원회 응봉동협의회장",
+        "(현)서울보림출판사대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "27억 5,158만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "541만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100157501/byeonguk/20260515174709814_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100157501/byeonguk/20260515174709895_5.PDF"
+      ],
+      "addr": "서울특별시 성동구 고산자로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100157501/hakruk/20260309145916371_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100157501/gyungruk/20260515174710245_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163308",
+      "name": "이효성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100163308/gicho/thumbnail.100163308.JPG?ver=2099397",
+      "birth": "19820719",
+      "gender": "남",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "한국체육대학교 교육대학원 학교체육교육전공 석사 수료"
+      ],
+      "career": [
+        "(전)성동구체육회 실장",
+        "(현)국민의힘 중구성동구갑 스포츠 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,025만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "287만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163308/byeonguk/20260515184106083_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163308/byeonguk/20260515184106164_5.PDF"
+      ],
+      "addr": "서울특별시 성동구 성덕정15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163308/hakruk/20260504110612235_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163308/gyungruk/20260515175335387_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162527",
+      "name": "주복중",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100162527/gicho/thumbnail.100162527.JPG?ver=2056938",
+      "birth": "19591227",
+      "gender": "남",
+      "age": 66,
+      "job": "정치인",
+      "edu": [
+        "서정대학교 사회복지상담과 졸업"
+      ],
+      "career": [
+        "(현)성동구의회의원",
+        "(현)성동구의회 복지건설위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 857만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,206만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162527/byeonguk/20260514185716304_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162527/byeonguk/20260514185716384_4.PDF"
+      ],
+      "addr": "서울특별시 성동구 둘레15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162527/hakruk/20260417161253716_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162527/gyungruk/20260515183720583_4.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100162611",
+      "name": "박종승",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100162611/gicho/thumbnail.100162611.JPG?ver=2061429",
+      "birth": "19551118",
+      "gender": "남",
+      "age": 70,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 무역학과 졸업"
+      ],
+      "career": [
+        "(전)성동안심상가 센터장",
+        "(현)조국혁신당 서울특별시당 마을공동체특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 3,282만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "706만원",
+        "체납": "80만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162611/junkwa/20260420145921948_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162611/byeonguk/20260514185815935_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162611/byeonguk/20260514185816026_4.PDF"
+      ],
+      "addr": "서울특별시 성동구 아차산로15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162611/hakruk/20260420145922038_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162611/gyungruk/20260515185547056_4.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160482",
+      "name": "고용필",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100160482/gicho/thumbnail.100160482.JPG?ver=2025078",
+      "birth": "19910313",
+      "gender": "남",
+      "age": 35,
+      "job": "성동구의회의원 ",
+      "edu": [
+        "세종대학교 대학원 체육학과 박사과정 4학기 휴학"
+      ],
+      "career": [
+        "(전)성동구 예산결산특별위원회 위원장",
+        "(현)제9대 성동구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,275만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,263만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100160482/byeonguk/20260514185858542_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100160482/byeonguk/20260514185858625_7.PDF"
+      ],
+      "addr": "서울특별시 성동구 성수이로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100160482/hakruk/20260325105337654_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100160482/gyungruk/20260515190407643_4.PDF"
+      ]
+    }
+  ]
+}

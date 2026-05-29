@@ -1,0 +1,121 @@
+{
+  "electionType": "시·도의원",
+  "district": "성동구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162043",
+      "name": "김현주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100162043/gicho/thumbnail.100162043.JPG?ver=2040818",
+      "birth": "19670927",
+      "gender": "여",
+      "age": 58,
+      "job": "성동구의회의원",
+      "edu": [
+        "일본 미야기교육대학교 대학원 일본어교육학과 졸업(교육학 석사)(1999.4.~2001.3)"
+      ],
+      "career": [
+        "(전)제9대 전반기 성동구의회의장",
+        "(현)성동구 공직자윤리위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,800만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "11만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성동구 광나루로4다길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162043/hakruk/20260409132900109_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162043/gyungruk/20260515164110398_3.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163079",
+      "name": "황철규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100163079/gicho/thumbnail.100163079.JPG?ver=2096645",
+      "birth": "19760819",
+      "gender": "남",
+      "age": 49,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "경희대학교 경영대학원 경영학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)서울특별시의회 예산결산위원회위원장",
+        "(현)서울특별시의회 교육위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 1,582만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "784만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163079/junkwa/20260428131735848_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163079/byeonguk/20260514184256746_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163079/byeonguk/20260514184256762_4.PDF"
+      ],
+      "addr": "서울특별시 성동구 독서당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163079/hakruk/20260428131735909_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163079/gyungruk/20260515164249467_3.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161629",
+      "name": "강혜진",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100161629/gicho/thumbnail.100161629.JPG?ver=2035703",
+      "birth": "19880811",
+      "gender": "여",
+      "age": 37,
+      "job": "(사)평화주권행동 평화너머 사무처장",
+      "edu": [
+        "숭실대학교 벤처중소기업학과 4학년 중퇴(2007.3.~ 2014.2.)"
+      ],
+      "career": [
+        "(전)숭실대학교 제51대 총학생회 부총학생회장",
+        "(전)(사)겨레하나 서울본부 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "5,075만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "40만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100161629/junkwa/20260403160825690_1.PDF"
+      ],
+      "addr": "서울특별시 동대문구 고산자로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100161629/hakruk/20260403160825788_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100161629/gyungruk/20260515164526575_8.PDF"
+      ]
+    }
+  ]
+}

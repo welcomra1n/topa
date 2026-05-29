@@ -1,0 +1,200 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동작구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163264",
+      "name": "송동석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100163264/gicho/thumbnail.100163264.JPG?ver=2099093",
+      "birth": "19830203",
+      "gender": "남",
+      "age": 43,
+      "job": "동작구의회 의원",
+      "edu": [
+        "서울디지털대학교 경영학과 졸업(경영학사)"
+      ],
+      "career": [
+        "(현) 동작구의회 의원",
+        "(현) 더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,142만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "213만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100163264/byeonguk/20260515115044652_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100163264/byeonguk/20260515115044723_4.PDF"
+      ],
+      "addr": "서울특별시 동작구 등용로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100163264/hakruk/20260430160645628_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100163264/gyungruk/20260515115044908_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161505",
+      "name": "홍진우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100161505/gicho/thumbnail.100161505.JPG?ver=2034551",
+      "birth": "19871210",
+      "gender": "남",
+      "age": 38,
+      "job": "(주)제일엠이씨 이사",
+      "edu": [
+        "세종대학교 공과대학 건축공학부 졸업(건축공학전공)"
+      ],
+      "career": [
+        "(현) 더불어민주당 동작갑 청년위원장",
+        "(전) 제21대 이재명 대통령후보 청년특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 4,605만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,818만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161505/byeonguk/20260515115215800_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161505/byeonguk/20260515115215838_4.PDF"
+      ],
+      "addr": "서울특별시 동작구 만양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161505/hakruk/20260402161344983_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161505/gyungruk/20260515115216204_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158264",
+      "name": "박승준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100158264/gicho/thumbnail.100158264.JPG?ver=2012399",
+      "birth": "19700924",
+      "gender": "남",
+      "age": 55,
+      "job": "학원 원장",
+      "edu": [
+        "중앙대학교 건설대학원 북한SOC학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현) 동작구 태권도협회 이사",
+        "(전) 새마을지도자협의회 상도2동 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,156만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "889만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158264/byeonguk/20260516173131203_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158264/byeonguk/20260516173131283_5.PDF"
+      ],
+      "addr": "서울특별시 동작구 상도로34길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158264/hakruk/20260316120209501_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158264/gyungruk/20260516173131643_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100162396",
+      "name": "이상훈",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100162396/gicho/thumbnail.100162396.JPG?ver=2124157",
+      "birth": "19740612",
+      "gender": "남",
+      "age": 51,
+      "job": "배달플랫폼 노동자",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현) 조국혁신당 서울시당 지역경제일자리특별위원장",
+        "(전) 관악노사모 대표일꾼"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1,243만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "232만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162396/junkwa/20260415170138965_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162396/byeonguk/20260515115338920_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162396/byeonguk/20260515115339011_4.PDF"
+      ],
+      "addr": "서울특별시 동작구 상도로22나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162396/hakruk/20260415170138992_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162396/gyungruk/20260515115339281_7.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163405",
+      "name": "김효숙",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100163405/gicho/thumbnail.100163405.JPG?ver=2100556",
+      "birth": "19550325",
+      "gender": "여",
+      "age": 71,
+      "job": "동작구의회 의원",
+      "edu": [
+        "강일여자고등학교 졸업"
+      ],
+      "career": [
+        "(현) 동작구의회 예산결산특별위원회 위원장",
+        "(전) 동작문화원 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "58억 9,930만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 2,861만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동작구 매봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100163405/hakruk/20260504164837409_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100163405/gyungruk/20260515115500081_11.PDF"
+      ]
+    }
+  ]
+}

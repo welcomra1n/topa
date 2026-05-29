@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "송파구차선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157084",
+      "name": "채승우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100157084/gicho/thumbnail.100157084.JPG?ver=2004688",
+      "birth": "19780816",
+      "gender": "남",
+      "age": 47,
+      "job": "사회복지사",
+      "edu": [
+        "숭실대학교 사회복지대학원 사회적기업학과 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 송파구(병) 가락2동 협의회장",
+        "(현)민주평화통일자문회의 송파구협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 5,284만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,572만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100157084/byeonguk/20260512182941487_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100157084/byeonguk/20260512182941580_5.PDF"
+      ],
+      "addr": "서울특별시 송파구 동남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100157084/hakruk/20260304155838793_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100157084/gyungruk/20260512182941898_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156566",
+      "name": "김진호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100156566/gicho/thumbnail.100156566.JPG?ver=2115894",
+      "birth": "19650517",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 대학원 행정학과 수료"
+      ],
+      "career": [
+        "(현)더불어민주당 송파병 자치분권위원장",
+        "(전)서울아산병원 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "5억 686만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 4,642만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100156566/junkwa/20260227132415702_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100156566/byeonguk/20260514163335496_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100156566/byeonguk/20260514163335522_2.PDF"
+      ],
+      "addr": "서울특별시 송파구 마천로57길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100156566/hakruk/20260227132415852_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100156566/gyungruk/20260514163335774_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157515",
+      "name": "박지효",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100157515/gicho/thumbnail.100157515.JPG?ver=2007577",
+      "birth": "19861025",
+      "gender": "여",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 송파구병 당원협의회 운영위원",
+        "(전)대통령직인수위원회 국민통합위원회 연구위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 9,535만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3억 9,755만원",
+        "체납": "351만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 동남로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100157515/hakruk/20260309115609319_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100157515/gyungruk/20260513110819221_9.PDF"
+      ]
+    }
+  ]
+}

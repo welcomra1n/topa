@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "강서구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160720",
+      "name": "고찬양",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100160720/gicho/thumbnail.100160720.JPG?ver=2027063",
+      "birth": "19900601",
+      "gender": "남",
+      "age": 36,
+      "job": "강서구의회의원",
+      "edu": [
+        "가톨릭대학교 국제통상학과 졸업(경영학과 복수전공)"
+      ],
+      "career": [
+        "(전) 제21대 이재명대통령 후보 공동선대본부장 (강서갑)",
+        "(전) 더불어민주당 정책위 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "429만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160720/byeonguk/20260515130501410_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160720/byeonguk/20260515130501454_2.PDF"
+      ],
+      "addr": "서울특별시 강서구 강서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160720/hakruk/20260326171504226_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160720/gyungruk/20260515130544246_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162355",
+      "name": "한지산",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100162355/gicho/thumbnail.100162355.JPG?ver=2049437",
+      "birth": "19840903",
+      "gender": "여",
+      "age": 41,
+      "job": "(주)도시와경제 이사",
+      "edu": [
+        "북경대학교 경영대학원 MBA 석사(2012년 9월 ~ 20214년 7월)"
+      ],
+      "career": [
+        "(현) 국민의힘 서울시당 대변인",
+        "(현) 국민의힘 강서갑 저출산대책위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,141만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,815만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 강서로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162355/hakruk/20260414151227954_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162355/gyungruk/20260515130729208_1.PDF"
+      ]
+    }
+  ]
+}

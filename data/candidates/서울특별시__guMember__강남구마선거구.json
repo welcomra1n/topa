@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강남구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163702",
+      "name": "이상애",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100163702/gicho/thumbnail.100163702.JPG?ver=2104989",
+      "birth": "19630830",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 심리학 학사"
+      ],
+      "career": [
+        "(전) 제 8대 강남구의회 의원",
+        "(현) 행정관리사 3급"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,510만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "712만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 자곡로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163702/hakruk/20260516101758314_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163702/gyungruk/20260514213049002_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162475",
+      "name": "이종원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100162475/gicho/thumbnail.100162475.JPG?ver=2121335",
+      "birth": "19920128",
+      "gender": "남",
+      "age": 34,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 부동산융합대학원 석사 재학중"
+      ],
+      "career": [
+        "(전)지방별정직 6급상당(강남구의회)",
+        "(현)국민의힘 강남구(을) 청년위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 6,938만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "24만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162475/byeonguk/20260515132324441_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162475/byeonguk/20260515132324530_4.PDF"
+      ],
+      "addr": "서울특별시 강남구 양재대로35길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162475/hakruk/20260416143228849_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162475/gyungruk/20260515132324901_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163144",
+      "name": "하숙자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100163144/gicho/thumbnail.100163144.JPG?ver=2123878",
+      "birth": "19640421",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전) 일원1동 7,8기 주민자치위원장",
+        "(현) 국민의힘 서울시당여성위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 6,344만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,602만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 일원로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163144/hakruk/20260429112718072_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163144/gyungruk/20260515132952096_8.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100162995",
+      "name": "이규민",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100162995/gicho/thumbnail.100162995.JPG?ver=2083876",
+      "birth": "19991223",
+      "gender": "남",
+      "age": 26,
+      "job": "연구원",
+      "edu": [
+        "동국대학교 대학원 컴퓨터·AI학과 졸업 (공학 석사)"
+      ],
+      "career": [
+        "(현) 한국자동차연구원 연구원",
+        "(현) 개혁신당 서울시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,364만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "22만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162995/byeonguk/20260515132718855_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162995/byeonguk/20260515132718942_4.PDF"
+      ],
+      "addr": "서울특별시 강남구 광평로31길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162995/hakruk/20260427141353721_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162995/gyungruk/20260515132719182_7.PDF"
+      ]
+    }
+  ]
+}

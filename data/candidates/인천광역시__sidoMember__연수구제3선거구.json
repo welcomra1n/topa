@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "연수구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160976",
+      "name": "정보현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100160976/gicho/thumbnail.100160976.JPG?ver=2127695",
+      "birth": "19981022",
+      "gender": "여",
+      "age": 27,
+      "job": "연수구의회의원",
+      "edu": [
+        "인하대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(현) 연수구의회의원",
+        "(현) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "10만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100160976/hakruk/20260327172543363_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100160976/gyungruk/20260514142710754_7.PDF"
+      ],
+      "addr": "인천광역시 연수구 먼우금로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161512",
+      "name": "유승분",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100161512/gicho/thumbnail.100161512.JPG?ver=2034601",
+      "birth": "19640903",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "인하대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현) 인천광역시의회의원",
+        "(현 )전국지방의회지속가능발전의정협의회 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,371만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,946만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100161512/hakruk/20260402163454796_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100161512/gyungruk/20260514175450430_6.PDF"
+      ],
+      "addr": "인천광역시 연수구 원인재로"
+    }
+  ]
+}

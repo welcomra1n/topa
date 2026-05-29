@@ -1,0 +1,88 @@
+{
+  "electionType": "시·도의원",
+  "district": "강서구제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160837",
+      "name": "김병진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100160837/gicho/thumbnail.100160837.JPG?ver=2027959",
+      "birth": "19610207",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "한국열린사이버대학교 부동산학과 졸업"
+      ],
+      "career": [
+        "(전) 대한민국시군자치구의회 의장협의회 사무총장",
+        "(전) 더불어민주당 강서병 지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 1,717만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,750만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160837/byeonguk/20260515135950823_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160837/byeonguk/20260515135950871_6.PDF"
+      ],
+      "addr": "서울특별시 강서구 등촌로13마길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160837/hakruk/20260327110734175_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160837/gyungruk/20260515135951121_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161446",
+      "name": "신찬호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100161446/gicho/thumbnail.100161446.JPG?ver=2034399",
+      "birth": "19661115",
+      "gender": "남",
+      "age": 59,
+      "job": "강서구의회의원",
+      "edu": [
+        "수원대학교 경영대학원 스포츠경영학과 졸업(체육학석사)"
+      ],
+      "career": [
+        "(전) 19대 국회의원 보좌관",
+        "(현) 강서구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 5,376만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "154만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161446/junkwa/20260402152111490_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161446/byeonguk/20260515115033015_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161446/byeonguk/20260515115033104_5.PDF"
+      ],
+      "addr": "서울특별시 강서구 화곡로58길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161446/hakruk/20260402152111580_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161446/gyungruk/20260515115033486_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161446/gyungruk/20260515115033572_10.PDF"
+      ]
+    }
+  ]
+}

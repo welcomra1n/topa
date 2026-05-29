@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서대문구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156505",
+      "name": "송은경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100156505/gicho/thumbnail.100156505.JPG?ver=2001576",
+      "birth": "19670721",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "명지전문대학 부동산경영과 졸업"
+      ],
+      "career": [
+        "(전)우상호 국회의원 비서관(5급)",
+        "(현)더불어민주당 서대문구갑 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 1,701만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,237만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156505/junkwa/20260226172802083_1.PDF"
+      ],
+      "addr": "서울특별시 서대문구 모래내로24길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156505/hakruk/20260226172802218_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156505/gyungruk/20260511093305692_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154732",
+      "name": "한승우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100154732/gicho/thumbnail.100154732.JPG?ver=1991641",
+      "birth": "19860212",
+      "gender": "남",
+      "age": 40,
+      "job": "전통 도검 대장장이",
+      "edu": [
+        "국민대학교 건설시스템공학부 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 서대문갑 청년위원회 부위원장",
+        "(현)서대문노동시민네트워크 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,796만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,231만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100154732/byeonguk/20260514105557675_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100154732/byeonguk/20260514105557744_5.PDF"
+      ],
+      "addr": "서울특별시 서대문구 통일로25길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100154732/hakruk/20260220174712668_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100154732/gyungruk/20260514105558048_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161259",
+      "name": "강민하",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100161259/gicho/thumbnail.100161259.JPG?ver=2031436",
+      "birth": "19730901",
+      "gender": "여",
+      "age": 52,
+      "job": "서대문구의회의원",
+      "edu": [
+        "경기대학교 공예디자인학과 졸업 (미술학사)"
+      ],
+      "career": [
+        "(현) 서대문구의회의원",
+        "(전) 홍제센트럴아이파크 입주자대표회의 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 8,455만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,227만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 통일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161259/hakruk/20260331155950525_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161259/gyungruk/20260514134916675_8.PDF"
+      ]
+    }
+  ]
+}

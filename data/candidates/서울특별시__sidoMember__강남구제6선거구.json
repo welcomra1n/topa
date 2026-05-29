@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "강남구제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162504",
+      "name": "김영빈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100162504/gicho/thumbnail.100162504.JPG?ver=2054996",
+      "birth": "19560918",
+      "gender": "남",
+      "age": 69,
+      "job": "정당인",
+      "edu": [
+        "원광대학교 영어영문학과 1학년 제적(85.03. ~87.09. )"
+      ],
+      "career": [
+        "(전)건설부(현 국토교통부) 비서관",
+        "(전)서울특별시의회 의장 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "29억 9,192만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,167만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162504/junkwa/20260416173507088_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162504/byeonguk/20260514205339968_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162504/byeonguk/20260514205340055_5.PDF"
+      ],
+      "addr": "서울특별시 광진구 능동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162504/hakruk/20260416173507172_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162504/gyungruk/20260514205340334_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162405",
+      "name": "김길영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100162405/gicho/thumbnail.100162405.JPG?ver=2104765",
+      "birth": "19730408",
+      "gender": "남",
+      "age": 53,
+      "job": "제11대 서울특별시의회 도시계획균형위원장",
+      "edu": [
+        "한국체육대학교 대학원 졸업(이학박사)"
+      ],
+      "career": [
+        "(전) 국회의원 보좌관",
+        "(전) 제6대 강남구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,060만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,308만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162405/byeonguk/20260513110652622_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162405/byeonguk/20260513110652702_5.PDF"
+      ],
+      "addr": "서울특별시 강남구 삼성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162405/hakruk/20260416162718350_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162405/gyungruk/20260513110653061_9.PDF"
+      ]
+    }
+  ]
+}

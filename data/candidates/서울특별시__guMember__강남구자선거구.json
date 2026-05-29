@@ -1,0 +1,193 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강남구자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161960",
+      "name": "복진경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100161960/gicho/thumbnail.100161960.JPG?ver=2039513",
+      "birth": "19611126",
+      "gender": "남",
+      "age": 64,
+      "job": "제9대 강남구의회 의원",
+      "edu": [
+        "중앙대학교 심리학 학사"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)제8대,9대 강남구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 9,280만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,171만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100161960/byeonguk/20260513100532404_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100161960/byeonguk/20260513100532495_6.PDF"
+      ],
+      "addr": "서울특별시 강남구 밤고개로26길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100161960/hakruk/20260408120021474_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100161960/gyungruk/20260513100532848_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162146",
+      "name": "우종혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100162146/gicho/thumbnail.100162146.JPG?ver=2042950",
+      "birth": "19990709",
+      "gender": "남",
+      "age": 26,
+      "job": "강남구의회 의원",
+      "edu": [
+        "서울교육대학교 교육전문대학원 석사학위과정 휴학"
+      ],
+      "career": [
+        "(전)국민의힘 서울특별시당 교육격차해소위원장",
+        "(전)강남서초교육지원청 교육발전자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,207만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "16만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162146/byeonguk/20260514130056072_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162146/byeonguk/20260514130056150_4.PDF"
+      ],
+      "addr": "서울특별시 강남구 봉은사로82길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162146/hakruk/20260410151520292_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162146/gyungruk/20260514130056512_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162239",
+      "name": "염희옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100162239/gicho/thumbnail.100162239.JPG?ver=2045359",
+      "birth": "19880804",
+      "gender": "여",
+      "age": 37,
+      "job": "동국대학교 강사",
+      "edu": [
+        "동국대학교 대학원졸업(체육학 박사)"
+      ],
+      "career": [
+        "(현)국민의힘 강남(병) 차세대여성위원회 위원장",
+        "(현) 스포츠윤리센터 위촉강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,630만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "514만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 역삼로73길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162239/hakruk/20260413132533925_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162239/gyungruk/20260515104559066_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100156250",
+      "name": "김동현",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100156250/gicho/thumbnail.100156250.JPG?ver=2000379",
+      "birth": "19980811",
+      "gender": "남",
+      "age": 27,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 생명과학대학 식품유통전공 휴학"
+      ],
+      "career": [
+        "(현) 개혁신당 서울특별시당 대변인",
+        "(현) 개혁신당 강남구 지역발전특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 6,108만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,526만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100156250/byeonguk/20260513100831649_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100156250/byeonguk/20260513100831734_4.PDF"
+      ],
+      "addr": "서울특별시 강남구 봉은사로73길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100156250/hakruk/20260225171922951_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100156250/gyungruk/20260513100831933_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163339",
+      "name": "이향숙",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100163339/gicho/thumbnail.100163339.JPEG?ver=2100212",
+      "birth": "19580817",
+      "gender": "여",
+      "age": 67,
+      "job": "강남구의회 의원",
+      "edu": [
+        "경희대학교 경영대학원 EMBA학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현) 제8,9대 강남구의회 의원",
+        "(전) 제9대 2024년 강남구의회 국민의힘 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "55억 2,979만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,276만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 테헤란로79길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163339/hakruk/20260516101027449_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163339/gyungruk/20260514172155446_6.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "은평구사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161523",
+      "name": "이경구",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100161523/gicho/thumbnail.100161523.JPG?ver=2113756",
+      "birth": "19690102",
+      "gender": "남",
+      "age": 57,
+      "job": "정치인",
+      "edu": [
+        "국민대학교 정치대학원 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(현)은평구의회 의원",
+        "(전)은평구배드민턴협회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 2,134만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 9,213만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161523/byeonguk/20260515110832913_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161523/byeonguk/20260515110832928_5.PDF"
+      ],
+      "addr": "서울특별시 은평구 통일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161523/hakruk/20260402170011853_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161523/gyungruk/20260515110833132_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161455",
+      "name": "강태생",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100161455/gicho/thumbnail.100161455.JPEG?ver=2034076",
+      "birth": "19730625",
+      "gender": "남",
+      "age": 52,
+      "job": "(주)태정이앤에이 부사장",
+      "edu": [
+        "경희사이버대학교졸업(마케팅·지속경영리더십학과 전공)(경영학사)"
+      ],
+      "career": [
+        "(현)더불어민주당 은평구(을) 소상공인위원장",
+        "(전)이재명 대통령선거 후보 선거대책위원회 은평을 소상공인 정책 본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "6억 7,684만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "413만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161455/junkwa/20260402114326796_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161455/byeonguk/20260515110153695_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161455/byeonguk/20260515110153784_4.PDF"
+      ],
+      "addr": "서울특별시 은평구 불광로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161455/hakruk/20260402114326830_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161455/gyungruk/20260515110154047_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160828",
+      "name": "이한백",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100160828/gicho/thumbnail.100160828.JPG?ver=2027681",
+      "birth": "19910506",
+      "gender": "남",
+      "age": 35,
+      "job": "주식회사 다인씨에스 대표이사",
+      "edu": [
+        "부산외국어대학교 졸업(공학사)"
+      ],
+      "career": [
+        "(전)재개발 전문 공인중개사",
+        "(현)주식회사 다인씨에스 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1,119만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "122만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160828/byeonguk/20260515111048225_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160828/byeonguk/20260515111048293_6.PDF"
+      ],
+      "addr": "서울특별시 은평구 통일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160828/hakruk/20260326182423260_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160828/gyungruk/20260515111048552_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "옹진군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160033",
+      "name": "김영진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2810/Hb100160033/gicho/thumbnail.100160033.JPG?ver=2020461",
+      "birth": "19580306",
+      "gender": "남",
+      "age": 68,
+      "job": "제9대 옹진군의회 의원",
+      "edu": [
+        "인천기계공업고등학교 졸업"
+      ],
+      "career": [
+        "(전)북도면 시도리 이장",
+        "(현)옹진군 군의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "21억 3,653만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 2,548만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100160033/junkwa/20260323145543689_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100160033/byeonguk/20260514140119444_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100160033/byeonguk/20260514140119541_7.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100160033/hakruk/20260323145543784_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100160033/gyungruk/20260515204944799_1.PDF"
+      ],
+      "addr": "인천광역시 옹진군 북도면 시도로86번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161244",
+      "name": "이종선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2810/Hb100161244/gicho/thumbnail.100161244.JPG?ver=2031337",
+      "birth": "19831013",
+      "gender": "남",
+      "age": 42,
+      "job": "제9대옹진군의회의원",
+      "edu": [
+        "용인대학교 대학원 체육학과 졸업(체육학박사)"
+      ],
+      "career": [
+        "(현)제9대옹진군의회 기획복지위원장",
+        "(전)수원여자대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,161만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,197만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100161244/byeonguk/20260514171340919_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100161244/byeonguk/20260514171341021_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100161244/hakruk/20260331153544392_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100161244/gyungruk/20260514171341357_10.PDF"
+      ],
+      "addr": "인천광역시 옹진군 북도면 장봉로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160861",
+      "name": "진광원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2810/Hb100160861/gicho/thumbnail.100160861.JPG?ver=2028189",
+      "birth": "19630417",
+      "gender": "남",
+      "age": 63,
+      "job": "진광원행정사 대표",
+      "edu": [
+        "충주공업전문대학(현 국립한국교통대학교)건축과 졸업"
+      ],
+      "career": [
+        "(현)진광원행정사 대표",
+        "(전)제물포밥집 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 2,822만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,570만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100160861/byeonguk/20260514163545448_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100160861/byeonguk/20260514163545533_2.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100160861/hakruk/20260327133904884_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100160861/gyungruk/20260514163503387_1.PDF"
+      ],
+      "addr": "인천광역시 옹진군 덕적면 덕적북로"
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161589",
+      "name": "김민애",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2810/Hb100161589/gicho/thumbnail.100161589.JPG?ver=2035588",
+      "birth": "19890208",
+      "gender": "여",
+      "age": 37,
+      "job": "놀이심리상담사",
+      "edu": [
+        "숙명여자대학교 대학원 아동복지학과 졸업(아동복지학석사)"
+      ],
+      "career": [
+        "(전)제9대 옹진군의회의원",
+        "(전)제9대 옹진군의회 윤리특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,686만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "67만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100161589/hakruk/20260504163152589_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100161589/gyungruk/20260514213543900_5.PDF"
+      ],
+      "addr": "인천광역시 옹진군 연평면 연평로"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강남구사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160564",
+      "name": "김윤희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100160564/gicho/thumbnail.100160564.JPG?ver=2025579",
+      "birth": "19680519",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "숭실대학교 일반대학원 IT정책경영학과 공학박사"
+      ],
+      "career": [
+        "(현)더불어민주당 강남병 대치4동협의회장",
+        "(전)서울특별시 행정직 공무원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "60억 8,434만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,231만원",
+        "체납": "2,506만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 삼성로67길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100160564/hakruk/20260513095558877_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100160564/gyungruk/20260514110859255_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162442",
+      "name": "이인선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100162442/gicho/thumbnail.100162442.JPG?ver=2052552",
+      "birth": "19610613",
+      "gender": "남",
+      "age": 64,
+      "job": "자영업",
+      "edu": [
+        "장호원종합고등학교 졸업 (현)장호원고등학교"
+      ],
+      "career": [
+        "(전)강남구의용소방대장",
+        "(전)강남구족구협회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 3,575만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 4,672만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162442/junkwa/20260415175734679_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162442/byeonguk/20260513115613883_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162442/byeonguk/20260513115613933_7.PDF"
+      ],
+      "addr": "서울특별시 강남구 언주로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162442/hakruk/20260415175734752_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162442/gyungruk/20260513115614233_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162935",
+      "name": "노애자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100162935/gicho/thumbnail.100162935.JPG?ver=2077349",
+      "birth": "19620105",
+      "gender": "여",
+      "age": 64,
+      "job": "강남구의회의원",
+      "edu": [
+        "중앙대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)강남구의회의원",
+        "(전)서울특별시 공무원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "30억 4,762만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,031만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 삼성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162935/hakruk/20260424172118682_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162935/gyungruk/20260514171714467_6.PDF"
+      ]
+    }
+  ]
+}

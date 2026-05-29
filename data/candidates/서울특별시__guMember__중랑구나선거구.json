@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중랑구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162303",
+      "name": "나은하",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100162303/gicho/thumbnail.100162303.JPG?ver=2046502",
+      "birth": "19640418",
+      "gender": "여",
+      "age": 62,
+      "job": "중랑구의회 구의원",
+      "edu": [
+        "국민대학교 정치대학원 의회·지방정치전공 재학중(석사과정)"
+      ],
+      "career": [
+        "(현)제9대 중랑구의회 구의원",
+        "(전)제8대 중랑구의회 구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 2,420만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,837만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 용마산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162303/hakruk/20260413171850737_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162303/gyungruk/20260513172424393_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163015",
+      "name": "채옥희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100163015/gicho/thumbnail.100163015.JPG?ver=2114715",
+      "birth": "19740220",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "서울시립대학교 도시과학대학원 사회복지학과 재학 중(도시융합복지전공 석사과정)"
+      ],
+      "career": [
+        "(현) 국민의힘 중랑갑 당협위원회 운영위원",
+        "(전) 동부제일병원 수간호사 및 병동팀장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,845만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 망우로81길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163015/hakruk/20260427154020126_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163015/gyungruk/20260513192203742_9.PDF"
+      ]
+    }
+  ]
+}

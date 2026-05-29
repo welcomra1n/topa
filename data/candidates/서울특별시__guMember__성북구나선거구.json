@@ -1,0 +1,150 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성북구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162914",
+      "name": "장선희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100162914/gicho/thumbnail.100162914.JPG?ver=2076848",
+      "birth": "19880113",
+      "gender": "여",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "세종대학교대학원 건축학과 졸업(건축학석사)"
+      ],
+      "career": [
+        "(전) 김영배국회의원실 인턴",
+        "(전) 예술활동거점지역활성화사업 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,837만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "529만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 솔샘로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162914/hakruk/20260424171207200_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162914/gyungruk/20260515114147544_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161713",
+      "name": "양순임",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100161713/gicho/thumbnail.100161713.JPG?ver=2036967",
+      "birth": "19620407",
+      "gender": "여",
+      "age": 64,
+      "job": "성북구의회의원",
+      "edu": [
+        "한성대학교 융합행정학과 졸업"
+      ],
+      "career": [
+        "(현) 성북구의회 운영위원장",
+        "(전) 제21대 대통령선거 이재명 후보 성북(갑) 공동선대본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 3,953만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "783만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 솔샘로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161713/hakruk/20260406135417537_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161713/gyungruk/20260515111413032_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160742",
+      "name": "조민국",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100160742/gicho/thumbnail.100160742.JPG?ver=2027237",
+      "birth": "19740803",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 정책대학원 국제관계학과 졸업(정치학석사)"
+      ],
+      "career": [
+        "(전 )국민의힘 서울특별시당 대변인",
+        "(전) 제21대 국회의원선거 예비후보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "39만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100160742/byeonguk/20260515144113033_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100160742/byeonguk/20260515144113124_4.PDF"
+      ],
+      "addr": "서울특별시 성북구 보국문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100160742/hakruk/20260326155257691_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100160742/gyungruk/20260515144113374_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161768",
+      "name": "임현주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100161768/gicho/thumbnail.100161768.JPEG?ver=2037319",
+      "birth": "19690713",
+      "gender": "여",
+      "age": 56,
+      "job": "성북구의회의원",
+      "edu": [
+        "고려사이버대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)제9대 전반기 성북구의회 부의장",
+        "(현)성북구의회의원(9대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,071만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "45만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 보국문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161768/hakruk/20260406164030856_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161768/gyungruk/20260515131428335_8.PDF"
+      ]
+    }
+  ]
+}

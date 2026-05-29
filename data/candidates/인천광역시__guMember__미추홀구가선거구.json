@@ -1,0 +1,209 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "미추홀구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156143",
+      "name": "김경순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100156143/gicho/thumbnail.100156143.JPG?ver=1999925",
+      "birth": "19570910",
+      "gender": "여",
+      "age": 68,
+      "job": "정당인",
+      "edu": [
+        "숭실사이버대학교 노인복지학과 졸업(사회복지학사)"
+      ],
+      "career": [
+        "(전)대한적십자사 인천시협의회 회장",
+        "(현)더불어민주당 동구미추홀구갑 사회복지특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,751만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "560만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156143/hakruk/20260225133735578_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156143/gyungruk/20260513204753885_7.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 석정로440번길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156958",
+      "name": "안재훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100156958/gicho/thumbnail.100156958.JPG?ver=2003935",
+      "birth": "19590323",
+      "gender": "남",
+      "age": 67,
+      "job": "대박집 대표",
+      "edu": [
+        "한국방송통신대학교 법학과 재학중"
+      ],
+      "career": [
+        "(현)한국외식업중앙회 인천광역시지회 미추홀구지부 부지부장",
+        "(현)동구미추홀구갑 민주산악회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 6,622만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,806만원",
+        "체납": "25만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156958/junkwa/20260303175526457_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156958/byeonguk/20260512195846851_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156958/byeonguk/20260512195846950_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156958/hakruk/20260303175526538_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156958/gyungruk/20260512195847350_9.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 제일로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163549",
+      "name": "김재원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100163549/gicho/thumbnail.100163549.JPG?ver=2102536",
+      "birth": "19690625",
+      "gender": "남",
+      "age": 56,
+      "job": "미추홀구의회의원",
+      "edu": [
+        "동국대학교 행정대학원 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)미추홀구의회의원",
+        "(전)인천소기업소상공인연합회 미추홀구회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7억 7,319만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,650만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100163549/junkwa/20260506172056075_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100163549/byeonguk/20260513205039405_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100163549/byeonguk/20260513205039504_7.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100163549/hakruk/20260506172056169_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100163549/gyungruk/20260513205039773_11.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 경원대로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165854",
+      "name": "이지용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100165854/gicho/thumbnail.100165854.JPEG?ver=2129233",
+      "birth": "19891212",
+      "gender": "남",
+      "age": 36,
+      "job": "자영업자",
+      "edu": [
+        "광성고등학교 졸업"
+      ],
+      "career": [
+        "(현)주안동 261-4번지 재건축 추진위원회 대표자",
+        "(전)하은빌라 입주민 동대표 역임"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,149만원",
+        "체납": "3,681만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100165854/junkwa/20260515183358568_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100165854/byeonguk/20260515183358228_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100165854/byeonguk/20260515183358268_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100165854/hakruk/20260515183358627_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100165854/gyungruk/20260515183358727_9.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 경인로"
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161280",
+      "name": "박경수",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100161280/gicho/thumbnail.100161280.JPG?ver=2031795",
+      "birth": "19740125",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 대학원 정치학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)미추홀구 전세사기깡통전세피해 시민대책위원회 공동대표",
+        "(현)사기업 도화데이터센터 백지화추진위원회 수석대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8,352만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "33만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161280/junkwa/20260331164737983_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161280/byeonguk/20260513205335025_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161280/byeonguk/20260513205335125_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161280/hakruk/20260331164738087_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161280/gyungruk/20260513205335424_7.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 숙골로88번길"
+    }
+  ]
+}

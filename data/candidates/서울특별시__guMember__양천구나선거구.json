@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "양천구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165387",
+      "name": "이수옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100165387/gicho/thumbnail.100165387.JPG?ver=2119759",
+      "birth": "19610811",
+      "gender": "남",
+      "age": 64,
+      "job": "양천구의회 의원",
+      "edu": [
+        "대불대학교 복지상담학과 졸업(현 세한대학교)"
+      ],
+      "career": [
+        "(현)양천구의회 의원",
+        "(전)제9대 전반기 양천구의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "15억 8,933만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "290만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165387/junkwa/20260514222543859_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165387/byeonguk/20260514222543412_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165387/byeonguk/20260514222543503_5.PDF"
+      ],
+      "addr": "서울특별시 양천구 목동중앙남로3가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165387/hakruk/20260514222543951_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165387/gyungruk/20260514222544047_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158471",
+      "name": "천용희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100158471/gicho/thumbnail.100158471.JPG?ver=2012973",
+      "birth": "19600112",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "성화대학 졸업(사회복지전문학사)"
+      ],
+      "career": [
+        "(현)양천구 시설관리공단 비상임이사",
+        "(전)목4동 2기 주민자치회 회장(2024~2025)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,296만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "232만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 양천구 목동중앙남로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100158471/hakruk/20260316171031939_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100158471/gyungruk/20260515111723411_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165793",
+      "name": "김원근",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100165793/gicho/thumbnail.100165793.JPG?ver=2128816",
+      "birth": "19621116",
+      "gender": "남",
+      "age": 63,
+      "job": "회사원",
+      "edu": [
+        "인하대학교 화학공학과 졸업"
+      ],
+      "career": [
+        "(전)SK인천석유화학임원(공장장)",
+        "(전)양천구의회 의장비서실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "24억 2,587만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,325만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165793/junkwa/20260515173943152_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165793/byeonguk/20260515173942714_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165793/byeonguk/20260515173942798_4.PDF"
+      ],
+      "addr": "서울특별시 양천구 목동서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165793/hakruk/20260515173943235_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165793/gyungruk/20260515173943330_10.PDF"
+      ]
+    }
+  ]
+}

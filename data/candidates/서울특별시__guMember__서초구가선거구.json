@@ -1,0 +1,236 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서초구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163263",
+      "name": "신정태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100163263/gicho/thumbnail.100163263.JPG?ver=2099003",
+      "birth": "19980117",
+      "gender": "남",
+      "age": 28,
+      "job": "서초구의회의원",
+      "edu": [
+        "한국방송통신대학교 문화교양학과 휴학중"
+      ],
+      "career": [
+        "(전)2024년 서초구의회 예산결산특별위원회 위원장",
+        "(현)서초구 청년정책위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,356만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "226만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163263/byeonguk/20260512191009772_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163263/byeonguk/20260512191009861_4.PDF"
+      ],
+      "addr": "서울특별시 서초구 주흥17길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163263/hakruk/20260430160008853_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163263/gyungruk/20260512191010081_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163878",
+      "name": "정지광",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100163878/gicho/thumbnail.100163878.JPG?ver=2106608",
+      "birth": "19780415",
+      "gender": "남",
+      "age": 48,
+      "job": "금융인",
+      "edu": [
+        "위스콘신 메디슨대학교 경영학 이학석사(부동산 및 도시토지경제학)('23.09.~'23.12.)"
+      ],
+      "career": [
+        "(전) 더불어민주당 21대 대통령선거 먹사니즘 전국네트워크위원회 부위원장",
+        "(현) 우리은행 기업금융팀장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 6,939만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,057만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163878/byeonguk/20260514141852333_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163878/byeonguk/20260514141852421_4.PDF"
+      ],
+      "addr": "서울특별시 서초구 동광로41길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163878/hakruk/20260511132649634_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163878/gyungruk/20260514141852695_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162546",
+      "name": "박미정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100162546/gicho/thumbnail.100162546.JPG?ver=2057205",
+      "birth": "19700730",
+      "gender": "여",
+      "age": 55,
+      "job": "서초구의회의원(재정건설부위원장)",
+      "edu": [
+        "중앙대학교 일반대학원 체육학과 스포츠사회학전공 이학박사"
+      ],
+      "career": [
+        "(현) 강남서초교육지원청 교육발전 자문위원",
+        "(전) 서초구의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "33억 6,736만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 2,626만원",
+        "체납": "1,130만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 신반포로23길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162546/hakruk/20260417155227741_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162546/gyungruk/20260514162459519_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162341",
+      "name": "오지환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100162341/gicho/thumbnail.100162341.JPG?ver=2110973",
+      "birth": "19560205",
+      "gender": "남",
+      "age": 70,
+      "job": "서초구의회의원",
+      "edu": [
+        "숭실대학교 경영대학원 이노비즈니스학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전) 서울시 주민참여 예산위원회 복지분과 위원",
+        "(현) 서초구의회의원(행정복지위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,079만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "872만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162341/byeonguk/20260514153421130_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162341/byeonguk/20260514153421216_2.PDF"
+      ],
+      "addr": "서울특별시 서초구 반포대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162341/hakruk/20260414132259999_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162341/gyungruk/20260514162620714_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163893",
+      "name": "김남식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100163893/gicho/thumbnail.100163893.JPG?ver=2106723",
+      "birth": "19690713",
+      "gender": "남",
+      "age": 56,
+      "job": "한양대학교 예술체육대학 겸임교수",
+      "edu": [
+        "한양대학교 일반대학원 무용학과 무용학박사"
+      ],
+      "career": [
+        "(전) 서울문화재단 자문위원 2025 어텀 페스타",
+        "(현) 월간 사진 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "51억 2,460만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,795만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163893/byeonguk/20260515153351202_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163893/byeonguk/20260515153351266_2.PDF"
+      ],
+      "addr": "서울특별시 서초구 반포대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163893/hakruk/20260511145116342_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163893/gyungruk/20260515153418063_1.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100162459",
+      "name": "오세철",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100162459/gicho/thumbnail.100162459.JPG?ver=2053852",
+      "birth": "19540110",
+      "gender": "남",
+      "age": 72,
+      "job": "서초구의회의원",
+      "edu": [
+        "한양대학교 행정·자치대학원 사회복지학석사(사회복지정책) 졸업"
+      ],
+      "career": [
+        "(전) 제8대 서초구의회의원",
+        "(현) 제9대 서초구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 4,851만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "774만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162459/byeonguk/20260513133756582_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162459/byeonguk/20260513133756673_5.PDF"
+      ],
+      "addr": "서울특별시 서초구 강남대로93길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162459/hakruk/20260416113156383_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162459/gyungruk/20260513133756953_9.PDF"
+      ]
+    }
+  ]
+}

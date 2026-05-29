@@ -1,0 +1,157 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "금천구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162138",
+      "name": "고성미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100162138/gicho/thumbnail.100162138.JPG?ver=2042902",
+      "birth": "19790526",
+      "gender": "여",
+      "age": 47,
+      "job": "금천구의회 의원",
+      "edu": [
+        "한국방송통신대학교 청소년교육복지상담학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 중앙당 인권위원회 부위원장",
+        "(현)제9대 금천구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 273만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "25만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 금천구 시흥대로149길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100162138/hakruk/20260410142636380_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100162138/gyungruk/20260514083400365_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163118",
+      "name": "정문교",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100163118/gicho/thumbnail.100163118.JPG?ver=2097521",
+      "birth": "19740111",
+      "gender": "남",
+      "age": 52,
+      "job": "경희대학교 경영대학원 겸임교수",
+      "edu": [
+        "경희대학교 일반대학원 졸업(경영학박사)"
+      ],
+      "career": [
+        "(현)경희대학교 경영대학교 겸임교수",
+        "(현)더불어민주당 전국소상공인위원회 보건, 복지 분과위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 37만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,717만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100163118/byeonguk/20260514132217134_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100163118/byeonguk/20260514132217224_5.PDF"
+      ],
+      "addr": "서울특별시 금천구 남부순환로124길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100163118/hakruk/20260428173935963_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100163118/gyungruk/20260514132217563_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162507",
+      "name": "고영찬",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100162507/gicho/thumbnail.100162507.JPG?ver=2055070",
+      "birth": "19930528",
+      "gender": "남",
+      "age": 33,
+      "job": "금천구의회의원",
+      "edu": [
+        "연세대학교 국제관계학과 졸업(정치학사)"
+      ],
+      "career": [
+        "(현)금천구의회 국민의힘 대표의원",
+        "(현)국민의힘 금천구당원협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6,760만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "33만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100162507/junkwa/20260416175503657_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100162507/byeonguk/20260513212912390_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100162507/byeonguk/20260513212912484_2.PDF"
+      ],
+      "addr": "서울특별시 금천구 범안로12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100162507/hakruk/20260416175503745_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100162507/gyungruk/20260514083423805_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163337",
+      "name": "이경옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100163337/gicho/thumbnail.100163337.JPG?ver=2100129",
+      "birth": "19640223",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "영파여자고등학교 졸업"
+      ],
+      "career": [
+        "(전)7대, 8대 금천구의원",
+        "(전)금천구 가정어린이집 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,000만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "97만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 금천구 시흥대로102길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100163337/hakruk/20260504115736497_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100163337/gyungruk/20260515155654786_8.PDF"
+      ]
+    }
+  ]
+}

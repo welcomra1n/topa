@@ -1,0 +1,175 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서초구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163173",
+      "name": "하서영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100163173/gicho/thumbnail.100163173.JPG?ver=2100504",
+      "birth": "19600830",
+      "gender": "여",
+      "age": 65,
+      "job": "서초구의회의원",
+      "edu": [
+        "단국대학교 대학원 데이터지식서비스공학과 데이터사이언스학 박사"
+      ],
+      "career": [
+        "(현)서초구의회 의원",
+        "(전)삼육대학교 SW 중심대학 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 3,298만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,498만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 동산로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163173/hakruk/20260429154937738_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163173/gyungruk/20260514172010019_3.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162288",
+      "name": "김형우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100162288/gicho/thumbnail.100162288.JPG?ver=2046203",
+      "birth": "19890116",
+      "gender": "남",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 법과대학 법학부 공법학전공 (법학사)"
+      ],
+      "career": [
+        "(전)서울시의회 의장 비서",
+        "(전)학교법인 동국대학교 직원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 967만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "570만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162288/byeonguk/20260512184224117_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162288/byeonguk/20260512184224204_4.PDF"
+      ],
+      "addr": "서울특별시 서초구 서운로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162288/hakruk/20260413162214765_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162288/gyungruk/20260512184224476_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161386",
+      "name": "이현숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100161386/gicho/thumbnail.100161386.JPG?ver=2033033",
+      "birth": "19530625",
+      "gender": "여",
+      "age": 72,
+      "job": "서초구의원(부의장)",
+      "edu": [
+        "동국대학교 대학원 행정학박사(정책학 전공)"
+      ],
+      "career": [
+        "(현) 서초구의회 9대 부의장",
+        "(전) 서초구립 방배노인종합복지관 초대관장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 7,154만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "851만원",
+        "체납": "206만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 서운로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100161386/hakruk/20260401154313256_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100161386/gyungruk/20260515133813739_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165691",
+      "name": "서용택",
+      "party": "자유와혁신",
+      "photo": "",
+      "birth": "19840115",
+      "gender": "남",
+      "age": 42,
+      "job": "(주)노을코스메틱 대표이사",
+      "edu": [
+        "경희대학교대학원 약학박사"
+      ],
+      "career": [
+        "(전) 삼진제약 연구센터 책임연구원",
+        "(전) 단국대학교의과대학부속병원 융합의료센터 사원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 6,
+      "cnddtId": "100155337",
+      "name": "김성주",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100155337/gicho/thumbnail.100155337.JPG?ver=1993943",
+      "birth": "19710817",
+      "gender": "남",
+      "age": 54,
+      "job": "서초구의회 의원",
+      "edu": [
+        "한양대학교 대학원 체육학과 졸업 (체육학박사)"
+      ],
+      "career": [
+        "(현)서초구의회 의원",
+        "(현)백석대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 1,818만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 4,296만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100155337/byeonguk/20260514172038352_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100155337/byeonguk/20260514172038379_5.PDF"
+      ],
+      "addr": "서울특별시 서초구 효령로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100155337/hakruk/20260507140652967_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100155337/gyungruk/20260514172101062_1.PDF"
+      ]
+    }
+  ]
+}

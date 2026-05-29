@@ -1,0 +1,118 @@
+{
+  "electionType": "시·도의원",
+  "district": "강남구제1선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100162988",
+      "name": "민경희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100162988/gicho/thumbnail.100162988.JPG?ver=2085244",
+      "birth": "19710621",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 생활환경대학원 패션산업정보전공 졸업(이학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 중앙여성위원회 부위원장",
+        "(현)민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "62억 1,986만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 2,661만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 압구정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162988/hakruk/20260514101811226_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162988/gyungruk/20260514101811322_8.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100165014",
+      "name": "강인수",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100165014/gicho/thumbnail.100165014.JPG?ver=2116565",
+      "birth": "19680317",
+      "gender": "남",
+      "age": 58,
+      "job": "직장인",
+      "edu": [
+        "고려대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(현)개혁신당 강남구 지역발전특별위원회 위원장",
+        "(현)개혁신당 서울시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 1,300만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,190만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165014/byeonguk/20260514175522603_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165014/byeonguk/20260514175522625_4.PDF"
+      ],
+      "addr": "서울특별시 강남구 도산대로96길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165014/hakruk/20260514175522895_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165014/gyungruk/20260514175522983_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160340",
+      "name": "김선경",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100160340/gicho/thumbnail.100160340.JPG?ver=2022842",
+      "birth": "19780226",
+      "gender": "여",
+      "age": 48,
+      "job": "마트노동자",
+      "edu": [
+        "홍익대학교 영어교육과 졸업"
+      ],
+      "career": [
+        "(현)민주노총 마트노조 이마트지부 사무국장",
+        "(전)홍익대학교 영어교육과 졸업"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "8억 4,034만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "254만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100160340/junkwa/20260324144400204_1.PDF"
+      ],
+      "addr": "서울특별시 마포구 토정로32길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100160340/hakruk/20260324144400290_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100160340/gyungruk/20260514180432416_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동작구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158794",
+      "name": "김은하",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100158794/gicho/thumbnail.100158794.JPG?ver=2014719",
+      "birth": "19700225",
+      "gender": "여",
+      "age": 56,
+      "job": "동작구의회 의원",
+      "edu": [
+        "고려대학교 물리학과 졸업"
+      ],
+      "career": [
+        "(현) 동작구의회 기초의원",
+        "(전) KT 근무 20년(IT통신분야)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "57억 6,123만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 7,006만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동작구 사당로23아길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158794/hakruk/20260318172436923_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158794/gyungruk/20260516180426337_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158335",
+      "name": "정유나",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100158335/gicho/thumbnail.100158335.JPG?ver=2012440",
+      "birth": "19681018",
+      "gender": "여",
+      "age": 57,
+      "job": "동작구의회 의원",
+      "edu": [
+        "이화여자대학교 독어독문학과 졸업"
+      ],
+      "career": [
+        "(현) 동작구의회 의원",
+        "(현) 동작구의회 행정재무위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 9,948만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,957만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동작구 사당로14가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158335/hakruk/20260515171415206_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158335/gyungruk/20260515133601308_10.PDF"
+      ]
+    }
+  ]
+}

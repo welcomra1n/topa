@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "미추홀구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164702",
+      "name": "태화순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100164702/gicho/thumbnail.100164702.JPG?ver=2113541",
+      "birth": "19680121",
+      "gender": "여",
+      "age": 58,
+      "job": "어린이집 대표",
+      "edu": [
+        "고구려대학 아동노인복지과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 동구미추홀구을 지역위원회 여성위원장",
+        "(현)더불어민주당 여성리더십센터 부소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,437만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,540만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100164702/hakruk/20260514184454576_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100164702/gyungruk/20260514184454667_11.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 매소홀로309번길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165157",
+      "name": "김승자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100165157/gicho/thumbnail.100165157.JPG?ver=2121085",
+      "birth": "19650506",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "천안여자고등학교 졸업"
+      ],
+      "career": [
+        "(전)국회의원 선임비서관",
+        "(현)국민의힘 인천광역시당 여성위원회 동구미추홀구을 지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,887만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "682만원",
+        "체납": "35만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100165157/hakruk/20260514184652307_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100165157/gyungruk/20260514184652389_9.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 한나루로341번길"
+    }
+  ]
+}

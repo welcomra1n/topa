@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "광진구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155982",
+      "name": "최두호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100155982/gicho/thumbnail.100155982.JPG?ver=2113999",
+      "birth": "19640503",
+      "gender": "남",
+      "age": 62,
+      "job": "현대자동차 용두역 대리점 대표",
+      "edu": [
+        "한양대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)광진구 주민자치협의회 회장",
+        "(전)바르게살기운동 광진구협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "33억 4,145만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 3,326만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100155982/byeonguk/20260512174532609_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100155982/byeonguk/20260512174532697_6.PDF"
+      ],
+      "addr": "서울특별시 광진구 아차산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100155982/hakruk/20260224171459661_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100155982/gyungruk/20260512174532907_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161403",
+      "name": "박성연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100161403/gicho/thumbnail.100161403.JPG?ver=2033270",
+      "birth": "19770225",
+      "gender": "여",
+      "age": 49,
+      "job": "서울특별시의회 의원",
+      "edu": [
+        "세종대학교 대학원 행정학과 석박사통합과정 수료"
+      ],
+      "career": [
+        "(전)국민의힘 광진갑 당협위원장",
+        "(전)광진구의회 의원(5 · 6 · 8대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 412만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 4,972만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 광진구 아차산로78길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100161403/hakruk/20260401172613469_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100161403/gyungruk/20260513134741133_9.PDF"
+      ]
+    }
+  ]
+}

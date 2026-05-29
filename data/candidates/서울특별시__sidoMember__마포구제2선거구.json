@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "마포구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158046",
+      "name": "한기영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100158046/gicho/thumbnail.100158046.JPG?ver=2010794",
+      "birth": "19790415",
+      "gender": "남",
+      "age": 47,
+      "job": "서경대학교 공공인재학부 부교수",
+      "edu": [
+        "동국대학교대학원 정치학과 한국정치전공 졸업(정치학박사)"
+      ],
+      "career": [
+        "(전)이재명 대통령 후보 총괄본부장(마포갑)",
+        "(전)제10대 서울특별시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "23억 368만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 5,792만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100158046/byeonguk/20260514210853887_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100158046/byeonguk/20260514210853974_4.PDF"
+      ],
+      "addr": "서울특별시 마포구 마포대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100158046/hakruk/20260312153652627_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100158046/gyungruk/20260514210854168_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158640",
+      "name": "이효원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100158640/gicho/thumbnail.100158640.JPG?ver=2013964",
+      "birth": "19880616",
+      "gender": "여",
+      "age": 37,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "경희대학교 경영대학원 EMBA학과 3기 재학중(석사과정)"
+      ],
+      "career": [
+        "(현)제11대 서울특별시의회의원",
+        "(전)제22대 국회의원선거 국민의힘 마포갑 조정훈 후보 선대위 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 1,469만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 3,500만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 마포구 토정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100158640/hakruk/20260317173718715_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100158640/gyungruk/20260514200123063_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "미추홀구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159883",
+      "name": "김대영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100159883/gicho/thumbnail.100159883.JPG?ver=2019808",
+      "birth": "19920807",
+      "gender": "남",
+      "age": 33,
+      "job": "인천광역시의원",
+      "edu": [
+        "부천대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(현)인천광역시의원",
+        "(전)더불어민주당 동구미추홀구을 지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "103만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100159883/byeonguk/20260512195328422_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100159883/byeonguk/20260512195328519_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100159883/hakruk/20260323101645648_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100159883/gyungruk/20260512195328819_7.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 낙섬동로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161424",
+      "name": "김태계",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100161424/gicho/thumbnail.100161424.JPEG?ver=2033396",
+      "birth": "19720831",
+      "gender": "남",
+      "age": 53,
+      "job": "미추홀구의원",
+      "edu": [
+        "가톨릭관동대학교 해양치유레저학과 재학중"
+      ],
+      "career": [
+        "(전)자영업",
+        "(현)미추홀구의원 복지건설위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "11억 1,531만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,486만원",
+        "체납": "498만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161424/junkwa/20260401173148035_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161424/byeonguk/20260513204024565_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161424/byeonguk/20260513204024665_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161424/hakruk/20260513204025067_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161424/gyungruk/20260513204025164_10.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 인주대로137번길"
+    }
+  ]
+}

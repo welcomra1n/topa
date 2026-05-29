@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "은평구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163111",
+      "name": "이미경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100163111/gicho/thumbnail.100163111.JPG?ver=2103723",
+      "birth": "19660312",
+      "gender": "여",
+      "age": 60,
+      "job": "은평구의회 의원",
+      "edu": [
+        "성공회대학교 시민사회복지대학원 사회복지학과 졸업(석사)"
+      ],
+      "career": [
+        "(전)청소년도서관 작공 관장",
+        "(전)은평구 마을방과후지원센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,864만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,518만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 은평구 은평터널로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163111/hakruk/20260428163616609_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163111/gyungruk/20260515144017564_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161475",
+      "name": "신재환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100161475/gicho/thumbnail.100161475.JPG?ver=2039454",
+      "birth": "19870702",
+      "gender": "남",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 국정전문대학원(행정학과)박사과정 수료"
+      ],
+      "career": [
+        "(현)DMC파인시티자이 입주자대표회의 회장(수색동)",
+        "(전)은평구 주민자치회 사무국장(신사2동)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 3,919만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 3,801만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161475/byeonguk/20260515144939744_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161475/byeonguk/20260515144939807_5.PDF"
+      ],
+      "addr": "서울특별시 은평구 은평터널로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161475/hakruk/20260402135856220_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100161475/gyungruk/20260515144940063_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160744",
+      "name": "김유진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100160744/gicho/thumbnail.100160744.JPG?ver=2027288",
+      "birth": "19671003",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "세한대학교졸업(복지상담학사)"
+      ],
+      "career": [
+        "(현)서울상공회의소 은평구 상공회 부회장",
+        "(현)서울 서부경찰서 경우회 봉사단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "20억 5,706만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,020만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160744/junkwa/20260326152620750_1.PDF"
+      ],
+      "addr": "서울특별시 은평구 연서로33길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160744/hakruk/20260326152620793_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160744/gyungruk/20260515144202793_10.PDF"
+      ]
+    }
+  ]
+}

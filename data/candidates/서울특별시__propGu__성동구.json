@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "성동구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165114",
+      "name": "윤희정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100165114/gicho/thumbnail.100165114.JPG?ver=2139207",
+      "birth": "19801218",
+      "gender": "여",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "한양여자대학 텍스타일전공 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 부대변인",
+        "(현)더불어민주당 교육특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,071만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,230만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성동구 고산자로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100165114/hakruk/20260514203357013_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100165114/gyungruk/20260514203357106_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165261",
+      "name": "이경미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100165261/gicho/thumbnail.100165261.JPG?ver=2119158",
+      "birth": "19800125",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 국제관광대학원 관광.호텔경영전공 졸업(국제관광학석사)"
+      ],
+      "career": [
+        "(전)대한항공 객실승무원 16년",
+        "(현)서울특별시의회 민원해소자문단 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 943만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,793만원",
+        "체납": "322만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성동구 왕십리로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100165261/hakruk/20260514203648333_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100165261/gyungruk/20260514203648427_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165281",
+      "name": "홍성원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100165281/gicho/thumbnail.100165281.JPG?ver=2119161",
+      "birth": "19590430",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "숭실사이버대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)새누리당 강남구갑 당원협의회 여성부장",
+        "(현)(사)안전모니터 봉사단중앙회 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,882만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "769만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성동구 성덕정17길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100165281/hakruk/20260514203926382_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100165281/gyungruk/20260514203926473_11.PDF"
+      ]
+    }
+  ]
+}

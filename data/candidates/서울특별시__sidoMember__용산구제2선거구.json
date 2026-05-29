@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "용산구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156006",
+      "name": "노식래",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100156006/gicho/thumbnail.100156006.JPG?ver=1998989",
+      "birth": "19580124",
+      "gender": "남",
+      "age": 68,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 공학대학원 도시계획전공 석사과정 졸업 (공학석사)"
+      ],
+      "career": [
+        "(전)서울특별시의회의원 (제10대)",
+        "(전)서울시 도시계획 심의위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 5,981만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,001만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100156006/byeonguk/20260514123225544_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100156006/byeonguk/20260514123225647_5.PDF"
+      ],
+      "addr": "서울특별시 용산구 후암로15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100156006/hakruk/20260224165519526_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100156006/gyungruk/20260514123225917_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162983",
+      "name": "최유희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100162983/gicho/thumbnail.100162983.JPG?ver=2084538",
+      "birth": "19671228",
+      "gender": "여",
+      "age": 58,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "건국대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)서초구의회의원",
+        "(현)서울특별시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "28억 5,004만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4억 9,367만원",
+        "체납": "267만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 용산구 장문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162983/hakruk/20260427151352574_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162983/gyungruk/20260515095255510_6.PDF"
+      ]
+    }
+  ]
+}

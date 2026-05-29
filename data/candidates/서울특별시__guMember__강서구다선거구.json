@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강서구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157749",
+      "name": "이홍영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100157749/gicho/thumbnail.100157749.JPG?ver=2008920",
+      "birth": "19810811",
+      "gender": "남",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "한양사이버대학교 마케팅학과 졸업"
+      ],
+      "career": [
+        "(전) 제22대 국회 채현일 의원실 비서관",
+        "(전) 더불어민주당 강서갑 사무차장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 4,586만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "374만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100157749/byeonguk/20260515132317203_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100157749/byeonguk/20260515132317292_2.PDF"
+      ],
+      "addr": "서울특별시 강서구 강서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100157749/hakruk/20260310153040139_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100157749/gyungruk/20260515132357455_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162520",
+      "name": "김희동",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100162520/gicho/thumbnail.100162520.JPEG?ver=2056673",
+      "birth": "19591129",
+      "gender": "남",
+      "age": 66,
+      "job": "강서구의회의원",
+      "edu": [
+        "중앙대학교 행정대학원 복지행정학과 졸업 (행정학 석사)"
+      ],
+      "career": [
+        "(현) 제9대 강서구의회의원",
+        "(현) 강서구 영남향우회 연합회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "17억 6,286만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,302만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162520/junkwa/20260417160050397_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162520/byeonguk/20260515132626464_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162520/byeonguk/20260515132626512_2.PDF"
+      ],
+      "addr": "서울특별시 강서구 강서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162520/hakruk/20260515132523495_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162520/gyungruk/20260515132704983_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162001",
+      "name": "안성현",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100162001/gicho/thumbnail.100162001.JPG?ver=2039785",
+      "birth": "19620308",
+      "gender": "남",
+      "age": 64,
+      "job": "행정사",
+      "edu": [
+        "국민대학교 정치대학원 리더쉽개발학과 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(전) 육군 예비역 소령",
+        "(전) 우장산동 주민 자치회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "808만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162001/byeonguk/20260515132757248_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162001/byeonguk/20260515132757342_2.PDF"
+      ],
+      "addr": "서울특별시 강서구 강서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162001/hakruk/20260408162209535_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162001/gyungruk/20260515132839233_1.PDF"
+      ]
+    }
+  ]
+}

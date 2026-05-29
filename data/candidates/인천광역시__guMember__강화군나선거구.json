@@ -1,0 +1,242 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강화군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158518",
+      "name": "김유자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2809/Hb100158518/gicho/thumbnail.100158518.JPG?ver=2114397",
+      "birth": "19571206",
+      "gender": "여",
+      "age": 68,
+      "job": "인문학 강사 ",
+      "edu": [
+        "연세대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전) 더불어민주당 중구강화군옹진군지역위원회 강화군연락소장",
+        "(전) 김유자인문서당 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,361만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 1,335만원",
+        "체납": "11만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158518/hakruk/20260317144418866_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158518/gyungruk/20260513203954317_8.PDF"
+      ],
+      "addr": "인천광역시 강화군 강화읍 신문길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158529",
+      "name": "황성주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2809/Hb100158529/gicho/thumbnail.100158529.JPG?ver=2013460",
+      "birth": "19590216",
+      "gender": "남",
+      "age": 67,
+      "job": "농업인",
+      "edu": [
+        "한국방송통신대학교 농학과 졸업"
+      ],
+      "career": [
+        "(전)강화군청 지방농업주사보",
+        "(현)더불어민주당 인천광역시당 농어민위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 6,265만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "399만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158529/byeonguk/20260513204220427_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158529/byeonguk/20260513204220531_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158529/hakruk/20260317145913952_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158529/gyungruk/20260513204220868_9.PDF"
+      ],
+      "addr": "인천광역시 강화군 선원면 연동로162번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161645",
+      "name": "최중찬",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2809/Hb100161645/gicho/thumbnail.100161645.JPG?ver=2035856",
+      "birth": "19741116",
+      "gender": "남",
+      "age": 51,
+      "job": "강화군의회의원",
+      "edu": [
+        "명지대학교 부동산대학원 부동산학과 졸업(석사)"
+      ],
+      "career": [
+        "(전) 제9대 강화군의회 전반기 부의장",
+        "(현) 강화군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "30억 9,924만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,025만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100161645/byeonguk/20260513204828627_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100161645/byeonguk/20260513204828699_7.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100161645/hakruk/20260403164322846_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100161645/gyungruk/20260513204829038_11.PDF"
+      ],
+      "addr": "인천광역시 강화군 내가면 황청포구로443번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158774",
+      "name": "홍정우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2809/Hb100158774/gicho/thumbnail.100158774.JPG?ver=2014622",
+      "birth": "19810711",
+      "gender": "남",
+      "age": 44,
+      "job": "사회복지사",
+      "edu": [
+        "중앙대학교 사회복지대학원 사회복지학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전)인산1리 이장",
+        "(전)인산1리 새마을지도자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,159만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "301만원",
+        "체납": "324만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158774/byeonguk/20260513205242467_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158774/byeonguk/20260513205242566_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158774/hakruk/20260318164927947_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158774/gyungruk/20260513205242977_9.PDF"
+      ],
+      "addr": "인천광역시 강화군 선원면 중앙로"
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158439",
+      "name": "김병연",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2809/Hb100158439/gicho/thumbnail.100158439.JPG?ver=2012799",
+      "birth": "19720822",
+      "gender": "남",
+      "age": 53,
+      "job": "예스 이벤티아 대표",
+      "edu": [
+        "경희사이버대학교 스포츠경영학과 졸업"
+      ],
+      "career": [
+        "(전) 인천광역시장 지역협력특별보좌관",
+        "(전) 강화군 축구연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "15건",
+        "재산": "2억 7,908만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,239만원",
+        "체납": "1,043만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158439/junkwa/20260317143110587_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158439/byeonguk/20260514085439789_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158439/byeonguk/20260514085439896_2.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158439/hakruk/20260317143137210_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100158439/gyungruk/20260514085440250_6.PDF"
+      ],
+      "addr": "인천광역시 강화군 선원면 중앙로"
+    },
+    {
+      "num": 6,
+      "cnddtId": "100159086",
+      "name": "장경용",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2809/Hb100159086/gicho/thumbnail.100159086.JPG?ver=2015951",
+      "birth": "19860608",
+      "gender": "남",
+      "age": 39,
+      "job": "농업인",
+      "edu": [
+        "안동과학대학 경호경찰과 졸업"
+      ],
+      "career": [
+        "(현)한국해양환경감시협의회 강화군지회 부지회장",
+        "(전)제21대 대통령선거 국민의힘 중앙선대위 직능총괄본부 강화군청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 2,812만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "58만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100159086/junkwa/20260320113259027_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100159086/byeonguk/20260513205514507_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100159086/byeonguk/20260513205514596_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100159086/hakruk/20260320113259127_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100159086/gyungruk/20260513205514987_9.PDF"
+      ],
+      "addr": "인천광역시 강화군 삼산면 어류정길212번길"
+    }
+  ]
+}

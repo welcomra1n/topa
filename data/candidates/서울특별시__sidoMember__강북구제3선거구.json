@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "강북구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159004",
+      "name": "곽인혜",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100159004/gicho/thumbnail.100159004.JPG?ver=2015567",
+      "birth": "19850923",
+      "gender": "여",
+      "age": 40,
+      "job": "강북구의회의원",
+      "edu": [
+        "성결대학교 사회과학대학 행정학부 졸업"
+      ],
+      "career": [
+        "(현) 제9대 강북구의회의원(행정문화위원장)",
+        "(현) 더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,468만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "227만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강북구 솔샘로64길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100159004/hakruk/20260319172835979_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100159004/gyungruk/20260513104525703_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162173",
+      "name": "한수종",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100162173/gicho/thumbnail.100162173.JPG?ver=2043131",
+      "birth": "20021014",
+      "gender": "남",
+      "age": 23,
+      "job": "건설업",
+      "edu": [
+        "신일고등학교 졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 강북(을) 당원협의회 청년위원장",
+        "(현) 사회적협동조합 청신호 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "552만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162173/byeonguk/20260514145838659_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162173/byeonguk/20260514145838710_4.PDF"
+      ],
+      "addr": "서울특별시 강북구 삼양로38라길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162173/hakruk/20260410162146544_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162173/gyungruk/20260514145839018_8.PDF"
+      ]
+    }
+  ]
+}

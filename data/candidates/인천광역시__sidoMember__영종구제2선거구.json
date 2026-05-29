@@ -1,0 +1,121 @@
+{
+  "electionType": "시·도의원",
+  "district": "영종구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156273",
+      "name": "김광훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2811/Hb100156273/gicho/thumbnail.100156273.JPG?ver=2000404",
+      "birth": "19740627",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "인천대학교대학원 도시계획·정책학과(협동과정)석·박사통합과정 제2차 재학중"
+      ],
+      "career": [
+        "(전)박선원국회의원 선임비서관(5급상당)",
+        "(전)더불어민주당 인천시당 조직국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 4,464만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "563만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100156273/junkwa/20260424170342989_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100156273/byeonguk/20260513153453978_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100156273/byeonguk/20260513153454065_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100156273/hakruk/20260424170343093_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100156273/gyungruk/20260513161615910_1.PDF"
+      ],
+      "addr": "인천광역시 중구 하늘달빛로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157155",
+      "name": "임옥주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2811/Hb100157155/gicho/thumbnail.100157155.JPG?ver=2005327",
+      "birth": "19660322",
+      "gender": "여",
+      "age": 60,
+      "job": "주식회사 옥주발효가 농업회사법인 대표 ",
+      "edu": [
+        "홍익대학교 미술대학원 동양화 전공 석사 졸업"
+      ],
+      "career": [
+        "(전)중국 랑팡 제8 외국어학교 교장(국제부)",
+        "(현)사단법인 KIAA 한국국제미술협회 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 9,307만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,339만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100157155/junkwa/20260422170931554_1.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100157155/hakruk/20260422170931653_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100157155/gyungruk/20260513160749044_6.PDF"
+      ],
+      "addr": "인천광역시 중구 운남서로"
+    },
+    {
+      "num": 3,
+      "cnddtId": "100161484",
+      "name": "이현진",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2811/Hb100161484/gicho/thumbnail.100161484.JPG?ver=2034358",
+      "birth": "19780220",
+      "gender": "여",
+      "age": 48,
+      "job": "항공기 승무원",
+      "edu": [
+        "인하공업전문대학 항공운항과 졸업"
+      ],
+      "career": [
+        "(현)대한항공직원연대지부 노동안전부장",
+        "(현)조국혁신당 인천광역시당 노동위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,937만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,088만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100161484/hakruk/20260423165512449_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100161484/gyungruk/20260513162715277_8.PDF"
+      ],
+      "addr": "인천광역시 서구 고산로"
+    }
+  ]
+}

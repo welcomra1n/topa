@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "관악구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163254",
+      "name": "김정우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100163254/gicho/thumbnail.100163254.JPG?ver=2123188",
+      "birth": "19750409",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 공공정책대학원 법무학과(공공행정법무전공) 석사과정 재학"
+      ],
+      "career": [
+        "(전)국회의원 보좌관",
+        "(전)지방의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,465만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "317만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163254/byeonguk/20260515190205983_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163254/byeonguk/20260515181808056_5.PDF"
+      ],
+      "addr": "서울특별시 관악구 관악로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163254/hakruk/20260430154238446_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163254/gyungruk/20260515190238714_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163913",
+      "name": "장현수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100163913/gicho/thumbnail.100163913.JPG?ver=2106961",
+      "birth": "19620915",
+      "gender": "남",
+      "age": 63,
+      "job": "관악구의회의원",
+      "edu": [
+        "연세대학교 정경대학원 정치학전공 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(현)국민의힘 서울시당 대변인",
+        "(현)호원대학교 초빙교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 5,080만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,163만원",
+        "체납": "1,050만원",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163913/byeonguk/20260515181906336_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163913/byeonguk/20260515181906432_6.PDF"
+      ],
+      "addr": "서울특별시 관악구 관악로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163913/hakruk/20260511162359171_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163913/gyungruk/20260515181906790_10.PDF"
+      ]
+    }
+  ]
+}

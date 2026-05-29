@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "은평구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162902",
+      "name": "송영창",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100162902/gicho/thumbnail.100162902.JPG?ver=2076567",
+      "birth": "19780627",
+      "gender": "남",
+      "age": 47,
+      "job": "은평구의회 의장",
+      "edu": [
+        "연세대학교 공학대학원 도시계획전공 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)은평구의회 의장",
+        "(전)더불어민주당 서울시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "26억 9,351만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,837만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162902/junkwa/20260424152038201_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162902/byeonguk/20260515111306403_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162902/byeonguk/20260515111306432_5.PDF"
+      ],
+      "addr": "서울특별시 은평구 통일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162902/hakruk/20260424152038227_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162902/gyungruk/20260515111448484_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160557",
+      "name": "노승한",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100160557/gicho/thumbnail.100160557.JPEG?ver=2025607",
+      "birth": "19931216",
+      "gender": "남",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "평택대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전) 육군 중위(ROTC 54기)",
+        "(현) 국민의힘 은평갑 청년성장사다리 특위 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,369만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "870만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160557/byeonguk/20260515112832392_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160557/byeonguk/20260515112832452_5.PDF"
+      ],
+      "addr": "서울특별시 은평구 은평로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160557/hakruk/20260325144134028_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160557/gyungruk/20260515112832721_8.PDF"
+      ]
+    }
+  ]
+}

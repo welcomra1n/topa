@@ -1,0 +1,86 @@
+{
+  "electionType": "시·도의원",
+  "district": "계양구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161902",
+      "name": "문세종",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100161902/gicho/thumbnail.100161902.JPG?ver=2039053",
+      "birth": "19830928",
+      "gender": "남",
+      "age": 42,
+      "job": "인천광역시의회의원",
+      "edu": [
+        "연세대학교 행정대학원 지방자치·도시행정 석사과정 4학기 재학중"
+      ],
+      "career": [
+        "(현)인천광역시의회의원",
+        "(전)송영길 국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,346만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "767만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161902/byeonguk/20260514135415385_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161902/byeonguk/20260514135415465_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161902/hakruk/20260407161432938_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161902/gyungruk/20260514135415875_11.PDF"
+      ],
+      "addr": "인천광역시 계양구 형제봉길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161357",
+      "name": "이정호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100161357/gicho/thumbnail.100161357.JPG?ver=2032907",
+      "birth": "19660813",
+      "gender": "남",
+      "age": 59,
+      "job": "기업인",
+      "edu": [
+        "인천대학교 정책대학원 일반행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현) 다(주) 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7,218만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,334만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161357/junkwa/20260401140718824_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161357/byeonguk/20260514173152280_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161357/byeonguk/20260514173152360_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161357/hakruk/20260401140718891_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161357/gyungruk/20260514173152669_8.PDF"
+      ],
+      "addr": "인천광역시 계양구 당미길"
+    }
+  ]
+}

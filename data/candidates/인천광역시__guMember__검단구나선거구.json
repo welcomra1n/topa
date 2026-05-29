@@ -1,0 +1,143 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "검단구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156360",
+      "name": "이향미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2814/Hb100156360/gicho/thumbnail.100156360.JPG?ver=2001124",
+      "birth": "19710630",
+      "gender": "여",
+      "age": 54,
+      "job": "에스씨아레나 대표",
+      "edu": [
+        "한국열린사이버대학교 아동보육학과 졸업(사회복지학과 복수 전공)"
+      ],
+      "career": [
+        "(전)더불어민주당 인천광역시당 여성위원회 부위원장",
+        "(전)더불어민주당 계양을 지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,625만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "859만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100156360/hakruk/20260511184257967_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100156360/gyungruk/20260516135835421_9.PDF"
+      ],
+      "addr": "인천광역시 서구 검단로"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157462",
+      "name": "백진기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2814/Hb100157462/gicho/thumbnail.100157462.JPG?ver=2007160",
+      "birth": "19650107",
+      "gender": "남",
+      "age": 61,
+      "job": "개인사업자",
+      "edu": [
+        "영락고등학교 졸업"
+      ],
+      "career": [
+        "(전)검단주민총연합회장",
+        "(현)더불어민주당 인천서구병지역위원회 자치분권위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,955만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "759만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100157462/byeonguk/20260516140019682_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100157462/byeonguk/20260516140019782_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100157462/hakruk/20260511121730833_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100157462/gyungruk/20260516140020032_7.PDF"
+      ],
+      "addr": "인천광역시 서구 봉화로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161059",
+      "name": "한규창",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2814/Hb100161059/gicho/thumbnail.100161059.JPG?ver=2029767",
+      "birth": "19700916",
+      "gender": "남",
+      "age": 55,
+      "job": "개인사업자",
+      "edu": [
+        "인하대학교 대학원 도시계획전공(도시계획학박사)"
+      ],
+      "career": [
+        "(현) 검단농협비상임이사",
+        "(전) 당하동주민자치회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "79억 4,054만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6억 6,128만원",
+        "체납": "2,165만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100161059/junkwa/20260507152149148_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100161059/byeonguk/20260516140123403_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100161059/byeonguk/20260516140123502_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100161059/hakruk/20260507152149199_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100161059/gyungruk/20260516140123903_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100161059/gyungruk/20260516140123995_10.PDF"
+      ],
+      "addr": "인천광역시 서구 서곶로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164481",
+      "name": "윤현숙",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19840605",
+      "gender": "여",
+      "age": 41,
+      "job": "주부",
+      "edu": [
+        "한서대학교 컴퓨터응용물리학과 졸업"
+      ],
+      "career": [
+        "미기재"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

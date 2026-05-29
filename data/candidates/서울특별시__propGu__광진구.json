@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "광진구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164616",
+      "name": "김은희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100164616/gicho/thumbnail.100164616.JPG?ver=2113003",
+      "birth": "19770820",
+      "gender": "여",
+      "age": 48,
+      "job": "판매대리인",
+      "edu": [
+        "경기대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현)광진탄소중립위원회 대표",
+        "(현)더불어민주당 교육특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 5,934만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,329만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 광진구 구의강변로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100164616/hakruk/20260514092057308_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100164616/gyungruk/20260514092057397_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164631",
+      "name": "유승연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100164631/gicho/thumbnail.100164631.JPG?ver=2113227",
+      "birth": "19740418",
+      "gender": "여",
+      "age": 52,
+      "job": "어린이집 원장",
+      "edu": [
+        "건국대학교 대학원 바이오힐링융합학과 졸업(이학석사)"
+      ],
+      "career": [
+        "(현)광진구 가정어린이집협회 회장",
+        "(현)(한국어린이집총연합회) 서울시 가정어린이집 연합회 광진지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 9,426만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,663만원",
+        "체납": "20만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 광진구 아차산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100164631/hakruk/20260514103606906_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100164631/gyungruk/20260514103606999_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164634",
+      "name": "김병선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100164634/gicho/thumbnail.100164634.JPG?ver=2114335",
+      "birth": "19630630",
+      "gender": "여",
+      "age": 62,
+      "job": "(주)심리과학센터 이사",
+      "edu": [
+        "세종대학교 공공정책대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)서울시 녹색어머니협회 회장",
+        "(전)광진구 테니스협회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 7,129만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,664만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 광진구 광나루로56길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100164634/hakruk/20260514105203057_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100164634/gyungruk/20260514105203146_10.PDF"
+      ]
+    }
+  ]
+}

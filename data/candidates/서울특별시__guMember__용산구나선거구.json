@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "용산구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162316",
+      "name": "안태홍",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100162316/gicho/thumbnail.100162316.JPG?ver=2046776",
+      "birth": "19850510",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "서울대학교 환경대학원 졸업(조경학 석사)"
+      ],
+      "career": [
+        "(전)서울특별시의회의원후보",
+        "(현)더불어민주당 용산구 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,520만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,513만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162316/byeonguk/20260514143155222_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162316/byeonguk/20260514143155301_5.PDF"
+      ],
+      "addr": "서울특별시 용산구 소월로2다길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162316/hakruk/20260413174949753_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162316/gyungruk/20260514143155642_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163282",
+      "name": "김동현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100163282/gicho/thumbnail.100163282.JPG?ver=2099178",
+      "birth": "19950126",
+      "gender": "남",
+      "age": 31,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 정책대학원 졸업 (정치학 석사)"
+      ],
+      "career": [
+        "(전)권영세국회의원 비서관",
+        "(현)국민의힘 용산당원협의회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,398만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "48만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163282/byeonguk/20260515100234646_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163282/byeonguk/20260515100234738_6.PDF"
+      ],
+      "addr": "서울특별시 용산구 효창원로16가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163282/hakruk/20260430170436378_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163282/gyungruk/20260515100235007_9.PDF"
+      ]
+    }
+  ]
+}

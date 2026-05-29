@@ -1,0 +1,158 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "연수구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155012",
+      "name": "국정은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100155012/gicho/thumbnail.100155012.JPG?ver=1992559",
+      "birth": "19910527",
+      "gender": "여",
+      "age": 35,
+      "job": "팀이지 주식회사 팀장",
+      "edu": [
+        "동신대학교 한약재산업학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 인천 연수갑 지역위원회청년위원회 부위원장",
+        "(현) 민주평화통일자문회의 연수구협의회 21-22기 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,397만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,230만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155012/hakruk/20260223143807975_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155012/gyungruk/20260514140859342_8.PDF"
+      ],
+      "addr": "인천광역시 연수구 벚꽃로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161119",
+      "name": "한성민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100161119/gicho/thumbnail.100161119.JPG?ver=2030026",
+      "birth": "19850211",
+      "gender": "남",
+      "age": 41,
+      "job": "연수구의회의원",
+      "edu": [
+        "성균관대학교 국정전문대학원 졸업 (행정학박사)"
+      ],
+      "career": [
+        "(현) 인천연수초등학교 운영위원장",
+        "(현) 연수구충청향우회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,551만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "686만원",
+        "체납": "11만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100161119/byeonguk/20260514173134519_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100161119/byeonguk/20260514173134599_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100161119/hakruk/20260330162039058_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100161119/gyungruk/20260514173134948_9.PDF"
+      ],
+      "addr": "인천광역시 연수구 새말로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154561",
+      "name": "김일중",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100154561/gicho/thumbnail.100154561.JPG?ver=1992899",
+      "birth": "19630626",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "인천전문대학 체육과 졸업(현 인천대학교)"
+      ],
+      "career": [
+        "(현) 연수구교육혁신운영위원회 위원",
+        "(현) 연수구맨발걷기협회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,479만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,528만원",
+        "체납": "129만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154561/byeonguk/20260515132506694_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154561/byeonguk/20260515132506794_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154561/hakruk/20260515152925712_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154561/gyungruk/20260515132507024_7.PDF"
+      ],
+      "addr": "인천광역시 연수구 용담로117번길"
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155695",
+      "name": "황승민",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100155695/gicho/thumbnail.100155695.JPG?ver=2127743",
+      "birth": "20050929",
+      "gender": "남",
+      "age": 20,
+      "job": "온더크레딧 대표",
+      "edu": [
+        "송도고등학교 졸업"
+      ],
+      "career": [
+        "(전) 2017학년도 연성초등학교 학생회 부회장",
+        "(전) 2020학년도 연성중학교 학생회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,807만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155695/byeonguk/20260515175804380_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155695/byeonguk/20260515175804472_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155695/hakruk/20260223170219822_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155695/gyungruk/20260515175804718_7.PDF"
+      ],
+      "addr": "인천광역시 연수구 원인재로"
+    }
+  ]
+}

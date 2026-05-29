@@ -1,0 +1,150 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중랑구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163237",
+      "name": "김미애",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100163237/gicho/thumbnail.100163237.JPG?ver=2098722",
+      "birth": "19671216",
+      "gender": "여",
+      "age": 58,
+      "job": "중랑구의회 의원",
+      "edu": [
+        "한양사이버대학교 경영대학원 졸업 (경영학 석사)"
+      ],
+      "career": [
+        "(현) 중랑구 동물복지위원회 위원",
+        "(현) 포토월드스튜디오 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 9,821만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,536만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 봉화산로48길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163237/hakruk/20260430142256896_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163237/gyungruk/20260513184923876_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158497",
+      "name": "김옥숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100158497/gicho/thumbnail.100158497.JPG?ver=2013176",
+      "birth": "19590915",
+      "gender": "여",
+      "age": 66,
+      "job": "더불어민주당 중랑을신내2동협의회 여성회장",
+      "edu": [
+        "한국방송통신대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전)민주평화통일자문회의 19대 자문위원",
+        "(전)신내2동 주민자치회 사무장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,923만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "91만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 봉화산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100158497/hakruk/20260316180918112_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100158497/gyungruk/20260513134612900_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163002",
+      "name": "박정은",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100163002/gicho/thumbnail.100163002.JPG?ver=2084146",
+      "birth": "19840508",
+      "gender": "여",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 자연과학대학 생명자원환경과학부 산림과학전공 졸업"
+      ],
+      "career": [
+        "(전) 국민의힘 중랑(을)당원협의회 여성부장",
+        "(전) 중랑구 통장연합회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,557만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "592만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 봉화산로56길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163002/hakruk/20260427143907973_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163002/gyungruk/20260513135414638_8.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100162924",
+      "name": "정민기",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100162924/gicho/thumbnail.100162924.JPG?ver=2077116",
+      "birth": "19890221",
+      "gender": "남",
+      "age": 37,
+      "job": "국제회의기획자(PCO)",
+      "edu": [
+        "경희대학교 관광대학원 호텔경영학과 석사 수료"
+      ],
+      "career": [
+        "(현)개혁신당 중랑구지역발전특별위원회 부위원장",
+        "(현)닷플래너 MICE1팀 팀장 (국제회의기획사)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,812만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "29만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162924/byeonguk/20260513135103560_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162924/byeonguk/20260513135103650_4.PDF"
+      ],
+      "addr": "서울특별시 중랑구 봉화산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162924/hakruk/20260424165016516_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162924/gyungruk/20260513135103947_8.PDF"
+      ]
+    }
+  ]
+}

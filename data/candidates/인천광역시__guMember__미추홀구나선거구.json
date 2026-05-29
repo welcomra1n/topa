@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "미추홀구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156955",
+      "name": "장현태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100156955/gicho/thumbnail.100156955.JPG?ver=2099751",
+      "birth": "19910319",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "인하대학교 제조혁신전문대학원 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 전국청년위원회 부위원장",
+        "(현)더불어민주당 동구미추홀구갑 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 3,193만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,743만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156955/byeonguk/20260512200103323_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156955/byeonguk/20260512200103404_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156955/hakruk/20260303181330237_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156955/gyungruk/20260512200103724_9.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 경원대로780번길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161739",
+      "name": "정락재",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100161739/gicho/thumbnail.100161739.JPG?ver=2037253",
+      "birth": "19690630",
+      "gender": "남",
+      "age": 56,
+      "job": "미추홀구의회 의원",
+      "edu": [
+        "한국방송통신대학교 행정학과 재학중"
+      ],
+      "career": [
+        "(전)허종식국회의원 5급 비서관",
+        "(현)미추홀구의회 예산결산특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 2,658만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "587만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161739/junkwa/20260406145646875_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161739/byeonguk/20260513210246846_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161739/byeonguk/20260513210246889_2.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161739/hakruk/20260406145646979_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100161739/gyungruk/20260513210247288_6.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 남주길125번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162381",
+      "name": "이병학",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100162381/gicho/thumbnail.100162381.JPG?ver=2050246",
+      "birth": "19680706",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "대헌공업전문대학(현 재능대학교) 졸업"
+      ],
+      "career": [
+        "(전)국회의원 5급 비서관",
+        "(전)미추홀구 재향군인회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,893만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "856만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100162381/byeonguk/20260514185719227_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100162381/byeonguk/20260514185719330_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100162381/hakruk/20260514190652307_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100162381/gyungruk/20260514185719633_8.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 인하로339번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160425",
+      "name": "박봉관",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100160425/gicho/thumbnail.100160425.JPG?ver=2023876",
+      "birth": "19650125",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(전)미추홀구 주민참여예산위원회 도시재생분과위원장",
+        "(현)주안2동 바르게살기운동위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "33억 5,904만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3억 8,595만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100160425/hakruk/20260324170103136_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100160425/gyungruk/20260513210604308_10.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 남주길11번길"
+    }
+  ]
+}

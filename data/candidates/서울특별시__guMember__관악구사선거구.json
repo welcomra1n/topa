@@ -1,0 +1,200 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "관악구사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162614",
+      "name": "위성경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100162614/gicho/thumbnail.100162614.JPG?ver=2062049",
+      "birth": "19620615",
+      "gender": "남",
+      "age": 63,
+      "job": "관악구의회의원",
+      "edu": [
+        "서경대학교 경영대학원 경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)제9대 관악구의회의원",
+        "(현)관악구의회 더불어민주당 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2,192만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "446만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162614/junkwa/20260510164921679_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162614/byeonguk/20260515181543049_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162614/byeonguk/20260515181543140_4.PDF"
+      ],
+      "addr": "서울특별시 관악구 신림로23길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162614/hakruk/20260510164921769_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162614/gyungruk/20260515181543434_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163526",
+      "name": "김혜정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100163526/gicho/thumbnail.100163526.JPG?ver=2102298",
+      "birth": "19670107",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "숙명여자대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(전)관악구청 협치조정관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 6,948만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 8,751만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 관악구 신림로3가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163526/hakruk/20260510164746131_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163526/gyungruk/20260515181912967_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163100",
+      "name": "최웅주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100163100/gicho/thumbnail.100163100.JPEG?ver=2096282",
+      "birth": "19961121",
+      "gender": "남",
+      "age": 29,
+      "job": "(사)대한민국 사회적기업중앙협회 사무처장",
+      "edu": [
+        "고려대학교 정책대학원 글로벌정치학과 석사 과정 재학"
+      ],
+      "career": [
+        "(현)국민의힘 관악을 청년위원장",
+        "(전)자유기업원 연구원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 9,415만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "396만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163100/byeonguk/20260515181207301_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163100/byeonguk/20260515181207398_4.PDF"
+      ],
+      "addr": "서울특별시 관악구 호암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163100/hakruk/20260510165218079_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163100/gyungruk/20260515181207661_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158842",
+      "name": "이동일",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100158842/gicho/thumbnail.100158842.JPG?ver=2015121",
+      "birth": "19480701",
+      "gender": "남",
+      "age": 77,
+      "job": "관악구의회의원",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)제9대 관악구의회의원",
+        "(현)건강보조식품 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,099만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "201만원",
+        "체납": "581만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100158842/byeonguk/20260515181341732_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100158842/byeonguk/20260515181341826_5.PDF"
+      ],
+      "addr": "서울특별시 관악구 광신길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100158842/hakruk/20260510165141451_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100158842/gyungruk/20260515181342116_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100156451",
+      "name": "원동철",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100156451/gicho/thumbnail.100156451.JPG?ver=2001275",
+      "birth": "19910628",
+      "gender": "남",
+      "age": 34,
+      "job": "유통업",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(전)국립과학수사연구원 연구보조원",
+        "(현)오오더블유 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "161만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100156451/byeonguk/20260515180515273_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100156451/byeonguk/20260515180515369_4.PDF"
+      ],
+      "addr": "서울특별시 관악구 행운5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100156451/hakruk/20260516185241277_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100156451/gyungruk/20260516185241364_2.PDF"
+      ]
+    }
+  ]
+}

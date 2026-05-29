@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "검단구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163686",
+      "name": "이순학",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2814/Hb100163686/gicho/thumbnail.100163686.JPG?ver=2105173",
+      "birth": "19650709",
+      "gender": "남",
+      "age": 60,
+      "job": "인천광역시의회 의원",
+      "edu": [
+        "고려대학교 농화학과 졸업"
+      ],
+      "career": [
+        "(현)인천광역시의회 의원",
+        "(전)인천광역시서구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,897만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "61만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100163686/byeonguk/20260516131848812_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100163686/byeonguk/20260516131848908_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100163686/hakruk/20260511175256115_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100163686/gyungruk/20260516131849200_7.PDF"
+      ],
+      "addr": "인천광역시 서구 완정로34번길"
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162339",
+      "name": "신충식",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2814/Hb100162339/gicho/thumbnail.100162339.JPG?ver=2048901",
+      "birth": "19740603",
+      "gender": "남",
+      "age": 52,
+      "job": "인천광역시 시의원",
+      "edu": [
+        "인하대학교 대학원 체육학과(체육학 박사)"
+      ],
+      "career": [
+        "(현)제9대 인천광역시의회 의원",
+        "(전)제9대 인천광역시의회 전반기 교육위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "16억 8,232만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 9,155만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162339/junkwa/20260427163856455_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162339/byeonguk/20260516133029778_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162339/byeonguk/20260516133029877_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162339/hakruk/20260427163856557_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162339/gyungruk/20260516133030238_9.PDF"
+      ],
+      "addr": "인천광역시 서구 검단로459번길"
+    }
+  ]
+}

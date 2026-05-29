@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "영등포구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164762",
+      "name": "오지연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100164762/gicho/thumbnail.100164762.JPG?ver=2117746",
+      "birth": "19740510",
+      "gender": "여",
+      "age": 52,
+      "job": "피아니스트",
+      "edu": [
+        "버클리음악대학 연주 전공 졸업 수학기간 2003.01~2005.12"
+      ],
+      "career": [
+        "(전)명지대학교 문화예술대학원 객원조교수",
+        "(현)더불어민주당 영등포구(을)지역위원회문화예술위원회위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 3,057만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,322만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 영등포구 신풍로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100164762/hakruk/20260515093957221_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100164762/gyungruk/20260515093957310_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164820",
+      "name": "권은영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100164820/gicho/thumbnail.100164820.JPG?ver=2117757",
+      "birth": "19760531",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "안동전문대학 일어전문학사 졸업"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 영등포구협의회 간사",
+        "(현)더불어민주당 영등포구(갑)지역위원회다문화위원회위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 1,346만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,199만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 영등포구 도신로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100164820/hakruk/20260515095132886_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100164820/gyungruk/20260515095132979_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164763",
+      "name": "이순우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100164763/gicho/thumbnail.100164763.JPG?ver=2118497",
+      "birth": "19620720",
+      "gender": "여",
+      "age": 63,
+      "job": "영등포구의회 의원",
+      "edu": [
+        "학점인정 등에 관한 법률의 규정에 의한 문학사 학위 취득(심리학 전공)"
+      ],
+      "career": [
+        "(현)영등포구의회 의원",
+        "(현)국민의힘 영등포구갑 당원협의회 여성위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 7,657만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,656만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 영등포구 선유로43가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100164763/hakruk/20260515115857818_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100164763/gyungruk/20260515115857897_6.PDF"
+      ]
+    }
+  ]
+}

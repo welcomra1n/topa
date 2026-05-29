@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "노원구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163875",
+      "name": "김소라",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100163875/gicho/thumbnail.100163875.JPG?ver=2106543",
+      "birth": "19720129",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "한남대학교 교육학과 졸업"
+      ],
+      "career": [
+        "(현)노원구의원",
+        "(전)노원구마을공동체지원센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 2,062만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,472만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 노원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100163875/hakruk/20260514193052313_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100163875/gyungruk/20260514193052416_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162847",
+      "name": "손영준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100162847/gicho/thumbnail.100162847.JPG?ver=2073358",
+      "birth": "19701105",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "협성대학교 대학원 졸업 (문학박사)"
+      ],
+      "career": [
+        "(현)노원구의회 의장",
+        "(전)우원식 국회의원 비서"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 831만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,358만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100162847/byeonguk/20260514190824960_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100162847/byeonguk/20260514190825040_5.PDF"
+      ],
+      "addr": "서울특별시 노원구 섬밭로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100162847/hakruk/20260514190825488_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100162847/gyungruk/20260514190825566_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160493",
+      "name": "김희숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100160493/gicho/thumbnail.100160493.JPG?ver=2105274",
+      "birth": "19670415",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "광운대학교 상담복지정책대학원 사회복지학과 사회복지전공 석사과정 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 노원(갑) 당원협의회 여성위원장",
+        "(현)국민의힘 서울특별시당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,478만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "626만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 섬밭로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160493/hakruk/20260514190348348_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160493/gyungruk/20260514190348395_11.PDF"
+      ]
+    }
+  ]
+}

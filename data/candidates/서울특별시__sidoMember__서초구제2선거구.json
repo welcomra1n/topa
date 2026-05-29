@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "서초구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159377",
+      "name": "박재형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100159377/gicho/thumbnail.100159377.JPEG?ver=2016672",
+      "birth": "19950123",
+      "gender": "남",
+      "age": 31,
+      "job": "서초구의회의원",
+      "edu": [
+        "연세대학교 정보대학원 UX 박사과정 재학중"
+      ],
+      "career": [
+        "(현)국제인공지능윤리협회(IAAE) 이사",
+        "(전)서초구 도시계획위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 283만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,000원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100159377/byeonguk/20260512183718256_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100159377/byeonguk/20260512183718345_4.PDF"
+      ],
+      "addr": "서울특별시 서초구 서초대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100159377/hakruk/20260320175604641_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100159377/gyungruk/20260512183718614_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162257",
+      "name": "이숙자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100162257/gicho/thumbnail.100162257.JPG?ver=2045541",
+      "birth": "19621018",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "서강대학교 경제대학원 경제학석사(공공경제)졸업"
+      ],
+      "career": [
+        "(현) 서울특별시의회의원",
+        "(현) 법무부 청소년범죄예방위원회서초지구협의회위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "38억 182만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,871만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 방배로43길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162257/hakruk/20260413142953366_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162257/gyungruk/20260514165444075_1.PDF"
+      ]
+    }
+  ]
+}

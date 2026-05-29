@@ -1,0 +1,79 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "제물포구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164678",
+      "name": "김윤선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2812/Hb100164678/gicho/thumbnail.100164678.JPG?ver=2119657",
+      "birth": "19690909",
+      "gender": "여",
+      "age": 56,
+      "job": "보험설계사",
+      "edu": [
+        "한국방송통신대학교 문화교양학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 동구여성위원회 부위원장",
+        "(전) 골목도서관 관장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 94만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,706만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100164678/hakruk/20260515124603909_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100164678/gyungruk/20260515124604006_8.PDF"
+      ],
+      "addr": "인천광역시 동구 새천년로10번길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165815",
+      "name": "김훈임",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2812/Hb100165815/gicho/thumbnail.100165815.JPG?ver=2128455",
+      "birth": "19760307",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "세계사이버대학 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전) 한국자유총연맹 송림2동 여성회장",
+        "(전) 동구노인복지관 사회복지사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4,038만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "16만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100165815/junkwa/20260515170722519_7.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100165815/hakruk/20260515170722621_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100165815/gyungruk/20260515170722727_9.PDF"
+      ],
+      "addr": "인천광역시 동구 화수로70번길"
+    }
+  ]
+}

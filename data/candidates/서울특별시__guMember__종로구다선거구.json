@@ -1,0 +1,160 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "종로구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158772",
+      "name": "이미자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100158772/gicho/thumbnail.100158772.JPG?ver=2014655",
+      "birth": "19600125",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)더불어민주당 종로구지역위원회 여성위원장",
+        "(현)종로구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 5,413만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,101만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 종로구 동숭길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100158772/hakruk/20260318170346681_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100158772/gyungruk/20260514173057851_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155977",
+      "name": "전영준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100155977/gicho/thumbnail.100155977.JPG?ver=1998837",
+      "birth": "19590821",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(전)제8대 종로구의회의원",
+        "(전)제21대 이재명 대통령후보 종로특보단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 4,190만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "555만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100155977/junkwa/20260224153531349_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100155977/byeonguk/20260514171112497_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100155977/byeonguk/20260514171112586_4.PDF"
+      ],
+      "addr": "서울특별시 종로구 성균관로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100155977/hakruk/20260224153531509_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100155977/gyungruk/20260514171112876_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160026",
+      "name": "박희연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100160026/gicho/thumbnail.100160026.JPG?ver=2020580",
+      "birth": "19731225",
+      "gender": "여",
+      "age": 52,
+      "job": "종로구의회의원",
+      "edu": [
+        "고려대학교 정책대학원 졸업(경제학석사)"
+      ],
+      "career": [
+        "(전)혜화동 지역사회보장협의체위원장",
+        "(현)하늘부동산공인중개사사무소 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,552만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "473만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 종로구 창경궁로33길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100160026/hakruk/20260323152331098_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100160026/gyungruk/20260514171725815_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157041",
+      "name": "이광규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100157041/gicho/thumbnail.100157041.JPG?ver=2007584",
+      "birth": "19571015",
+      "gender": "남",
+      "age": 68,
+      "job": "자영업(상미디자인) 대표",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)종로구의회의원(운영위원장)",
+        "(전)(사)서울시지체장애인협회 종로구지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "9억 8,006만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,137만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100157041/junkwa/20260309114444048_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100157041/byeonguk/20260515140102803_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100157041/byeonguk/20260515140102906_5.PDF"
+      ],
+      "addr": "서울특별시 종로구 창경궁로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100157041/hakruk/20260309114444198_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100157041/gyungruk/20260515140103101_8.PDF"
+      ]
+    }
+  ]
+}

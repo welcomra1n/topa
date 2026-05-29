@@ -1,0 +1,188 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "강남구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164860",
+      "name": "노미진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100164860/gicho/thumbnail.100164860.JPG?ver=2119705",
+      "birth": "19680818",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 대학원 미술학과 졸업(미술학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 강남구(을)지역위원회 여성위원회 위원장",
+        "(전)한살림 남서울소비자생활협동조합이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7억 9,806만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,151만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100164860/junkwa/20260514174059752_8.PDF"
+      ],
+      "addr": "서울특별시 강남구 개포로109길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100164860/hakruk/20260514174059843_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100164860/gyungruk/20260514174059945_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164888",
+      "name": "이종권",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100164888/gicho/thumbnail.100164888.JPG?ver=2119726",
+      "birth": "19541111",
+      "gender": "남",
+      "age": 71,
+      "job": "회사원",
+      "edu": [
+        "한국방송통신대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(현)(주)케이유에듀이사",
+        "(현)더불어민주당 강남구(갑)지역위원회 역삼1동 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "500만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "37만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100164888/byeonguk/20260514200527445_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100164888/byeonguk/20260514200527545_4.PDF"
+      ],
+      "addr": "서울특별시 강남구 역삼로19길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100164888/hakruk/20260514200527875_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100164888/gyungruk/20260514200527964_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165167",
+      "name": "은명주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100165167/gicho/thumbnail.100165167.JPG?ver=2120166",
+      "birth": "19620804",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 일반대학원 정치외교학과졸업(정치학박사)"
+      ],
+      "career": [
+        "(현)국민의힘 강남병 당원협의회 자문위원회 위원장",
+        "(전)국민의힘 강남병 당원협의회 여성부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 9,368만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,630만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 역삼로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165167/hakruk/20260514210638488_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165167/gyungruk/20260514210638580_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165176",
+      "name": "배근희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100165176/gicho/thumbnail.100165176.JPG?ver=2131300",
+      "birth": "19610310",
+      "gender": "여",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "영남공업전문대학 건축과 졸업(현 영남이공대학교)"
+      ],
+      "career": [
+        "(전)강남구 어르신복지과장",
+        "(현)국민의힘 강남구갑 당원협의회 여성부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 850만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,436만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 학동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165176/hakruk/20260514211234240_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165176/gyungruk/20260514211234328_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165184",
+      "name": "황아성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100165184/gicho/thumbnail.100165184.JPG?ver=2131298",
+      "birth": "19870711",
+      "gender": "여",
+      "age": 38,
+      "job": "유니크뮤직컴퍼니 이사",
+      "edu": [
+        "성균관대학교 미디어문화융합대학원 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 중앙청년위원회 대변인",
+        "(현)국민의힘 중앙여성위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,428만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "422만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 테헤란로69길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165184/hakruk/20260514211507898_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165184/gyungruk/20260514211507927_9.PDF"
+      ]
+    }
+  ]
+}

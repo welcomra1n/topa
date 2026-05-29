@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "구로구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160520",
+      "name": "김미주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100160520/gicho/thumbnail.100160520.JPG?ver=2025331",
+      "birth": "19821110",
+      "gender": "여",
+      "age": 43,
+      "job": "구로구의회의원",
+      "edu": [
+        "성균관대학교 국정전문대학원 행정학과 박사과정 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 서울특별시당 대변인",
+        "(전)대통령직속 자치분권위원회 정책자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,040만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,298만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 구로구 고척로60길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100160520/hakruk/20260325115958598_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100160520/gyungruk/20260513195900450_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158540",
+      "name": "서상열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100158540/gicho/thumbnail.100158540.JPG?ver=2013495",
+      "birth": "19771020",
+      "gender": "남",
+      "age": 48,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "서울시립대학교 도시과학대학원 도시행정학과 졸업(도시행정학 석사)"
+      ],
+      "career": [
+        "(현)서울특별시의회의원",
+        "(전)국무총리실 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,551만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,211만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158540/junkwa/20260317114641179_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158540/byeonguk/20260512152226527_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158540/byeonguk/20260512152226623_4.PDF"
+      ],
+      "addr": "서울특별시 구로구 개봉로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158540/hakruk/20260317114641348_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158540/gyungruk/20260512152226905_7.PDF"
+      ]
+    }
+  ]
+}

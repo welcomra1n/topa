@@ -1,0 +1,119 @@
+{
+  "electionType": "시·도의원",
+  "district": "종로구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157111",
+      "name": "윤선희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100157111/gicho/thumbnail.100157111.JPG?ver=2007606",
+      "birth": "19800727",
+      "gender": "여",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "이화여자대학교 음악대학 성악과 졸업"
+      ],
+      "career": [
+        "(현)국민연금공단 자문위원",
+        "(전)국회의원 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,134만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,352만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 종로구 평창1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100157111/hakruk/20260309130422402_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100157111/gyungruk/20260514113251574_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160207",
+      "name": "이응주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100160207/gicho/thumbnail.100160207.JPG?ver=2051915",
+      "birth": "19620807",
+      "gender": "남",
+      "age": 63,
+      "job": "종로구의회의원",
+      "edu": [
+        "건국대학교 행정대학원 졸업 (행정학 석사)"
+      ],
+      "career": [
+        "(전)종로서부새마을금고 이사",
+        "(전)인왕산아이파크 입주자대표회의 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 3,440만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,185만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100160207/byeonguk/20260513221829392_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100160207/byeonguk/20260513221829484_2.PDF"
+      ],
+      "addr": "서울특별시 종로구 통일로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100160207/hakruk/20260323175936554_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100160207/gyungruk/20260513222022844_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162134",
+      "name": "조진서",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100162134/gicho/thumbnail.100162134.JPG?ver=2054946",
+      "birth": "19780225",
+      "gender": "남",
+      "age": 48,
+      "job": "오호츠크 퍼블리싱 대표",
+      "edu": [
+        "옥스퍼드대학교 경영학 석사(2008. 10. ~ 2009. 11.)"
+      ],
+      "career": [
+        "(전) 하버드비즈니스리뷰코리아 편집장",
+        "(전) 쿠팡 뉴스룸커뮤니케이션 디렉터"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 9,479만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 5,503만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100162134/byeonguk/20260515135325362_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100162134/byeonguk/20260515135325449_4.PDF"
+      ],
+      "addr": "서울특별시 종로구 백석동1가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100162134/hakruk/20260507132215574_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100162134/gyungruk/20260515135325728_7.PDF"
+      ]
+    }
+  ]
+}

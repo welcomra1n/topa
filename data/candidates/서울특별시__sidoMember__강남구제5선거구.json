@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "강남구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156019",
+      "name": "김숭선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100156019/gicho/thumbnail.100156019.JPG?ver=1999309",
+      "birth": "19720423",
+      "gender": "남",
+      "age": 54,
+      "job": "오루비투자 주식회사 대표자",
+      "edu": [
+        "숭실대학교 경영대학원 석사과정 재학"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(전)현대자동차 말레이시아 판매법인 대표자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6,634만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "226만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100156019/junkwa/20260224165619425_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100156019/byeonguk/20260514204701027_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100156019/byeonguk/20260514204701115_5.PDF"
+      ],
+      "addr": "서울특별시 강남구 삼성로75길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100156019/hakruk/20260514204701396_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100156019/gyungruk/20260514204701475_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162267",
+      "name": "이도희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100162267/gicho/thumbnail.100162267.JPG?ver=2045650",
+      "birth": "19770831",
+      "gender": "여",
+      "age": 48,
+      "job": "강남구의원",
+      "edu": [
+        "이화여자대학교 공과대학 건축학과 졸업"
+      ],
+      "career": [
+        "(현)강남구의회 경제도시위원장",
+        "(전)제8대 강남구의회 행정재경위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "27억 6,701만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 2,713만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 선릉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162267/hakruk/20260515173003405_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162267/gyungruk/20260514204949108_9.PDF"
+      ]
+    }
+  ]
+}

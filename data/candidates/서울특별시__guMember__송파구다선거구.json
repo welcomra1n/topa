@@ -1,0 +1,78 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "송파구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164874",
+      "name": "최옥주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100164874/gicho/thumbnail.100164874.JPG?ver=2115180",
+      "birth": "19621222",
+      "gender": "여",
+      "age": 63,
+      "job": "송파구의회의원",
+      "edu": [
+        "한남대학교 법과대학 법학과 졸업(학사)"
+      ],
+      "career": [
+        "(현)송파구의회 의원",
+        "(현)더불어민주당 서울시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 7,425만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,961만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 백제고분로44길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100164874/hakruk/20260514150905255_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100164874/gyungruk/20260514150905303_2.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100164874/gyungruk/20260514150905377_3.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164796",
+      "name": "전정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100164796/gicho/thumbnail.100164796.JPG?ver=2114453",
+      "birth": "19691113",
+      "gender": "여",
+      "age": 56,
+      "job": "송파구의회의원",
+      "edu": [
+        "한양대학교 공공정책대학원 지방자치학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)송파구의회 재정복지위원회 부위원장",
+        "(현)국민의힘 서울시당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 7,909만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "405만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 백제고분로46길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100164796/hakruk/20260514140122086_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100164796/gyungruk/20260514135649479_11.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100164796/gyungruk/20260514135649568_12.PDF"
+      ]
+    }
+  ]
+}

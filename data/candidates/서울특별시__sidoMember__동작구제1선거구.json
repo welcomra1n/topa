@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "동작구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160710",
+      "name": "김정환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100160710/gicho/thumbnail.100160710.JPG?ver=2027184",
+      "birth": "19600628",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "광운대학교 이과대학 전자계산학과 졸업"
+      ],
+      "career": [
+        "(전) 더불어민주당 서울시당 홍보소통위 부위원장",
+        "(현) 더불어민주당 중앙당 정책위 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "40억 4,928만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,028만원",
+        "체납": "40만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100160710/junkwa/20260326132143187_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100160710/byeonguk/20260515113102788_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100160710/byeonguk/20260515113102870_6.PDF"
+      ],
+      "addr": "서울특별시 동작구 등용로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100160710/hakruk/20260326132143277_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100160710/gyungruk/20260515113942038_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162410",
+      "name": "장순욱",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100162410/gicho/thumbnail.100162410.JPG?ver=2052214",
+      "birth": "19610130",
+      "gender": "남",
+      "age": 65,
+      "job": "동작구의회 의원",
+      "edu": [
+        "삼육대학교 일반대학원 사회복지학과 졸업(사회복지학 박사)"
+      ],
+      "career": [
+        "(현)동작구의회 의원",
+        "(전)서울시립남부장애인종합복지관 관장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "8억 3,135만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,972만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162410/junkwa/20260415165427033_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162410/byeonguk/20260515113153280_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162410/byeonguk/20260515113153347_7.PDF"
+      ],
+      "addr": "서울특별시 동작구 보라매로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162410/hakruk/20260415165427088_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162410/gyungruk/20260515113153587_10.PDF"
+      ]
+    }
+  ]
+}

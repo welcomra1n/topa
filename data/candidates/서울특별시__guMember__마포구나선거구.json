@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "마포구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157882",
+      "name": "배동수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100157882/gicho/thumbnail.100157882.JPG?ver=2009818",
+      "birth": "19651115",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 사범대학 지구과학교육과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 서울시당 노동위원회부위원장",
+        "(전)kt skylife 부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,604만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,339만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100157882/byeonguk/20260514192314959_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100157882/byeonguk/20260514192315046_4.PDF"
+      ],
+      "addr": "서울특별시 마포구 새창로6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100157882/hakruk/20260311144207435_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100157882/gyungruk/20260514192315237_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163119",
+      "name": "김해진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100163119/gicho/thumbnail.100163119.JPG?ver=2096809",
+      "birth": "19850213",
+      "gender": "여",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 컴퓨터공학전공 졸업"
+      ],
+      "career": [
+        "(현)마포초등학교 운영위원회 위원장",
+        "(전)마포초등학교 학부모회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 6,370만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,102만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100163119/junkwa/20260428173743248_1.PDF"
+      ],
+      "addr": "서울특별시 마포구 새창로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100163119/hakruk/20260428173802483_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100163119/gyungruk/20260514192053180_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164994",
+      "name": "김종대",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100164994/gicho/thumbnail.100164994.JPG?ver=2116495",
+      "birth": "19530925",
+      "gender": "남",
+      "age": 72,
+      "job": "(주)무영씨엠건축사무소(부사장)",
+      "edu": [
+        "서울시립대학교 도시과학대학원 건축공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)한국전력공사 수력·원자력건설처 건축과장",
+        "(전)한국건설관리공사 건축본부 건축이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 4,223만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,833만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164994/byeonguk/20260514193120639_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164994/byeonguk/20260514193120709_4.PDF"
+      ],
+      "addr": "서울특별시 마포구 마포대로4다길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164994/hakruk/20260514193120959_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164994/gyungruk/20260514193121040_10.PDF"
+      ]
+    }
+  ]
+}

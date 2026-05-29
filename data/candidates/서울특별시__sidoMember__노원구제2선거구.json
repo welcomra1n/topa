@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "노원구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158104",
+      "name": "오금란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100158104/gicho/thumbnail.100158104.JPG?ver=2011014",
+      "birth": "19651105",
+      "gender": "여",
+      "age": 60,
+      "job": "서울특별시의회 의원",
+      "edu": [
+        "성균관대학교 대학원 화학공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)서울특별시의회 보건복지위원회 부위원장",
+        "(전)노원구의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 4,199만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,894만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 월계로45길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100158104/hakruk/20260514191706103_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100158104/gyungruk/20260514191706195_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154927",
+      "name": "유룻",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100154927/gicho/thumbnail.100154927.JPG?ver=1992423",
+      "birth": "19961115",
+      "gender": "여",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "경기대학교 언론미디어학과 졸업"
+      ],
+      "career": [
+        "(전)경기대학교 서울캠퍼스 총학생회장",
+        "(현)진보당 노원구 공동지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,715만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 동일로186길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100154927/hakruk/20260514191818183_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100154927/gyungruk/20260514191818264_9.PDF"
+      ]
+    }
+  ]
+}

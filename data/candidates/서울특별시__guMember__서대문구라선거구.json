@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서대문구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164219",
+      "name": "이종석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100164219/gicho/thumbnail.100164219.JPG?ver=2111119",
+      "birth": "19730711",
+      "gender": "남",
+      "age": 52,
+      "job": "서대문구의회의원",
+      "edu": [
+        "경원대학교 ( 현 가천대학교) 졸업"
+      ],
+      "career": [
+        "(현)서대문구의회의원",
+        "(현)더불어민주당 서대문구의회 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "4억 7,841만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "133만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100164219/junkwa/20260513180807135_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100164219/byeonguk/20260513180806736_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100164219/byeonguk/20260514191937495_1.PDF"
+      ],
+      "addr": "서울특별시 서대문구 명지길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100164219/hakruk/20260513180807215_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100164219/gyungruk/20260513180807305_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161900",
+      "name": "서호성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100161900/gicho/thumbnail.100161900.JPG?ver=2038562",
+      "birth": "19680314",
+      "gender": "남",
+      "age": 58,
+      "job": "서대문구의회의원",
+      "edu": [
+        "홍익공업전문대학(현 홍익대학교) 건축과 졸업"
+      ],
+      "career": [
+        "(현) 서대문구의회의원",
+        "(전) 나라살림연구소 책임연구원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "968만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "62만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161900/byeonguk/20260513135619990_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161900/byeonguk/20260513135620085_4.PDF"
+      ],
+      "addr": "서울특별시 서대문구 포방터길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161900/hakruk/20260407153141907_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161900/gyungruk/20260513135620339_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165331",
+      "name": "이용준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100165331/gicho/thumbnail.100165331.JPG?ver=2121254",
+      "birth": "19690304",
+      "gender": "남",
+      "age": 57,
+      "job": "연일교통주식회사(마을버스)대표이사",
+      "edu": [
+        "국민대학교 행정대학원 졸업 (행정학 석사)"
+      ],
+      "career": [
+        "(현) 서대문구의회의원",
+        "(전) 홍은2동 주민자치위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "31억 567만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 1,909만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100165331/byeonguk/20260514205132515_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100165331/byeonguk/20260514205132594_5.PDF"
+      ],
+      "addr": "서울특별시 서대문구 모래내로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100165331/hakruk/20260514205132931_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100165331/gyungruk/20260514205133020_11.PDF"
+      ]
+    }
+  ]
+}

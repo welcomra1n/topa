@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "송파구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160725",
+      "name": "김안나",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100160725/gicho/thumbnail.100160725.JPG?ver=2027083",
+      "birth": "19710916",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 청소년교육복지상담학과(2학년 재학중)"
+      ],
+      "career": [
+        "(전)더불어민주당 송파구(을) 지역위원회 사무국장",
+        "(전)배명중학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,201만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 삼학사로8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100160725/hakruk/20260326142931270_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100160725/gyungruk/20260515103106073_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163410",
+      "name": "최상진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100163410/gicho/thumbnail.100163410.JPG?ver=2100834",
+      "birth": "19961008",
+      "gender": "남",
+      "age": 29,
+      "job": "송파구의회의원",
+      "edu": [
+        "한양대학교 교육공학과 졸업"
+      ],
+      "career": [
+        "(현)제9대 송파구의회의원",
+        "(현)국민의힘 송파을 당원협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,014만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "130만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163410/byeonguk/20260514134113570_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163410/byeonguk/20260514134113660_4.PDF"
+      ],
+      "addr": "서울특별시 송파구 백제고분로28길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163410/hakruk/20260504172253479_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163410/gyungruk/20260514134113864_7.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동작구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161451",
+      "name": "박지우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100161451/gicho/thumbnail.100161451.JPG?ver=2034030",
+      "birth": "19700615",
+      "gender": "남",
+      "age": 55,
+      "job": "법인대표",
+      "edu": [
+        "경희사이버대학교 스포츠경영전공(재학중)"
+      ],
+      "career": [
+        "(현) 더불어민주당 동작갑 대외협력위원장",
+        "(전) 더불어민주당 중앙당 종교특위 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "17억 6,051만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 3,645만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161451/junkwa/20260402160913352_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161451/byeonguk/20260515132457445_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161451/byeonguk/20260515132457518_5.PDF"
+      ],
+      "addr": "서울특별시 동작구 여의대방로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161451/hakruk/20260402160913433_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161451/gyungruk/20260515132457869_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162486",
+      "name": "이주현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100162486/gicho/thumbnail.100162486.JPG?ver=2054453",
+      "birth": "19810611",
+      "gender": "남",
+      "age": 44,
+      "job": "동작구의회 의원",
+      "edu": [
+        "세종대학교 관광대학원 관광경영학과 졸업(관광경영학 석사)"
+      ],
+      "career": [
+        "(현) 동작구의회 의원",
+        "(전) 주한카타르대사관 대외협력관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 9,888만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "409만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162486/byeonguk/20260515132836768_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162486/byeonguk/20260515132836796_5.PDF"
+      ],
+      "addr": "서울특별시 동작구 신대방1가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162486/hakruk/20260416155830136_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162486/gyungruk/20260515132836860_6.PDF"
+      ]
+    }
+  ]
+}

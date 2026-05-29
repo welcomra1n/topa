@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중랑구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162094",
+      "name": "박열완",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100162094/gicho/thumbnail.100162094.JPG?ver=2041416",
+      "birth": "19700710",
+      "gender": "남",
+      "age": 55,
+      "job": "중랑구의회 의원",
+      "edu": [
+        "건국대학교 행정대학원 공공정책학과 휴학중(석사과정)"
+      ],
+      "career": [
+        "(현)제9대 중랑구의회 의원",
+        "(현)더불어민주당 전국기초의회의원협의회 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,801만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "50만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162094/byeonguk/20260512214126691_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162094/byeonguk/20260512214126778_5.PDF"
+      ],
+      "addr": "서울특별시 중랑구 면목천로6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162094/hakruk/20260409173021544_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162094/gyungruk/20260512214127137_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162357",
+      "name": "주덕성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100162357/gicho/thumbnail.100162357.JPG?ver=2049492",
+      "birth": "19580423",
+      "gender": "남",
+      "age": 68,
+      "job": "중랑구의회 의원",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현) 중랑구의회 의원",
+        "(현) 중랑구의회 국민의힘 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 172만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "342만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162357/byeonguk/20260513193747882_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162357/byeonguk/20260513193747973_5.PDF"
+      ],
+      "addr": "서울특별시 중랑구 용마산로86길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162357/hakruk/20260414152327149_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162357/gyungruk/20260513193748215_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165074",
+      "name": "최경식",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100165074/gicho/thumbnail.100165074.JPG?ver=2117601",
+      "birth": "19680822",
+      "gender": "남",
+      "age": 57,
+      "job": "자영업",
+      "edu": [
+        "동대문상업고등학교 졸업"
+      ],
+      "career": [
+        "(현)사가정시장 상인회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 750만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "20만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100165074/byeonguk/20260514164646839_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100165074/byeonguk/20260514164646868_4.PDF"
+      ],
+      "addr": "서울특별시 중랑구 용마공원로10가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100165074/hakruk/20260514164647188_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100165074/gyungruk/20260514164647269_9.PDF"
+      ]
+    }
+  ]
+}

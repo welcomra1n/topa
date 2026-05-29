@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영등포구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156373",
+      "name": "김길자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100156373/gicho/thumbnail.100156373.JPG?ver=2001070",
+      "birth": "19630418",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "한성대학교 행정대학원 행정학석사"
+      ],
+      "career": [
+        "(전)제6,7,8대 영등포구의원",
+        "(현)더불어민주당영등포구(갑) 교육연수위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,866만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,791만원",
+        "체납": "31만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 영등포구 영신로57길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100156373/hakruk/20260226142926630_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100156373/gyungruk/20260513214124943_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163407",
+      "name": "이규선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100163407/gicho/thumbnail.100163407.JPG?ver=2100671",
+      "birth": "19630822",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "경남대학교 공과대학 요업공학과 졸업"
+      ],
+      "career": [
+        "(현)영등포구의원",
+        "(전)국민의힘 서울특별시당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "25억 8,828만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,528만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163407/junkwa/20260504161220294_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163407/byeonguk/20260513212952467_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163407/byeonguk/20260513212952639_2.PDF"
+      ],
+      "addr": "서울특별시 영등포구 당산로41길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163407/hakruk/20260504161220315_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163407/gyungruk/20260513212952810_5.PDF"
+      ]
+    }
+  ]
+}

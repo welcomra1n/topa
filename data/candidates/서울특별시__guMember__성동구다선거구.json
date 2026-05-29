@@ -1,0 +1,240 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성동구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165041",
+      "name": "오천수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100165041/gicho/thumbnail.100165041.JPG?ver=2119159",
+      "birth": "19551023",
+      "gender": "남",
+      "age": 70,
+      "job": "정당인",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(전)제8대 성동구의회의원",
+        "(현)제9대 성동구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 5,720만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "736만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100165041/junkwa/20260514203132534_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100165041/byeonguk/20260514203132165_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100165041/byeonguk/20260514203132181_5.PDF"
+      ],
+      "addr": "서울특별시 성동구 용답29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100165041/hakruk/20260514203132620_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100165041/gyungruk/20260514203132661_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162936",
+      "name": "이영심",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100162936/gicho/thumbnail.100162936.JPG?ver=2077441",
+      "birth": "19601103",
+      "gender": "여",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "성화대학 아동복지계열 사회복지전공 졸업"
+      ],
+      "career": [
+        "(전)성동구 여성단체연합회 회장",
+        "(현)성동구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 9,064만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,676만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성동구 마조로14가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162936/hakruk/20260424175400126_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162936/gyungruk/20260515172520184_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163596",
+      "name": "이재혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100163596/gicho/thumbnail.100163596.JPG?ver=2103399",
+      "birth": "19901121",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "명지대학교 산업경영공학과 재적(2009.03.~2018.02.)"
+      ],
+      "career": [
+        "(현)국민의힘 중구성동구갑 당원협의회 사무차장",
+        "(현)성동구 제7기 주민참여예산위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,704만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "41만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163596/byeonguk/20260515172907498_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163596/byeonguk/20260515172907576_4.PDF"
+      ],
+      "addr": "서울특별시 성동구 성덕정길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163596/hakruk/20260507150516446_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163596/gyungruk/20260515172907845_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162673",
+      "name": "박영희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100162673/gicho/thumbnail.100162673.JPG?ver=2065047",
+      "birth": "19540820",
+      "gender": "여",
+      "age": 71,
+      "job": "한양상사 대표",
+      "edu": [
+        "삼육보건대학교 사회복지전문학사"
+      ],
+      "career": [
+        "(전)제8대 성동구의회의원",
+        "(현)제9대 성동구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 899만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,363만원",
+        "체납": "17만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성동구 광나루로9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162673/hakruk/20260421111752155_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162673/gyungruk/20260515172628397_3.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100157902",
+      "name": "오상균",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100157902/gicho/thumbnail.100157902.JPG?ver=2012327",
+      "birth": "19671015",
+      "gender": "남",
+      "age": 58,
+      "job": "변리사",
+      "edu": [
+        "홍익대학교 전자계산학과 졸업"
+      ],
+      "career": [
+        "(전)정보통신부 서기관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 8,880만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5,989만원",
+        "체납": "121만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100157902/junkwa/20260316113949041_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100157902/byeonguk/20260515173657514_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100157902/byeonguk/20260515173657606_4.PDF"
+      ],
+      "addr": "서울특별시 성동구 천호대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100157902/hakruk/20260316113949204_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100157902/gyungruk/20260515173657915_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155562",
+      "name": "강병찬",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100155562/gicho/thumbnail.100155562.JPG?ver=1996614",
+      "birth": "19821219",
+      "gender": "남",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "광운대학교 전자물리학과 제적(2001.3.~2007.7.)"
+      ],
+      "career": [
+        "(현)진보당 성동구광진구위원회 공동위원장",
+        "(현)성동주민대회조직위원회 공동조직위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "1억 3,595만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "87만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100155562/junkwa/20260223160653385_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100155562/byeonguk/20260514185542193_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100155562/byeonguk/20260514185542274_4.PDF"
+      ],
+      "addr": "서울특별시 성동구 용답15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100155562/hakruk/20260223160739331_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100155562/gyungruk/20260515174215545_4.PDF"
+      ]
+    }
+  ]
+}

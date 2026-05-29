@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서대문구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158582",
+      "name": "김덕현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100158582/gicho/thumbnail.100158582.JPG?ver=2013715",
+      "birth": "19630215",
+      "gender": "남",
+      "age": 63,
+      "job": "서대문구의회의원",
+      "edu": [
+        "고려사이버대학교 청소년학과 졸업 청소년학(문학사)"
+      ],
+      "career": [
+        "(현)서대문구의회 제9대 후반기 의회운영위원장",
+        "(전)서대문구의회 제9대 전반기 행정복지위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 9,188만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,015만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100158582/byeonguk/20260513140226999_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100158582/byeonguk/20260513140227083_5.PDF"
+      ],
+      "addr": "서울특별시 서대문구 통일로37나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100158582/hakruk/20260317150144766_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100158582/gyungruk/20260513140227430_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156272",
+      "name": "전승찬",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100156272/gicho/thumbnail.100156272.JPG?ver=2000352",
+      "birth": "19801129",
+      "gender": "남",
+      "age": 45,
+      "job": "공인중개사",
+      "edu": [
+        "건국대학교 일반대학원 법학과 석사과정 수료"
+      ],
+      "career": [
+        "(현) 해군사관후보생장교중앙회 조직국장",
+        "(현) 민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "327만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156272/byeonguk/20260512094527321_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156272/byeonguk/20260512094527412_4.PDF"
+      ],
+      "addr": "서울특별시 서대문구 성산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156272/hakruk/20260225172023338_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156272/gyungruk/20260512094527680_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155751",
+      "name": "최은정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100155751/gicho/thumbnail.100155751.JPG?ver=1997354",
+      "birth": "19880609",
+      "gender": "여",
+      "age": 37,
+      "job": "변호사",
+      "edu": [
+        "강원대학교 법학전문대학원 법학과 졸업(법학석사)"
+      ],
+      "career": [
+        "(현) 법무법인 송담 변호사",
+        "(현) 국민의힘 서대문갑 차세대여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 709만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,758만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 연희로12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100155751/hakruk/20260223171149022_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100155751/gyungruk/20260512161827338_11.PDF"
+      ]
+    }
+  ]
+}

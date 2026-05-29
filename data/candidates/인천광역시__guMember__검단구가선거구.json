@@ -1,0 +1,158 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "검단구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162698",
+      "name": "김남원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2814/Hb100162698/gicho/thumbnail.100162698.JPG?ver=2066074",
+      "birth": "19710814",
+      "gender": "남",
+      "age": 54,
+      "job": "인천 서구의회 의원",
+      "edu": [
+        "정석항공공업고등학교 졸업"
+      ],
+      "career": [
+        "(현) 인천 서구의회 의원",
+        "(현) 더불어민주당 인천시당 소상공인위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 1,855만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "171만원",
+        "체납": "133만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162698/byeonguk/20260516134209607_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162698/byeonguk/20260516134209715_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162698/hakruk/20260511121635724_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162698/gyungruk/20260516134210071_9.PDF"
+      ],
+      "addr": "인천광역시 서구 봉수대로1440번길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157161",
+      "name": "이현주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2814/Hb100157161/gicho/thumbnail.100157161.JPG?ver=2005345",
+      "birth": "19740703",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "인하대학교 정책대학원 사회복지학과 재학중 (석사과정)"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 다문화위원회 부위원장",
+        "(현)더불어민주당 인천시당 여성위원회 여성정책특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,082만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,280만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100157161/hakruk/20260516135321018_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100157161/gyungruk/20260516135321120_10.PDF"
+      ],
+      "addr": "인천광역시 서구 검단로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162300",
+      "name": "홍순서",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2814/Hb100162300/gicho/thumbnail.100162300.JPG?ver=2046399",
+      "birth": "19740215",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "인하대학교 정책대학원 행정학 석사"
+      ],
+      "career": [
+        "(현)국민의힘 인천 서구의회 원내대표",
+        "(현)국민의힘 인천 서구병 당협위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 4,215만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "736만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162300/byeonguk/20260516135535061_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162300/byeonguk/20260516135535144_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162300/hakruk/20260507155455739_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162300/gyungruk/20260516135535472_10.PDF"
+      ],
+      "addr": "인천광역시 서구 완정로64번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162200",
+      "name": "박용갑",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2814/Hb100162200/gicho/thumbnail.100162200.JPG?ver=2043370",
+      "birth": "19640615",
+      "gender": "남",
+      "age": 61,
+      "job": "서구의회의원",
+      "edu": [
+        "명지대학교 물리학과 졸업"
+      ],
+      "career": [
+        "(현) 서구의회 부의장",
+        "(현) 인천지방법원 조정위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "43억 1,221만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 50만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162200/byeonguk/20260516135708969_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162200/byeonguk/20260516135709069_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162200/hakruk/20260511184014206_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162200/gyungruk/20260516135709437_10.PDF"
+      ],
+      "addr": "인천광역시 서구 서곶로"
+    }
+  ]
+}

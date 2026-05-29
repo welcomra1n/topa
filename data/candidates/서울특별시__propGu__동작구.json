@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "동작구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165812",
+      "name": "양정화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100165812/gicho/thumbnail.100165812.JPG?ver=2129084",
+      "birth": "19930513",
+      "gender": "여",
+      "age": 33,
+      "job": "프로골퍼(프리랜서)",
+      "edu": [
+        "국민대학교 건강관리학 석사 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 전국소상공인위원회 부위원장",
+        "(현) 한국여자프로 골프협회정회원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 611만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 1,689만원",
+        "체납": "14만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동작구 장승배기로11가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100165812/hakruk/20260516174547693_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100165812/gyungruk/20260516174547783_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165814",
+      "name": "김정심",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100165814/gicho/thumbnail.100165814.JPG?ver=2129087",
+      "birth": "19580408",
+      "gender": "여",
+      "age": 68,
+      "job": "부동산임대업",
+      "edu": [
+        "숭실사이버대학교 부동산학과 4학년 재학"
+      ],
+      "career": [
+        "(현) 더불어민주당 동작구 (갑) 지역위원회 여성위원회 위원장",
+        "(현) 더불어민주당 대외협력위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 8,378만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,457만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동작구 장승배기로27길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100165814/hakruk/20260516174815332_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100165814/gyungruk/20260516174815423_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165858",
+      "name": "나주영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100165858/gicho/thumbnail.100165858.JPG?ver=2129316",
+      "birth": "19870407",
+      "gender": "여",
+      "age": 39,
+      "job": "콘텐츠 제작 PD",
+      "edu": [
+        "계원디자인예술대학 멀티미디어디자인학과 졸업"
+      ],
+      "career": [
+        "(현) 젬포유컴퍼니(주) 콘텐츠 제작 PD",
+        "(현) 서부여성발전센터 콘텐츠 강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "151만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동작구 성대로37길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100165858/hakruk/20260516174946423_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100165858/gyungruk/20260516174946513_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165807",
+      "name": "김영림",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100165807/gicho/thumbnail.100165807.JPG?ver=2129349",
+      "birth": "19740202",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 국제학대학원 글로벌사회적경제학과 박사과정 수료"
+      ],
+      "career": [
+        "(현) 마을발전소 사회적협동조합 활동가",
+        "(전) 제9대 동작구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 2,497만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "201만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동작구 상도로37길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100165807/hakruk/20260516175313403_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100165807/gyungruk/20260516175313493_9.PDF"
+      ]
+    }
+  ]
+}

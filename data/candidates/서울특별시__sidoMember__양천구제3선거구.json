@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "양천구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155059",
+      "name": "이광희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100155059/gicho/thumbnail.100155059.JPEG?ver=1993027",
+      "birth": "19951215",
+      "gender": "남",
+      "age": 30,
+      "job": "정당인",
+      "edu": [
+        "서강대학교 공공정책대학원 국제관계통상외교학과 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(전)국정기획위원회 정치행정분과 행정위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,200만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "70만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100155059/byeonguk/20260514211330904_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100155059/byeonguk/20260514211330989_4.PDF"
+      ],
+      "addr": "서울특별시 양천구 월정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100155059/hakruk/20260220161130624_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100155059/gyungruk/20260514211331255_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162552",
+      "name": "주광호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100162552/gicho/thumbnail.100162552.JPG?ver=2057428",
+      "birth": "19821124",
+      "gender": "남",
+      "age": 43,
+      "job": "21세기컴퓨터 대표",
+      "edu": [
+        "안양과학대학(현 연성대학교) 졸업"
+      ],
+      "career": [
+        "(현)신월4동 새마을지도자협의회 위원",
+        "(전)신월4동 주민자치회 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 460만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "195만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162552/byeonguk/20260514211404540_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162552/byeonguk/20260514211404633_4.PDF"
+      ],
+      "addr": "서울특별시 양천구 오목로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162552/hakruk/20260417162821876_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162552/gyungruk/20260514211404830_7.PDF"
+      ]
+    }
+  ]
+}

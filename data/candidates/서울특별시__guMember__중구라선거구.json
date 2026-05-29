@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157325",
+      "name": "김득천",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100157325/gicho/thumbnail.100157325.JPG?ver=2006427",
+      "birth": "19630718",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 법무대학원 법학과 졸업(법학석사)"
+      ],
+      "career": [
+        "(전)새정치민주연합 중구성동을 지역위원회 노동위원장",
+        "(현)더불어민주당 중구성동을 을지키는민생실천위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 9,015만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,165만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100157325/byeonguk/20260513113909245_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100157325/byeonguk/20260513113909336_4.PDF"
+      ],
+      "addr": "서울특별시 중구 다산로44길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100157325/hakruk/20260306110536970_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100157325/gyungruk/20260513113909705_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157439",
+      "name": "양찬현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100157439/gicho/thumbnail.100157439.JPG?ver=2007018",
+      "birth": "19650701",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)중구의회 의원",
+        "(전)중구의회 복지건설위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,367만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "361만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100157439/byeonguk/20260512165813035_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100157439/byeonguk/20260512165813126_5.PDF"
+      ],
+      "addr": "서울특별시 중구 동호로8나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100157439/hakruk/20260306181409260_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100157439/gyungruk/20260512165813487_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162152",
+      "name": "최윤성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100162152/gicho/thumbnail.100162152.JPG?ver=2043034",
+      "birth": "19700807",
+      "gender": "남",
+      "age": 55,
+      "job": "부동산임대업",
+      "edu": [
+        "강원대학교 대학원 제지공학과 수료(박사과정)"
+      ],
+      "career": [
+        "(전)서울특별시 중구청장 비서실장",
+        "(전)국회의원실 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 5,923만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,373만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162152/junkwa/20260410164336912_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162152/byeonguk/20260514125526463_19.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162152/byeonguk/20260514125526559_20.PDF"
+      ],
+      "addr": "서울특별시 중구 동호로15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162152/hakruk/20260410164337001_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162152/gyungruk/20260514125526892_24.PDF"
+      ]
+    }
+  ]
+}

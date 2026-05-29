@@ -1,0 +1,121 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성북구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154717",
+      "name": "김세운",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100154717/gicho/thumbnail.100154717.JPG?ver=1992363",
+      "birth": "19701019",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 일반대학원 건축공학과 졸업(공학박사)"
+      ],
+      "career": [
+        "(전) 성북구의회 행정기획위원장",
+        "(현) 더불어민주당 성북을 지역위원회 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 1,170만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,155만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100154717/byeonguk/20260515105424156_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100154717/byeonguk/20260515105424247_5.PDF"
+      ],
+      "addr": "서울특별시 성북구 월곡로14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100154717/hakruk/20260508135915612_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100154717/gyungruk/20260515105424603_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100154717/gyungruk/20260515105424677_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162093",
+      "name": "이인순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100162093/gicho/thumbnail.100162093.JPG?ver=2041423",
+      "birth": "19611120",
+      "gender": "여",
+      "age": 64,
+      "job": "성북구의회의원",
+      "edu": [
+        "한성대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)목자어린이집 원장",
+        "(현)성북구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,721만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "331만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 오패산로3가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162093/hakruk/20260508140314064_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162093/gyungruk/20260515105628668_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162093/gyungruk/20260515105628756_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164899",
+      "name": "이동호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100164899/gicho/thumbnail.100164899.JPG?ver=2115471",
+      "birth": "19931130",
+      "gender": "남",
+      "age": 32,
+      "job": "프리랜서",
+      "edu": [
+        "국민대학교 경영정보학부 졸업"
+      ],
+      "career": [
+        "(현) 서울시 지속가능발전위원회 위원",
+        "(현) 서울시 녹색서울시민위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,805만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "31만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100164899/byeonguk/20260515110036870_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100164899/byeonguk/20260515110036961_4.PDF"
+      ],
+      "addr": "서울특별시 성북구 화랑로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100164899/hakruk/20260515110037220_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100164899/gyungruk/20260515110037281_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155914",
+      "name": "김영상",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100155914/gicho/thumbnail.100155914.JPG?ver=1998616",
+      "birth": "19800726",
+      "gender": "남",
+      "age": 45,
+      "job": "검단보람요양보호사교육원 대표",
+      "edu": [
+        "독일 뒤스부르크에센대학교 전산역학(이학석사) (2008.9~2013.2)"
+      ],
+      "career": [
+        "(현)더불어민주당 인천 서구(갑) 청년위원회 부위원장",
+        "(현)검단보람요양보호사교육원 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,919만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,078만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100155914/byeonguk/20260515160432065_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100155914/byeonguk/20260515160432138_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100155914/hakruk/20260224133538853_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100155914/gyungruk/20260515160432457_9.PDF"
+      ],
+      "addr": "인천광역시 서구 장고개로287번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161221",
+      "name": "이용창",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100161221/gicho/thumbnail.100161221.JPG?ver=2031043",
+      "birth": "19790427",
+      "gender": "남",
+      "age": 47,
+      "job": "인천광역시의회의원",
+      "edu": [
+        "인하대학교 산업경영학과 졸업 (산업경영학전공)"
+      ],
+      "career": [
+        "(현) 제9대 인천광역시의회의원",
+        "(전) 제7대 서구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 4,710만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,872만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161221/junkwa/20260331135614931_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161221/byeonguk/20260515160514541_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161221/byeonguk/20260515160514606_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161221/hakruk/20260331135615042_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161221/gyungruk/20260515160515004_10.PDF"
+      ],
+      "addr": "인천광역시 서구 가정로152번길"
+    }
+  ]
+}

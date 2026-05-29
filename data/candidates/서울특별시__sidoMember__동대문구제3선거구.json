@@ -1,0 +1,119 @@
+{
+  "electionType": "시·도의원",
+  "district": "동대문구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157358",
+      "name": "이의안",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100157358/gicho/thumbnail.100157358.JPG?ver=2162365",
+      "birth": "19590809",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 공공대학원 정책학과(행정학석사)"
+      ],
+      "career": [
+        "(전)동대문구의회의원(7,8대)",
+        "(전)더불어민주당 동대문(을)지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "34억 3,488만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,642만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동대문구 고미술로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100157358/hakruk/20260306135612524_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100157358/gyungruk/20260512161756304_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160848",
+      "name": "남궁역",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100160848/gicho/thumbnail.100160848.JPG?ver=2028109",
+      "birth": "19550522",
+      "gender": "남",
+      "age": 71,
+      "job": "서울특별시의회 의원",
+      "edu": [
+        "경희사이버대학교 관광레저경영학과 졸업(관광학사)"
+      ],
+      "career": [
+        "(현)제11대 서울특별시의회 의원",
+        "(전)제5대, 제6대, 제8대 동대문구의회 3선의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "31억 5,831만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,090만원",
+        "체납": "없음",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100160848/byeonguk/20260513190510120_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100160848/byeonguk/20260513190510174_5.PDF"
+      ],
+      "addr": "서울특별시 동대문구 전농로23길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100160848/hakruk/20260327114455430_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100160848/gyungruk/20260513190510431_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161500",
+      "name": "박종진",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100161500/gicho/thumbnail.100161500.JPG?ver=2034439",
+      "birth": "19911111",
+      "gender": "남",
+      "age": 34,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 정책과학대학 정책학과 졸업"
+      ],
+      "career": [
+        "(전)2015년 한양대학교 총학생회장",
+        "(현)진보당 동대문구 달빛어린이병원 추진 공동본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,902만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161500/byeonguk/20260511183422281_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161500/byeonguk/20260511183422365_4.PDF"
+      ],
+      "addr": "서울특별시 동대문구 왕산로16나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161500/hakruk/20260402155333921_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161500/gyungruk/20260511183422615_7.PDF"
+      ]
+    }
+  ]
+}

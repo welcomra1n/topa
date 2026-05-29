@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "은평구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160788",
+      "name": "구미선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100160788/gicho/thumbnail.100160788.JPG?ver=2114590",
+      "birth": "19720105",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "서울 배성여자상업고등학교 졸업(현 서일문화예술 고등학교)"
+      ],
+      "career": [
+        "(전)더불어민주당 서울특별시당 사회적경제 특별위원회 위원장",
+        "(전)더불어민주당 서울특별시당 은평을 지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,000만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,678만원",
+        "체납": "3억 4,216만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 은평구 통일로89길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160788/hakruk/20260326164522159_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160788/gyungruk/20260515101543933_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162668",
+      "name": "권인경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100162668/gicho/thumbnail.100162668.JPG?ver=2064861",
+      "birth": "19641215",
+      "gender": "여",
+      "age": 61,
+      "job": "은평구의회의원",
+      "edu": [
+        "국민대학교 정치대학원 정치학석사"
+      ],
+      "career": [
+        "(현)은평구의회의원",
+        "(전)은평구의회 제8대 후반기, 제9대 전반기 행정복지위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 2,412만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,600만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 은평구 서오릉로24길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162668/hakruk/20260421103932647_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162668/gyungruk/20260515101846422_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160831",
+      "name": "황호진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100160831/gicho/thumbnail.100160831.JPG?ver=2113864",
+      "birth": "19891119",
+      "gender": "남",
+      "age": 36,
+      "job": "방송인",
+      "edu": [
+        "고등학교 졸업학력 검정고시 합격"
+      ],
+      "career": [
+        "(전)자유한국당 기초의원 후보 사무장",
+        "(현)KBS 청주총국 춘천총국 SBS TV조선 MBN 출신 방송인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 349만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "626만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160831/byeonguk/20260515102100239_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160831/byeonguk/20260515102100335_4.PDF"
+      ],
+      "addr": "서울특별시 은평구 갈현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160831/hakruk/20260326183729971_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160831/gyungruk/20260515102100568_7.PDF"
+      ]
+    }
+  ]
+}

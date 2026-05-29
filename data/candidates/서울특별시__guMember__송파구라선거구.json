@@ -1,0 +1,158 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "송파구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164083",
+      "name": "박성희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100164083/gicho/thumbnail.100164083.JPG?ver=2116929",
+      "birth": "19570712",
+      "gender": "남",
+      "age": 68,
+      "job": "송파구의회 의원",
+      "edu": [
+        "서울과학기술대학교 융합사회학부 문화예술전공 졸업(미술학사)"
+      ],
+      "career": [
+        "(현)서울특별시 송파구의회 의원",
+        "(전)더불어민주당 송파(을) 지역위원회 지역위원장 직무대행"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 4,435만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,826만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100164083/byeonguk/20260514152641506_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100164083/byeonguk/20260514152641586_6.PDF"
+      ],
+      "addr": "서울특별시 송파구 가락로11길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100164083/hakruk/20260514153453159_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100164083/gyungruk/20260514153453229_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163367",
+      "name": "배신정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100163367/gicho/thumbnail.100163367.JPG?ver=2100561",
+      "birth": "19750107",
+      "gender": "여",
+      "age": 51,
+      "job": "송파구의회의원",
+      "edu": [
+        "숙명여자대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현)송파구의회의원",
+        "(전)국회의원 비서관(5급상당)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 5,309만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,058만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 올림픽로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163367/hakruk/20260504164509991_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163367/gyungruk/20260515112022951_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163097",
+      "name": "손병화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100163097/gicho/thumbnail.100163097.JPG?ver=2097971",
+      "birth": "19681215",
+      "gender": "남",
+      "age": 57,
+      "job": "송파구의회 의원",
+      "edu": [
+        "국민대학교 정치대학원 졸업 (정치학 석사)"
+      ],
+      "career": [
+        "(현)송파구의회 의원",
+        "(현)송파구의회 행정교육위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 8,238만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,010만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163097/junkwa/20260429155706076_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163097/byeonguk/20260515103809309_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163097/byeonguk/20260515103809399_5.PDF"
+      ],
+      "addr": "서울특별시 송파구 삼학사로6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163097/hakruk/20260429155706169_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163097/gyungruk/20260515103809679_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163097/gyungruk/20260515103809767_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161747",
+      "name": "유미현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100161747/gicho/thumbnail.100161747.JPG?ver=2038355",
+      "birth": "19620416",
+      "gender": "여",
+      "age": 64,
+      "job": "(주)경원 감사",
+      "edu": [
+        "한양대학교 공공정책대학원 지방자치학과 졸업 (행정학 석사)"
+      ],
+      "career": [
+        "(현)국민의힘 서울시당 부위원장",
+        "(전)대통령직속 민주평통 상임위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "35억 2,300만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,241만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 백제고분로40길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161747/hakruk/20260407141438096_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161747/gyungruk/20260515115839024_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "구로구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162597",
+      "name": "박칠성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100162597/gicho/thumbnail.100162597.JPG?ver=2061248",
+      "birth": "19600624",
+      "gender": "남",
+      "age": 65,
+      "job": "서울시의회의원",
+      "edu": [
+        "경기대학교 정치전문대학원 (정치학 석사) 졸업"
+      ],
+      "career": [
+        "(현)서울시의회의원",
+        "(전)구로구의회 8대 전반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "10억 3,287만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4,510만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162597/junkwa/20260420134920760_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162597/byeonguk/20260513205659887_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162597/byeonguk/20260513205659981_7.PDF"
+      ],
+      "addr": "서울특별시 구로구 구일로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162597/hakruk/20260420134920848_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162597/gyungruk/20260513205700356_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162450",
+      "name": "정성호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100162450/gicho/thumbnail.100162450.JPG?ver=2053575",
+      "birth": "19690209",
+      "gender": "남",
+      "age": 57,
+      "job": "미국본사 ONIX SYSTEM USA INC 대표",
+      "edu": [
+        "예산고등학교 졸업"
+      ],
+      "career": [
+        "(현)오닉스시스템(주) 대표",
+        "(전)오닉스타워(오닉스지식산업센터)시행사 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 2,150만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "862만원",
+        "체납": "951만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162450/junkwa/20260416101457543_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162450/byeonguk/20260513210126021_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162450/byeonguk/20260513210126111_5.PDF"
+      ],
+      "addr": "서울특별시 관악구 관악로40길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162450/hakruk/20260416101457595_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162450/gyungruk/20260513210126459_9.PDF"
+      ]
+    }
+  ]
+}

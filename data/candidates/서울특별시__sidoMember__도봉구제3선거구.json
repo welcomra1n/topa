@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "도봉구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154485",
+      "name": "유기훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100154485/gicho/thumbnail.100154485.JPEG?ver=2116323",
+      "birth": "19701230",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 대학원 의회학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)제7·8대 도봉구의원(8대후반기 행정기획위원장)",
+        "(전)보좌관(국회의원 오기형의원실)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 8,895만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "794만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 도봉구 방학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100154485/hakruk/20260220120141037_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100154485/gyungruk/20260515131805044_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156438",
+      "name": "박석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100156438/gicho/thumbnail.100156438.JPG?ver=2123105",
+      "birth": "19610616",
+      "gender": "남",
+      "age": 64,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "한양대학교 행정·자치대학원 졸업(지방자치학석사)"
+      ],
+      "career": [
+        "(현)서울특별시의회 주택공간위원회 위원",
+        "(전)대통령소속 지방이양추진위원회 실무위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "16억 8,903만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,208만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100156438/junkwa/20260226154518046_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100156438/byeonguk/20260515133220758_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100156438/byeonguk/20260515133220855_4.PDF"
+      ],
+      "addr": "서울특별시 도봉구 방학로15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100156438/hakruk/20260226154518211_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100156438/gyungruk/20260515133221111_7.PDF"
+      ]
+    }
+  ]
+}

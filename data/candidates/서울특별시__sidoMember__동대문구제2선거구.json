@@ -1,0 +1,119 @@
+{
+  "electionType": "시·도의원",
+  "district": "동대문구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154143",
+      "name": "오중석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100154143/gicho/thumbnail.100154143.JPG?ver=1993699",
+      "birth": "19780723",
+      "gender": "남",
+      "age": 47,
+      "job": "한국공인노무사",
+      "edu": [
+        "경희대학교 법학부 졸업"
+      ],
+      "career": [
+        "(전)제7대 동대문구의회 의원",
+        "(전)제10대 서울특별시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,943만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,215만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100154143/byeonguk/20260512204504481_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100154143/byeonguk/20260512204504568_4.PDF"
+      ],
+      "addr": "서울특별시 동대문구 망우로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100154143/hakruk/20260220160613928_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100154143/gyungruk/20260512204504899_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161593",
+      "name": "심미경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100161593/gicho/thumbnail.100161593.JPG?ver=2035543",
+      "birth": "19680916",
+      "gender": "여",
+      "age": 57,
+      "job": "서울시의원",
+      "edu": [
+        "서울여자대학교 일반대학원 사회복지학박사"
+      ],
+      "career": [
+        "(현)서울시의원",
+        "(전)동서울대학교 사회복지학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 8,257만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,806만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동대문구 망우로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161593/hakruk/20260403143244049_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161593/gyungruk/20260514092146993_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161748",
+      "name": "이승효",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100161748/gicho/thumbnail.100161748.JPG?ver=2037267",
+      "birth": "19811028",
+      "gender": "남",
+      "age": 44,
+      "job": "노동자",
+      "edu": [
+        "동국대학교 사범대학 국어교육과 졸업"
+      ],
+      "career": [
+        "(현)진보당 동대문구 달빛어린이병원 추진 공동본부장",
+        "(전)동국대학교 총학생회 부총학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,700만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161748/byeonguk/20260515144810457_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161748/byeonguk/20260515144810538_4.PDF"
+      ],
+      "addr": "서울특별시 동대문구 한천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161748/hakruk/20260406150920440_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161748/gyungruk/20260515144810716_7.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "노원구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164582",
+      "name": "원동민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100164582/gicho/thumbnail.100164582.JPG?ver=2126175",
+      "birth": "19810311",
+      "gender": "여",
+      "age": 45,
+      "job": "사회복지사",
+      "edu": [
+        "성균관대학교 사회복지대학원 사회복지학석사 졸업"
+      ],
+      "career": [
+        "(전) 중계종합사회복지관 부장(2005.6.1~2026.2.28)",
+        "(현) 노원(을) 지역위원회 중계4동 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 4,720만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,827만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 덕릉로76길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100164582/hakruk/20260514191722466_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100164582/gyungruk/20260514191722565_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160631",
+      "name": "이은경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100160631/gicho/thumbnail.100160631.JPG?ver=2025928",
+      "birth": "19720209",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "군산중앙여자고등학교 졸업"
+      ],
+      "career": [
+        "(현)노원(을)지역위원회 공동여성위원장",
+        "(현)노원구 청소년지도협의회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 5,106만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "841만원",
+        "체납": "21만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 덕릉로79길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160631/hakruk/20260514191930710_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160631/gyungruk/20260514191930788_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161552",
+      "name": "김우일",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100161552/gicho/thumbnail.100161552.JPG?ver=2035157",
+      "birth": "19670622",
+      "gender": "남",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "서울 디지털 대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)노원구 의원",
+        "(전)한나라당 서울시당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 8,572만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "407만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100161552/junkwa/20260514191415961_10.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100161552/byeonguk/20260514191415586_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100161552/byeonguk/20260514191415676_7.PDF"
+      ],
+      "addr": "서울특별시 노원구 한글비석로14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100161552/hakruk/20260514191416050_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100161552/gyungruk/20260514191416137_12.PDF"
+      ]
+    }
+  ]
+}

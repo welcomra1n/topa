@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동대문구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161430",
+      "name": "손세영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100161430/gicho/thumbnail.100161430.JPG?ver=2033453",
+      "birth": "19770903",
+      "gender": "여",
+      "age": 48,
+      "job": "동대문구의회의원",
+      "edu": [
+        "한국외국어대학교 정치행정언론대학원 공공감사·정책학과 석사학위과정 수료"
+      ],
+      "career": [
+        "(현)동대문구의회 의원",
+        "(전)동대문구의회 행정기획위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 2,963만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "109만원",
+        "체납": "110만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동대문구 정릉천동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161430/hakruk/20260401180154107_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161430/gyungruk/20260513162632275_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159137",
+      "name": "강수연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100159137/gicho/thumbnail.100159137.JPG?ver=2015993",
+      "birth": "19830728",
+      "gender": "여",
+      "age": 42,
+      "job": "선플재단 커뮤니케이션 실장",
+      "edu": [
+        "고려대학교 일반대학원 영어교육학 석사"
+      ],
+      "career": [
+        "(전)성일중학교 영어교사",
+        "(전)한양중학교 영어회화전문강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 5,069만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 99만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동대문구 약령시로21길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100159137/hakruk/20260320133116241_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100159137/gyungruk/20260513185530582_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161172",
+      "name": "한지엽",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100161172/gicho/thumbnail.100161172.JPG?ver=2030376",
+      "birth": "19580819",
+      "gender": "남",
+      "age": 67,
+      "job": "동대문구의회 의원",
+      "edu": [
+        "동국대학교 대학원 행정학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)동대문구의회 복지건설위원회 위원장",
+        "(전)제17대 대통령직 인수위원회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "14억 6,757만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,590만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161172/junkwa/20260330175839472_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161172/byeonguk/20260513213221590_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161172/byeonguk/20260513213221678_6.PDF"
+      ],
+      "addr": "서울특별시 동대문구 약령시로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161172/hakruk/20260330175839558_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161172/gyungruk/20260513213221868_9.PDF"
+      ]
+    }
+  ]
+}

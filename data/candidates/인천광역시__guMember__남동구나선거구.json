@@ -1,0 +1,196 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남동구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155295",
+      "name": "이철상",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100155295/gicho/thumbnail.100155295.JPG?ver=2120386",
+      "birth": "19740503",
+      "gender": "남",
+      "age": 52,
+      "job": "남동구의회의원",
+      "edu": [
+        "청운대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)남동구의회의원",
+        "(현)남동구의회 더불어민주당 후반기원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 82만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "815만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155295/byeonguk/20260514132244614_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155295/byeonguk/20260514132244652_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155295/hakruk/20260508093110195_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155295/gyungruk/20260514132245088_10.PDF"
+      ],
+      "addr": "인천광역시 남동구 포구로"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155605",
+      "name": "이학정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100155605/gicho/thumbnail.100155605.JPG?ver=1997379",
+      "birth": "19791211",
+      "gender": "남",
+      "age": 46,
+      "job": "연구원",
+      "edu": [
+        "서울대학교 대학원 의과학과 박사수료"
+      ],
+      "career": [
+        "(현) 더불어민주당 남동갑 소상공인위원장",
+        "(전) 서울대학교 의학연구원 연구원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,427만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "348만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155605/byeonguk/20260512155123593_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155605/byeonguk/20260512155123677_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155605/hakruk/20260508093155236_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155605/gyungruk/20260512155123947_7.PDF"
+      ],
+      "addr": "인천광역시 남동구 용천로4번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154309",
+      "name": "최연선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100154309/gicho/thumbnail.100154309.JPG?ver=1997976",
+      "birth": "19850607",
+      "gender": "여",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "청운대학교 뷰티산업학과 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 인천광역시당 대변인",
+        "(전)국민의힘 인천광역시당 차세대여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 744만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "932만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154309/hakruk/20260508093402257_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154309/gyungruk/20260513173456440_9.PDF"
+      ],
+      "addr": "인천광역시 남동구 논고개로68번길"
+    },
+    {
+      "num": 3,
+      "cnddtId": "100163960",
+      "name": "오진희",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100163960/gicho/thumbnail.100163960.JPG?ver=2108820",
+      "birth": "19731223",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 정책대학원 정치외교학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전)일본 商事 해외영업부 15년 근무",
+        "(현)조국혁신당 인천광역시당 성평등위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,949만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "179만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100163960/hakruk/20260512174012956_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100163960/gyungruk/20260514162733180_7.PDF"
+      ],
+      "addr": "인천광역시 남동구 장아산로"
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154311",
+      "name": "용혜랑",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100154311/gicho/thumbnail.100154311.JPG?ver=1993394",
+      "birth": "19711214",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "인하대학교 공과대학 전자공학과 졸업(공학사)"
+      ],
+      "career": [
+        "(전)제21대 대통령선거 더불어민주당인천시당 공동선대위원장",
+        "(전)남동구아이돌봄지원조례 주민청구 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 9,068만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,078만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154311/junkwa/20260508093558559_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154311/byeonguk/20260513172218040_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154311/byeonguk/20260513172218149_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154311/hakruk/20260508093558657_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154311/gyungruk/20260513172218570_9.PDF"
+      ],
+      "addr": "인천광역시 남동구 소래역로"
+    }
+  ]
+}

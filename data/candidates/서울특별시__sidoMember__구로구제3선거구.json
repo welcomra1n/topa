@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "구로구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157981",
+      "name": "박무영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100157981/gicho/thumbnail.100157981.JPG?ver=2010498",
+      "birth": "19910622",
+      "gender": "남",
+      "age": 34,
+      "job": "정당인",
+      "edu": [
+        "미국 캘리포니아대학교 버클리 정치학 학사 졸업(2011.8~2017.12) "
+      ],
+      "career": [
+        "(전)대통령비서실 정무수석실 행정관",
+        "(전)구로구청장 정무보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 4,151만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,823만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157981/byeonguk/20260513204548215_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157981/byeonguk/20260513204548308_6.PDF"
+      ],
+      "addr": "서울특별시 구로구 새말로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157981/hakruk/20260312110558306_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157981/gyungruk/20260513204548668_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161985",
+      "name": "박용순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100161985/gicho/thumbnail.100161985.JPG?ver=2039728",
+      "birth": "19570811",
+      "gender": "남",
+      "age": 68,
+      "job": "자영업",
+      "edu": [
+        "국민대 정치대학원 의회·지방정치전공 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(전)구로구 5,6,7대 구의원",
+        "(전)구로구의회 7대 하반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,550만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "224만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161985/byeonguk/20260513205033406_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161985/byeonguk/20260513205033496_4.PDF"
+      ],
+      "addr": "서울특별시 구로구 구로중앙로28길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161985/hakruk/20260408153833452_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161985/gyungruk/20260513205033856_8.PDF"
+      ]
+    }
+  ]
+}

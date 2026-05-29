@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성북구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161963",
+      "name": "정윤주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100161963/gicho/thumbnail.100161963.JPG?ver=2039523",
+      "birth": "19801211",
+      "gender": "여",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 법학부 졸업"
+      ],
+      "career": [
+        "(현) 성북구의회의원",
+        "(현) 더불어민주당 서울시당 청년위원회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,305만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "256만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 정릉로26길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161963/hakruk/20260508175118507_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161963/gyungruk/20260515131645569_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161879",
+      "name": "이용진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100161879/gicho/thumbnail.100161879.JPG?ver=2038341",
+      "birth": "19600228",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "인천전문대학(현 인천대학교) 무도과 졸업"
+      ],
+      "career": [
+        "(현) 성북구의회의원",
+        "(전) 성북구의회 윤리특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,070만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "410만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161879/byeonguk/20260515131544310_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161879/byeonguk/20260515131544404_6.PDF"
+      ],
+      "addr": "서울특별시 성북구 북악산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161879/hakruk/20260508175017987_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161879/gyungruk/20260515131544708_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162065",
+      "name": "송영옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100162065/gicho/thumbnail.100162065.JPG?ver=2041044",
+      "birth": "19620123",
+      "gender": "여",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "호원대학교 전기공학부 졸업(전기공학 전공, 사회복지학 복수전공)"
+      ],
+      "career": [
+        "(현) 국민의힘 중앙위원회 서울시당연합회지회장",
+        "(전) 성북구 5대, 7대 구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 6,918만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,945만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 동소문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162065/hakruk/20260508175214467_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162065/gyungruk/20260515131755411_7.PDF"
+      ]
+    }
+  ]
+}

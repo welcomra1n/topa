@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "노원구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160191",
+      "name": "박이강",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100160191/gicho/thumbnail.100160191.JPG?ver=2021218",
+      "birth": "19880611",
+      "gender": "남",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "연세대학교(원주) 철학과 졸업"
+      ],
+      "career": [
+        "(전)우원식 국회의원 비서관",
+        "(현)노원구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,279만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,446만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160191/byeonguk/20260514191217465_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160191/byeonguk/20260514191217555_5.PDF"
+      ],
+      "addr": "서울특별시 노원구 마들로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160191/hakruk/20260514191217985_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160191/gyungruk/20260514191218075_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161572",
+      "name": "신동원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100161572/gicho/thumbnail.100161572.JPG?ver=2035395",
+      "birth": "19630201",
+      "gender": "여",
+      "age": 63,
+      "job": "서울특별시의회 의원",
+      "edu": [
+        "서울시립대학교 도시과학대학원 행정학석사 졸업"
+      ],
+      "career": [
+        "(현) 서울특별시의회 의원",
+        "(전) 제8대 노원구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,938만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,549만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 월계로45길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100161572/hakruk/20260514191540073_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100161572/gyungruk/20260514191540095_9.PDF"
+      ]
+    }
+  ]
+}

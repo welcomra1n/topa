@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "부평구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154698",
+      "name": "신진영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100154698/gicho/thumbnail.100154698.JPG?ver=1992199",
+      "birth": "19750215",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 교육대학원 평생교육경영전공 석사과정졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)부평구의회의원",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 2,253만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,194만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100154698/hakruk/20260220142653387_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100154698/gyungruk/20260513195012375_9.PDF"
+      ],
+      "addr": "인천광역시 부평구 마장로220번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158434",
+      "name": "홍석규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100158434/gicho/thumbnail.100158434.JPG?ver=2012793",
+      "birth": "19841219",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "명지대학교 부동산대학원 부동산학과 석사과정 1학기 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 부평구을 청년위원회 위원장",
+        "(현)부평캐슬앤더샵퍼스트 입주자대표회의 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,415만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "764만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100158434/byeonguk/20260513161525001_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100158434/byeonguk/20260513161525106_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100158434/hakruk/20260316161306024_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100158434/gyungruk/20260513161525542_8.PDF"
+      ],
+      "addr": "인천광역시 부평구 산청로"
+    }
+  ]
+}

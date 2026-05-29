@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "영등포구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158103",
+      "name": "고기판",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100158103/gicho/thumbnail.100158103.JPG?ver=2011049",
+      "birth": "19590103",
+      "gender": "남",
+      "age": 67,
+      "job": "교육서비스업",
+      "edu": [
+        "중앙대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)영등포구의회 의장",
+        "(현)더불어민주당 서울시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 9,674만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,291만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100158103/byeonguk/20260512203920462_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100158103/byeonguk/20260512203920556_2.PDF"
+      ],
+      "addr": "서울특별시 영등포구 도신로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100158103/hakruk/20260312171835379_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100158103/gyungruk/20260512203920824_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161306",
+      "name": "김재진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100161306/gicho/thumbnail.100161306.JPG?ver=2031912",
+      "birth": "19670322",
+      "gender": "남",
+      "age": 59,
+      "job": "서울특별시의회 의원",
+      "edu": [
+        "국민대학교 행정대학원 행정학 석사 졸업"
+      ],
+      "career": [
+        "(현)서울특별시의회의원",
+        "(전)제7·8대 영등포구의회 재선의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 4,888만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,032만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100161306/junkwa/20260331181213070_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100161306/byeonguk/20260512204129216_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100161306/byeonguk/20260512204129307_2.PDF"
+      ],
+      "addr": "서울특별시 영등포구 신길로60나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100161306/hakruk/20260331181241286_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100161306/gyungruk/20260512204129576_5.PDF"
+      ]
+    }
+  ]
+}

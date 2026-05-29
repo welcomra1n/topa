@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "남동구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158252",
+      "name": "임애숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100158252/gicho/thumbnail.100158252.JPG?ver=2012346",
+      "birth": "19690620",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 대학원 체육학과 졸업 (체육학박사)"
+      ],
+      "career": [
+        "(전)남동구의회 의장",
+        "(전)인천전문대학 체육과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "35억 799만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,349만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100158252/hakruk/20260313171608947_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100158252/gyungruk/20260512150901180_9.PDF"
+      ],
+      "addr": "인천광역시 남동구 구월로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161701",
+      "name": "이선옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100161701/gicho/thumbnail.100161701.JPG?ver=2037387",
+      "birth": "19550211",
+      "gender": "여",
+      "age": 71,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 중어중문학과 재학중"
+      ],
+      "career": [
+        "(전)남동구의회 7대·8대 의원",
+        "(현)인천광역시의회 9대 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 4,473만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,715만원",
+        "체납": "63만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100161701/hakruk/20260406110202638_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100161701/gyungruk/20260514142705720_9.PDF"
+      ],
+      "addr": "인천광역시 남동구 석정로461번길"
+    }
+  ]
+}

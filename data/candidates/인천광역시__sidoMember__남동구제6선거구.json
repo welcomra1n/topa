@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "남동구제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156142",
+      "name": "최재현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100156142/gicho/thumbnail.100156142.JPG?ver=2000247",
+      "birth": "19630220",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 청소년교육과 졸업"
+      ],
+      "career": [
+        "(전) 7대 · 8대 남동구의회의원(8대 전반기의장)",
+        "(전) 국회의원 윤관석 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 79만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,168만원",
+        "체납": "34만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100156142/hakruk/20260512190104213_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100156142/gyungruk/20260513141747226_9.PDF"
+      ],
+      "addr": "인천광역시 남동구 구월말로103번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161401",
+      "name": "이인교",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100161401/gicho/thumbnail.100161401.JPG?ver=2033277",
+      "birth": "19650611",
+      "gender": "남",
+      "age": 60,
+      "job": "인천광역시의회의원",
+      "edu": [
+        "연세대학교 행정대학원 지방자치·도시행정전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)인천광역시의회의원",
+        "(전)남동구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,998만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "372만원",
+        "체납": "154만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100161401/byeonguk/20260512194633477_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100161401/byeonguk/20260512194633555_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100161401/hakruk/20260401162739910_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100161401/gyungruk/20260512194633952_9.PDF"
+      ],
+      "addr": "인천광역시 남동구 백범로124번길"
+    }
+  ]
+}

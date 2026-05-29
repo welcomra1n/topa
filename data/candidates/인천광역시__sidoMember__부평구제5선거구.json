@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "부평구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155445",
+      "name": "박흥석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100155445/gicho/thumbnail.100155445.JPG?ver=1995776",
+      "birth": "19810618",
+      "gender": "남",
+      "age": 44,
+      "job": "연구원",
+      "edu": [
+        "성공회대학교 NGO대학원 석사과정 수료(정치경제학전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위 부의장",
+        "(전)세월호참사특별조사위원회 조사관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,970만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,450만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100155445/byeonguk/20260513201843483_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100155445/byeonguk/20260513201843586_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100155445/hakruk/20260223112606392_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100155445/gyungruk/20260513201843987_9.PDF"
+      ],
+      "addr": "인천광역시 부평구 갈월동로"
+    }
+  ]
+}

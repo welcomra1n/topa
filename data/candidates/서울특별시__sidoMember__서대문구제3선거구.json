@@ -1,0 +1,111 @@
+{
+  "electionType": "시·도의원",
+  "district": "서대문구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162299",
+      "name": "이승미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100162299/gicho/thumbnail.100162299.JPG?ver=2046361",
+      "birth": "19750512",
+      "gender": "여",
+      "age": 51,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "경희대학교 언론정보대학원 졸업(언론학석사)"
+      ],
+      "career": [
+        "(전)서울특별시의회 교육위원장",
+        "(현)서울특별시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 471만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "845만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 세검정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100162299/hakruk/20260413165003557_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100162299/gyungruk/20260515113441959_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161118",
+      "name": "홍정희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100161118/gicho/thumbnail.100161118.JPG?ver=2029964",
+      "birth": "19661010",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "동덕여자대학교대학원 박사과정수료(여성학전공)"
+      ],
+      "career": [
+        "(현)서대문구의회 의원",
+        "(전)방송통신대학교 가정학과 튜터강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "27억 5,872만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 4,062만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 간호대로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161118/hakruk/20260330161720143_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161118/gyungruk/20260512164544265_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156558",
+      "name": "안다미",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100156558/gicho/thumbnail.100156558.JPG?ver=2002132",
+      "birth": "19930604",
+      "gender": "여",
+      "age": 33,
+      "job": "급식조리실무사",
+      "edu": [
+        "배화여자대학교 전통조리과 졸업"
+      ],
+      "career": [
+        "(현)서대문민생상담센터 청년노동상담팀장",
+        "(현)진보당 서대문구위원회 청년노동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,577만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "65만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 가재울로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156558/hakruk/20260227114640578_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156558/gyungruk/20260512160551385_7.PDF"
+      ]
+    }
+  ]
+}

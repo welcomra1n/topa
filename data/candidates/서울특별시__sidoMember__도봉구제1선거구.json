@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "도봉구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154980",
+      "name": "이영숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100154980/gicho/thumbnail.100154980.JPG?ver=1992432",
+      "birth": "19670927",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "이화여자대학교 정책과학대학원 정치학석사 (공공정책학)"
+      ],
+      "career": [
+        "(전) 3선 도봉구의원",
+        "(전) 더불어민주당 서울시당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 7,022만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,410만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 도봉구 노해로70길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100154980/hakruk/20260220153052533_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100154980/gyungruk/20260515114302804_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155547",
+      "name": "이경숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100155547/gicho/thumbnail.100155547.JPG?ver=1996306",
+      "birth": "19541112",
+      "gender": "여",
+      "age": 71,
+      "job": "서울시의원",
+      "edu": [
+        "영남대학교 사범대학 회화과 졸업"
+      ],
+      "career": [
+        "(현) 서울특별시의회 의원",
+        "(전) 도봉구의회 5~8대 4선 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 718만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 8,377만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 도봉구 도봉로136길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100155547/hakruk/20260223141620553_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100155547/gyungruk/20260515114420115_8.PDF"
+      ]
+    }
+  ]
+}

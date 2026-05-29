@@ -1,0 +1,121 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "마포구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165345",
+      "name": "장정희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100165345/gicho/thumbnail.100165345.JPG?ver=2119649",
+      "birth": "19690322",
+      "gender": "여",
+      "age": 57,
+      "job": "마포구의회의원",
+      "edu": [
+        "단국대학교 무역학과 졸업"
+      ],
+      "career": [
+        "(현)제9대 마포구의회의원",
+        "(전)더불어민주당 마포갑 지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 3,835만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,945만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 마포구 마포대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165345/hakruk/20260514193708329_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165345/gyungruk/20260514193708411_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165174",
+      "name": "채종민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100165174/gicho/thumbnail.100165174.JPG?ver=2118440",
+      "birth": "19941214",
+      "gender": "남",
+      "age": 31,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(전)조정훈 국회의원 비서관",
+        "(현)국민의힘 중앙당 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,058만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "83만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165174/byeonguk/20260514193914999_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165174/byeonguk/20260514193915079_4.PDF"
+      ],
+      "addr": "서울특별시 마포구 신수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165174/hakruk/20260514193915373_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165174/gyungruk/20260514193915461_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165836",
+      "name": "마동환",
+      "party": "새미래민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100165836/gicho/thumbnail.100165836.JPG?ver=2128863",
+      "birth": "19601013",
+      "gender": "남",
+      "age": 65,
+      "job": "자영업",
+      "edu": [
+        "한국방송통신대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)제6대 마포구의회의원(마포구가선거구)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,288만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,571만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165836/junkwa/20260515181951055_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165836/byeonguk/20260515181950675_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165836/byeonguk/20260515181950764_5.PDF"
+      ],
+      "addr": "서울특별시 마포구 토정로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165836/hakruk/20260515181951130_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165836/gyungruk/20260515181951217_11.PDF"
+      ]
+    }
+  ]
+}

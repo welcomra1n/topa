@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영등포구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155789",
+      "name": "김태호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100155789/gicho/thumbnail.100155789.JPG?ver=1997740",
+      "birth": "19641020",
+      "gender": "남",
+      "age": 61,
+      "job": "(주)에스지애드원 대표이사",
+      "edu": [
+        "호원대학교 법경찰학부(법학전공)졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 영등포을조직강화부위원장",
+        "(전)신길5동주민자치위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 8,641만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,282만원",
+        "체납": "447만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100155789/junkwa/20260223174719343_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100155789/byeonguk/20260512211337942_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100155789/byeonguk/20260512211338031_2.PDF"
+      ],
+      "addr": "서울특별시 영등포구 신길로17길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100155789/hakruk/20260223174719468_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100155789/gyungruk/20260512211338388_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162692",
+      "name": "우경란",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100162692/gicho/thumbnail.100162692.JPG?ver=2065803",
+      "birth": "19580124",
+      "gender": "여",
+      "age": 68,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 행정대학원 행정학과 석사과정 2학차 재학"
+      ],
+      "career": [
+        "(현)영등포구의회 국민의힘 원내대표",
+        "(현)국민의힘 영등포을 당원협의회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "42억 1,266만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,488만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 영등포구 신길로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100162692/hakruk/20260421145329921_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100162692/gyungruk/20260512211554313_11.PDF"
+      ]
+    }
+  ]
+}

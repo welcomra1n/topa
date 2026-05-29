@@ -1,0 +1,165 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강남구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161028",
+      "name": "황태현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100161028/gicho/thumbnail.100161028.JPG?ver=2029819",
+      "birth": "19901024",
+      "gender": "남",
+      "age": 35,
+      "job": "경영컨설턴트",
+      "edu": [
+        "서강대학교 경영학부 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 보건의료특별위원회 사무국장",
+        "(전)더불어민주당 강남구을지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,562만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,005만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100161028/byeonguk/20260515133521583_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100161028/byeonguk/20260515133521641_5.PDF"
+      ],
+      "addr": "서울특별시 강남구 개포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100161028/hakruk/20260330130820723_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100161028/gyungruk/20260515133521891_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163569",
+      "name": "이동호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100163569/gicho/thumbnail.100163569.JPG?ver=2103026",
+      "birth": "19580914",
+      "gender": "남",
+      "age": 67,
+      "job": "강남구의회 의원",
+      "edu": [
+        "서울시립대학교 도시과학대학원 졸업 (행정학 석사)"
+      ],
+      "career": [
+        "(현) 강남구의회 운영위원장",
+        "(전) 강남구 의회사무국장 등 33년 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "28억 7,170만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,766만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163569/junkwa/20260507105642939_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163569/byeonguk/20260515131036571_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163569/byeonguk/20260515131036665_6.PDF"
+      ],
+      "addr": "서울특별시 강남구 광평로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163569/hakruk/20260507105642992_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163569/gyungruk/20260515131036931_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165463",
+      "name": "박대용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100165463/gicho/thumbnail.100165463.JPEG?ver=2121354",
+      "birth": "19620531",
+      "gender": "남",
+      "age": 64,
+      "job": "회사원",
+      "edu": [
+        "건국대학교 부동산대학원 석사과정 졸업"
+      ],
+      "career": [
+        "(전)강남구청 건축팀장, 신청사추진팀장",
+        "(현)해인플러스 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 3,736만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,903만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165463/byeonguk/20260515133838001_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165463/byeonguk/20260515153511802_1.PDF"
+      ],
+      "addr": "서울특별시 강남구 개포로25길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165463/hakruk/20260515133838533_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165463/gyungruk/20260515133838615_11.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100157184",
+      "name": "구성도",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100157184/gicho/thumbnail.100157184.JPG?ver=2120629",
+      "birth": "19820831",
+      "gender": "남",
+      "age": 43,
+      "job": "(주)제일기연 대표",
+      "edu": [
+        "아주대학교 소프트웨어학전공 공학석사"
+      ],
+      "career": [
+        "(현)개혁신당 서울특별시당 대변인",
+        "(현)개혁신당 강남구 지역발전특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "33억 8,470만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,770만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100157184/byeonguk/20260515095645487_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100157184/byeonguk/20260515095645579_5.PDF"
+      ],
+      "addr": "서울특별시 강남구 선릉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100157184/hakruk/20260516102015375_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100157184/gyungruk/20260515095645917_9.PDF"
+      ]
+    }
+  ]
+}

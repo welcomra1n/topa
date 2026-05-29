@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "강동구제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163297",
+      "name": "이동매",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100163297/gicho/thumbnail.100163297.JPG?ver=2099248",
+      "birth": "19651128",
+      "gender": "여",
+      "age": 60,
+      "job": "강동구의회의원",
+      "edu": [
+        "세종대학교 경영전문대학원 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)제9대 강동구의회의원",
+        "(현)더불어민주당 서울시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 3,734만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,539만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강동구 양재대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100163297/hakruk/20260430172129831_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100163297/gyungruk/20260515121006671_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162859",
+      "name": "장태용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100162859/gicho/thumbnail.100162859.JPG?ver=2073613",
+      "birth": "19810909",
+      "gender": "남",
+      "age": 44,
+      "job": "서울시의회의원",
+      "edu": [
+        "고려대학교 정책대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(현)서울시의회 행정자치위원회 위원장",
+        "(현)서울시 공직자윤리위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 5,282만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,209만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162859/junkwa/20260423172918546_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162859/byeonguk/20260515164232424_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162859/byeonguk/20260515164232513_4.PDF"
+      ],
+      "addr": "서울특별시 강동구 양재대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162859/hakruk/20260423172918610_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162859/gyungruk/20260515121118167_1.PDF"
+      ]
+    }
+  ]
+}

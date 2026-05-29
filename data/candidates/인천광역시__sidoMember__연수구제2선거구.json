@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "연수구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154819",
+      "name": "김우성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100154819/gicho/thumbnail.100154819.JPG?ver=1992298",
+      "birth": "19960108",
+      "gender": "남",
+      "age": 30,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 생명과학부 졸업"
+      ],
+      "career": [
+        "(전) 극지연구소 극지생명과학연구부 실습생",
+        "(전) 박찬대 국회의원실 5급 상당 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 9,454만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,081만원",
+        "체납": "311만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154819/byeonguk/20260514102633578_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154819/byeonguk/20260514102633678_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154819/hakruk/20260220174810167_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154819/gyungruk/20260514102633928_8.PDF"
+      ],
+      "addr": "인천광역시 연수구 청능대로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161519",
+      "name": "김용희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100161519/gicho/thumbnail.100161519.JPG?ver=2034622",
+      "birth": "19811126",
+      "gender": "남",
+      "age": 44,
+      "job": "인천광역시의회의원",
+      "edu": [
+        "호원대학교 IT소프트웨어 보안학과 졸업"
+      ],
+      "career": [
+        "(현) 인천광역시의회의원",
+        "(현) 국민의힘 인천시당 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 9,666만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,765만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100161519/byeonguk/20260514172444901_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100161519/byeonguk/20260514172444971_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100161519/hakruk/20260402164943008_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100161519/gyungruk/20260514172445259_10.PDF"
+      ],
+      "addr": "인천광역시 연수구 청능대로"
+    }
+  ]
+}

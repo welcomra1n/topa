@@ -1,0 +1,4861 @@
+{
+  "인천광역시": {
+    "districts": {
+      "강화군": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__mayor.json",
+            "count": 3
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__edu.json",
+            "count": 3
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "인천광역시__propSido.json",
+            "count": 21
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__guHead__강화군.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "강화군선거구",
+                "file": "인천광역시__sidoMember__강화군선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "강화읍, 선원면, 불은면, 길상면, 화도면, 양도면, 내가면, 하점면, 양사면, 송해면, 교동면, 삼산면, 서도면"
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "강화군가선거구",
+                "file": "인천광역시__guMember__강화군가선거구.json",
+                "count": 4,
+                "seats": 3,
+                "dong": "강화읍, 하점면, 양사면, 송해면, 교동면"
+              },
+              {
+                "name": "강화군나선거구",
+                "file": "인천광역시__guMember__강화군나선거구.json",
+                "count": 6,
+                "seats": 3,
+                "dong": "선원면, 불은면, 길상면, 화도면, 양도면, 내가면, 삼산면, 서도면"
+              }
+            ],
+            "seatsRange": "3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "강화군",
+                "file": "인천광역시__propGu__강화군.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "검단구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__mayor.json",
+            "count": 3
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__edu.json",
+            "count": 3
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "인천광역시__propSido.json",
+            "count": 21
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__guHead__검단구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "검단구제1선거구",
+                "file": "인천광역시__sidoMember__검단구제1선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "검단동, 불로대곡동, 원당동"
+              },
+              {
+                "name": "검단구제2선거구",
+                "file": "인천광역시__sidoMember__검단구제2선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "당하동, 오류왕길동, 마전동"
+              },
+              {
+                "name": "검단구제3선거구",
+                "file": "인천광역시__sidoMember__검단구제3선거구.json",
+                "count": 3,
+                "seats": 1,
+                "dong": "아라1동, 아라2동"
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "검단구가선거구",
+                "file": "인천광역시__guMember__검단구가선거구.json",
+                "count": 4,
+                "seats": 3,
+                "dong": "검단동, 불로대곡동, 원당동"
+              },
+              {
+                "name": "검단구나선거구",
+                "file": "인천광역시__guMember__검단구나선거구.json",
+                "count": 4,
+                "seats": 2,
+                "dong": "당하동, 오류왕길동, 마전동"
+              },
+              {
+                "name": "검단구다선거구",
+                "file": "인천광역시__guMember__검단구다선거구.json",
+                "count": 3,
+                "seats": 2,
+                "dong": "아라1동, 아라2동"
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "검단구",
+                "file": "인천광역시__propGu__검단구.json",
+                "count": 1,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "계양구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__mayor.json",
+            "count": 3
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__edu.json",
+            "count": 3
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "인천광역시__propSido.json",
+            "count": 21
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__guHead__계양구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "계양구제1선거구",
+                "file": "인천광역시__sidoMember__계양구제1선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "효성1동, 효성2동, 계산1동"
+              },
+              {
+                "name": "계양구제2선거구",
+                "file": "인천광역시__sidoMember__계양구제2선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "계산3동, 작전1동, 작전2동"
+              },
+              {
+                "name": "계양구제3선거구",
+                "file": "인천광역시__sidoMember__계양구제3선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "계산4동, 작전서운동"
+              },
+              {
+                "name": "계양구제4선거구",
+                "file": "인천광역시__sidoMember__계양구제4선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "계산2동, 계양1동, 계양2동, 계양3동"
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "계양구가선거구",
+                "file": "인천광역시__guMember__계양구가선거구.json",
+                "count": 3,
+                "seats": 2,
+                "dong": "효성1동, 효성2동, 계산1동"
+              },
+              {
+                "name": "계양구나선거구",
+                "file": "인천광역시__guMember__계양구나선거구.json",
+                "count": 3,
+                "seats": 2,
+                "dong": "계산3동, 작전1동, 작전2동"
+              },
+              {
+                "name": "계양구다선거구",
+                "file": "인천광역시__guMember__계양구다선거구.json",
+                "count": 2,
+                "seats": 2,
+                "dong": "계산4동, 작전서운동"
+              },
+              {
+                "name": "계양구라선거구",
+                "file": "인천광역시__guMember__계양구라선거구.json",
+                "count": 4,
+                "seats": 3,
+                "dong": "계산2동, 계양1동, 계양2동, 계양3동"
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "계양구",
+                "file": "인천광역시__propGu__계양구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "남동구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__mayor.json",
+            "count": 3
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__edu.json",
+            "count": 3
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "인천광역시__propSido.json",
+            "count": 21
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__guHead__남동구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "남동구제1선거구",
+                "file": "인천광역시__sidoMember__남동구제1선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "구월1동, 구월4동, 남촌도림동"
+              },
+              {
+                "name": "남동구제2선거구",
+                "file": "인천광역시__sidoMember__남동구제2선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "구월3동, 간석1동, 간석4동"
+              },
+              {
+                "name": "남동구제3선거구",
+                "file": "인천광역시__sidoMember__남동구제3선거구.json",
+                "count": 3,
+                "seats": 1,
+                "dong": "논현1동, 논현2동, 논현고잔동"
+              },
+              {
+                "name": "남동구제4선거구",
+                "file": "인천광역시__sidoMember__남동구제4선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "구월2동, 간석2동, 간석3동"
+              },
+              {
+                "name": "남동구제5선거구",
+                "file": "인천광역시__sidoMember__남동구제5선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "만수1동, 만수6동, 장수서창동, 서창2동"
+              },
+              {
+                "name": "남동구제6선거구",
+                "file": "인천광역시__sidoMember__남동구제6선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "만수2동, 만수3동, 만수4동, 만수5동"
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "남동구가선거구",
+                "file": "인천광역시__guMember__남동구가선거구.json",
+                "count": 9,
+                "seats": 5,
+                "dong": "구월1동, 구월3동, 구월4동, 간석1동, 간석4동, 남촌도림동"
+              },
+              {
+                "name": "남동구나선거구",
+                "file": "인천광역시__guMember__남동구나선거구.json",
+                "count": 5,
+                "seats": 3,
+                "dong": "논현1동, 논현2동, 논현고잔동"
+              },
+              {
+                "name": "남동구다선거구",
+                "file": "인천광역시__guMember__남동구다선거구.json",
+                "count": 5,
+                "seats": 3,
+                "dong": "구월2동, 간석2동, 간석3동"
+              },
+              {
+                "name": "남동구라선거구",
+                "file": "인천광역시__guMember__남동구라선거구.json",
+                "count": 5,
+                "seats": 3,
+                "dong": "만수1동, 만수6동, 장수서창동, 서창2동"
+              },
+              {
+                "name": "남동구마선거구",
+                "file": "인천광역시__guMember__남동구마선거구.json",
+                "count": 3,
+                "seats": 2,
+                "dong": "만수2동, 만수3동, 만수4동, 만수5동"
+              }
+            ],
+            "seatsRange": "2~5"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "남동구",
+                "file": "인천광역시__propGu__남동구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "미추홀구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__mayor.json",
+            "count": 3
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__edu.json",
+            "count": 3
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "인천광역시__propSido.json",
+            "count": 21
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__guHead__미추홀구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "미추홀구제1선거구",
+                "file": "인천광역시__sidoMember__미추홀구제1선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "도화1동, 도화2·3동, 주안5동, 주안6동"
+              },
+              {
+                "name": "미추홀구제2선거구",
+                "file": "인천광역시__sidoMember__미추홀구제2선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "주안1동, 주안2동, 주안3동, 주안4동, 주안7동, 주안8동"
+              },
+              {
+                "name": "미추홀구제3선거구",
+                "file": "인천광역시__sidoMember__미추홀구제3선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "숭의1·3동, 숭의2동, 숭의4동, 용현1·4동, 용현2동, 용현3동, 학익2동"
+              },
+              {
+                "name": "미추홀구제4선거구",
+                "file": "인천광역시__sidoMember__미추홀구제4선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "용현5동, 학익1동, 관교동, 문학동"
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "미추홀구가선거구",
+                "file": "인천광역시__guMember__미추홀구가선거구.json",
+                "count": 5,
+                "seats": 3,
+                "dong": "도화1동, 도화2·3동, 주안5동, 주안6동"
+              },
+              {
+                "name": "미추홀구나선거구",
+                "file": "인천광역시__guMember__미추홀구나선거구.json",
+                "count": 4,
+                "seats": 3,
+                "dong": "주안1동, 주안2동, 주안3동, 주안4동, 주안7동, 주안8동"
+              },
+              {
+                "name": "미추홀구다선거구",
+                "file": "인천광역시__guMember__미추홀구다선거구.json",
+                "count": 5,
+                "seats": 3,
+                "dong": "숭의1·3동, 숭의2동, 숭의4동, 용현1·4동, 용현2동, 용현3동, 학익2동"
+              },
+              {
+                "name": "미추홀구라선거구",
+                "file": "인천광역시__guMember__미추홀구라선거구.json",
+                "count": 5,
+                "seats": 4,
+                "dong": "용현5동, 학익1동, 관교동, 문학동"
+              }
+            ],
+            "seatsRange": "3~4"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "미추홀구",
+                "file": "인천광역시__propGu__미추홀구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "부평구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__mayor.json",
+            "count": 3
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__edu.json",
+            "count": 3
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "인천광역시__propSido.json",
+            "count": 21
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__guHead__부평구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "부평구제1선거구",
+                "file": "인천광역시__sidoMember__부평구제1선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "부평1동, 부평4동"
+              },
+              {
+                "name": "부평구제2선거구",
+                "file": "인천광역시__sidoMember__부평구제2선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "부평2동, 부평5동, 부평6동, 부개1동, 일신동"
+              },
+              {
+                "name": "부평구제3선거구",
+                "file": "인천광역시__sidoMember__부평구제3선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "부평3동, 산곡3동, 산곡4동, 십정1동, 십정2동"
+              },
+              {
+                "name": "부평구제4선거구",
+                "file": "인천광역시__sidoMember__부평구제4선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "산곡1동, 산곡2동, 청천1동, 청천2동"
+              },
+              {
+                "name": "부평구제5선거구",
+                "file": "인천광역시__sidoMember__부평구제5선거구.json",
+                "count": 1,
+                "seats": 1,
+                "dong": "갈산1동, 갈산2동, 삼산1동"
+              },
+              {
+                "name": "부평구제6선거구",
+                "file": "인천광역시__sidoMember__부평구제6선거구.json",
+                "count": 1,
+                "seats": 1,
+                "dong": "삼산2동, 부개2동, 부개3동"
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "부평구가선거구",
+                "file": "인천광역시__guMember__부평구가선거구.json",
+                "count": 2,
+                "seats": 2,
+                "dong": "부평1동, 부평4동"
+              },
+              {
+                "name": "부평구나선거구",
+                "file": "인천광역시__guMember__부평구나선거구.json",
+                "count": 3,
+                "seats": 3,
+                "dong": "부평2동, 부평5동, 부평6동, 부개1동, 일신동"
+              },
+              {
+                "name": "부평구다선거구",
+                "file": "인천광역시__guMember__부평구다선거구.json",
+                "count": 3,
+                "seats": 3,
+                "dong": "부평3동, 산곡3동, 산곡4동, 십정1동, 십정2동"
+              },
+              {
+                "name": "부평구라선거구",
+                "file": "인천광역시__guMember__부평구라선거구.json",
+                "count": 4,
+                "seats": 3,
+                "dong": "산곡1동, 산곡2동, 청천1동, 청천2동"
+              },
+              {
+                "name": "부평구마선거구",
+                "file": "인천광역시__guMember__부평구마선거구.json",
+                "count": 2,
+                "seats": 2,
+                "dong": "갈산1동, 갈산2동, 삼산1동"
+              },
+              {
+                "name": "부평구바선거구",
+                "file": "인천광역시__guMember__부평구바선거구.json",
+                "count": 3,
+                "seats": 3,
+                "dong": "삼산2동, 부개2동, 부개3동"
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "부평구",
+                "file": "인천광역시__propGu__부평구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "서구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__mayor.json",
+            "count": 3
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__edu.json",
+            "count": 3
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "인천광역시__propSido.json",
+            "count": 21
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__guHead__서구.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "서구제1선거구",
+                "file": "인천광역시__sidoMember__서구제1선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "청라1동, 청라2동, 청라3동"
+              },
+              {
+                "name": "서구제2선거구",
+                "file": "인천광역시__sidoMember__서구제2선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "석남1동, 석남2동, 석남3동, 가좌1동, 가좌2동, 가좌3동, 가좌4동"
+              },
+              {
+                "name": "서구제3선거구",
+                "file": "인천광역시__sidoMember__서구제3선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "가정1동, 가정2동, 가정3동, 신현원창동"
+              },
+              {
+                "name": "서구제4선거구",
+                "file": "인천광역시__sidoMember__서구제4선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "검암경서동, 연희동"
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "서구가선거구",
+                "file": "인천광역시__guMember__서구가선거구.json",
+                "count": 5,
+                "seats": 3,
+                "dong": "청라1동, 청라2동, 청라3동"
+              },
+              {
+                "name": "서구나선거구",
+                "file": "인천광역시__guMember__서구나선거구.json",
+                "count": 5,
+                "seats": 3,
+                "dong": "석남1동, 석남2동, 석남3동, 가좌1동, 가좌2동, 가좌3동, 가좌4동"
+              },
+              {
+                "name": "서구다선거구",
+                "file": "인천광역시__guMember__서구다선거구.json",
+                "count": 6,
+                "seats": 4,
+                "dong": "가정1동, 가정2동, 가정3동, 신현원창동"
+              },
+              {
+                "name": "서구라선거구",
+                "file": "인천광역시__guMember__서구라선거구.json",
+                "count": 4,
+                "seats": 3,
+                "dong": "검암경서동, 연희동"
+              }
+            ],
+            "seatsRange": "3~4"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "서구",
+                "file": "인천광역시__propGu__서구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "연수구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__mayor.json",
+            "count": 3
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__edu.json",
+            "count": 3
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "인천광역시__propSido.json",
+            "count": 21
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__guHead__연수구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "연수구제1선거구",
+                "file": "인천광역시__sidoMember__연수구제1선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "옥련2동, 연수1동, 청학동"
+              },
+              {
+                "name": "연수구제2선거구",
+                "file": "인천광역시__sidoMember__연수구제2선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "선학동, 연수2동, 연수3동, 동춘3동"
+              },
+              {
+                "name": "연수구제3선거구",
+                "file": "인천광역시__sidoMember__연수구제3선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "옥련1동, 동춘1동, 동춘2동"
+              },
+              {
+                "name": "연수구제4선거구",
+                "file": "인천광역시__sidoMember__연수구제4선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "송도1동, 송도3동"
+              },
+              {
+                "name": "연수구제5선거구",
+                "file": "인천광역시__sidoMember__연수구제5선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "송도2동, 송도5동"
+              },
+              {
+                "name": "연수구제6선거구",
+                "file": "인천광역시__sidoMember__연수구제6선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "송도4동"
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "연수구가선거구",
+                "file": "인천광역시__guMember__연수구가선거구.json",
+                "count": 4,
+                "seats": 2,
+                "dong": "옥련2동, 연수1동, 청학동"
+              },
+              {
+                "name": "연수구나선거구",
+                "file": "인천광역시__guMember__연수구나선거구.json",
+                "count": 4,
+                "seats": 2,
+                "dong": "선학동, 연수2동, 연수3동, 동춘3동"
+              },
+              {
+                "name": "연수구다선거구",
+                "file": "인천광역시__guMember__연수구다선거구.json",
+                "count": 4,
+                "seats": 2,
+                "dong": "옥련1동, 동춘1동, 동춘2동"
+              },
+              {
+                "name": "연수구라선거구",
+                "file": "인천광역시__guMember__연수구라선거구.json",
+                "count": 3,
+                "seats": 2,
+                "dong": "송도1동, 송도3동"
+              },
+              {
+                "name": "연수구마선거구",
+                "file": "인천광역시__guMember__연수구마선거구.json",
+                "count": 2,
+                "seats": 2,
+                "dong": "송도2동, 송도5동"
+              },
+              {
+                "name": "연수구바선거구",
+                "file": "인천광역시__guMember__연수구바선거구.json",
+                "count": 3,
+                "seats": 2,
+                "dong": "송도4동"
+              }
+            ],
+            "seatsRange": "2"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "연수구",
+                "file": "인천광역시__propGu__연수구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "영종구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__mayor.json",
+            "count": 3
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__edu.json",
+            "count": 3
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "인천광역시__propSido.json",
+            "count": 21
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__guHead__영종구.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "영종구제1선거구",
+                "file": "인천광역시__sidoMember__영종구제1선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "운서1동, 운서2동, 용유동"
+              },
+              {
+                "name": "영종구제2선거구",
+                "file": "인천광역시__sidoMember__영종구제2선거구.json",
+                "count": 3,
+                "seats": 1,
+                "dong": "영종동, 영종1동, 영종2동"
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "영종구가선거구",
+                "file": "인천광역시__guMember__영종구가선거구.json",
+                "count": 2,
+                "seats": 2,
+                "dong": "운서1동, 운서2동, 용유동"
+              },
+              {
+                "name": "영종구나선거구",
+                "file": "인천광역시__guMember__영종구나선거구.json",
+                "count": 7,
+                "seats": 4,
+                "dong": "영종동, 영종1동, 영종2동"
+              }
+            ],
+            "seatsRange": "2~4"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "영종구",
+                "file": "인천광역시__propGu__영종구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "옹진군": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__mayor.json",
+            "count": 3
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__edu.json",
+            "count": 3
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "인천광역시__propSido.json",
+            "count": 21
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__guHead__옹진군.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "옹진군선거구",
+                "file": "인천광역시__sidoMember__옹진군선거구.json",
+                "count": 3,
+                "seats": 1,
+                "dong": "북도면, 연평면, 백령면, 대청면, 덕적면, 자월면, 영흥면"
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "옹진군가선거구",
+                "file": "인천광역시__guMember__옹진군가선거구.json",
+                "count": 4,
+                "seats": 2,
+                "dong": "북도면, 연평면, 덕적면"
+              },
+              {
+                "name": "옹진군나선거구",
+                "file": "인천광역시__guMember__옹진군나선거구.json",
+                "count": 3,
+                "seats": 2,
+                "dong": "자월면, 영흥면"
+              },
+              {
+                "name": "옹진군다선거구",
+                "file": "인천광역시__guMember__옹진군다선거구.json",
+                "count": 4,
+                "seats": 2,
+                "dong": "백령면, 대청면"
+              }
+            ],
+            "seatsRange": "2"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "옹진군",
+                "file": "인천광역시__propGu__옹진군.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "제물포구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__mayor.json",
+            "count": 3
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__edu.json",
+            "count": 3
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "인천광역시__propSido.json",
+            "count": 21
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "인천광역시__guHead__제물포구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "제물포구제1선거구",
+                "file": "인천광역시__sidoMember__제물포구제1선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "신포동, 연안동, 신흥동, 도원동, 율목동, 동인천동, 개항동"
+              },
+              {
+                "name": "제물포구제2선거구",
+                "file": "인천광역시__sidoMember__제물포구제2선거구.json",
+                "count": 2,
+                "seats": 1,
+                "dong": "만석동, 화수1·화평동, 화수2동, 송현1·2동, 송현3동, 송림1동, 송림2동, 송림3·5동, 송림4동, 송림6동, 금창동"
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "제물포구가선거구",
+                "file": "인천광역시__guMember__제물포구가선거구.json",
+                "count": 5,
+                "seats": 3,
+                "dong": "신포동, 연안동, 신흥동, 도원동, 율목동, 동인천동, 개항동"
+              },
+              {
+                "name": "제물포구나선거구",
+                "file": "인천광역시__guMember__제물포구나선거구.json",
+                "count": 5,
+                "seats": 4,
+                "dong": "만석동, 화수1·화평동, 화수2동, 송현1·2동"
+              },
+              {
+                "name": "제물포구다선거구",
+                "file": "인천광역시__guMember__제물포구다선거구.json",
+                "count": 4,
+                "seats": 3,
+                "dong": "송현3동, 송림1동, 송림2동, 송림3·5동, 송림4동, 송림6동, 금창동"
+              }
+            ],
+            "seatsRange": "3~4"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "제물포구",
+                "file": "인천광역시__propGu__제물포구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      }
+    }
+  },
+  "서울특별시": {
+    "districts": {
+      "강남구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__강남구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "강남구제1선거구",
+                "file": "서울특별시__sidoMember__강남구제1선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "강남구제2선거구",
+                "file": "서울특별시__sidoMember__강남구제2선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "강남구제3선거구",
+                "file": "서울특별시__sidoMember__강남구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강남구제4선거구",
+                "file": "서울특별시__sidoMember__강남구제4선거구.json",
+                "count": 4,
+                "seats": 1
+              },
+              {
+                "name": "강남구제5선거구",
+                "file": "서울특별시__sidoMember__강남구제5선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강남구제6선거구",
+                "file": "서울특별시__sidoMember__강남구제6선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "강남구가선거구",
+                "file": "서울특별시__guMember__강남구가선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "강남구나선거구",
+                "file": "서울특별시__guMember__강남구나선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "강남구다선거구",
+                "file": "서울특별시__guMember__강남구다선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "강남구라선거구",
+                "file": "서울특별시__guMember__강남구라선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "강남구마선거구",
+                "file": "서울특별시__guMember__강남구마선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "강남구바선거구",
+                "file": "서울특별시__guMember__강남구바선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "강남구사선거구",
+                "file": "서울특별시__guMember__강남구사선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "강남구아선거구",
+                "file": "서울특별시__guMember__강남구아선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "강남구자선거구",
+                "file": "서울특별시__guMember__강남구자선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "강남구",
+                "file": "서울특별시__propGu__강남구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          }
+        ]
+      },
+      "강동구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__강동구.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "강동구제1선거구",
+                "file": "서울특별시__sidoMember__강동구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강동구제2선거구",
+                "file": "서울특별시__sidoMember__강동구제2선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "강동구제3선거구",
+                "file": "서울특별시__sidoMember__강동구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강동구제4선거구",
+                "file": "서울특별시__sidoMember__강동구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강동구제5선거구",
+                "file": "서울특별시__sidoMember__강동구제5선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강동구제6선거구",
+                "file": "서울특별시__sidoMember__강동구제6선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "강동구가선거구",
+                "file": "서울특별시__guMember__강동구가선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "강동구나선거구",
+                "file": "서울특별시__guMember__강동구나선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "강동구다선거구",
+                "file": "서울특별시__guMember__강동구다선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "강동구라선거구",
+                "file": "서울특별시__guMember__강동구라선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "강동구마선거구",
+                "file": "서울특별시__guMember__강동구마선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "강동구바선거구",
+                "file": "서울특별시__guMember__강동구바선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "강동구사선거구",
+                "file": "서울특별시__guMember__강동구사선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "강동구",
+                "file": "서울특별시__propGu__강동구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "강북구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__강북구.json",
+            "count": 4
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "강북구제1선거구",
+                "file": "서울특별시__sidoMember__강북구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강북구제2선거구",
+                "file": "서울특별시__sidoMember__강북구제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강북구제3선거구",
+                "file": "서울특별시__sidoMember__강북구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강북구제4선거구",
+                "file": "서울특별시__sidoMember__강북구제4선거구.json",
+                "count": 4,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "강북구가선거구",
+                "file": "서울특별시__guMember__강북구가선거구.json",
+                "count": 7,
+                "seats": 3
+              },
+              {
+                "name": "강북구나선거구",
+                "file": "서울특별시__guMember__강북구나선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "강북구다선거구",
+                "file": "서울특별시__guMember__강북구다선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "강북구라선거구",
+                "file": "서울특별시__guMember__강북구라선거구.json",
+                "count": 3,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "강북구",
+                "file": "서울특별시__propGu__강북구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "강서구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__강서구.json",
+            "count": 4
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "강서구제1선거구",
+                "file": "서울특별시__sidoMember__강서구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강서구제2선거구",
+                "file": "서울특별시__sidoMember__강서구제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강서구제3선거구",
+                "file": "서울특별시__sidoMember__강서구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강서구제4선거구",
+                "file": "서울특별시__sidoMember__강서구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강서구제5선거구",
+                "file": "서울특별시__sidoMember__강서구제5선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "강서구제6선거구",
+                "file": "서울특별시__sidoMember__강서구제6선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "강서구가선거구",
+                "file": "서울특별시__guMember__강서구가선거구.json",
+                "count": 6,
+                "seats": 4
+              },
+              {
+                "name": "강서구나선거구",
+                "file": "서울특별시__guMember__강서구나선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "강서구다선거구",
+                "file": "서울특별시__guMember__강서구다선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "강서구라선거구",
+                "file": "서울특별시__guMember__강서구라선거구.json",
+                "count": 7,
+                "seats": 3
+              },
+              {
+                "name": "강서구마선거구",
+                "file": "서울특별시__guMember__강서구마선거구.json",
+                "count": 6,
+                "seats": 4
+              },
+              {
+                "name": "강서구바선거구",
+                "file": "서울특별시__guMember__강서구바선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "강서구사선거구",
+                "file": "서울특별시__guMember__강서구사선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "강서구아선거구",
+                "file": "서울특별시__guMember__강서구아선거구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~4"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "강서구",
+                "file": "서울특별시__propGu__강서구.json",
+                "count": 5,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "관악구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__관악구.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "관악구제1선거구",
+                "file": "서울특별시__sidoMember__관악구제1선거구.json",
+                "count": 1,
+                "seats": 1
+              },
+              {
+                "name": "관악구제2선거구",
+                "file": "서울특별시__sidoMember__관악구제2선거구.json",
+                "count": 1,
+                "seats": 1
+              },
+              {
+                "name": "관악구제3선거구",
+                "file": "서울특별시__sidoMember__관악구제3선거구.json",
+                "count": 1,
+                "seats": 1
+              },
+              {
+                "name": "관악구제4선거구",
+                "file": "서울특별시__sidoMember__관악구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "관악구제5선거구",
+                "file": "서울특별시__sidoMember__관악구제5선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "관악구가선거구",
+                "file": "서울특별시__guMember__관악구가선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "관악구나선거구",
+                "file": "서울특별시__guMember__관악구나선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "관악구다선거구",
+                "file": "서울특별시__guMember__관악구다선거구.json",
+                "count": 7,
+                "seats": 4
+              },
+              {
+                "name": "관악구라선거구",
+                "file": "서울특별시__guMember__관악구라선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "관악구마선거구",
+                "file": "서울특별시__guMember__관악구마선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "관악구바선거구",
+                "file": "서울특별시__guMember__관악구바선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "관악구사선거구",
+                "file": "서울특별시__guMember__관악구사선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~4"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "관악구",
+                "file": "서울특별시__propGu__관악구.json",
+                "count": 6,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          }
+        ]
+      },
+      "광진구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__광진구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "광진구제1선거구",
+                "file": "서울특별시__sidoMember__광진구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "광진구제2선거구",
+                "file": "서울특별시__sidoMember__광진구제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "광진구제3선거구",
+                "file": "서울특별시__sidoMember__광진구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "광진구제4선거구",
+                "file": "서울특별시__sidoMember__광진구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "광진구가선거구",
+                "file": "서울특별시__guMember__광진구가선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "광진구나선거구",
+                "file": "서울특별시__guMember__광진구나선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "광진구다선거구",
+                "file": "서울특별시__guMember__광진구다선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "광진구라선거구",
+                "file": "서울특별시__guMember__광진구라선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "광진구",
+                "file": "서울특별시__propGu__광진구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "구로구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__구로구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "구로구제1선거구",
+                "file": "서울특별시__sidoMember__구로구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "구로구제2선거구",
+                "file": "서울특별시__sidoMember__구로구제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "구로구제3선거구",
+                "file": "서울특별시__sidoMember__구로구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "구로구제4선거구",
+                "file": "서울특별시__sidoMember__구로구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "구로구가선거구",
+                "file": "서울특별시__guMember__구로구가선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "구로구나선거구",
+                "file": "서울특별시__guMember__구로구나선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "구로구다선거구",
+                "file": "서울특별시__guMember__구로구다선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "구로구라선거구",
+                "file": "서울특별시__guMember__구로구라선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "구로구마선거구",
+                "file": "서울특별시__guMember__구로구마선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "구로구바선거구",
+                "file": "서울특별시__guMember__구로구바선거구.json",
+                "count": 4,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "구로구",
+                "file": "서울특별시__propGu__구로구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "금천구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__금천구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "금천구제1선거구",
+                "file": "서울특별시__sidoMember__금천구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "금천구제2선거구",
+                "file": "서울특별시__sidoMember__금천구제2선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "금천구가선거구",
+                "file": "서울특별시__guMember__금천구가선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "금천구나선거구",
+                "file": "서울특별시__guMember__금천구나선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "금천구다선거구",
+                "file": "서울특별시__guMember__금천구다선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "금천구라선거구",
+                "file": "서울특별시__guMember__금천구라선거구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "금천구",
+                "file": "서울특별시__propGu__금천구.json",
+                "count": 3,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "노원구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__노원구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "노원구제1선거구",
+                "file": "서울특별시__sidoMember__노원구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "노원구제2선거구",
+                "file": "서울특별시__sidoMember__노원구제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "노원구제3선거구",
+                "file": "서울특별시__sidoMember__노원구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "노원구제4선거구",
+                "file": "서울특별시__sidoMember__노원구제4선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "노원구제5선거구",
+                "file": "서울특별시__sidoMember__노원구제5선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "노원구제6선거구",
+                "file": "서울특별시__sidoMember__노원구제6선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "노원구가선거구",
+                "file": "서울특별시__guMember__노원구가선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "노원구나선거구",
+                "file": "서울특별시__guMember__노원구나선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "노원구다선거구",
+                "file": "서울특별시__guMember__노원구다선거구.json",
+                "count": 3,
+                "seats": 3
+              },
+              {
+                "name": "노원구라선거구",
+                "file": "서울특별시__guMember__노원구라선거구.json",
+                "count": 3,
+                "seats": 3
+              },
+              {
+                "name": "노원구마선거구",
+                "file": "서울특별시__guMember__노원구마선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "노원구바선거구",
+                "file": "서울특별시__guMember__노원구바선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "노원구",
+                "file": "서울특별시__propGu__노원구.json",
+                "count": 3,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          }
+        ]
+      },
+      "도봉구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__도봉구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "도봉구제1선거구",
+                "file": "서울특별시__sidoMember__도봉구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "도봉구제2선거구",
+                "file": "서울특별시__sidoMember__도봉구제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "도봉구제3선거구",
+                "file": "서울특별시__sidoMember__도봉구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "도봉구제4선거구",
+                "file": "서울특별시__sidoMember__도봉구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "도봉구가선거구",
+                "file": "서울특별시__guMember__도봉구가선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "도봉구나선거구",
+                "file": "서울특별시__guMember__도봉구나선거구.json",
+                "count": 5,
+                "seats": 4
+              },
+              {
+                "name": "도봉구다선거구",
+                "file": "서울특별시__guMember__도봉구다선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "도봉구라선거구",
+                "file": "서울특별시__guMember__도봉구라선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "도봉구마선거구",
+                "file": "서울특별시__guMember__도봉구마선거구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~4"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "도봉구",
+                "file": "서울특별시__propGu__도봉구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "동대문구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__동대문구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "동대문구제1선거구",
+                "file": "서울특별시__sidoMember__동대문구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "동대문구제2선거구",
+                "file": "서울특별시__sidoMember__동대문구제2선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "동대문구제3선거구",
+                "file": "서울특별시__sidoMember__동대문구제3선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "동대문구제4선거구",
+                "file": "서울특별시__sidoMember__동대문구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "동대문구가선거구",
+                "file": "서울특별시__guMember__동대문구가선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "동대문구나선거구",
+                "file": "서울특별시__guMember__동대문구나선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "동대문구다선거구",
+                "file": "서울특별시__guMember__동대문구다선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "동대문구라선거구",
+                "file": "서울특별시__guMember__동대문구라선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "동대문구마선거구",
+                "file": "서울특별시__guMember__동대문구마선거구.json",
+                "count": 7,
+                "seats": 4
+              },
+              {
+                "name": "동대문구바선거구",
+                "file": "서울특별시__guMember__동대문구바선거구.json",
+                "count": 9,
+                "seats": 5
+              }
+            ],
+            "seatsRange": "2~5"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "동대문구",
+                "file": "서울특별시__propGu__동대문구.json",
+                "count": 5,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "동작구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__동작구.json",
+            "count": 4
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "동작구제1선거구",
+                "file": "서울특별시__sidoMember__동작구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "동작구제2선거구",
+                "file": "서울특별시__sidoMember__동작구제2선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "동작구제3선거구",
+                "file": "서울특별시__sidoMember__동작구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "동작구제4선거구",
+                "file": "서울특별시__sidoMember__동작구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "동작구가선거구",
+                "file": "서울특별시__guMember__동작구가선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "동작구나선거구",
+                "file": "서울특별시__guMember__동작구나선거구.json",
+                "count": 5,
+                "seats": 2
+              },
+              {
+                "name": "동작구다선거구",
+                "file": "서울특별시__guMember__동작구다선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "동작구라선거구",
+                "file": "서울특별시__guMember__동작구라선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "동작구마선거구",
+                "file": "서울특별시__guMember__동작구마선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "동작구바선거구",
+                "file": "서울특별시__guMember__동작구바선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "동작구사선거구",
+                "file": "서울특별시__guMember__동작구사선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "동작구",
+                "file": "서울특별시__propGu__동작구.json",
+                "count": 4,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "마포구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__마포구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "마포구제1선거구",
+                "file": "서울특별시__sidoMember__마포구제1선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "마포구제2선거구",
+                "file": "서울특별시__sidoMember__마포구제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "마포구제3선거구",
+                "file": "서울특별시__sidoMember__마포구제3선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "마포구제4선거구",
+                "file": "서울특별시__sidoMember__마포구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "마포구가선거구",
+                "file": "서울특별시__guMember__마포구가선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "마포구나선거구",
+                "file": "서울특별시__guMember__마포구나선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "마포구다선거구",
+                "file": "서울특별시__guMember__마포구다선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "마포구라선거구",
+                "file": "서울특별시__guMember__마포구라선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "마포구마선거구",
+                "file": "서울특별시__guMember__마포구마선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "마포구바선거구",
+                "file": "서울특별시__guMember__마포구바선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "마포구사선거구",
+                "file": "서울특별시__guMember__마포구사선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "마포구아선거구",
+                "file": "서울특별시__guMember__마포구아선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "마포구",
+                "file": "서울특별시__propGu__마포구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "서대문구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__서대문구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "서대문구제1선거구",
+                "file": "서울특별시__sidoMember__서대문구제1선거구.json",
+                "count": 4,
+                "seats": 1
+              },
+              {
+                "name": "서대문구제2선거구",
+                "file": "서울특별시__sidoMember__서대문구제2선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "서대문구제3선거구",
+                "file": "서울특별시__sidoMember__서대문구제3선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "서대문구제4선거구",
+                "file": "서울특별시__sidoMember__서대문구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "서대문구가선거구",
+                "file": "서울특별시__guMember__서대문구가선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "서대문구나선거구",
+                "file": "서울특별시__guMember__서대문구나선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "서대문구다선거구",
+                "file": "서울특별시__guMember__서대문구다선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "서대문구라선거구",
+                "file": "서울특별시__guMember__서대문구라선거구.json",
+                "count": 3,
+                "seats": 3
+              },
+              {
+                "name": "서대문구마선거구",
+                "file": "서울특별시__guMember__서대문구마선거구.json",
+                "count": 9,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "서대문구",
+                "file": "서울특별시__propGu__서대문구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "서초구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__서초구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "서초구제1선거구",
+                "file": "서울특별시__sidoMember__서초구제1선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "서초구제2선거구",
+                "file": "서울특별시__sidoMember__서초구제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "서초구제3선거구",
+                "file": "서울특별시__sidoMember__서초구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "서초구제4선거구",
+                "file": "서울특별시__sidoMember__서초구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "서초구가선거구",
+                "file": "서울특별시__guMember__서초구가선거구.json",
+                "count": 6,
+                "seats": 4
+              },
+              {
+                "name": "서초구나선거구",
+                "file": "서울특별시__guMember__서초구나선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "서초구다선거구",
+                "file": "서울특별시__guMember__서초구다선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "서초구라선거구",
+                "file": "서울특별시__guMember__서초구라선거구.json",
+                "count": 5,
+                "seats": 2
+              },
+              {
+                "name": "서초구마선거구",
+                "file": "서울특별시__guMember__서초구마선거구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~4"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "서초구",
+                "file": "서울특별시__propGu__서초구.json",
+                "count": 4,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "성동구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__성동구.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "성동구제1선거구",
+                "file": "서울특별시__sidoMember__성동구제1선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "성동구제2선거구",
+                "file": "서울특별시__sidoMember__성동구제2선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "성동구제3선거구",
+                "file": "서울특별시__sidoMember__성동구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "성동구제4선거구",
+                "file": "서울특별시__sidoMember__성동구제4선거구.json",
+                "count": 3,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "성동구가선거구",
+                "file": "서울특별시__guMember__성동구가선거구.json",
+                "count": 3,
+                "seats": 3
+              },
+              {
+                "name": "성동구나선거구",
+                "file": "서울특별시__guMember__성동구나선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "성동구다선거구",
+                "file": "서울특별시__guMember__성동구다선거구.json",
+                "count": 6,
+                "seats": 3
+              },
+              {
+                "name": "성동구라선거구",
+                "file": "서울특별시__guMember__성동구라선거구.json",
+                "count": 6,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "성동구",
+                "file": "서울특별시__propGu__성동구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "성북구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__성북구.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "성북구제1선거구",
+                "file": "서울특별시__sidoMember__성북구제1선거구.json",
+                "count": 4,
+                "seats": 1
+              },
+              {
+                "name": "성북구제2선거구",
+                "file": "서울특별시__sidoMember__성북구제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "성북구제3선거구",
+                "file": "서울특별시__sidoMember__성북구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "성북구제4선거구",
+                "file": "서울특별시__sidoMember__성북구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "성북구가선거구",
+                "file": "서울특별시__guMember__성북구가선거구.json",
+                "count": 9,
+                "seats": 5
+              },
+              {
+                "name": "성북구나선거구",
+                "file": "서울특별시__guMember__성북구나선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "성북구다선거구",
+                "file": "서울특별시__guMember__성북구다선거구.json",
+                "count": 3,
+                "seats": 3
+              },
+              {
+                "name": "성북구라선거구",
+                "file": "서울특별시__guMember__성북구라선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "성북구마선거구",
+                "file": "서울특별시__guMember__성북구마선거구.json",
+                "count": 3,
+                "seats": 3
+              },
+              {
+                "name": "성북구바선거구",
+                "file": "서울특별시__guMember__성북구바선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "성북구사선거구",
+                "file": "서울특별시__guMember__성북구사선거구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~5"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "성북구",
+                "file": "서울특별시__propGu__성북구.json",
+                "count": 3,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          }
+        ]
+      },
+      "송파구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__송파구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "송파구제1선거구",
+                "file": "서울특별시__sidoMember__송파구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "송파구제2선거구",
+                "file": "서울특별시__sidoMember__송파구제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "송파구제3선거구",
+                "file": "서울특별시__sidoMember__송파구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "송파구제4선거구",
+                "file": "서울특별시__sidoMember__송파구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "송파구제5선거구",
+                "file": "서울특별시__sidoMember__송파구제5선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "송파구제6선거구",
+                "file": "서울특별시__sidoMember__송파구제6선거구.json",
+                "count": 3,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "송파구가선거구",
+                "file": "서울특별시__guMember__송파구가선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "송파구나선거구",
+                "file": "서울특별시__guMember__송파구나선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "송파구다선거구",
+                "file": "서울특별시__guMember__송파구다선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "송파구라선거구",
+                "file": "서울특별시__guMember__송파구라선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "송파구마선거구",
+                "file": "서울특별시__guMember__송파구마선거구.json",
+                "count": 4,
+                "seats": 3
+              },
+              {
+                "name": "송파구바선거구",
+                "file": "서울특별시__guMember__송파구바선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "송파구사선거구",
+                "file": "서울특별시__guMember__송파구사선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "송파구아선거구",
+                "file": "서울특별시__guMember__송파구아선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "송파구자선거구",
+                "file": "서울특별시__guMember__송파구자선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "송파구차선거구",
+                "file": "서울특별시__guMember__송파구차선거구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "송파구",
+                "file": "서울특별시__propGu__송파구.json",
+                "count": 5,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "3"
+          }
+        ]
+      },
+      "양천구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__양천구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "양천구제1선거구",
+                "file": "서울특별시__sidoMember__양천구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "양천구제2선거구",
+                "file": "서울특별시__sidoMember__양천구제2선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "양천구제3선거구",
+                "file": "서울특별시__sidoMember__양천구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "양천구제4선거구",
+                "file": "서울특별시__sidoMember__양천구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "양천구가선거구",
+                "file": "서울특별시__guMember__양천구가선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "양천구나선거구",
+                "file": "서울특별시__guMember__양천구나선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "양천구다선거구",
+                "file": "서울특별시__guMember__양천구다선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "양천구라선거구",
+                "file": "서울특별시__guMember__양천구라선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "양천구마선거구",
+                "file": "서울특별시__guMember__양천구마선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "양천구바선거구",
+                "file": "서울특별시__guMember__양천구바선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "양천구사선거구",
+                "file": "서울특별시__guMember__양천구사선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "양천구아선거구",
+                "file": "서울특별시__guMember__양천구아선거구.json",
+                "count": 2,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "양천구",
+                "file": "서울특별시__propGu__양천구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "영등포구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__영등포구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "영등포구제1선거구",
+                "file": "서울특별시__sidoMember__영등포구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "영등포구제2선거구",
+                "file": "서울특별시__sidoMember__영등포구제2선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "영등포구제3선거구",
+                "file": "서울특별시__sidoMember__영등포구제3선거구.json",
+                "count": 4,
+                "seats": 1
+              },
+              {
+                "name": "영등포구제4선거구",
+                "file": "서울특별시__sidoMember__영등포구제4선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "영등포구가선거구",
+                "file": "서울특별시__guMember__영등포구가선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "영등포구나선거구",
+                "file": "서울특별시__guMember__영등포구나선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "영등포구다선거구",
+                "file": "서울특별시__guMember__영등포구다선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "영등포구라선거구",
+                "file": "서울특별시__guMember__영등포구라선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "영등포구마선거구",
+                "file": "서울특별시__guMember__영등포구마선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "영등포구바선거구",
+                "file": "서울특별시__guMember__영등포구바선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "영등포구사선거구",
+                "file": "서울특별시__guMember__영등포구사선거구.json",
+                "count": 6,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "영등포구",
+                "file": "서울특별시__propGu__영등포구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "용산구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__용산구.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "용산구제1선거구",
+                "file": "서울특별시__sidoMember__용산구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "용산구제2선거구",
+                "file": "서울특별시__sidoMember__용산구제2선거구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "용산구가선거구",
+                "file": "서울특별시__guMember__용산구가선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "용산구나선거구",
+                "file": "서울특별시__guMember__용산구나선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "용산구다선거구",
+                "file": "서울특별시__guMember__용산구다선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "용산구라선거구",
+                "file": "서울특별시__guMember__용산구라선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "용산구마선거구",
+                "file": "서울특별시__guMember__용산구마선거구.json",
+                "count": 4,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "용산구",
+                "file": "서울특별시__propGu__용산구.json",
+                "count": 4,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "은평구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__은평구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "은평구제1선거구",
+                "file": "서울특별시__sidoMember__은평구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "은평구제2선거구",
+                "file": "서울특별시__sidoMember__은평구제2선거구.json",
+                "count": 1,
+                "seats": 1
+              },
+              {
+                "name": "은평구제3선거구",
+                "file": "서울특별시__sidoMember__은평구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "은평구제4선거구",
+                "file": "서울특별시__sidoMember__은평구제4선거구.json",
+                "count": 3,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "은평구가선거구",
+                "file": "서울특별시__guMember__은평구가선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "은평구나선거구",
+                "file": "서울특별시__guMember__은평구나선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "은평구다선거구",
+                "file": "서울특별시__guMember__은평구다선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "은평구라선거구",
+                "file": "서울특별시__guMember__은평구라선거구.json",
+                "count": 7,
+                "seats": 3
+              },
+              {
+                "name": "은평구마선거구",
+                "file": "서울특별시__guMember__은평구마선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "은평구바선거구",
+                "file": "서울특별시__guMember__은평구바선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "은평구사선거구",
+                "file": "서울특별시__guMember__은평구사선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "은평구아선거구",
+                "file": "서울특별시__guMember__은평구아선거구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "은평구",
+                "file": "서울특별시__propGu__은평구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      },
+      "종로구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__종로구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "종로구제1선거구",
+                "file": "서울특별시__sidoMember__종로구제1선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "종로구제2선거구",
+                "file": "서울특별시__sidoMember__종로구제2선거구.json",
+                "count": 4,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "종로구가선거구",
+                "file": "서울특별시__guMember__종로구가선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "종로구나선거구",
+                "file": "서울특별시__guMember__종로구나선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "종로구다선거구",
+                "file": "서울특별시__guMember__종로구다선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "종로구라선거구",
+                "file": "서울특별시__guMember__종로구라선거구.json",
+                "count": 3,
+                "seats": 3
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "종로구",
+                "file": "서울특별시__propGu__종로구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "중구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__중구.json",
+            "count": 3
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "중구제1선거구",
+                "file": "서울특별시__sidoMember__중구제1선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "중구제2선거구",
+                "file": "서울특별시__sidoMember__중구제2선거구.json",
+                "count": 3,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "중구가선거구",
+                "file": "서울특별시__guMember__중구가선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "중구나선거구",
+                "file": "서울특별시__guMember__중구나선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "중구다선거구",
+                "file": "서울특별시__guMember__중구다선거구.json",
+                "count": 3,
+                "seats": 3
+              },
+              {
+                "name": "중구라선거구",
+                "file": "서울특별시__guMember__중구라선거구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "중구",
+                "file": "서울특별시__propGu__중구.json",
+                "count": 2,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          }
+        ]
+      },
+      "중랑구": {
+        "races": [
+          {
+            "key": "mayor",
+            "label": "시·도지사",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__mayor.json",
+            "count": 6
+          },
+          {
+            "key": "edu",
+            "label": "교육감",
+            "scope": "sido",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__edu.json",
+            "count": 8
+          },
+          {
+            "key": "propSido",
+            "label": "시·도의원 비례",
+            "scope": "sido",
+            "party": true,
+            "seats": 1,
+            "file": "서울특별시__propSido.json",
+            "count": 54
+          },
+          {
+            "key": "guHead",
+            "label": "구·시·군의 장",
+            "scope": "gu",
+            "party": false,
+            "seats": 1,
+            "file": "서울특별시__guHead__중랑구.json",
+            "count": 2
+          },
+          {
+            "key": "sidoMember",
+            "label": "시·도의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": false,
+            "subs": [
+              {
+                "name": "중랑구제1선거구",
+                "file": "서울특별시__sidoMember__중랑구제1선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "중랑구제2선거구",
+                "file": "서울특별시__sidoMember__중랑구제2선거구.json",
+                "count": 3,
+                "seats": 1
+              },
+              {
+                "name": "중랑구제3선거구",
+                "file": "서울특별시__sidoMember__중랑구제3선거구.json",
+                "count": 2,
+                "seats": 1
+              },
+              {
+                "name": "중랑구제4선거구",
+                "file": "서울특별시__sidoMember__중랑구제4선거구.json",
+                "count": 4,
+                "seats": 1
+              }
+            ],
+            "seatsRange": "1"
+          },
+          {
+            "key": "guMember",
+            "label": "구·시·군의원",
+            "scope": "sgg",
+            "party": false,
+            "multi": true,
+            "subs": [
+              {
+                "name": "중랑구가선거구",
+                "file": "서울특별시__guMember__중랑구가선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "중랑구나선거구",
+                "file": "서울특별시__guMember__중랑구나선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "중랑구다선거구",
+                "file": "서울특별시__guMember__중랑구다선거구.json",
+                "count": 5,
+                "seats": 3
+              },
+              {
+                "name": "중랑구라선거구",
+                "file": "서울특별시__guMember__중랑구라선거구.json",
+                "count": 3,
+                "seats": 2
+              },
+              {
+                "name": "중랑구마선거구",
+                "file": "서울특별시__guMember__중랑구마선거구.json",
+                "count": 2,
+                "seats": 2
+              },
+              {
+                "name": "중랑구바선거구",
+                "file": "서울특별시__guMember__중랑구바선거구.json",
+                "count": 4,
+                "seats": 2
+              },
+              {
+                "name": "중랑구사선거구",
+                "file": "서울특별시__guMember__중랑구사선거구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2~3"
+          },
+          {
+            "key": "propGu",
+            "label": "구·시·군의원 비례",
+            "scope": "sgg",
+            "party": true,
+            "multi": false,
+            "subs": [
+              {
+                "name": "중랑구",
+                "file": "서울특별시__propGu__중랑구.json",
+                "count": 3,
+                "seats": 2
+              }
+            ],
+            "seatsRange": "2"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "관악구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156656",
+      "name": "임만균",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100156656/gicho/thumbnail.100156656.JPG?ver=2002508",
+      "birth": "19780715",
+      "gender": "남",
+      "age": 47,
+      "job": "공인노무사",
+      "edu": [
+        "서울시립대학교 도시과학대학원 도시행정학과 졸업(도시행정학 석사)"
+      ],
+      "career": [
+        "(현)10대 11대 서울시의회 의원",
+        "(전)더불어민주당 중앙당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,252만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "177만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100156656/byeonguk/20260515180646485_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100156656/byeonguk/20260515180646578_5.PDF"
+      ],
+      "addr": "서울특별시 관악구 난곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100156656/hakruk/20260227162451748_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100156656/gyungruk/20260515180646875_9.PDF"
+      ]
+    }
+  ]
+}

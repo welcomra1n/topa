@@ -1,0 +1,121 @@
+{
+  "electionType": "시·도의원",
+  "district": "노원구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156802",
+      "name": "채유미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100156802/gicho/thumbnail.100156802.JPG?ver=2003261",
+      "birth": "19700303",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "서울대학교 농업생명과학대학 농가정학과 졸업"
+      ],
+      "career": [
+        "(전)10대 서울특별시의회의원",
+        "(전)노원환경재단 상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 7,061만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "975만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 한글비석로24다길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100156802/hakruk/20260514192214738_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100156802/gyungruk/20260514192214827_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156513",
+      "name": "윤기섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100156513/gicho/thumbnail.100156513.JPG?ver=2001718",
+      "birth": "19720502",
+      "gender": "남",
+      "age": 54,
+      "job": "정치인",
+      "edu": [
+        "연세대학교 정경대학원 행정학전공 석사과정 재학중"
+      ],
+      "career": [
+        "(현)서울특별시의회 의원",
+        "(현)충청향우회 서울시노원구연합회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "9,873만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100156513/junkwa/20260514192024358_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100156513/byeonguk/20260514192024040_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100156513/byeonguk/20260514192024119_5.PDF"
+      ],
+      "addr": "서울특별시 노원구 한글비석로41가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100156513/hakruk/20260514192024446_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100156513/gyungruk/20260514192024538_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158397",
+      "name": "용순옥",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100158397/gicho/thumbnail.100158397.JPG?ver=2012654",
+      "birth": "19671222",
+      "gender": "여",
+      "age": 58,
+      "job": "학교비정규직노동자",
+      "edu": [
+        "상일여자고등학교 졸업"
+      ],
+      "career": [
+        "(전)서울특별시교육청 1기 노사협의회 공동의장",
+        "(전)전국학교비정규직노동조합 3기 서울지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3,204만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "15만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100158397/junkwa/20260514191857982_7.PDF"
+      ],
+      "addr": "서울특별시 노원구 덕릉로126길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100158397/hakruk/20260514191858074_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100158397/gyungruk/20260514191858158_9.PDF"
+      ]
+    }
+  ]
+}

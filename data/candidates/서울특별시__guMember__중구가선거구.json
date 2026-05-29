@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163316",
+      "name": "윤판오",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100163316/gicho/thumbnail.100163316.JPG?ver=2099933",
+      "birth": "19620626",
+      "gender": "남",
+      "age": 63,
+      "job": "중구의회 의원",
+      "edu": [
+        "국민대학교 정치대학원 지방정치학과 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(전)제9대 중구의회 전반기 부의장",
+        "(현)제9대 중구의회 후반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 6,083만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,839만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100163316/junkwa/20260504105636657_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100163316/byeonguk/20260512164841207_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100163316/byeonguk/20260512164841297_7.PDF"
+      ],
+      "addr": "서울특별시 중구 퇴계로75길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100163316/hakruk/20260504105636740_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100163316/gyungruk/20260512164841677_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162404",
+      "name": "손주하",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100162404/gicho/thumbnail.100162404.JPG?ver=2052475",
+      "birth": "19900308",
+      "gender": "여",
+      "age": 36,
+      "job": "정당인",
+      "edu": [
+        "한국개발연구원 국제정책대학원 졸업(국가정책학 석사)"
+      ],
+      "career": [
+        "(현)국민의힘 전국청년지방의원협의회 대변인",
+        "(현)서울중구의회 행정보건위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,611만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "391만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중구 중림로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162404/hakruk/20260415142448871_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162404/gyungruk/20260513173116026_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부평구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154962",
+      "name": "김환연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100154962/gicho/thumbnail.100154962.JPG?ver=1992378",
+      "birth": "19610228",
+      "gender": "여",
+      "age": 65,
+      "job": "정치인",
+      "edu": [
+        "한국방송통신대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전)부평구의회의원",
+        "(현)더불어민주당 부평구을 소상공인위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 639만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,800만원",
+        "체납": "26만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100154962/hakruk/20260220151918038_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100154962/gyungruk/20260513152149612_9.PDF"
+      ],
+      "addr": "인천광역시 부평구 굴포로"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157698",
+      "name": "허정미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100157698/gicho/thumbnail.100157698.JPG?ver=2008667",
+      "birth": "19680115",
+      "gender": "여",
+      "age": 58,
+      "job": "부평구의회의원",
+      "edu": [
+        "대한신학대학원대학교 사회복지학 전공 졸업(철학박사)"
+      ],
+      "career": [
+        "(현)부평구의회 도시환경위원회 위원장",
+        "(전)한국열린사이버대학교 사회복지학과 특임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 450만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "251만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100157698/junkwa/20260310112616897_1.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100157698/hakruk/20260310112617228_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100157698/gyungruk/20260513193952878_7.PDF"
+      ],
+      "addr": "인천광역시 부평구 수변로52번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159307",
+      "name": "윤구영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100159307/gicho/thumbnail.100159307.JPG?ver=2016405",
+      "birth": "19780518",
+      "gender": "남",
+      "age": 48,
+      "job": "제9대 부평구의회 의원",
+      "edu": [
+        "단국대학교 부동산·건설대학원 졸업(부동산학석사)"
+      ],
+      "career": [
+        "(현)부평구의회 예산결산특별위원회 위원장",
+        "(전)국민의힘 부평구을 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 3,556만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,672만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100159307/byeonguk/20260513194549128_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100159307/byeonguk/20260513194549230_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100159307/hakruk/20260320163931704_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100159307/gyungruk/20260513194549599_10.PDF"
+      ],
+      "addr": "인천광역시 부평구 굴포로"
+    }
+  ]
+}

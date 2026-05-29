@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "강북구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164171",
+      "name": "송은주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100164171/gicho/thumbnail.100164171.JPG?ver=2112480",
+      "birth": "19790613",
+      "gender": "여",
+      "age": 46,
+      "job": "후원회 사무차장",
+      "edu": [
+        "우송정보대학 유아교육과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 강북구갑 지역위원회 사무차장",
+        "(전)국회의원천준호의원실선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 3,247만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "686만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강북구 인수봉로60길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100164171/hakruk/20260513170718038_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100164171/gyungruk/20260513170718105_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165314",
+      "name": "김미리",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100165314/gicho/thumbnail.100165314.JPG?ver=2119416",
+      "birth": "19651106",
+      "gender": "여",
+      "age": 60,
+      "job": "구립해맞이어린이집원장",
+      "edu": [
+        "대한신학교(현 안양대학교) 사범계열 유아교육과 졸업"
+      ],
+      "career": [
+        "(전)강북구 민간어린이집 연합회 회장",
+        "(전)강북구 새마을부녀회회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 8,662만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 7,873만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강북구 삼양로173길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100165314/hakruk/20260514183018206_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100165314/gyungruk/20260514183018289_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165320",
+      "name": "최효재",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100165320/gicho/thumbnail.100165320.JPG?ver=2119647",
+      "birth": "19811024",
+      "gender": "여",
+      "age": 44,
+      "job": "사회복지사",
+      "edu": [
+        "한양사이버대학교 상담심리학과 4학년(중퇴)"
+      ],
+      "career": [
+        "(현)국민의힘 서울특별시당 청년위원회 대변인",
+        "(현)국민의힘 강북구(갑) 차세대위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "17만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강북구 삼양로173다길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100165320/hakruk/20260514183227214_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100165320/gyungruk/20260514183227315_9.PDF"
+      ]
+    }
+  ]
+}

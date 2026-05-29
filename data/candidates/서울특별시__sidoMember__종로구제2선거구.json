@@ -1,0 +1,164 @@
+{
+  "electionType": "시·도의원",
+  "district": "종로구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154944",
+      "name": "선정환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100154944/gicho/thumbnail.100154944.JPG?ver=2001076",
+      "birth": "19831222",
+      "gender": "남",
+      "age": 42,
+      "job": "건물종합관리업",
+      "edu": [
+        "한양대학교 경영학 학사"
+      ],
+      "career": [
+        "(현)대통령직속 민주평화통일자문회의 종로구협의회 부회장",
+        "(전)더불어민주당 종로구지역위원회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 8,902만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "189만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100154944/junkwa/20260226151146816_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100154944/byeonguk/20260514112142217_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100154944/byeonguk/20260514112142302_2.PDF"
+      ],
+      "addr": "서울특별시 종로구 종로63라길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100154944/hakruk/20260226151147005_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100154944/gyungruk/20260514112237970_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158390",
+      "name": "박병철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100158390/gicho/thumbnail.100158390.JPG?ver=2012682",
+      "birth": "19771102",
+      "gender": "남",
+      "age": 48,
+      "job": "법률사무원",
+      "edu": [
+        "한남대학교 경상대학 경영학부 졸업 (경영정보학전공)"
+      ],
+      "career": [
+        "(전)법무사 신종수 사무소 사무장",
+        "(현)법무법인 태진 고문"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 1,168만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,248만원",
+        "체납": "60만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100158390/junkwa/20260316153930156_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100158390/byeonguk/20260514175634665_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100158390/byeonguk/20260514175634759_2.PDF"
+      ],
+      "addr": "서울특별시 종로구 율곡로17길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100158390/hakruk/20260316153930332_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100158390/gyungruk/20260514175439104_5.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163117",
+      "name": "노희준",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100163117/gicho/thumbnail.100163117.JPG?ver=2126756",
+      "birth": "19790126",
+      "gender": "남",
+      "age": 47,
+      "job": "시민단체 활동가",
+      "edu": [
+        "숭실대학교 영어영문학부 졸업"
+      ],
+      "career": [
+        "(현)전국민주노동조합총연맹 사무총국 국장",
+        "(현)진보당 서울특별시당 노동특별위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,300만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "149만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100163117/byeonguk/20260515142544982_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100163117/byeonguk/20260515142545072_4.PDF"
+      ],
+      "addr": "서울특별시 성북구 삼선교로10다길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100163117/hakruk/20260428173609694_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100163117/gyungruk/20260515142545342_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100158437",
+      "name": "조상지",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100158437/gicho/thumbnail.100158437.JPEG?ver=2013038",
+      "birth": "19780910",
+      "gender": "여",
+      "age": 47,
+      "job": "진보적장애운동 활동가",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)전국탈시설장애인연대 서울지부 활동",
+        "(현)권리중심노동자해복투 활동"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "21만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 동일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100158437/hakruk/20260316174341118_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100158437/gyungruk/20260515142645083_7.PDF"
+      ]
+    }
+  ]
+}

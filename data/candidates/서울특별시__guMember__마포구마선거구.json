@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "마포구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156274",
+      "name": "허디모데",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100156274/gicho/thumbnail.100156274.JPG?ver=2010135",
+      "birth": "19820315",
+      "gender": "남",
+      "age": 44,
+      "job": "자영업",
+      "edu": [
+        "서식스 대학교 국제교육 및 개발 전공 졸업 (문학석사) (2018. 10. - 2020. 10.)"
+      ],
+      "career": [
+        "(현)더불어민주당 정청래 당대표 특보",
+        "(전)사회복지법인 월드비전 차장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,603만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,894만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100156274/byeonguk/20260514215742951_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100156274/byeonguk/20260514215743020_2.PDF"
+      ],
+      "addr": "서울특별시 마포구 성미산로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100156274/hakruk/20260311170201792_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100156274/gyungruk/20260514215709322_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156643",
+      "name": "한송이",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100156643/gicho/thumbnail.100156643.JPG?ver=2117008",
+      "birth": "19870927",
+      "gender": "여",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "한국체육대학교 생활체육전공 5학기 수료(Master 과정)"
+      ],
+      "career": [
+        "(전)마포구체육회 근무(약 13년)",
+        "(현)제22기 민주평화통일자문회의 마포구협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,874만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "306만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 마포구 월드컵로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100156643/hakruk/20260227163346757_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100156643/gyungruk/20260514220034641_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156384",
+      "name": "김성은",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100156384/gicho/thumbnail.100156384.JPG?ver=2001015",
+      "birth": "19870820",
+      "gender": "여",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "홍익대학교 토목공학전공 졸업"
+      ],
+      "career": [
+        "(현)진보당 가계부채119 마포센터장",
+        "(현)진보당 마포구위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,570만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,000원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 마포구 양화로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100156384/hakruk/20260226141536554_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100156384/gyungruk/20260515100749206_1.PDF"
+      ]
+    }
+  ]
+}

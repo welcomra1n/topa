@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "남동구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154295",
+      "name": "이오상",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100154295/gicho/thumbnail.100154295.JPG?ver=1990703",
+      "birth": "19740414",
+      "gender": "남",
+      "age": 52,
+      "job": "인천광역시의회의원",
+      "edu": [
+        "인천대학교 정책대학원 일반행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)인천광역시의회의원",
+        "(현)더불어민주당 인천남동구갑 지역위원장 맹성규 국회의원 정무특별보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,675만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "676만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154295/byeonguk/20260512152713363_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154295/byeonguk/20260512152713461_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154295/hakruk/20260220164906442_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154295/gyungruk/20260512152713762_8.PDF"
+      ],
+      "addr": "인천광역시 남동구 호구포로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155903",
+      "name": "문종관",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100155903/gicho/thumbnail.100155903.JPG?ver=1998738",
+      "birth": "19760201",
+      "gender": "남",
+      "age": 50,
+      "job": "코아종합관리 주식회사 대표이사",
+      "edu": [
+        "인하대학교 대학원 경영학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)남동문화원 이사",
+        "(전)제7대 남동구의회의원 (후반기 부의장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "36억 9,526만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4억 6,665만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155903/byeonguk/20260512193220197_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155903/byeonguk/20260512193220303_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155903/hakruk/20260224135139170_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155903/gyungruk/20260512193220728_10.PDF"
+      ],
+      "addr": "인천광역시 남동구 논고개로"
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155090",
+      "name": "노경진",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100155090/gicho/thumbnail.100155090.JPG?ver=1993353",
+      "birth": "19780212",
+      "gender": "여",
+      "age": 48,
+      "job": "교육공무직원",
+      "edu": [
+        "경희대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(전) 경희대학교 총여학생회장",
+        "(현) 인천지방노동위원회 근로자위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3,460만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "129만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155090/junkwa/20260220164306314_1.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155090/hakruk/20260220164306424_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100155090/gyungruk/20260514163853550_8.PDF"
+      ],
+      "addr": "인천광역시 남동구 예술로258번길"
+    }
+  ]
+}

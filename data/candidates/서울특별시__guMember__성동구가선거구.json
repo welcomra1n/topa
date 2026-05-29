@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성동구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163375",
+      "name": "양옥희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100163375/gicho/thumbnail.100163375.JPG?ver=2100350",
+      "birth": "19580819",
+      "gender": "여",
+      "age": 67,
+      "job": "더제이컴퍼니 대표",
+      "edu": [
+        "목포과학대학교 복지학부 사회복지전공 졸업"
+      ],
+      "career": [
+        "(전)제9대 전반기 성동구의회 부의장",
+        "(현)제9대 성동구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 4,961만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,206만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성동구 한림말1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163375/hakruk/20260504144727538_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163375/gyungruk/20260515112721543_3.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158109",
+      "name": "조진호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100158109/gicho/thumbnail.100158109.JPG?ver=2011128",
+      "birth": "19621018",
+      "gender": "남",
+      "age": 63,
+      "job": "부동산중개업",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)한국공인중개사협회 부회장",
+        "(현)더불어민주당 중구성동구을 지역위원회 지명직운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 5,246만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,348만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100158109/byeonguk/20260514184639603_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100158109/byeonguk/20260514184639685_4.PDF"
+      ],
+      "addr": "서울특별시 성동구 독서당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100158109/hakruk/20260312181450003_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100158109/gyungruk/20260515165601536_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162682",
+      "name": "엄경석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100162682/gicho/thumbnail.100162682.JPG?ver=2065527",
+      "birth": "19620907",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 공공정책대학원 지방자치학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)서울금남새마을금고 감사",
+        "(현)제9대 성동구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 2,535만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "6,989만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162682/byeonguk/20260514184741575_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162682/byeonguk/20260514184741623_7.PDF"
+      ],
+      "addr": "서울특별시 성동구 금호산8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162682/hakruk/20260421133654083_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162682/gyungruk/20260515165736647_3.PDF"
+      ]
+    }
+  ]
+}

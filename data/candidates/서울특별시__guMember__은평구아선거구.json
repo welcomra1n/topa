@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "은평구아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156877",
+      "name": "김호승",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100156877/gicho/thumbnail.100156877.JPG?ver=2003596",
+      "birth": "19670513",
+      "gender": "남",
+      "age": 59,
+      "job": "현대상사 대표",
+      "edu": [
+        "인하대학교 사범대학 체육교육과 졸업"
+      ],
+      "career": [
+        "(전) 한국청소년육성회 은평지구 회장",
+        "(현) 은평상공회 수석 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "59억 1,710만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 1,709만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100156877/junkwa/20260303155707441_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100156877/byeonguk/20260515113122902_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100156877/byeonguk/20260515113122962_5.PDF"
+      ],
+      "addr": "서울특별시 은평구 불광로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100156877/hakruk/20260303155707620_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100156877/gyungruk/20260515113123242_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157979",
+      "name": "조정환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100157979/gicho/thumbnail.100157979.JPG?ver=2010497",
+      "birth": "19580721",
+      "gender": "남",
+      "age": 67,
+      "job": "사회복지사",
+      "edu": [
+        "서울사회복지대학원대학교 석사 과정 재학중"
+      ],
+      "career": [
+        "(전) 은평구의회 1,2,7,8대 의원",
+        "(전) 은평구의회 8대 전반기 부의장 역임"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 9,821만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "150만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100157979/byeonguk/20260515125443585_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100157979/byeonguk/20260515125443675_5.PDF"
+      ],
+      "addr": "서울특별시 은평구 역말로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100157979/hakruk/20260312110704949_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100157979/gyungruk/20260515125443947_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160758",
+      "name": "오소영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100160758/gicho/thumbnail.100160758.JPG?ver=2027302",
+      "birth": "19860216",
+      "gender": "여",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "성공회대학교 영어학과 졸업"
+      ],
+      "career": [
+        "(전)(주)뷰티프로모션스 해외영업부 근무",
+        "(전)(주)잘만테크 해외영업부 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,060만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "486만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 은평구 연서로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160758/hakruk/20260326160015184_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160758/gyungruk/20260515125819407_8.PDF"
+      ]
+    }
+  ]
+}

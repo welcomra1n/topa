@@ -1,0 +1,123 @@
+{
+  "electionType": "시·도의원",
+  "district": "강남구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158065",
+      "name": "황선수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100158065/gicho/thumbnail.100158065.JPG?ver=2110898",
+      "birth": "19880211",
+      "gender": "남",
+      "age": 38,
+      "job": "황선수닷컴 대표",
+      "edu": [
+        "연세대학교 공학대학원 석사과정 재학"
+      ],
+      "career": [
+        "(현)더불어민주당 강남(갑) 부위원장",
+        "(현)한국AI크리에이터협회 개발분과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,138만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100158065/byeonguk/20260514200829346_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100158065/byeonguk/20260514200829435_4.PDF"
+      ],
+      "addr": "서울특별시 강남구 언주로85길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100158065/hakruk/20260312155825397_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100158065/gyungruk/20260514200829694_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163521",
+      "name": "강신욱",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100163521/gicho/thumbnail.100163521.JPG?ver=2102217",
+      "birth": "19871012",
+      "gender": "남",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "충북대학교 대학원 안전공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)국회의원실 비서관",
+        "(전)숭실대학교 교직원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,424만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,389만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163521/byeonguk/20260514201136307_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163521/byeonguk/20260514201136395_6.PDF"
+      ],
+      "addr": "서울특별시 강남구 테헤란로55길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163521/hakruk/20260506152059500_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163521/gyungruk/20260514201136624_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163601",
+      "name": "명경백",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100163601/gicho/thumbnail.100163601.JPG?ver=2105571",
+      "birth": "19800217",
+      "gender": "남",
+      "age": 46,
+      "job": "자영업",
+      "edu": [
+        "서울대학교 공과대학 컴퓨터공학부 (컴퓨터공학전공) 졸업"
+      ],
+      "career": [
+        "(전)목포해역방어사령부 기술과장",
+        "(전)서울대-삼성전자 SW 공동연구센터 인턴"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "235만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163601/byeonguk/20260514201458715_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163601/byeonguk/20260514201458807_4.PDF"
+      ],
+      "addr": "서울특별시 강남구 논현로75길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163601/hakruk/20260507150652969_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163601/gyungruk/20260514201459074_7.PDF"
+      ]
+    }
+  ]
+}

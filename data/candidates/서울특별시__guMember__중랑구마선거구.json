@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중랑구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163335",
+      "name": "고강섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100163335/gicho/thumbnail.100163335.JPG?ver=2100113",
+      "birth": "19821130",
+      "gender": "남",
+      "age": 43,
+      "job": "중랑구의회 의원",
+      "edu": [
+        "경희대학교 대학원 사회학과 박사 수료"
+      ],
+      "career": [
+        "(현) 제9대 중랑구의회 의원",
+        "(전) 박홍근 국회의원 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,626만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "631만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163335/byeonguk/20260513183554079_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163335/byeonguk/20260513183554167_6.PDF"
+      ],
+      "addr": "서울특별시 중랑구 중랑천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163335/hakruk/20260504114737128_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163335/gyungruk/20260513183554438_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163259",
+      "name": "전경구",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100163259/gicho/thumbnail.100163259.JPG?ver=2098984",
+      "birth": "19600918",
+      "gender": "남",
+      "age": 65,
+      "job": "중랑구의회 의원",
+      "edu": [
+        "대구공업고등학교 졸업"
+      ],
+      "career": [
+        "(현)제9대 중랑구의회 의원",
+        "(전)중랑구의회 행정재경위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 1,544만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,008만원",
+        "체납": "182만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163259/junkwa/20260430155306980_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163259/byeonguk/20260513134255639_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163259/byeonguk/20260513134255734_5.PDF"
+      ],
+      "addr": "서울특별시 중랑구 중랑천로15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163259/hakruk/20260430155307071_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163259/gyungruk/20260513134256090_9.PDF"
+      ]
+    }
+  ]
+}

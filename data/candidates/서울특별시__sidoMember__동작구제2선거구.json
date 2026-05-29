@@ -1,0 +1,118 @@
+{
+  "electionType": "시·도의원",
+  "district": "동작구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157472",
+      "name": "김경우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100157472/gicho/thumbnail.100157472.JPEG?ver=2007205",
+      "birth": "19701231",
+      "gender": "여",
+      "age": 55,
+      "job": "약사",
+      "edu": [
+        "차의과학대학교 임상약학대학원 졸업(임상약학석사)"
+      ],
+      "career": [
+        "(현) 대한약사회 대외협력본부장",
+        "(전) 제10대 서울특별시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 5,537만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 4,480만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동작구 보라매로5가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100157472/hakruk/20260306180103392_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100157472/gyungruk/20260515112526101_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162772",
+      "name": "최민규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100162772/gicho/thumbnail.100162772.JPEG?ver=2069850",
+      "birth": "19710307",
+      "gender": "남",
+      "age": 55,
+      "job": "서울특별시의회 의원",
+      "edu": [
+        "중앙대학교 대학원 무역학과 졸업(경영학 박사)"
+      ],
+      "career": [
+        "(현) 서울특별시의회 의원",
+        "(전) 서울특별시의회 예산결산특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "40억 6,512만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,231만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162772/junkwa/20260422165210131_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162772/byeonguk/20260515112618887_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162772/byeonguk/20260515112618954_6.PDF"
+      ],
+      "addr": "서울특별시 동작구 여의대방로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162772/hakruk/20260504175029540_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162772/gyungruk/20260515112619038_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161904",
+      "name": "이원순",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100161904/gicho/thumbnail.100161904.JPEG?ver=2039187",
+      "birth": "19740425",
+      "gender": "여",
+      "age": 52,
+      "job": "대방중학교 조리실무사",
+      "edu": [
+        "양서종합고등학교 졸업"
+      ],
+      "career": [
+        "(현)전국학교비정규직노동조합 서울지부 동작관악 지회장",
+        "(전)대림초등학교 학부모 학년대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,324만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "28만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동작구 신대방1나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161904/hakruk/20260407155518694_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161904/gyungruk/20260515112713327_8.PDF"
+      ]
+    }
+  ]
+}

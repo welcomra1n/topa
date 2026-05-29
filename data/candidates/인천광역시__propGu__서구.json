@@ -1,0 +1,79 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "서구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164780",
+      "name": "홍육례",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100164780/gicho/thumbnail.100164780.JPG?ver=2114414",
+      "birth": "19760413",
+      "gender": "여",
+      "age": 50,
+      "job": "천사노인복지센터시설장",
+      "edu": [
+        "성균관대학교 한문학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 인천서구(을) 복지위원회위원장",
+        "(전)인천시당여성위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5,361만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "996만원",
+        "체납": "638만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100164780/junkwa/20260515163125367_1.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100164780/hakruk/20260515163240852_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100164780/gyungruk/20260515160251383_1.PDF"
+      ],
+      "addr": "인천광역시 서구 검암로"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165115",
+      "name": "양환옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100165115/gicho/thumbnail.100165115.JPEG?ver=2118111",
+      "birth": "19750111",
+      "gender": "여",
+      "age": 51,
+      "job": "서울가정법원 조정위원",
+      "edu": [
+        "인하대학교대학원 졸업(교육학박사, 다문화교육부전공)"
+      ],
+      "career": [
+        "(현) 서구의회의정감시단",
+        "(전) 인하대학교 교육대학원 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "28억 6,657만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 6,787만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100165115/hakruk/20260515162048295_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100165115/gyungruk/20260515161340166_1.PDF"
+      ],
+      "addr": "인천광역시 서구 건지로"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "electionType": "시·도의원",
+  "district": "성동구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162956",
+      "name": "이민옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100162956/gicho/thumbnail.100162956.JPG?ver=2081819",
+      "birth": "19690912",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 문과대학 국어국문학과 졸업"
+      ],
+      "career": [
+        "(전)제8대 성동구의회의원(후반기 의회운영위원장)",
+        "(현)서울특별시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 6,481만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,516만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성동구 사근동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162956/hakruk/20260427102457334_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100162956/gyungruk/20260515163025009_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163206",
+      "name": "이현숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100163206/gicho/thumbnail.100163206.JPG?ver=2098425",
+      "birth": "19651116",
+      "gender": "여",
+      "age": 60,
+      "job": "제9대 성동구의회의원",
+      "edu": [
+        "한양여자전문대학(현 한양여자대학교) 유아교육과 졸업"
+      ],
+      "career": [
+        "(전)초롱미술학원 대표",
+        "(현)한양대학교사범대학부속고등학교 총동문회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8,288만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "368만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163206/junkwa/20260430103139325_1.PDF"
+      ],
+      "addr": "서울특별시 성동구 사근동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163206/hakruk/20260430103139349_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100163206/gyungruk/20260515163320012_7.PDF"
+      ]
+    }
+  ]
+}

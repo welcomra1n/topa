@@ -1,0 +1,195 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "노원구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163670",
+      "name": "박명수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100163670/gicho/thumbnail.100163670.JPG?ver=2104612",
+      "birth": "19680920",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "단국대학교 태권도학과 체육학사"
+      ],
+      "career": [
+        "(현)더불어민주당 당대표 특별보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,952만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "94만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100163670/byeonguk/20260514192327132_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100163670/byeonguk/20260514192327229_4.PDF"
+      ],
+      "addr": "서울특별시 노원구 섬밭로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100163670/hakruk/20260514193317693_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100163670/gyungruk/20260514192327546_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156695",
+      "name": "이경선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100156695/gicho/thumbnail.100156695.JPG?ver=2121212",
+      "birth": "19710603",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "서울시립대학교 도시과학대학원 도시행정학석사 졸업"
+      ],
+      "career": [
+        "(현)우원식국회의원 정책특별보좌관",
+        "(전)노원 되살림사회적협동조합 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,704만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,388만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 공릉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100156695/hakruk/20260514193412109_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100156695/gyungruk/20260514192438677_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160539",
+      "name": "김기범",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100160539/gicho/thumbnail.100160539.JPG?ver=2025440",
+      "birth": "19890623",
+      "gender": "남",
+      "age": 36,
+      "job": "노원구의원",
+      "edu": [
+        "신흥대학교 (현 신한대학교) 관광경영과 졸업"
+      ],
+      "career": [
+        "(현)제9대 노원구의원",
+        "(전)국민의힘 노원갑 당협 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,890만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "320만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160539/byeonguk/20260514192529317_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160539/byeonguk/20260514192529357_4.PDF"
+      ],
+      "addr": "서울특별시 노원구 공릉로34길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160539/hakruk/20260514193450808_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160539/gyungruk/20260514192529706_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161798",
+      "name": "유웅상",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100161798/gicho/thumbnail.100161798.JPG?ver=2037591",
+      "birth": "19600615",
+      "gender": "남",
+      "age": 65,
+      "job": "노원구의회의원",
+      "edu": [
+        "서해공업전문대학 토목과 졸업"
+      ],
+      "career": [
+        "(현)노원구의회 의원",
+        "(전)서울동북충청향우회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "32억 2,765만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,769만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100161798/byeonguk/20260514192640627_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100161798/byeonguk/20260514192640677_6.PDF"
+      ],
+      "addr": "서울특별시 노원구 노원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100161798/hakruk/20260515182359770_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100161798/gyungruk/20260514192640926_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155004",
+      "name": "최나영",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100155004/gicho/thumbnail.100155004.JPG?ver=2025387",
+      "birth": "19760122",
+      "gender": "여",
+      "age": 50,
+      "job": "노원구의원",
+      "edu": [
+        "덕성여자대학교 사학과 3학년 수료(제적)(1994.3.2 ~ 1999.1.18)"
+      ],
+      "career": [
+        "(현)노원구나선거구(공릉1,2동) 구의원",
+        "(현)노원주민대회 공동조직위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100155004/junkwa/20260514193606388_1.PDF"
+      ],
+      "addr": "서울특별시 노원구 공릉로34길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100155004/hakruk/20260514193606481_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100155004/gyungruk/20260514192826046_8.PDF"
+      ]
+    }
+  ]
+}

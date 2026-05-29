@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "용산구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163541",
+      "name": "김경욱",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100163541/gicho/thumbnail.100163541.JPG?ver=2102475",
+      "birth": "19690914",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 공공대학원 시민사회·NGO학과 졸업(시민사회학 석사)"
+      ],
+      "career": [
+        "(전)용산구 마을자치센터장",
+        "(현)더불어민주당 용산구 지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,681만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,075만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163541/byeonguk/20260514120050625_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163541/byeonguk/20260514120050664_4.PDF"
+      ],
+      "addr": "서울특별시 용산구 후암로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163541/hakruk/20260506170325277_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163541/gyungruk/20260514120050883_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162568",
+      "name": "장정호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100162568/gicho/thumbnail.100162568.JPG?ver=2057637",
+      "birth": "19630927",
+      "gender": "남",
+      "age": 62,
+      "job": "용산구의회의원",
+      "edu": [
+        "단국대학교 행정법무대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)용산구의회 6,7,8대 부의장",
+        "(현)제9대 용산구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 6,451만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,004만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162568/byeonguk/20260514141717493_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162568/byeonguk/20260514141717572_5.PDF"
+      ],
+      "addr": "서울특별시 용산구 후암로16가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162568/hakruk/20260417174240489_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162568/gyungruk/20260514141717934_9.PDF"
+      ]
+    }
+  ]
+}

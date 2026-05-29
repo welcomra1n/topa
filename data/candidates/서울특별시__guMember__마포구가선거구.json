@@ -1,0 +1,82 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "마포구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157546",
+      "name": "장덕준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100157546/gicho/thumbnail.100157546.JPG?ver=2007818",
+      "birth": "19601120",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "경희사이버대학교 노인복지전공 졸업(사회복지학사)"
+      ],
+      "career": [
+        "(전)제8대 마포구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 7,746만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "697만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100157546/junkwa/20260309144254539_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100157546/byeonguk/20260514200929510_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100157546/byeonguk/20260514200929595_4.PDF"
+      ],
+      "addr": "서울특별시 마포구 손기정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100157546/hakruk/20260309144325435_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100157546/gyungruk/20260514200929929_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165316",
+      "name": "강수영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100165316/gicho/thumbnail.100165316.JPG?ver=2119359",
+      "birth": "19640407",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "염광여자상업고등학교(현 염광메디텍고등학교) 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 마포구갑 당원협의회 여성 특보",
+        "(현)마포구 축구협회 여성부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,808만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "380만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 마포구 만리재옛8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165316/hakruk/20260514190809696_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165316/gyungruk/20260514190809726_11.PDF"
+      ]
+    }
+  ]
+}

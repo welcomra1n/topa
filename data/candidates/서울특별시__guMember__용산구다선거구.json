@@ -1,0 +1,190 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "용산구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163641",
+      "name": "양동호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100163641/gicho/thumbnail.100163641.JPG?ver=2104009",
+      "birth": "19630526",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)용산구청 건설관리과장",
+        "(현)더불어민주당 용산지역위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 8,946만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,470만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163641/byeonguk/20260514150746080_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163641/byeonguk/20260514150746183_4.PDF"
+      ],
+      "addr": "서울특별시 용산구 이촌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163641/hakruk/20260508101423867_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163641/gyungruk/20260514150746480_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163628",
+      "name": "윤정회",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100163628/gicho/thumbnail.100163628.JPG?ver=2103693",
+      "birth": "19840307",
+      "gender": "여",
+      "age": 42,
+      "job": "용산구의회 비례대표 의원",
+      "edu": [
+        "고려대학교 정책대학원 졸업 (정치학 석사)"
+      ],
+      "career": [
+        "(전) 국회 진영의원 보좌진 (2012.2-2020.5)",
+        "(전)성동구청 소통담당관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,502만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "57만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 용산구 이촌로34길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163628/hakruk/20260507172433367_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163628/gyungruk/20260514111530615_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162454",
+      "name": "우병호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100162454/gicho/thumbnail.100162454.JPG?ver=2053728",
+      "birth": "19640212",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "한양사이버대학교 법·공무행정학과 재학중"
+      ],
+      "career": [
+        "(전)용산구 국회의원 보좌관",
+        "(전)새누리당 용산당원협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 6,166만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,365만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162454/byeonguk/20260514110630497_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162454/byeonguk/20260514110630584_4.PDF"
+      ],
+      "addr": "서울특별시 용산구 이촌로2가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162454/hakruk/20260424141750647_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100162454/gyungruk/20260514110630785_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163150",
+      "name": "고진숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100163150/gicho/thumbnail.100163150.JPG?ver=2097731",
+      "birth": "19610705",
+      "gender": "여",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 대학원 졸업(관광학 박사)"
+      ],
+      "career": [
+        "(전)제7대, 8대 용산구의회의원",
+        "(전)한양대학교 강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,953만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,552만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 용산구 이촌로65가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163150/hakruk/20260429115201239_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100163150/gyungruk/20260515100856305_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165415",
+      "name": "이인호",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100165415/gicho/thumbnail.100165415.JPG?ver=2120811",
+      "birth": "19570510",
+      "gender": "여",
+      "age": 69,
+      "job": "용산구의회의원",
+      "edu": [
+        "국제사이버대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)용산구 남영동장",
+        "(현)제9대 용산구의회 후반기 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 1,051만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "391만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 용산구 이촌로22길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100165415/hakruk/20260515101417816_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100165415/gyungruk/20260515101417906_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100165415/gyungruk/20260515101417997_10.PDF"
+      ]
+    }
+  ]
+}

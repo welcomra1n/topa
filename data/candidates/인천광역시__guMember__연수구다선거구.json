@@ -1,0 +1,162 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "연수구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155601",
+      "name": "박희두",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100155601/gicho/thumbnail.100155601.JPG?ver=2127770",
+      "birth": "19640401",
+      "gender": "남",
+      "age": 62,
+      "job": "연세대학교 보건대학원 객원교수",
+      "edu": [
+        "상지대학교 대학원 졸업(보건학박사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 연수갑지역위원회 정책단장",
+        "(전) 국민건강보험공단 인천남부지사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 9,641만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,618만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155601/byeonguk/20260514164736481_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155601/byeonguk/20260514164736574_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155601/hakruk/20260223150353943_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155601/gyungruk/20260514164736761_8.PDF"
+      ],
+      "addr": "인천광역시 연수구 청능대로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154796",
+      "name": "탁현수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100154796/gicho/thumbnail.100154796.JPG?ver=1992470",
+      "birth": "19870825",
+      "gender": "남",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "인하대학교 정책대학원 행정학과 재학(석사과정)"
+      ],
+      "career": [
+        "(전) 인천광역시의회 의장 비서",
+        "(현) 제25대 송도중, 고등학교 총동창회 수석부회장 (송도고졸업)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,519만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "364만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154796/byeonguk/20260514173444940_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154796/byeonguk/20260514173445040_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154796/hakruk/20260303171533118_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154796/gyungruk/20260514173445408_9.PDF"
+      ],
+      "addr": "인천광역시 연수구 능허대로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157739",
+      "name": "이원우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100157739/gicho/thumbnail.100157739.JPG?ver=2008896",
+      "birth": "19700209",
+      "gender": "남",
+      "age": 56,
+      "job": "회사원",
+      "edu": [
+        "한국방송통신대학교 법학과졸업"
+      ],
+      "career": [
+        "(전) 연수구 옥련1동 주민자치회 회장",
+        "(현) 인천공단소방서 옥련의용소방대 감사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,100만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "256만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157739/byeonguk/20260514181301930_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157739/byeonguk/20260514181302028_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157739/hakruk/20260310145549242_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157739/gyungruk/20260514181302369_8.PDF"
+      ],
+      "addr": "인천광역시 연수구 독배로40번길"
+    },
+    {
+      "num": 4,
+      "cnddtId": "100165781",
+      "name": "변재민",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100165781/gicho/thumbnail.100165781.JPG?ver=2128095",
+      "birth": "20070529",
+      "gender": "남",
+      "age": 19,
+      "job": "필름앤칩스 대표",
+      "edu": [
+        "강남영상미디어고등학교 졸업"
+      ],
+      "career": [
+        "(전) 인천광역시교육청 학생참여위원회 위원장",
+        "(현) 민주평통 연수구협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100165781/byeonguk/20260515172546971_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100165781/byeonguk/20260515172547070_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100165781/hakruk/20260515172903470_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100165781/gyungruk/20260515172547369_7.PDF"
+      ],
+      "addr": "인천광역시 연수구 능허대로79번길"
+    }
+  ]
+}

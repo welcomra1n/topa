@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강남구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163427",
+      "name": "고은진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100163427/gicho/thumbnail.100163427.JPEG?ver=2100812",
+      "birth": "19950902",
+      "gender": "여",
+      "age": 30,
+      "job": "정당인",
+      "edu": [
+        "서울여자대학교 인문대학 사학과 졸업"
+      ],
+      "career": [
+        "(전)강남구의회 의장 비서",
+        "(전)제21대 대통령선거 강남을 정당선거사무소 회계책임자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,974만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "27만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 밤고개로21길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163427/hakruk/20260504170335490_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163427/gyungruk/20260514152455804_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163455",
+      "name": "송영광",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100163455/gicho/thumbnail.100163455.JPG?ver=2101236",
+      "birth": "19660701",
+      "gender": "남",
+      "age": 59,
+      "job": "IT·AI서비스, 개발 전문가",
+      "edu": [
+        "중앙대학교 행정대학원 지방행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)국민의힘 강남(을)당원협의회 운영위원",
+        "(전) 수원여자대학교 외래교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 5,604만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "777만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163455/byeonguk/20260514171336652_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163455/byeonguk/20260514171336730_2.PDF"
+      ],
+      "addr": "서울특별시 강남구 광평로51길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163455/hakruk/20260516100733363_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163455/gyungruk/20260514171337036_6.PDF"
+      ]
+    }
+  ]
+}

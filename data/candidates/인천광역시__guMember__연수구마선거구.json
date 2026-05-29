@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "연수구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156743",
+      "name": "한지혜",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100156743/gicho/thumbnail.100156743.JPG?ver=2003113",
+      "birth": "19850115",
+      "gender": "여",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "호서대학교 대학원 골프학과 졸업 (체육학 석사)"
+      ],
+      "career": [
+        "(전) 미송초등학교 학부모회장 ",
+        "(전) 제22대 국회의원 연수구을 정일영후보 선거대책위원회의 교육소통본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100156743/hakruk/20260303103823299_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100156743/gyungruk/20260515110153588_8.PDF"
+      ],
+      "addr": "인천광역시 연수구 랜드마크로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155722",
+      "name": "정민균",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100155722/gicho/thumbnail.100155722.JPG?ver=1997202",
+      "birth": "19830902",
+      "gender": "남",
+      "age": 42,
+      "job": "자영업(오왓대표)",
+      "edu": [
+        "정석항공공업고등학교 졸업((현) 정석항공과학고등학교)"
+      ],
+      "career": [
+        "(현) 힐스테이트 송도 더테라스 관리인",
+        "(현) 연수구 송도국제도시 정책자문단 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 5,402만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "728만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155722/junkwa/20260223170051406_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155722/byeonguk/20260514165922570_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155722/byeonguk/20260514165922651_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155722/hakruk/20260223170051532_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155722/gyungruk/20260514165922939_9.PDF"
+      ],
+      "addr": "인천광역시 연수구 센트럴로"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "강서구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161000",
+      "name": "장상기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100161000/gicho/thumbnail.100161000.JPG?ver=2029453",
+      "birth": "19630504",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "그리스도대학교(현,강서대학교) 사회복지대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전) 제10대 서울시의원",
+        "(전) 강서구청 정책기획관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 9,450만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,510만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161000/junkwa/20260330111011927_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161000/byeonguk/20260515131154435_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161000/byeonguk/20260515131154525_2.PDF"
+      ],
+      "addr": "서울특별시 강서구 까치산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161000/hakruk/20260330111012003_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161000/gyungruk/20260515131317599_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163168",
+      "name": "강석주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100163168/gicho/thumbnail.100163168.JPG?ver=2125370",
+      "birth": "19561216",
+      "gender": "남",
+      "age": 69,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "서울기독대학교 일반대학원 사회복지학과 졸업(문학박사)"
+      ],
+      "career": [
+        "(전) 서울특별시의회 전반기 보건복지위원장",
+        "(전) 숭의여자대학교 사회복지학과 특임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 2,993만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,172만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100163168/byeonguk/20260515131418339_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100163168/byeonguk/20260515131418433_2.PDF"
+      ],
+      "addr": "서울특별시 강서구 화곡로13길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100163168/hakruk/20260429162445778_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100163168/gyungruk/20260515131456318_1.PDF"
+      ]
+    }
+  ]
+}

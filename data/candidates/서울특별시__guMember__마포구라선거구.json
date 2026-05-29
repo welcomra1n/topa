@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "마포구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161062",
+      "name": "남해석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100161062/gicho/thumbnail.100161062.JPG?ver=2029775",
+      "birth": "19660103",
+      "gender": "남",
+      "age": 60,
+      "job": "마포구의회의원",
+      "edu": [
+        "단국대학교 경영대학원 경영학과 1학기 재학중(석사과정)"
+      ],
+      "career": [
+        "(전)마포구의회 전반기 의회운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 4,857만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,861만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100161062/byeonguk/20260514214607660_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100161062/byeonguk/20260514214607750_5.PDF"
+      ],
+      "addr": "서울특별시 마포구 독막로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100161062/hakruk/20260330145845408_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100161062/gyungruk/20260514214608014_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164943",
+      "name": "서종수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100164943/gicho/thumbnail.100164943.JPG?ver=2115946",
+      "birth": "19620120",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 정치대학원 의회·지방정치전공 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(전)마포구의회 8대 부의장",
+        "(전)마포구의회 6,7,8대 구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "27억 2,633만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,783만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164943/byeonguk/20260514215014259_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164943/byeonguk/20260514215014301_2.PDF"
+      ],
+      "addr": "서울특별시 마포구 숭문길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164943/hakruk/20260514214828856_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164943/gyungruk/20260514214932782_1.PDF"
+      ]
+    }
+  ]
+}

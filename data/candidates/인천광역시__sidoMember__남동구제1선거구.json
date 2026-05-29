@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "남동구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154336",
+      "name": "황규진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100154336/gicho/thumbnail.100154336.JPG?ver=1990741",
+      "birth": "19780717",
+      "gender": "남",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 정책대학원 일반행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)제8대 남동구의회 전반기 총무위원장",
+        "(전)제9대 남동구의회 후반기 총무위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 8,885만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "250만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154336/junkwa/20260220153707544_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154336/byeonguk/20260512095159944_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154336/byeonguk/20260512095200046_2.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154336/hakruk/20260220153707701_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154336/gyungruk/20260512143311972_6.PDF"
+      ],
+      "addr": "인천광역시 남동구 도림로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163383",
+      "name": "임춘원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100163383/gicho/thumbnail.100163383.JPG?ver=2100337",
+      "birth": "19690216",
+      "gender": "남",
+      "age": 57,
+      "job": "인천광역시의원",
+      "edu": [
+        "연세대학교 행정대학원 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(현) 인천광역시의회 의원",
+        "(전) 제7대 남동구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 4,608만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,742만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100163383/byeonguk/20260513171133162_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100163383/byeonguk/20260513172934418_1.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100163383/hakruk/20260504145535529_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100163383/gyungruk/20260514151237663_1.PDF"
+      ],
+      "addr": "인천광역시 남동구 비류대로762번길"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중랑구사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157226",
+      "name": "김재수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100157226/gicho/thumbnail.100157226.JPG?ver=2005646",
+      "birth": "19671105",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 대학원 철학과 졸업(철학박사)"
+      ],
+      "career": [
+        "(전)백제예술대학교 무대디자인과 겸임교수",
+        "(현)더불어민주당 중랑구을지역위원회 신내1동 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 6,315만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,237만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100157226/byeonguk/20260513185222989_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100157226/byeonguk/20260513185223078_5.PDF"
+      ],
+      "addr": "서울특별시 중랑구 용마산로125길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100157226/hakruk/20260513185545272_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100157226/gyungruk/20260513185223438_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161754",
+      "name": "김민주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100161754/gicho/thumbnail.100161754.JPG?ver=2037230",
+      "birth": "19760718",
+      "gender": "여",
+      "age": 49,
+      "job": "중랑구의회 의원",
+      "edu": [
+        "서울시립대학교 도시과학대학원 사회복지학과 재학중(석사과정)"
+      ],
+      "career": [
+        "(현)제9대 중랑구의회 의원",
+        "(현)더불어민주당 중랑을 지역위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,159만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "161만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 송림길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161754/hakruk/20260406151737206_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161754/gyungruk/20260513135727378_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162579",
+      "name": "최윤찬",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100162579/gicho/thumbnail.100162579.JPG?ver=2060531",
+      "birth": "19600926",
+      "gender": "남",
+      "age": 65,
+      "job": "중랑구의회 의원",
+      "edu": [
+        "서울기계공업고등학교 (현서울공업고등학교) 졸업"
+      ],
+      "career": [
+        "(현)제9대 중랑구의회 의원",
+        "(현)제9대 중랑구의회 후반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9,955만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,789만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162579/junkwa/20260420111428367_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162579/byeonguk/20260513140110950_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162579/byeonguk/20260513140111042_5.PDF"
+      ],
+      "addr": "서울특별시 중랑구 봉화산로56길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162579/hakruk/20260420111428387_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162579/gyungruk/20260513140111393_9.PDF"
+      ]
+    }
+  ]
+}

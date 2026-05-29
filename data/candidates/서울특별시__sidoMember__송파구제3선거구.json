@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "송파구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161150",
+      "name": "박종현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100161150/gicho/thumbnail.100161150.JPEG?ver=2030368",
+      "birth": "19770128",
+      "gender": "남",
+      "age": 49,
+      "job": "송파구의회의원",
+      "edu": [
+        "한양대학교 행정학과 박사과정(휴학중)"
+      ],
+      "career": [
+        "(전)송파구의회 예산결산특별위원회 위원장",
+        "(현)송파구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 878만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "556만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161150/byeonguk/20260514210346310_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161150/byeonguk/20260514210346370_5.PDF"
+      ],
+      "addr": "서울특별시 송파구 충민로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161150/hakruk/20260330174831491_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161150/gyungruk/20260514210346680_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161592",
+      "name": "임춘대",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100161592/gicho/thumbnail.100161592.JPG?ver=2035580",
+      "birth": "19560730",
+      "gender": "남",
+      "age": 69,
+      "job": "서울시의원",
+      "edu": [
+        "경기대학교 정치전문대학원 북한학과 졸업 (정치학 박사)"
+      ],
+      "career": [
+        "(현)제11대 서울특별시의회 기획경제위원회 위원장",
+        "(전)제7대 송파구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 3,684만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,063만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161592/byeonguk/20260514112948139_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161592/byeonguk/20260514112948172_4.PDF"
+      ],
+      "addr": "서울특별시 송파구 삼전로8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161592/hakruk/20260403161153835_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161592/gyungruk/20260514112948422_7.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "부평구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156489",
+      "name": "노태손",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100156489/gicho/thumbnail.100156489.JPG?ver=2001486",
+      "birth": "19590326",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "청운대학교 글로벌학부(중국학전공)졸업"
+      ],
+      "career": [
+        "(전)제8대 인천광역시의회의원",
+        "(현)더불어민주당 인천시당 예산결산위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 9,569만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,498만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100156489/junkwa/20260226171432182_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100156489/byeonguk/20260513155328162_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100156489/byeonguk/20260513155328291_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100156489/hakruk/20260226171432361_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100156489/gyungruk/20260513155328661_8.PDF"
+      ],
+      "addr": "인천광역시 부평구 배곶남로9번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161927",
+      "name": "정지용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100161927/gicho/thumbnail.100161927.JPG?ver=2039046",
+      "birth": "19730527",
+      "gender": "남",
+      "age": 53,
+      "job": "기업인",
+      "edu": [
+        "인천대학교 글로벌무역물류학과 졸업"
+      ],
+      "career": [
+        "(현) 더샵부평센트럴시티아파트 입주자대표회의 회장",
+        "(현) 제22기 민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "14억 906만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "7,075만원",
+        "체납": "615만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100161927/junkwa/20260430185036890_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100161927/byeonguk/20260513155831598_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100161927/byeonguk/20260513155831704_2.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100161927/hakruk/20260430185036989_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100161927/gyungruk/20260513155832072_6.PDF"
+      ],
+      "addr": "인천광역시 부평구 열우물로"
+    }
+  ]
+}

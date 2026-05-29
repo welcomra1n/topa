@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부평구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157146",
+      "name": "조한결",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100157146/gicho/thumbnail.100157146.JPG?ver=2005220",
+      "birth": "19940120",
+      "gender": "여",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "한세대학교 인문 · 사회과학부 미디어영상광고학과 졸업"
+      ],
+      "career": [
+        "(전) 부평갑 노종면 국회의원실 사무국 차장",
+        "(현) 부원여자중학교 학교운영위원회 지역위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,344만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "17만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100157146/hakruk/20260305094631539_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100157146/gyungruk/20260513180950000_7.PDF"
+      ],
+      "addr": "인천광역시 부평구 안남로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159024",
+      "name": "장수연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100159024/gicho/thumbnail.100159024.JPG?ver=2015777",
+      "birth": "19661009",
+      "gender": "여",
+      "age": 59,
+      "job": "무직",
+      "edu": [
+        "인하대학교 불어불문학과 졸업"
+      ],
+      "career": [
+        "(전)부평구청 경제환경국장",
+        "(전)부평구청 총무과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,135만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,891만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100159024/hakruk/20260320093132930_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100159024/gyungruk/20260514191028456_1.PDF"
+      ],
+      "addr": "인천광역시 부평구 부흥로315번길"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "도봉구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160495",
+      "name": "박상근",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100160495/gicho/thumbnail.100160495.JPG?ver=2025155",
+      "birth": "19820214",
+      "gender": "남",
+      "age": 44,
+      "job": "도봉구의회 의원",
+      "edu": [
+        "고려대학교 대학원 보건안전융합과학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)더불어민주당 정책위원회 부의장",
+        "(전)이재명 대통령 후보 도봉갑 상황실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,172만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "506만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100160495/byeonguk/20260515114750935_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100160495/byeonguk/20260515114750974_4.PDF"
+      ],
+      "addr": "서울특별시 도봉구 도봉로108길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100160495/hakruk/20260325111646590_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100160495/gyungruk/20260515114751205_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156770",
+      "name": "홍국표",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100156770/gicho/thumbnail.100156770.JPG?ver=2117384",
+      "birth": "19520106",
+      "gender": "남",
+      "age": 74,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "예명대학원대학교 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전)도봉구 구의원 6선",
+        "(현)서울특별시의회 기획경제위원회위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 9,806만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,687만원",
+        "체납": "없음",
+        "입후보": "9회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100156770/junkwa/20260303113452119_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100156770/byeonguk/20260515131327414_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100156770/byeonguk/20260515131327502_6.PDF"
+      ],
+      "addr": "서울특별시 도봉구 덕릉로59다길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100156770/hakruk/20260303113452217_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100156770/gyungruk/20260515131327825_10.PDF"
+      ]
+    }
+  ]
+}

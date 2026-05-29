@@ -1,0 +1,196 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163593",
+      "name": "김원진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100163593/gicho/thumbnail.100163593.JPG?ver=2103405",
+      "birth": "19800330",
+      "gender": "여",
+      "age": 46,
+      "job": "인천서구의회 의원",
+      "edu": [
+        "호주애들레이드대학교 경제학과 경제학학사 (1999.3~2003.8)"
+      ],
+      "career": [
+        "(현) 인천서구의회 기획행정위원회 위원장",
+        "(전) 인천서구의회 원내대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 8,500만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 9,138만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100163593/hakruk/20260507150225676_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100163593/gyungruk/20260515154616535_10.PDF"
+      ],
+      "addr": "인천광역시 서구 크리스탈로102번길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163685",
+      "name": "정태완",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100163685/gicho/thumbnail.100163685.JPG?ver=2104768",
+      "birth": "19780127",
+      "gender": "남",
+      "age": 48,
+      "job": "인천서구의회의원",
+      "edu": [
+        "관동대학교(현 가톨릭관동대학교) 건설환경시스템 공학부 졸업(환경공학전공)"
+      ],
+      "career": [
+        "(현)인천서구의회의원",
+        "(현)청라초등학교운영위원회위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "752만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100163685/junkwa/20260508171625989_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100163685/byeonguk/20260515154754219_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100163685/byeonguk/20260515154754308_7.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100163685/hakruk/20260508171626070_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100163685/gyungruk/20260515154754656_11.PDF"
+      ],
+      "addr": "인천광역시 서구 청라에메랄드로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161082",
+      "name": "이세리",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100161082/gicho/thumbnail.100161082.JPEG?ver=2033265",
+      "birth": "19910305",
+      "gender": "여",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "이화여자대학교 음악대학 졸업(음악학사)"
+      ],
+      "career": [
+        "(현) 국민의힘 인천광역시당 차세대여성위원장",
+        "(현) 대통령직속 민주평화통일자문회의 서구협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,048만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "152만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161082/hakruk/20260330152755001_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161082/gyungruk/20260515154923171_9.PDF"
+      ],
+      "addr": "인천광역시 서구 보석로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163603",
+      "name": "김동익",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100163603/gicho/thumbnail.100163603.JPG?ver=2103452",
+      "birth": "19560416",
+      "gender": "남",
+      "age": 70,
+      "job": "(주)한양자동차운전전문학원 학과강사",
+      "edu": [
+        "조선대학교병설공업전문대학(현 조선이공대학교)졸업"
+      ],
+      "career": [
+        "(전) 서구의회의원",
+        "(전) 경찰공무원 정년퇴직(경감)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,966만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 6,336만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100163603/byeonguk/20260515154839364_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100163603/byeonguk/20260515154839417_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100163603/hakruk/20260507160134014_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100163603/gyungruk/20260515154839775_9.PDF"
+      ],
+      "addr": "인천광역시 서구 청라라임로122번길"
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156474",
+      "name": "김동재",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100156474/gicho/thumbnail.100156474.JPG?ver=2001385",
+      "birth": "20011113",
+      "gender": "남",
+      "age": 24,
+      "job": "정당인",
+      "edu": [
+        "성공회대학교 사회융합자율학부 졸업"
+      ],
+      "career": [
+        "(전)인천광역시교육청 학생교육문화회관 청소년자치학교 '은하수' 길잡이교사",
+        "(현)조국혁신당 인천광역시당 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 7,933만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,716만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100156474/byeonguk/20260515155008008_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100156474/byeonguk/20260515155008097_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100156474/hakruk/20260226165207379_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100156474/gyungruk/20260515155008325_7.PDF"
+      ],
+      "addr": "인천광역시 서구 크리스탈로"
+    }
+  ]
+}

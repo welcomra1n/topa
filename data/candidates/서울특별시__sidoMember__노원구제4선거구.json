@@ -1,0 +1,114 @@
+{
+  "electionType": "시·도의원",
+  "district": "노원구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160210",
+      "name": "노연수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100160210/gicho/thumbnail.100160210.JPG?ver=2021333",
+      "birth": "19850905",
+      "gender": "여",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "홍익대학교 미술대학 예술학과 문학사 졸업"
+      ],
+      "career": [
+        "(현)노원구의회 도시환경위원장",
+        "(현)더불어민주당 기후위기대응환경특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 4,938만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,231만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160210/junkwa/20260514190330796_9.PDF"
+      ],
+      "addr": "서울특별시 노원구 동일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160210/hakruk/20260514190330876_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100160210/gyungruk/20260514190330968_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163489",
+      "name": "함수연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100163489/gicho/thumbnail.100163489.JPG?ver=2116029",
+      "birth": "19770110",
+      "gender": "여",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "숭실사이버대학교 세무회계학과 졸업"
+      ],
+      "career": [
+        "(현) 민주평화통일자문회의 자문위원",
+        "(현) 국민의힘 중앙위원회 여성분과위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,377만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 덕릉로109나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100163489/hakruk/20260514191714929_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100163489/gyungruk/20260514191714947_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158445",
+      "name": "한다영",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100158445/gicho/thumbnail.100158445.JPG?ver=2012838",
+      "birth": "19991012",
+      "gender": "여",
+      "age": 26,
+      "job": "대학생",
+      "edu": [
+        "광운대학교 로봇학부 지능시스템전공 재학"
+      ],
+      "career": [
+        "(현)광운대학교 로봇학부 지능시스템전공 재학",
+        "(현)진보당 노원구위원회 청년위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "53만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 동일로186길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100158445/hakruk/20260514190517327_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100158445/gyungruk/20260514190517422_9.PDF"
+      ]
+    }
+  ]
+}

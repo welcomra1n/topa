@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "영종구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158972",
+      "name": "김광호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2811/Hb100158972/gicho/thumbnail.100158972.JPG?ver=2015421",
+      "birth": "19641114",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 경영대학원 졸업 (경영학 석사)"
+      ],
+      "career": [
+        "(현)인천광역시 중구의회 의원",
+        "(전)국민은행 지점장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "22억 4,462만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 3,251만원",
+        "체납": "623만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100158972/junkwa/20260513133543664_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100158972/byeonguk/20260513133228392_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100158972/byeonguk/20260513133228466_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100158972/hakruk/20260424170244340_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100158972/gyungruk/20260513133228778_9.PDF"
+      ],
+      "addr": "인천광역시 중구 백운로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156874",
+      "name": "최성필",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2811/Hb100156874/gicho/thumbnail.100156874.JPG?ver=2003694",
+      "birth": "19740625",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "성산효대학원대학교 효학과 박사과정(사회복지 전공)재학"
+      ],
+      "career": [
+        "(전)제9기 인천광역시주민참여예산위원회 총괄위원장",
+        "(현)국민의힘 인천시당 사회복지 특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,153만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "170만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100156874/byeonguk/20260513140613035_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100156874/byeonguk/20260513140613115_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100156874/hakruk/20260424170450530_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100156874/gyungruk/20260513140613477_8.PDF"
+      ],
+      "addr": "인천광역시 중구 신도시남로"
+    }
+  ]
+}

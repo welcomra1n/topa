@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영등포구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155446",
+      "name": "서천열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100155446/gicho/thumbnail.100155446.JPG?ver=1997445",
+      "birth": "19580114",
+      "gender": "남",
+      "age": 68,
+      "job": "기업인",
+      "edu": [
+        "한남대학교 사범대학 국어교육과 졸업"
+      ],
+      "career": [
+        "(현)호남향우회 영등포구 연합회장",
+        "(전)영등포구 자율방범 연합대장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 608만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,435만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100155446/byeonguk/20260512205242114_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100155446/byeonguk/20260512205242183_2.PDF"
+      ],
+      "addr": "서울특별시 영등포구 도림로98길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100155446/hakruk/20260223143921237_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100155446/gyungruk/20260512205242456_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163075",
+      "name": "정선희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100163075/gicho/thumbnail.100163075.JPG?ver=2095487",
+      "birth": "19590320",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 정치대학원 정치학 석사 졸업"
+      ],
+      "career": [
+        "(현)제9대 영등포구의회 의장",
+        "(현)영등포구 통합방위협의회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,876만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,521만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 영등포구 도신로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163075/hakruk/20260428113114973_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163075/gyungruk/20260512205426533_7.PDF"
+      ]
+    }
+  ]
+}

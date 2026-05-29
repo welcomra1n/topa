@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "도봉구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157019",
+      "name": "손혜영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100157019/gicho/thumbnail.100157019.JPG?ver=2125174",
+      "birth": "19831029",
+      "gender": "여",
+      "age": 42,
+      "job": "도봉구의회의원",
+      "edu": [
+        "서울기독대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)제9대 도봉구의원",
+        "(현)더불어민주당 도봉을 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,677만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,734만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 도봉구 시루봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100157019/hakruk/20260304115418817_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100157019/gyungruk/20260515140721022_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155550",
+      "name": "김명화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100155550/gicho/thumbnail.100155550.JPG?ver=2115677",
+      "birth": "19580525",
+      "gender": "여",
+      "age": 68,
+      "job": "무직",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(전)대한적십자 도봉지구 협의회장",
+        "(현)국민의힘 도봉구을 당원협의회 조직본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,942만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 도봉구 시루봉로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100155550/hakruk/20260223143227527_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100155550/gyungruk/20260515140957672_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162411",
+      "name": "고금숙",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100162411/gicho/thumbnail.100162411.JPG?ver=2052140",
+      "birth": "19590409",
+      "gender": "여",
+      "age": 67,
+      "job": "도봉구의회의원",
+      "edu": [
+        "한성대학교 행정대학원 사회복지학과 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)서울북부지방검찰청 형사조정위원회위원",
+        "(전)국민의힘 서울시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 4,242만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "549만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 도봉구 해등로25길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100162411/hakruk/20260415170716858_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100162411/gyungruk/20260515141223083_9.PDF"
+      ]
+    }
+  ]
+}

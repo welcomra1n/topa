@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "제물포구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157709",
+      "name": "장수진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2812/Hb100157709/gicho/thumbnail.100157709.JPG?ver=2008780",
+      "birth": "19770818",
+      "gender": "여",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 교육대학원 졸업 (교육학석사)"
+      ],
+      "career": [
+        "(전) 제8대, 제9대 동구의회의원",
+        "(현) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 4,037만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 774만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100157709/hakruk/20260423135745569_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100157709/gyungruk/20260514190932373_9.PDF"
+      ],
+      "addr": "인천광역시 동구 송미로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163239",
+      "name": "허식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2812/Hb100163239/gicho/thumbnail.100163239.JPG?ver=2099000",
+      "birth": "19581012",
+      "gender": "남",
+      "age": 67,
+      "job": "정치인",
+      "edu": [
+        "인천대학교 대학원 경영학 박사과정 수료"
+      ],
+      "career": [
+        "(현) 제9대 인천광역시의회 의원",
+        "(전) 제8대 인천광역시 동구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 981만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,853만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100163239/byeonguk/20260514191608539_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100163239/byeonguk/20260514191608618_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100163239/hakruk/20260430155225134_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2812/Hb100163239/gyungruk/20260514191608975_9.PDF"
+      ],
+      "addr": "인천광역시 동구 화도진로"
+    }
+  ]
+}

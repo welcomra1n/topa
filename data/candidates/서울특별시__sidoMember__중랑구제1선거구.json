@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "중랑구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162098",
+      "name": "이영실",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100162098/gicho/thumbnail.100162098.JPG?ver=2041485",
+      "birth": "19670520",
+      "gender": "여",
+      "age": 59,
+      "job": "서울시의회의원",
+      "edu": [
+        "서울시립대학교 도시과학대학원 사회복지학과 졸업 (사회복지학석사)"
+      ],
+      "career": [
+        "(현) 11대 서울시의회의원",
+        "(현) 더불어민주당 서울시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,102만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "344만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 용마산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162098/hakruk/20260409174258298_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162098/gyungruk/20260513200810995_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162746",
+      "name": "남궁일주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100162746/gicho/thumbnail.100162746.JPG?ver=2069207",
+      "birth": "19630721",
+      "gender": "남",
+      "age": 62,
+      "job": "서일대학교 겸임교수",
+      "edu": [
+        "동국대학교 전자계산학과 졸업"
+      ],
+      "career": [
+        "(전) 한국디지털융합직원전문학교 교장",
+        "(전) 중랑환경감시단 제4대.5대.8대 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 20만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "271만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162746/byeonguk/20260513202745235_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162746/byeonguk/20260513202745294_5.PDF"
+      ],
+      "addr": "서울특별시 중랑구 면목로91길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162746/hakruk/20260422141507732_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162746/gyungruk/20260513202745656_9.PDF"
+      ]
+    }
+  ]
+}

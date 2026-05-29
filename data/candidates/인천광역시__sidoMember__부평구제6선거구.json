@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "부평구제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158141",
+      "name": "박종혁",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100158141/gicho/thumbnail.100158141.JPEG?ver=2011415",
+      "birth": "19641217",
+      "gender": "남",
+      "age": 61,
+      "job": "제9대 인천광역시의회의원",
+      "edu": [
+        "인천대학교 공과대학 기계자동차공학과 졸업"
+      ],
+      "career": [
+        "(전)제9대 인천광역시의회 전반기 부의장",
+        "(전)제7대 부평구의회 전반기의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 1,120만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,683만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100158141/junkwa/20260313131134682_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100158141/byeonguk/20260513152828193_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100158141/byeonguk/20260513152828294_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100158141/hakruk/20260313131134920_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100158141/gyungruk/20260513152828695_9.PDF"
+      ],
+      "addr": "인천광역시 부평구 영성서로"
+    }
+  ]
+}

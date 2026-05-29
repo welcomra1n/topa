@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "동작구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162539",
+      "name": "노성철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100162539/gicho/thumbnail.100162539.JPG?ver=2057220",
+      "birth": "19850324",
+      "gender": "남",
+      "age": 41,
+      "job": "동작구의회 의원",
+      "edu": [
+        "중앙대학교 신문방송대학원 방송영상뉴미디어전공 언론학석사"
+      ],
+      "career": [
+        "(현) 동작구의회 의원",
+        "(현) 더불어민주당 서울시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 8,403만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,686만원",
+        "체납": "395만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162539/junkwa/20260417165016989_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162539/byeonguk/20260515113247278_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162539/byeonguk/20260515113247367_5.PDF"
+      ],
+      "addr": "서울특별시 동작구 상도로53길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162539/hakruk/20260417165017048_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162539/gyungruk/20260515113247557_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162326",
+      "name": "이수연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100162326/gicho/thumbnail.100162326.JPG?ver=2048948",
+      "birth": "19740802",
+      "gender": "여",
+      "age": 51,
+      "job": "변호사",
+      "edu": [
+        "이화여자대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현) 한국여성변호사회 부회장",
+        "(현) 서울특별시교육청 행정심판위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 6,126만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 1,293만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동작구 상도로45길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162326/hakruk/20260414131421467_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162326/gyungruk/20260515114046988_8.PDF"
+      ]
+    }
+  ]
+}

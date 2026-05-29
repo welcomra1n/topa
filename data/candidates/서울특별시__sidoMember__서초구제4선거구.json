@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "서초구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162181",
+      "name": "이완형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100162181/gicho/thumbnail.100162181.JPG?ver=2043232",
+      "birth": "19700926",
+      "gender": "남",
+      "age": 55,
+      "job": "프라임에듀 대표",
+      "edu": [
+        "호주 애들레이드대학교대학원 국제관계학석사(2010.2~2011.7)"
+      ],
+      "career": [
+        "(전) 국회의원 보좌관 (정책담당, 4급)",
+        "(전) 대통령직속 국가균형발전위원회 국민소통특별위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,754만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "332만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162181/byeonguk/20260512190100415_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162181/byeonguk/20260512190100505_4.PDF"
+      ],
+      "addr": "서울특별시 서초구 양재천로9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162181/hakruk/20260410165759557_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162181/gyungruk/20260512190100780_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162016",
+      "name": "이효진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100162016/gicho/thumbnail.100162016.JPG?ver=2039875",
+      "birth": "19800523",
+      "gender": "여",
+      "age": 46,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "고려대학교 대학원 문예창작학과 석사수료"
+      ],
+      "career": [
+        "(현) 국민의힘 중앙연수원 부원장",
+        "(현) 원광디지털대학교 경찰학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 39만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,226만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 효령로79길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162016/hakruk/20260408170841788_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162016/gyungruk/20260514142318731_11.PDF"
+      ]
+    }
+  ]
+}

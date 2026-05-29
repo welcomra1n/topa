@@ -1,0 +1,123 @@
+{
+  "electionType": "시·도의원",
+  "district": "서초구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155508",
+      "name": "전태우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100155508/gicho/thumbnail.100155508.JPG?ver=1996068",
+      "birth": "19611231",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "인천전문대학 기계과 졸업"
+      ],
+      "career": [
+        "(전)서초뉴스 홍보국장",
+        "(전)바르게살기운동 방배4동 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 697만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,228만원",
+        "체납": "165만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100155508/byeonguk/20260511205715634_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100155508/byeonguk/20260511205715724_5.PDF"
+      ],
+      "addr": "서울특별시 서초구 서초대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100155508/hakruk/20260223120938514_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100155508/gyungruk/20260511205716034_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162289",
+      "name": "김지훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100162289/gicho/thumbnail.100162289.JPG?ver=2046222",
+      "birth": "19910205",
+      "gender": "남",
+      "age": 35,
+      "job": "서초구의회의원",
+      "edu": [
+        "한국개발연구원 국제정책대학원 정책학 석사학위과정 수료"
+      ],
+      "career": [
+        "(현) 서초구의회의원",
+        "(전) 조은희 국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 1,175만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "213만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162289/byeonguk/20260511202331534_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162289/byeonguk/20260511202331627_6.PDF"
+      ],
+      "addr": "서울특별시 서초구 서초대로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162289/hakruk/20260413162602639_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162289/gyungruk/20260511202331894_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163257",
+      "name": "박상혁",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100163257/gicho/thumbnail.100163257.JPG?ver=2108091",
+      "birth": "19690311",
+      "gender": "남",
+      "age": 57,
+      "job": "서울시의회의원",
+      "edu": [
+        "연세대학교 행정대학원 정책학 석사"
+      ],
+      "career": [
+        "(현) 서울시의회 교육위원회 위원장",
+        "(전) 국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "54억 5,674만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 4,424만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163257/byeonguk/20260512185032546_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163257/byeonguk/20260512185032636_8.PDF"
+      ],
+      "addr": "서울특별시 서초구 강남대로97길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163257/hakruk/20260430155004389_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163257/gyungruk/20260512185032908_11.PDF"
+      ]
+    }
+  ]
+}

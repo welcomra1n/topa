@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중랑구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157638",
+      "name": "정현섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100157638/gicho/thumbnail.100157638.JPG?ver=2114134",
+      "birth": "19690810",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 경영대학원 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 중랑을 묵1동당원협의회장",
+        "(현)더불어민주당 전략기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 6,488만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,058만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100157638/byeonguk/20260514094324244_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100157638/byeonguk/20260514094324333_5.PDF"
+      ],
+      "addr": "서울특별시 중랑구 숙선옹주로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100157638/hakruk/20260309170753705_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100157638/gyungruk/20260514094324637_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162161",
+      "name": "이윤재",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100162161/gicho/thumbnail.100162161.JPG?ver=2043015",
+      "birth": "19601215",
+      "gender": "남",
+      "age": 65,
+      "job": "중랑구의회 의원",
+      "edu": [
+        "한국방송통신대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)제6대 중랑구의회 의원",
+        "(현)제9대 중랑구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 7,349만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "609만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162161/byeonguk/20260513142645123_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162161/byeonguk/20260513142645212_6.PDF"
+      ],
+      "addr": "서울특별시 중랑구 동일로151길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162161/hakruk/20260410155400501_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162161/gyungruk/20260513142645503_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162994",
+      "name": "신동욱",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100162994/gicho/thumbnail.100162994.JPG?ver=2083852",
+      "birth": "19590802",
+      "gender": "남",
+      "age": 66,
+      "job": "전농제8구역 주택재개발정비사업조합 감사",
+      "edu": [
+        "고려대학교 식품공학과 졸업"
+      ],
+      "career": [
+        "(전)(주)크라운제과 임원",
+        "(전)신송산업(캄보디아)주식회사 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "18억 4,999만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,868만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162994/junkwa/20260427140855987_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162994/byeonguk/20260514112927501_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162994/byeonguk/20260514112927592_5.PDF"
+      ],
+      "addr": "서울특별시 중랑구 신내로21길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162994/hakruk/20260427140856072_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162994/gyungruk/20260514112927891_9.PDF"
+      ]
+    }
+  ]
+}

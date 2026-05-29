@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "성동구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155437",
+      "name": "김현우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100155437/gicho/thumbnail.100155437.JPG?ver=1996447",
+      "birth": "19940313",
+      "gender": "남",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정학과 석사과정 수료 "
+      ],
+      "career": [
+        "(전)성동구 구정기획위원회 위원",
+        "(현)더불어민주당 전략기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,193만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "367만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100155437/byeonguk/20260514181753039_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100155437/byeonguk/20260514181753127_2.PDF"
+      ],
+      "addr": "서울특별시 성동구 난계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100155437/hakruk/20260223104650952_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100155437/gyungruk/20260515162600227_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161933",
+      "name": "구미경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100161933/gicho/thumbnail.100161933.JPEG?ver=2083510",
+      "birth": "19730601",
+      "gender": "여",
+      "age": 53,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "이화여자대학교 일반대학원 경영학과 박사학위과정 수료"
+      ],
+      "career": [
+        "(전)국민건강보험공단 건강보험연구센터 주임연구원",
+        "(전)대한민국시도의회의장협의회 지역소멸대응특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 2,449만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "119만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성동구 왕십리로31나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100161933/hakruk/20260407171037589_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100161933/gyungruk/20260515162736480_3.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161367",
+      "name": "신종훈",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1104/Hb100161367/gicho/thumbnail.100161367.JPG?ver=2032906",
+      "birth": "19860829",
+      "gender": "남",
+      "age": 39,
+      "job": "노동조합 활동가",
+      "edu": [
+        "한성대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현)민주노총 전국가전통신서비스노동조합 교육선전국장",
+        "(현)진보당 성동구광진구위원회 민생특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8,547만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "40만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100161367/junkwa/20260401145956718_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100161367/byeonguk/20260514181940611_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100161367/byeonguk/20260514181940697_2.PDF"
+      ],
+      "addr": "서울특별시 성동구 용답중앙13길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100161367/hakruk/20260401145956800_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1104/Hb100161367/gyungruk/20260515162853518_4.PDF"
+      ]
+    }
+  ]
+}

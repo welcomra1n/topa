@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동작구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155631",
+      "name": "이수홍",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100155631/gicho/thumbnail.100155631.JPG?ver=1996835",
+      "birth": "19570815",
+      "gender": "남",
+      "age": 68,
+      "job": "선배시민협회 부회장",
+      "edu": [
+        "한국방송통신대학교 대학원 사회복지정치학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현) 사) 기본사회서울본부 공동대표",
+        "(전) 서울시사회복지협의회 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 3,982만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 220만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100155631/junkwa/20260223161116815_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100155631/byeonguk/20260515132951206_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100155631/byeonguk/20260515132951227_5.PDF"
+      ],
+      "addr": "서울특별시 동작구 상도로47길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100155631/hakruk/20260311135534350_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100155631/gyungruk/20260515132951526_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157288",
+      "name": "이영주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100157288/gicho/thumbnail.100157288.JPG?ver=2006090",
+      "birth": "19760221",
+      "gender": "여",
+      "age": 50,
+      "job": "동작구의회 의원",
+      "edu": [
+        "서울예술대학교 영화과 졸업"
+      ],
+      "career": [
+        "(현) 동작구의회 의원",
+        "(전) 이재명대통령후보 후보총괄특보단 부단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,166만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동작구 상도로37길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100157288/hakruk/20260305172644976_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100157288/gyungruk/20260515133306916_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158888",
+      "name": "정세열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100158888/gicho/thumbnail.100158888.JPG?ver=2015158",
+      "birth": "19801022",
+      "gender": "남",
+      "age": 45,
+      "job": "동작구의회 의원",
+      "edu": [
+        "경동대학교 정보통신공학부 정보통신공학전공 졸업(공학사)"
+      ],
+      "career": [
+        "(현) 동작구의회 의회운영위원회 위원장",
+        "(전) 민주평화통일자문회의 동작구협의회 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 2,489만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "89만원",
+        "체납": "58만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158888/junkwa/20260319135215754_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158888/byeonguk/20260515133356676_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158888/byeonguk/20260515133356739_5.PDF"
+      ],
+      "addr": "서울특별시 동작구 상도로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158888/hakruk/20260319135215843_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158888/gyungruk/20260515133357025_9.PDF"
+      ]
+    }
+  ]
+}

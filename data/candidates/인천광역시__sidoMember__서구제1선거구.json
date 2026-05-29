@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162483",
+      "name": "정종혁",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100162483/gicho/thumbnail.100162483.JPG?ver=2054390",
+      "birth": "19860821",
+      "gender": "남",
+      "age": 39,
+      "job": "인천광역시의회 의원",
+      "edu": [
+        "연세대학교 공과대학 졸업"
+      ],
+      "career": [
+        "(현) 인천광역시의회 의원(서구제1선거구)",
+        "(현) 메라키택스 대표 세무사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,483만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,196만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162483/byeonguk/20260515160250135_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162483/byeonguk/20260515160250227_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162483/hakruk/20260416153741085_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162483/gyungruk/20260515160250425_8.PDF"
+      ],
+      "addr": "인천광역시 서구 청라에메랄드로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162360",
+      "name": "김영훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100162360/gicho/thumbnail.100162360.JPG?ver=2049501",
+      "birth": "19811124",
+      "gender": "남",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 정책대학원 사법행정학과 재학중(석사과정)"
+      ],
+      "career": [
+        "(현)아시아피트니스협회 회장",
+        "(전)인천서구소상공인연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 825만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "502만원",
+        "체납": "74만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162360/byeonguk/20260515160341210_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162360/byeonguk/20260515160341286_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162360/hakruk/20260414170508928_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162360/gyungruk/20260515160341566_8.PDF"
+      ],
+      "addr": "인천광역시 서구 청라커낼로"
+    }
+  ]
+}

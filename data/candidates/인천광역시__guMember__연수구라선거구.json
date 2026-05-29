@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "연수구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154540",
+      "name": "최정희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100154540/gicho/thumbnail.100154540.JPG?ver=2127705",
+      "birth": "19790211",
+      "gender": "여",
+      "age": 47,
+      "job": "썬오아시스협동조합 이사장",
+      "edu": [
+        "성공회대학교 사회적경제대학원 공동체·도시재생전공(석사과정 졸업)"
+      ],
+      "career": [
+        "(현) 인천환경운동연합 운영위원",
+        "(전) 인천광역시마을공동체만들기위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,530만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "530만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154540/hakruk/20260220171542552_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154540/gyungruk/20260514134328623_9.PDF"
+      ],
+      "addr": "인천광역시 연수구 신송로6번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154688",
+      "name": "노광주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100154688/gicho/thumbnail.100154688.JPG?ver=1992481",
+      "birth": "19781025",
+      "gender": "남",
+      "age": 47,
+      "job": "자영업",
+      "edu": [
+        "국립창원대학교 컴퓨터공학과 졸업"
+      ],
+      "career": [
+        "(현) 인천광역시 연수구 구정혁신자문회의 위원",
+        "(현) 민주평화통일자문회의 인천연수구협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 7,560만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,050만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154688/byeonguk/20260514170933144_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154688/byeonguk/20260514170933243_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154688/hakruk/20260220173823262_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154688/gyungruk/20260514170933530_8.PDF"
+      ],
+      "addr": "인천광역시 연수구 송도국제대로"
+    },
+    {
+      "num": 4,
+      "cnddtId": "100154707",
+      "name": "이성실",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100154707/gicho/thumbnail.100154707.JPEG?ver=1992485",
+      "birth": "19950225",
+      "gender": "남",
+      "age": 31,
+      "job": "개인사업자",
+      "edu": [
+        "인하대학교 생명공학과 졸업"
+      ],
+      "career": [
+        "(전) 대통령 과학장학생",
+        "(현) 개혁신당 인천시 연수구 지역발전특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,176만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "515만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154707/byeonguk/20260514111500018_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154707/byeonguk/20260514111500087_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154707/hakruk/20260220173919033_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154707/gyungruk/20260514111500295_8.PDF"
+      ],
+      "addr": "인천광역시 연수구 컨벤시아대로"
+    }
+  ]
+}

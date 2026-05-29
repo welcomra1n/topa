@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "남동구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158898",
+      "name": "이연주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100158898/gicho/thumbnail.100158898.JPG?ver=2015388",
+      "birth": "19801009",
+      "gender": "여",
+      "age": 45,
+      "job": "남동구의회 의원",
+      "edu": [
+        "인천대학교 정책대학원 일반행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)더불어민주당 인천시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 8,163만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "309만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100158898/hakruk/20260319153433537_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100158898/gyungruk/20260513092358765_9.PDF"
+      ],
+      "addr": "인천광역시 남동구 운연천로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160511",
+      "name": "이유경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100160511/gicho/thumbnail.100160511.JPG?ver=2025377",
+      "birth": "19790627",
+      "gender": "여",
+      "age": 46,
+      "job": "남동구의회 의원",
+      "edu": [
+        "인천대학교 대학원 도시계획·정책학과(협동과정) 박사과정 수료"
+      ],
+      "career": [
+        "(현)제7대·제8대·제9대 남동구의회 의원",
+        "(전)서창초등학교 녹색어머니회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,440만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "508만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100160511/hakruk/20260325114353304_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100160511/gyungruk/20260513111156685_8.PDF"
+      ],
+      "addr": "인천광역시 남동구 매소홀로"
+    }
+  ]
+}

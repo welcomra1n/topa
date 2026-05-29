@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "강동구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159909",
+      "name": "김남현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100159909/gicho/thumbnail.100159909.JPG?ver=2020026",
+      "birth": "19610424",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(전)고려고등학교 교사",
+        "(현)제9대 강동구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 6,626만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,500만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100159909/junkwa/20260323113943437_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100159909/byeonguk/20260514163156422_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100159909/byeonguk/20260514163156512_6.PDF"
+      ],
+      "addr": "서울특별시 강동구 양재대로136길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100159909/hakruk/20260323113943475_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100159909/gyungruk/20260515120029475_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161625",
+      "name": "박춘선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100161625/gicho/thumbnail.100161625.JPG?ver=2035693",
+      "birth": "19661009",
+      "gender": "여",
+      "age": 59,
+      "job": "정치인",
+      "edu": [
+        "웨스트민스터신학대학원대학교 사회문화교육학과 졸업(교육학박사)"
+      ],
+      "career": [
+        "(전)저출산고령사회정책운영위원회 분과위원",
+        "(현)서울특별시 시의회 환경수자원위원회 의원(부위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,736만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "953만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강동구 고덕로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100161625/hakruk/20260516113111192_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100161625/gyungruk/20260515120056034_1.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100161556",
+      "name": "이종태",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100161556/gicho/thumbnail.100161556.JPG?ver=2035248",
+      "birth": "19571026",
+      "gender": "남",
+      "age": 68,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)제5대 강동구의회의원 행정복지위원장",
+        "(현)서울시의회 교육위원회위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 5,730만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,135만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100161556/byeonguk/20260514163345667_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100161556/byeonguk/20260514163345742_6.PDF"
+      ],
+      "addr": "서울특별시 강동구 고덕로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100161556/hakruk/20260507173348281_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100161556/gyungruk/20260515120221752_1.PDF"
+      ]
+    }
+  ]
+}

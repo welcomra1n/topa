@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "구로구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157846",
+      "name": "김인제",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100157846/gicho/thumbnail.100157846.JPG?ver=2009625",
+      "birth": "19740115",
+      "gender": "남",
+      "age": 52,
+      "job": "서울시의회 부의장",
+      "edu": [
+        "세종대학교 대학원 도시학박사"
+      ],
+      "career": [
+        "(현) 더불어민주당 전략기획위원회 부위원장",
+        "(전) 서울시의회 도시계획균형위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 9,927만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "483만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157846/byeonguk/20260513203729156_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157846/byeonguk/20260513203729245_5.PDF"
+      ],
+      "addr": "서울특별시 구로구 연동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157846/hakruk/20260311111834311_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157846/gyungruk/20260513203729586_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163393",
+      "name": "최현석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100163393/gicho/thumbnail.100163393.JPG?ver=2100469",
+      "birth": "19911108",
+      "gender": "남",
+      "age": 34,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 정책대학원 재학중"
+      ],
+      "career": [
+        "(전)국민권익위원회 청년보좌역",
+        "(전)국민의힘 중앙청년위원회 상임부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 434만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "183만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100163393/byeonguk/20260512152609237_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100163393/byeonguk/20260512152609333_4.PDF"
+      ],
+      "addr": "서울특별시 구로구 경인로20가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100163393/hakruk/20260504152722305_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100163393/gyungruk/20260512152609534_7.PDF"
+      ]
+    }
+  ]
+}

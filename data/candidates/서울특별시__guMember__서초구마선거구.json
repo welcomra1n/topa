@@ -1,0 +1,196 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서초구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163161",
+      "name": "안종숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100163161/gicho/thumbnail.100163161.JPG?ver=2097879",
+      "birth": "19641129",
+      "gender": "여",
+      "age": 61,
+      "job": "서초구의회의원",
+      "edu": [
+        "경원대학교(현.가천대학교) 미술대학 환경조각과 졸업"
+      ],
+      "career": [
+        "(전) 서초구의회 의장",
+        "(현) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 6,314만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,332만원",
+        "체납": "679만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 바우뫼로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163161/hakruk/20260429143850539_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163161/gyungruk/20260512190005496_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163924",
+      "name": "장은주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100163924/gicho/thumbnail.100163924.JPG?ver=2107161",
+      "birth": "19680913",
+      "gender": "여",
+      "age": 57,
+      "job": "한국아동인권센터 대표",
+      "edu": [
+        "단국대학교 행정법무대학원 사회복지학 석사 졸업"
+      ],
+      "career": [
+        "(전) 주거복지문화운동본부 서초본부장",
+        "(전) 더불어민주당 중앙당 중앙위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,514만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "734만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 바우뫼로39길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163924/hakruk/20260511172242296_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163924/gyungruk/20260512185357827_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163087",
+      "name": "김해바른",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100163087/gicho/thumbnail.100163087.JPG?ver=2095805",
+      "birth": "19850111",
+      "gender": "남",
+      "age": 41,
+      "job": "국민의힘 부대변인",
+      "edu": [
+        "중앙대학교 경영대학 경영학사 졸업"
+      ],
+      "career": [
+        "(전) 국토교통부 장관정책자문위원",
+        "(현) 한국교통안전공단 비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 2,760만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "6,840만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163087/byeonguk/20260514155826405_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163087/byeonguk/20260514155826495_2.PDF"
+      ],
+      "addr": "서울특별시 서초구 서초중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163087/hakruk/20260428140014086_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163087/gyungruk/20260514162744526_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163401",
+      "name": "조희옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100163401/gicho/thumbnail.100163401.JPEG?ver=2101050",
+      "birth": "19640401",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "단국대학교 상경대학 무역학과 졸업"
+      ],
+      "career": [
+        "(전) 서초구청 문화행정국장",
+        "(전) 서초구 양재1동, 2동장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "28억 1,598만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,178만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163401/junkwa/20260504155342845_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163401/byeonguk/20260511204229574_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163401/byeonguk/20260511204229664_6.PDF"
+      ],
+      "addr": "서울특별시 서초구 동산로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163401/hakruk/20260504155342934_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163401/gyungruk/20260511204229933_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163517",
+      "name": "이형준",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100163517/gicho/thumbnail.100163517.JPG?ver=2102192",
+      "birth": "19900206",
+      "gender": "남",
+      "age": 36,
+      "job": "서초구의회의원",
+      "edu": [
+        "University of California, Berkeley 정치학 전공(문학사)(2011.08~2018.08)"
+      ],
+      "career": [
+        "(현) 서초구의회의원",
+        "(전) 2023년 서초구의회 예산결산특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,682만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "214만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163517/byeonguk/20260514140442171_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163517/byeonguk/20260514140442200_6.PDF"
+      ],
+      "addr": "서울특별시 서초구 논현로11길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163517/hakruk/20260506150507943_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163517/gyungruk/20260514140442452_9.PDF"
+      ]
+    }
+  ]
+}

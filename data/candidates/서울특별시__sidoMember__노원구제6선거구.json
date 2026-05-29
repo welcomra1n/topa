@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "노원구제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159006",
+      "name": "김준성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100159006/gicho/thumbnail.100159006.JPG?ver=2015577",
+      "birth": "19620503",
+      "gender": "남",
+      "age": 64,
+      "job": "노원구의회 의원",
+      "edu": [
+        "금오공과대학 전자공학과 졸업"
+      ],
+      "career": [
+        "(전) 노원구의회 의장 (제9대 전반기)",
+        "(전) 노원구 인권위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 8,233만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "976만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100159006/byeonguk/20260514192355407_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100159006/byeonguk/20260514192355487_5.PDF"
+      ],
+      "addr": "서울특별시 노원구 한글비석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100159006/hakruk/20260514192355826_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100159006/gyungruk/20260514192355917_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163402",
+      "name": "어정화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100163402/gicho/thumbnail.100163402.JPEG?ver=2100547",
+      "birth": "19700718",
+      "gender": "여",
+      "age": 55,
+      "job": "노원구의원",
+      "edu": [
+        "경상대학교(현 경상국립대학교) 교육대학원졸업(교육학석사)"
+      ],
+      "career": [
+        "(현) 제9대 노원구의원",
+        "(전) 노원구의회 윤리특별위원회위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 3,416만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,793만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 노원로38길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100163402/hakruk/20260514192728277_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100163402/gyungruk/20260514192728369_10.PDF"
+      ]
+    }
+  ]
+}

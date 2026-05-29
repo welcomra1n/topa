@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "관악구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155986",
+      "name": "김정애",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100155986/gicho/thumbnail.100155986.JPG?ver=1999340",
+      "birth": "19591126",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 대학원 의회학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)제6,7대 관악구의원",
+        "(전)민주당주거복지특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,587만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,056만원",
+        "체납": "3,528만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 관악구 신림로21길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100155986/hakruk/20260224154029889_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100155986/gyungruk/20260515180747766_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162489",
+      "name": "김호경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100162489/gicho/thumbnail.100162489.JPG?ver=2056396",
+      "birth": "19651225",
+      "gender": "남",
+      "age": 60,
+      "job": "금별맥주 신림점 대표",
+      "edu": [
+        "호원대학교 사회복지상담학과 재학"
+      ],
+      "career": [
+        "(현)서원동 상점가 상인회 회장",
+        "(현)서울믿음교회 장로"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,934만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 4,829만원",
+        "체납": "1억 4,830만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162489/junkwa/20260416160646435_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162489/byeonguk/20260515181324897_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162489/byeonguk/20260515181324976_5.PDF"
+      ],
+      "addr": "서울특별시 관악구 은천로33길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162489/hakruk/20260416160646517_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162489/gyungruk/20260515181325235_9.PDF"
+      ]
+    }
+  ]
+}

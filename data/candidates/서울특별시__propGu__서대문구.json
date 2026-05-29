@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "서대문구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164752",
+      "name": "이미정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100164752/gicho/thumbnail.100164752.JPG?ver=2114398",
+      "birth": "19790625",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "인하대학교 독어독문학과 졸업(영어영문학복수전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 당대표 특보단",
+        "(전)(사)서울장애인부모연대서대문지회사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 8,217만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,702만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 증가로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100164752/hakruk/20260514150613718_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100164752/gyungruk/20260514150613799_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164830",
+      "name": "김이나",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100164830/gicho/thumbnail.100164830.JPG?ver=2114807",
+      "birth": "19910114",
+      "gender": "여",
+      "age": 35,
+      "job": "경영 컨설턴트 및 외국계 투자회사 임원",
+      "edu": [
+        "연세대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전) 베인앤컴퍼니 컨설턴트",
+        "(전) 한국서치펀드 부대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,452만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 연대동문길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100164830/hakruk/20260514160825643_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100164830/gyungruk/20260514161058598_1.PDF"
+      ]
+    }
+  ]
+}

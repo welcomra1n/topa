@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부평구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157164",
+      "name": "이제욱",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100157164/gicho/thumbnail.100157164.JPG?ver=2005448",
+      "birth": "19820730",
+      "gender": "남",
+      "age": 43,
+      "job": "부평컬러팩토리 대표",
+      "edu": [
+        "경기공업대학(현 경기과학기술대학교) 정밀기계시스템과 졸업"
+      ],
+      "career": [
+        "(현)민주당부평갑청년위원회 부위원장",
+        "(현)부평컬러팩토리 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 435만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,482만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100157164/byeonguk/20260513194907997_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100157164/byeonguk/20260513194908088_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100157164/hakruk/20260305134016632_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100157164/gyungruk/20260513194908380_9.PDF"
+      ],
+      "addr": "인천광역시 부평구 장제로28번길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160852",
+      "name": "남성훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100160852/gicho/thumbnail.100160852.JPG?ver=2028141",
+      "birth": "19780921",
+      "gender": "남",
+      "age": 47,
+      "job": "자영업",
+      "edu": [
+        "재능대학(현 재능대학교) 경영계열 중국비즈니스전공(야) 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 부평갑 문화체육위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,768만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "71만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100160852/byeonguk/20260513162823930_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100160852/byeonguk/20260513162824039_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100160852/hakruk/20260327120452566_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100160852/gyungruk/20260513192935819_7.PDF"
+      ],
+      "addr": "인천광역시 부평구 동수로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158746",
+      "name": "여명자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100158746/gicho/thumbnail.100158746.JPG?ver=2014516",
+      "birth": "19700213",
+      "gender": "여",
+      "age": 56,
+      "job": "부평구의회의원",
+      "edu": [
+        "서울사이버대학교 사회복지대학 4학년 재학중"
+      ],
+      "career": [
+        "(현) 부평구의회의원",
+        "(전) 국민의힘 부평갑 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 5,458만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,099만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100158746/hakruk/20260318154653887_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100158746/gyungruk/20260513203408977_9.PDF"
+      ],
+      "addr": "인천광역시 부평구 동수로120번길"
+    }
+  ]
+}

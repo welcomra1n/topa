@@ -1,0 +1,124 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영등포구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162105",
+      "name": "김태현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100162105/gicho/thumbnail.100162105.JPEG?ver=2042442",
+      "birth": "19800618",
+      "gender": "남",
+      "age": 45,
+      "job": "교육서비스업",
+      "edu": [
+        "경기대학교 대학원 경영학 박사"
+      ],
+      "career": [
+        "(현)(주)승학에듀 대표이사",
+        "(현)(사)한국경비협회 서울분회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "46억 5,860만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 882만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100162105/junkwa/20260410095101513_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100162105/byeonguk/20260515093850911_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100162105/byeonguk/20260515093850988_2.PDF"
+      ],
+      "addr": "서울특별시 영등포구 당산로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100162105/hakruk/20260410095101602_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100162105/gyungruk/20260515093851190_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163515",
+      "name": "이태열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100163515/gicho/thumbnail.100163515.JPEG?ver=2102157",
+      "birth": "19760301",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "서경대학교 컴퓨터공학과 졸업"
+      ],
+      "career": [
+        "(현)국회의원 채현일 특별보좌관",
+        "(전)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 6,349만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "424만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163515/junkwa/20260506150621147_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163515/byeonguk/20260513213716446_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163515/byeonguk/20260513213716473_2.PDF"
+      ],
+      "addr": "서울특별시 영등포구 국회대로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163515/hakruk/20260506150621201_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163515/gyungruk/20260513213716716_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162369",
+      "name": "최인순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100162369/gicho/thumbnail.100162369.JPG?ver=2049601",
+      "birth": "19700217",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "상지대학교 생활미술과 졸업"
+      ],
+      "career": [
+        "(전)제9대 영등포구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 7,248만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 7,161만원",
+        "체납": "377만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 영등포구 선유로13길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100162369/hakruk/20260414161838638_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100162369/gyungruk/20260512210541461_6.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "성북구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164863",
+      "name": "박윤경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100164863/gicho/thumbnail.100164863.JPG?ver=2115209",
+      "birth": "19670222",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "숙명여자대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현) 성북구 탄소중립위원회 위원",
+        "(현) 성북의료복지 사회적협동조합 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,162만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,953만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 북악산로1다길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100164863/hakruk/20260515110919844_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100164863/gyungruk/20260515110919885_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164885",
+      "name": "한지연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100164885/gicho/thumbnail.100164885.JPG?ver=2115606",
+      "birth": "19870213",
+      "gender": "여",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 대학원 석사과정 수료(아동학전공)"
+      ],
+      "career": [
+        "(현) 민주평화통일 자문회의 자문위원",
+        "(전) 성북구주민자치회동자치지원관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 6,996만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,492만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 숭인로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100164885/hakruk/20260515111158585_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100164885/gyungruk/20260515111158655_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165029",
+      "name": "김자연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100165029/gicho/thumbnail.100165029.JPG?ver=2116686",
+      "birth": "19840222",
+      "gender": "여",
+      "age": 42,
+      "job": "기업인",
+      "edu": [
+        "미국 프랫 인스티튜트 졸업(미술석사)"
+      ],
+      "career": [
+        "(현) 국민의 힘 성북구(갑) 지역정책연구위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 2,939만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 7,294만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 대사관로8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100165029/hakruk/20260515111549295_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100165029/gyungruk/20260515111549384_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155650",
+      "name": "최병은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100155650/gicho/thumbnail.100155650.JPG?ver=2114375",
+      "birth": "19710522",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 대학원 행정학과 박사과정 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(현)더불어민주당 인천 서구갑 직능위 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 8,873만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 6,574만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100155650/junkwa/20260223155913513_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100155650/byeonguk/20260515154121567_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100155650/byeonguk/20260515154121640_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100155650/hakruk/20260515154121999_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100155650/gyungruk/20260515154122065_10.PDF"
+      ],
+      "addr": "인천광역시 서구 율도로15번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161214",
+      "name": "유은희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100161214/gicho/thumbnail.100161214.JPG?ver=2031232",
+      "birth": "19620214",
+      "gender": "여",
+      "age": 64,
+      "job": "서구의회의원",
+      "edu": [
+        "건양사이버대학교 사회복지학과졸업"
+      ],
+      "career": [
+        "(현) 제9대 서구의회의원",
+        "(현) 국민의힘 인천광역시당 여성위원회 서구갑 지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,256만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161214/hakruk/20260331150305609_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161214/gyungruk/20260515153920717_7.PDF"
+      ],
+      "addr": "인천광역시 서구 봉오재3로"
+    }
+  ]
+}

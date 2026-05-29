@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "검단구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162815",
+      "name": "김명주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2814/Hb100162815/gicho/thumbnail.100162815.JPG?ver=2072767",
+      "birth": "19740409",
+      "gender": "남",
+      "age": 52,
+      "job": "인천광역시의회의원",
+      "edu": [
+        "한국방송통신대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현)인천광역시의회 더불어민주당 원내대표",
+        "(전)인천광역시서구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "8,567만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,608만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162815/junkwa/20260423173531235_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162815/byeonguk/20260516131417933_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162815/byeonguk/20260516131418006_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162815/hakruk/20260423173531339_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100162815/gyungruk/20260516131418319_9.PDF"
+      ],
+      "addr": "인천광역시 서구 검단로744번3길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161542",
+      "name": "원정식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2814/Hb100161542/gicho/thumbnail.100161542.JPG?ver=2065487",
+      "birth": "19820930",
+      "gender": "남",
+      "age": 43,
+      "job": "회사원",
+      "edu": [
+        "가천길대학 환경시스템과 졸업(공업전문학사)"
+      ],
+      "career": [
+        "(현)국민의힘 인천시당 대변인",
+        "(전)싱가포르 한국상공회의소 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 8,235만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "27만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100161542/junkwa/20260516132152098_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100161542/byeonguk/20260516132151739_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100161542/byeonguk/20260516132151808_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100161542/hakruk/20260516132152139_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100161542/gyungruk/20260516132152247_9.PDF"
+      ],
+      "addr": "인천광역시 서구 봉수대로"
+    }
+  ]
+}

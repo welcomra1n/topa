@@ -1,0 +1,114 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "마포구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164511",
+      "name": "고안경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100164511/gicho/thumbnail.100164511.JPG?ver=2112653",
+      "birth": "19670115",
+      "gender": "여",
+      "age": 59,
+      "job": "후원회 회계책임자",
+      "edu": [
+        "한국외국어대학교 독일어통번역학과 졸업"
+      ],
+      "career": [
+        "(현)국회의원 정청래 후원회 회계책임자",
+        "(전)삼성서울병원 주임"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "968만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 마포구 성미산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164511/hakruk/20260514190831708_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164511/gyungruk/20260514190831759_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164525",
+      "name": "원성혜",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100164525/gicho/thumbnail.100164525.JPEG?ver=2112730",
+      "birth": "19990216",
+      "gender": "여",
+      "age": 27,
+      "job": "통일부 소관 사단법인 위로 컨설턴트",
+      "edu": [
+        "연세대학교 신학과 졸업(정치외교학 복수전공)"
+      ],
+      "career": [
+        "(전)조정훈 국회의원 비서관",
+        "(현)국민의힘 마포갑당원협의회 디지털정당위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,671만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "19만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 마포구 마포대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164525/hakruk/20260514191237621_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164525/gyungruk/20260514191237700_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164529",
+      "name": "이채원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100164529/gicho/thumbnail.100164529.JPG?ver=2115877",
+      "birth": "19670215",
+      "gender": "여",
+      "age": 59,
+      "job": "한화피플라이프 세종로사업단 팀장",
+      "edu": [
+        "한세대학교대학원 IT융합학과 졸업(공학석사 M.S.)"
+      ],
+      "career": [
+        "(전)제5대 마포구의회의원",
+        "(현)서울시50플러스재단 비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9,254만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,316만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164529/junkwa/20260514192417759_8.PDF"
+      ],
+      "addr": "서울특별시 마포구 신수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164529/hakruk/20260514192417839_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100164529/gyungruk/20260514192417848_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "영종구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165039",
+      "name": "조현정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2811/Hb100165039/gicho/thumbnail.100165039.JPG?ver=2118315",
+      "birth": "19741018",
+      "gender": "여",
+      "age": 51,
+      "job": "공예작가",
+      "edu": [
+        "청운대학교 공간디자인학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중강옹 지역위 홍보소통위원장",
+        "(현)문화재수리기능자칠공"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,908만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,053만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100165039/hakruk/20260514164802842_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100165039/gyungruk/20260514164802933_10.PDF"
+      ],
+      "addr": "인천광역시 중구 숲쟁이로"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165724",
+      "name": "이경자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2811/Hb100165724/gicho/thumbnail.100165724.JPG?ver=2127406",
+      "birth": "19631113",
+      "gender": "여",
+      "age": 62,
+      "job": "이화엔터테이먼트 대표",
+      "edu": [
+        "서울한영신학대학교 일반대학원 실천신학(상담심리학)전공 박사과정 졸업"
+      ],
+      "career": [
+        "(전)인천 서구구립합창단 예술감독",
+        "(현)이화엔터테이먼트 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,664만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,544만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100165724/hakruk/20260515155004255_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100165724/gyungruk/20260515155004355_11.PDF"
+      ],
+      "addr": "인천광역시 중구 운남서로"
+    }
+  ]
+}

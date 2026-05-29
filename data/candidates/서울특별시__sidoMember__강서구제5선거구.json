@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "강서구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161427",
+      "name": "홍재희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100161427/gicho/thumbnail.100161427.JPG?ver=2033412",
+      "birth": "19940623",
+      "gender": "남",
+      "age": 31,
+      "job": "강서구의원",
+      "edu": [
+        "서강대학교 일반대학원 정치외교학과 석사수료"
+      ],
+      "career": [
+        "(현) 강서구의원",
+        "(전) 제21대 이재명대통령 후보 강서구병 총괄본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,465만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161427/byeonguk/20260515102053718_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161427/byeonguk/20260515102053811_2.PDF"
+      ],
+      "addr": "서울특별시 강서구 양천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161427/hakruk/20260401174555390_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161427/gyungruk/20260515102121355_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162780",
+      "name": "김경훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100162780/gicho/thumbnail.100162780.JPG?ver=2070100",
+      "birth": "19861208",
+      "gender": "남",
+      "age": 39,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "연세대학교 교육대학원 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(현) 서울특별시의회 대변인",
+        "(현) 서울특별시 강서양천교육발전 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "29억 5,676만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "613만원",
+        "체납": "99만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162780/byeonguk/20260515115826347_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162780/byeonguk/20260515115826439_5.PDF"
+      ],
+      "addr": "서울특별시 강서구 양천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162780/hakruk/20260422172501558_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162780/gyungruk/20260515115826524_6.PDF"
+      ]
+    }
+  ]
+}

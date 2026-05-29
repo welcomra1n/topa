@@ -1,0 +1,75 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "계양구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165462",
+      "name": "김윤경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100165462/gicho/thumbnail.100165462.JPG?ver=2120784",
+      "birth": "19810703",
+      "gender": "여",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "서울예술대학 실내디자인과 졸업"
+      ],
+      "career": [
+        "(현)계양구을여성위원장",
+        "(현)계양구을탄소중립위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,136만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,711만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100165462/hakruk/20260514191134798_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100165462/gyungruk/20260514191134888_11.PDF"
+      ],
+      "addr": "인천광역시 계양구 형제봉길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165445",
+      "name": "박연자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100165445/gicho/thumbnail.100165445.JPG?ver=2120700",
+      "birth": "19631202",
+      "gender": "여",
+      "age": 62,
+      "job": "하나로휘트니스힐링교육센터 대표",
+      "edu": [
+        "중앙대학교 행정대학원 복지행정학과졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 계양구갑 당원협의회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,016만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "886만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100165445/hakruk/20260514185817889_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100165445/gyungruk/20260514185817971_9.PDF"
+      ],
+      "addr": "인천광역시 계양구 효서로"
+    }
+  ]
+}

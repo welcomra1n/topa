@@ -1,0 +1,238 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156998",
+      "name": "정영신",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100156998/gicho/thumbnail.100156998.JPG?ver=2004435",
+      "birth": "19630101",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "고려사이버대학교 사회복지학부 1학년 재학중"
+      ],
+      "career": [
+        "(전)제8대 서구의회의원(후반기 더불어민주당 원내대표)",
+        "(현)김교흥국회의원실 교육혁신 특별보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 6,734만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,318만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100156998/junkwa/20260304141834465_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100156998/byeonguk/20260515155007674_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100156998/byeonguk/20260515155007746_2.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100156998/hakruk/20260304141834576_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100156998/gyungruk/20260515154644074_1.PDF"
+      ],
+      "addr": "인천광역시 서구 봉오재3로"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163590",
+      "name": "서지영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100163590/gicho/thumbnail.100163590.JPG?ver=2103337",
+      "birth": "19840317",
+      "gender": "여",
+      "age": 42,
+      "job": "서구의회 의원",
+      "edu": [
+        "인천대학교 생물학과 졸업"
+      ],
+      "career": [
+        "(현)서구의회 환경경제안전위원회 위원장",
+        "(전)인하대학교 의과학연구소 연구원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 311만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100163590/hakruk/20260507173126700_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100163590/gyungruk/20260515151754364_1.PDF"
+      ],
+      "addr": "인천광역시 서구 봉오재3로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161811",
+      "name": "공정숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100161811/gicho/thumbnail.100161811.JPG?ver=2037656",
+      "birth": "19710927",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 대학원 기후국제협력학과(협동과정) 박사 과정 수료"
+      ],
+      "career": [
+        "(현) 국민의힘 인천광역시당 홍보위원장",
+        "(전) 제8대 서구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "30억 797만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,530만원",
+        "체납": "824만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161811/hakruk/20260406171114855_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161811/gyungruk/20260515142721481_1.PDF"
+      ],
+      "addr": "인천광역시 서구 가정로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161217",
+      "name": "김일태",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100161217/gicho/thumbnail.100161217.JPG?ver=2031008",
+      "birth": "19790802",
+      "gender": "남",
+      "age": 46,
+      "job": "자영업",
+      "edu": [
+        "천안공업고등학교졸업"
+      ],
+      "career": [
+        "(전)2016년~2025년 석남2동 방위협의회 회장",
+        "(전)2022년~2025년 청라국제도시발전협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "30억 1,307만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,844만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161217/junkwa/20260331134953128_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161217/byeonguk/20260515151105564_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161217/byeonguk/20260515151105655_2.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161217/hakruk/20260331134953229_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161217/gyungruk/20260515150827280_1.PDF"
+      ],
+      "addr": "인천광역시 서구 크리스탈로102번길"
+    },
+    {
+      "num": 3,
+      "cnddtId": "100158117",
+      "name": "문상수",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100158117/gicho/thumbnail.100158117.JPG?ver=2011180",
+      "birth": "19810215",
+      "gender": "남",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "운산기계공업고등학교 기계과 졸업"
+      ],
+      "career": [
+        "(현)노숙인 재활시설 은혜의집 봉사단장",
+        "(현)인천광역시교육청 시민소통참여단원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,000원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100158117/byeonguk/20260515152901244_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100158117/byeonguk/20260515152901357_2.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100158117/hakruk/20260312181240681_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100158117/gyungruk/20260515152730545_1.PDF"
+      ],
+      "addr": "인천광역시 서구 염곡로311번길"
+    },
+    {
+      "num": 4,
+      "cnddtId": "100158330",
+      "name": "김민식",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100158330/gicho/thumbnail.100158330.JPG?ver=2012425",
+      "birth": "19890429",
+      "gender": "남",
+      "age": 37,
+      "job": "회사원",
+      "edu": [
+        "순천향대학교 에너지환경공학과 졸업"
+      ],
+      "career": [
+        "(현)GC메디아이 산업안전보건위원회 근로자대표",
+        "(현)루원호반베르디움 더센트럴 동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,039만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "523만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100158330/byeonguk/20260515145922055_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100158330/byeonguk/20260515145922122_2.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100158330/hakruk/20260316132901203_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100158330/gyungruk/20260515145506876_1.PDF"
+      ],
+      "addr": "인천광역시 서구 봉오재3로"
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "electionType": "시·도의원",
+  "district": "성북구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161184",
+      "name": "한신",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100161184/gicho/thumbnail.100161184.JPG?ver=2030673",
+      "birth": "19690108",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "한성대학교 행정대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현) 서울시의원",
+        "(전) 성북구청장 비서실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1,248만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "947만원",
+        "체납": "520만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161184/byeonguk/20260515112224753_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161184/byeonguk/20260515112224803_5.PDF"
+      ],
+      "addr": "서울특별시 성북구 보문로13길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161184/hakruk/20260331113858623_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161184/gyungruk/20260515112225111_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162187",
+      "name": "서미나",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100162187/gicho/thumbnail.100162187.JPG?ver=2116188",
+      "birth": "19870415",
+      "gender": "여",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "서강대학교 공공정책대학원 졸업[정치학석사(의회경영)]"
+      ],
+      "career": [
+        "(현) 국민의힘 서울시의원 후보(성북구제1선거구)",
+        "(전) 제21대 대통령선거 국민의힘 김문수 후보 선거사무원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,605만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 보국문로8다길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162187/hakruk/20260410174049751_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162187/gyungruk/20260515112547982_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100162097",
+      "name": "박상현",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100162097/gicho/thumbnail.100162097.JPG?ver=2041450",
+      "birth": "19670120",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "서강대 언론대학원 석사과정 수료"
+      ],
+      "career": [
+        "(전) 한겨레신문 서울&팀 객원기자",
+        "(현) 조국혁신당 서울시 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 4,677만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,262만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162097/byeonguk/20260515112841983_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162097/byeonguk/20260515112842062_4.PDF"
+      ],
+      "addr": "서울특별시 성북구 성북로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162097/hakruk/20260409175439156_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162097/gyungruk/20260515112842422_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158484",
+      "name": "허수경",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100158484/gicho/thumbnail.100158484.JPEG?ver=2013042",
+      "birth": "20000511",
+      "gender": "여",
+      "age": 26,
+      "job": "정당인",
+      "edu": [
+        "서울여자대학교 언론영상학부 4학년 제적(2019. 3.~2025. 9.)"
+      ],
+      "career": [
+        "(현) 진보당 인권위원회 간사",
+        "(전) 일본군'위안부'문제 정의로운 해결을 위한 평화나비네트워크 전국대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 삼선교로10나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100158484/hakruk/20260316175435237_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100158484/gyungruk/20260515113155562_7.PDF"
+      ]
+    }
+  ]
+}

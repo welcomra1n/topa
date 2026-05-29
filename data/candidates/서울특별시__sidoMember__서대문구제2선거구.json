@@ -1,0 +1,119 @@
+{
+  "electionType": "시·도의원",
+  "district": "서대문구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156361",
+      "name": "김호진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100156361/gicho/thumbnail.100156361.JPG?ver=2123073",
+      "birth": "19670726",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)서울시의원",
+        "(전)서대문구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 2,853만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,040만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156361/byeonguk/20260511103915423_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156361/byeonguk/20260511103915506_5.PDF"
+      ],
+      "addr": "서울특별시 서대문구 연희로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156361/hakruk/20260226132953568_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156361/gyungruk/20260513214612865_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162416",
+      "name": "문성호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100162416/gicho/thumbnail.100162416.JPEG?ver=2052184",
+      "birth": "19890702",
+      "gender": "남",
+      "age": 36,
+      "job": "서울특별시의회 의원",
+      "edu": [
+        "한양대학교 대학원 미디어커뮤니케이션학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)서울특별시의회 의원",
+        "(전)한국열린사이버대학교 특임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,460만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "587만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100162416/byeonguk/20260514203407164_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100162416/byeonguk/20260514203407191_4.PDF"
+      ],
+      "addr": "서울특별시 서대문구 연희로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100162416/hakruk/20260415160545731_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100162416/gyungruk/20260514203407425_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158918",
+      "name": "원은정",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100158918/gicho/thumbnail.100158918.JPEG?ver=2015234",
+      "birth": "19930917",
+      "gender": "여",
+      "age": 32,
+      "job": "노동조합 활동가",
+      "edu": [
+        "한국폴리텍1대학 패션메이킹과 졸업"
+      ],
+      "career": [
+        "(전) 2기 서울청년의회 청년의원 ",
+        "(현) 민주노총 서비스일반노조 서대문유니온분회 청년노동국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,172만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "23만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 연희로41가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100158918/hakruk/20260319145010191_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100158918/gyungruk/20260511104249404_7.PDF"
+      ]
+    }
+  ]
+}

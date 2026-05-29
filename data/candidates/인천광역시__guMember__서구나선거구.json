@@ -1,0 +1,203 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154531",
+      "name": "김태형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100154531/gicho/thumbnail.100154531.JPG?ver=2110289",
+      "birth": "19740325",
+      "gender": "남",
+      "age": 52,
+      "job": "회사원",
+      "edu": [
+        "한국열린사이버대학교 사회복지학과 2학년 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(현)더불어민주당 인천서구갑 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,545만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "94만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100154531/byeonguk/20260515164144217_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100154531/byeonguk/20260515164144294_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100154531/hakruk/20260515205634995_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100154531/gyungruk/20260515164144675_8.PDF"
+      ],
+      "addr": "인천광역시 서구 건지로348번길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162797",
+      "name": "고선희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100162797/gicho/thumbnail.100162797.JPG?ver=2072288",
+      "birth": "19610106",
+      "gender": "여",
+      "age": 65,
+      "job": "인천광역시 서구의회의원",
+      "edu": [
+        "인천대학교 정책대학원 졸업(정치학석사, 의회정치전공)"
+      ],
+      "career": [
+        "(전)서구의회 예산결산위원회 위원장",
+        "(현)제9대 서구의회의원(전반기 의장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 4,155만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,812만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162797/hakruk/20260423112347613_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162797/gyungruk/20260515151959736_11.PDF"
+      ],
+      "addr": "인천광역시 서구 원적로47번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161215",
+      "name": "이한종",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100161215/gicho/thumbnail.100161215.JPG?ver=2110936",
+      "birth": "19550118",
+      "gender": "남",
+      "age": 71,
+      "job": "서구의회의원",
+      "edu": [
+        "수원농림고등학교(현 수원농생명과학고등학교) 졸업"
+      ],
+      "career": [
+        "(전) 서구의회의원 (7대)",
+        "(현) 서구의회의원 (9대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 1,274만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,285만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161215/junkwa/20260331134838431_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161215/byeonguk/20260515152050391_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161215/byeonguk/20260515152050499_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161215/hakruk/20260331134838541_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161215/gyungruk/20260515152050902_8.PDF"
+      ],
+      "addr": "인천광역시 서구 신석로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162159",
+      "name": "최재",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100162159/gicho/thumbnail.100162159.JPG?ver=2042997",
+      "birth": "19601009",
+      "gender": "남",
+      "age": 65,
+      "job": "자영업",
+      "edu": [
+        "호서고등학교 졸업"
+      ],
+      "career": [
+        "(현) 재인천충남도민회 사무총장",
+        "(현) 인천광역시 서구체육회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 3,171만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,039만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162159/byeonguk/20260515152134396_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162159/byeonguk/20260515152134478_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162159/hakruk/20260410154448773_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162159/gyungruk/20260515152134748_8.PDF"
+      ],
+      "addr": "인천광역시 서구 서달로163번길"
+    },
+    {
+      "num": 3,
+      "cnddtId": "100157133",
+      "name": "김남복",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100157133/gicho/thumbnail.100157133.JPEG?ver=2005022",
+      "birth": "19700902",
+      "gender": "남",
+      "age": 55,
+      "job": "(주)럭키 대표",
+      "edu": [
+        "서해대학 전문학사과정 건축디자인과 2학년 제적(2001.08.27.~2002.09.30.)"
+      ],
+      "career": [
+        "(현)조국혁신당 서구지역위원회 부위원장",
+        "(현)서구 청소년 선도위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 1,923만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "645만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100157133/junkwa/20260304174819428_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100157133/byeonguk/20260515152242426_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100157133/byeonguk/20260515152242538_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100157133/hakruk/20260304174819610_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100157133/gyungruk/20260515152242928_9.PDF"
+      ],
+      "addr": "인천광역시 서구 길주로75번길"
+    }
+  ]
+}

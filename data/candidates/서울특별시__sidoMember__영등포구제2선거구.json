@@ -1,0 +1,125 @@
+{
+  "electionType": "시·도의원",
+  "district": "영등포구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160872",
+      "name": "전승관",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100160872/gicho/thumbnail.100160872.JPG?ver=2150822",
+      "birth": "19911027",
+      "gender": "남",
+      "age": 34,
+      "job": "영등포구의회 의원",
+      "edu": [
+        "고려대학교 정책대학원 경제정책학과 석사과정 수료"
+      ],
+      "career": [
+        "(현)영등포구의회 의원",
+        "(전)대통령직속 국가균형발전위원회 전문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,850만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "215만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100160872/byeonguk/20260513212916208_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100160872/byeonguk/20260513212916253_2.PDF"
+      ],
+      "addr": "서울특별시 영등포구 국회대로54길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100160872/hakruk/20260327140309585_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100160872/gyungruk/20260513212916522_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161865",
+      "name": "김종길",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100161865/gicho/thumbnail.100161865.JPG?ver=2038302",
+      "birth": "19810821",
+      "gender": "남",
+      "age": 44,
+      "job": "서울시의원",
+      "edu": [
+        "경희대학교 법과대학 법학부 졸업"
+      ],
+      "career": [
+        "(현)서울특별시의회의원",
+        "(전)서울특별시의회 국민의힘 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,122만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,527만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100161865/junkwa/20260407135141325_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100161865/byeonguk/20260515095712175_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100161865/byeonguk/20260515095712248_2.PDF"
+      ],
+      "addr": "서울특별시 영등포구 당산로54길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100161865/hakruk/20260407135141418_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100161865/gyungruk/20260515095712448_5.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100165655",
+      "name": "한범수",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100165655/gicho/thumbnail.100165655.JPG?ver=2126489",
+      "birth": "19891209",
+      "gender": "남",
+      "age": 36,
+      "job": "정형외과 의사",
+      "edu": [
+        "서울대학교 공과대학 기계항공공학부 졸업"
+      ],
+      "career": [
+        "(현)보라매병원 임상강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,535만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100165655/byeonguk/20260515142631022_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100165655/byeonguk/20260515142631112_4.PDF"
+      ],
+      "addr": "서울특별시 영등포구 양평로24길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100165655/hakruk/20260515142631437_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100165655/gyungruk/20260515142631474_9.PDF"
+      ]
+    }
+  ]
+}

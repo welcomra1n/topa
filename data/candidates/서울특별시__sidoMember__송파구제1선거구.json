@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "송파구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161454",
+      "name": "김정열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100161454/gicho/thumbnail.100161454.JPG?ver=2034121",
+      "birth": "19620910",
+      "gender": "여",
+      "age": 63,
+      "job": "송파구의회의원",
+      "edu": [
+        "한국방송통신대학교 행정학과 1학년 재학중"
+      ],
+      "career": [
+        "(현)송파구의회의원",
+        "(전)더불어민주당 서울시당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "35억 5,757만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 6,554만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 한가람로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161454/hakruk/20260402140813720_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161454/gyungruk/20260514155152042_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158083",
+      "name": "윤유진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100158083/gicho/thumbnail.100158083.JPG?ver=2010952",
+      "birth": "19770413",
+      "gender": "여",
+      "age": 49,
+      "job": "세무사",
+      "edu": [
+        "가천대학교 일반대학원 회계세무학(경영학박사)"
+      ],
+      "career": [
+        "(현)윤유진세무회계사무소 대표세무사",
+        "(전)국세청 16년 4개월 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "127억 9,040만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "39억 4,422만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 올림픽로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100158083/hakruk/20260317102113081_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100158083/gyungruk/20260514111443903_9.PDF"
+      ]
+    }
+  ]
+}

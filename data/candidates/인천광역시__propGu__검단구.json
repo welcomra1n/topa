@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "검단구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164804",
+      "name": "나선희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2814/Hb100164804/gicho/thumbnail.100164804.JPEG?ver=2114646",
+      "birth": "19970225",
+      "gender": "여",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "현화고등학교 졸업"
+      ],
+      "career": [
+        "(현)민주당 인천 서구병 장애인위원장",
+        "(현)민주당중앙당 기본사회위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,803만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100164804/hakruk/20260516141123585_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2814/Hb100164804/gyungruk/20260516141123691_9.PDF"
+      ],
+      "addr": "인천광역시 서구 독정로"
+    }
+  ]
+}

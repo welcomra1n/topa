@@ -1,0 +1,132 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "용산구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165046",
+      "name": "김인숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100165046/gicho/thumbnail.100165046.JPG?ver=2119382",
+      "birth": "19630705",
+      "gender": "여",
+      "age": 62,
+      "job": "회사원",
+      "edu": [
+        "숭실사이버대학교 사회복지학과 2학년 재학"
+      ],
+      "career": [
+        "(현)더불어민주당 용산구 지역위원회 여성위원회 위원장",
+        "(전)(주)서현피엠씨 차장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,493만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,245만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 용산구 후암로16가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100165046/hakruk/20260515102559060_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100165046/gyungruk/20260515102559137_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165059",
+      "name": "서후진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100165059/gicho/thumbnail.100165059.JPEG?ver=2119384",
+      "birth": "19650510",
+      "gender": "여",
+      "age": 61,
+      "job": "장애인활동보조사",
+      "edu": [
+        "동서울대학교 실버복지과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 용산구지역위원회 원효로1동협의회장",
+        "(전)민주통합당용산구지역위원회 여성위원회위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,939만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,177만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 용산구 백범로90다길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100165059/hakruk/20260515102945220_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100165059/gyungruk/20260515102945256_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165118",
+      "name": "강문숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100165118/gicho/thumbnail.100165118.JPG?ver=2119408",
+      "birth": "19601214",
+      "gender": "여",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 공공정책대학원 사회복지학과 석사과정 제1학기 재학중"
+      ],
+      "career": [
+        "(전)효창종합사회복지관 사회복지사",
+        "(현)용산구당협여성위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 206만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,007만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 용산구 효창원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100165118/hakruk/20260515103408826_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100165118/gyungruk/20260515103408917_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165126",
+      "name": "최경화",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19651226",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "진해종합고등학교 졸업"
+      ],
+      "career": [
+        "(전)대한적십자 후암동회장",
+        "(현)청파 파크교실 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

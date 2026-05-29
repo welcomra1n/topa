@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "광진구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157253",
+      "name": "김회근",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100157253/gicho/thumbnail.100157253.JPG?ver=2054957",
+      "birth": "19780628",
+      "gender": "남",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전)제8대 광진구의회의원(전반기 복지건설위원장)",
+        "(전)이정헌 국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,242만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "773만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157253/byeonguk/20260512172818755_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157253/byeonguk/20260512172818828_4.PDF"
+      ],
+      "addr": "서울특별시 광진구 용마산로8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157253/hakruk/20260305162957200_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157253/gyungruk/20260512172819087_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156840",
+      "name": "손정수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100156840/gicho/thumbnail.100156840.JPG?ver=2003549",
+      "birth": "19921105",
+      "gender": "남",
+      "age": 33,
+      "job": "정책전략책임자(미국 스타트업 공동창업자)",
+      "edu": [
+        "미국 미시간대학교 공공정책석사(2022.8 ~ 2024.12)"
+      ],
+      "career": [
+        "(현)국민의힘 중앙홍보위원회 위원",
+        "(현)광진미래전략연구소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,870만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "392만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100156840/byeonguk/20260512165015715_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100156840/byeonguk/20260512165015803_4.PDF"
+      ],
+      "addr": "서울특별시 광진구 긴고랑로8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100156840/hakruk/20260303154409876_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100156840/gyungruk/20260512165015996_7.PDF"
+      ]
+    }
+  ]
+}

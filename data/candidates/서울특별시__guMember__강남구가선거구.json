@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강남구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163426",
+      "name": "김진경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100163426/gicho/thumbnail.100163426.JPG?ver=2100778",
+      "birth": "19710713",
+      "gender": "여",
+      "age": 54,
+      "job": "강남구의원",
+      "edu": [
+        "홍익대학교 대학원 교육학과 박사학위과정 수료"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위 부의장",
+        "(현)강남구의회 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 9,581만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,427만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163426/junkwa/20260504165943870_1.PDF"
+      ],
+      "addr": "서울특별시 강남구 압구정로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163426/hakruk/20260504165943917_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163426/gyungruk/20260515131249061_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165122",
+      "name": "김지웅",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100165122/gicho/thumbnail.100165122.JPG?ver=2118131",
+      "birth": "19860212",
+      "gender": "남",
+      "age": 40,
+      "job": "변호사",
+      "edu": [
+        "건국대학교 법학전문대학원 졸업"
+      ],
+      "career": [
+        "(전)법무법인(유한)대륙아주 변호사",
+        "(현)법무법인 중현 파트너변호사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,294만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 5,254만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165122/byeonguk/20260515131737766_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165122/byeonguk/20260515131737841_5.PDF"
+      ],
+      "addr": "서울특별시 강남구 역삼로71길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165122/hakruk/20260515131738291_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100165122/gyungruk/20260515131738381_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162307",
+      "name": "장인숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100162307/gicho/thumbnail.100162307.JPG?ver=2046535",
+      "birth": "19620401",
+      "gender": "여",
+      "age": 64,
+      "job": "제이케이경영연구원 대표",
+      "edu": [
+        "대만 국립정치대학교 중국문학과 문학박사(1992.09~1996.08.)"
+      ],
+      "career": [
+        "(전)가천대학교 겸임교수",
+        "(현)국민의힘 중앙여성위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 6,120만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,390만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 논현로157길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162307/hakruk/20260413170915781_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100162307/gyungruk/20260515133052471_9.PDF"
+      ]
+    }
+  ]
+}

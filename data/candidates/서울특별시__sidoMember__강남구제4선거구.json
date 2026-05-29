@@ -1,0 +1,161 @@
+{
+  "electionType": "시·도의원",
+  "district": "강남구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163504",
+      "name": "안형순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100163504/gicho/thumbnail.100163504.JPG?ver=2102015",
+      "birth": "19590428",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "사이버한국외국어대학교 경영학부졸업 (행정학사)"
+      ],
+      "career": [
+        "(현)강남을 안전위원장",
+        "(전)강남소방서 여성의용대장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "23억 7,058만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,731만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 개포로109길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163504/hakruk/20260506133815882_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163504/gyungruk/20260514203621445_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163088",
+      "name": "유만희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100163088/gicho/thumbnail.100163088.JPG?ver=2095788",
+      "birth": "19610311",
+      "gender": "남",
+      "age": 65,
+      "job": "서울시의원",
+      "edu": [
+        "중앙대학교 사회개발대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전) 강남구의회의원(4선)",
+        "(현) 제11대서울특별시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,226만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "671만원",
+        "체납": "없음",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163088/byeonguk/20260514203947298_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163088/byeonguk/20260514203947334_6.PDF"
+      ],
+      "addr": "서울특별시 강남구 자곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163088/hakruk/20260428134941503_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163088/gyungruk/20260514203947665_10.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163922",
+      "name": "강득형",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100163922/gicho/thumbnail.100163922.JPG?ver=2107146",
+      "birth": "19700901",
+      "gender": "남",
+      "age": 55,
+      "job": "한국정책능력진흥원 평생교육사",
+      "edu": [
+        "서울벤처대학원대학교 부동산학과 졸업(부동산학 박사)"
+      ],
+      "career": [
+        "(전)21대 국회의원선거 완주,진안,무주,장수지역 미래통합당 국회의원후보 선거사무장",
+        "(전)서울시의원 후보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 6,669만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,824만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163922/byeonguk/20260515171749552_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163922/byeonguk/20260515171749643_6.PDF"
+      ],
+      "addr": "서울특별시 송파구 중대로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163922/hakruk/20260511172241516_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100163922/gyungruk/20260515171749906_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160336",
+      "name": "정준모",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1123/Hb100160336/gicho/thumbnail.100160336.JPG?ver=2022820",
+      "birth": "19830528",
+      "gender": "남",
+      "age": 43,
+      "job": "마트노동자",
+      "edu": [
+        "경기대학교 경영학부 졸업"
+      ],
+      "career": [
+        "(전) 경기대학교 총학생회장",
+        "(현) 민주노총 마트산업노동조합 서울본부 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "4억 6,568만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "136만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100160336/junkwa/20260324144433195_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100160336/byeonguk/20260514204417805_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100160336/byeonguk/20260514204417890_4.PDF"
+      ],
+      "addr": "서울특별시 노원구 공릉로34길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100160336/hakruk/20260324144433280_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1123/Hb100160336/gyungruk/20260514204418235_8.PDF"
+      ]
+    }
+  ]
+}

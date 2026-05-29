@@ -1,0 +1,119 @@
+{
+  "electionType": "시·도의원",
+  "district": "중구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160194",
+      "name": "송재천",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100160194/gicho/thumbnail.100160194.JPG?ver=2022186",
+      "birth": "19641101",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "경희사이버대학교 재학중(소방방재전공)"
+      ],
+      "career": [
+        "(전)더불어민주당 중구성동구을 지역위원회 사무국장",
+        "(현)중구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "209만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160194/byeonguk/20260512175549471_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160194/byeonguk/20260512175549497_2.PDF"
+      ],
+      "addr": "서울특별시 중구 다산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160194/hakruk/20260513092946441_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160194/gyungruk/20260512175645543_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160761",
+      "name": "윤수혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100160761/gicho/thumbnail.100160761.JPG?ver=2095828",
+      "birth": "19781229",
+      "gender": "남",
+      "age": 47,
+      "job": "배우",
+      "edu": [
+        "세종대학교 컴퓨터공학부 졸업 (컴퓨터소프트웨어학 전공)"
+      ],
+      "career": [
+        "(현) 중구 재향군인회 청년단장",
+        "(현) 서울시당 중성동을 호국청년단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,802만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "51만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160761/byeonguk/20260513174726486_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160761/byeonguk/20260513174726586_2.PDF"
+      ],
+      "addr": "서울특별시 중구 다산로14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160761/hakruk/20260326161204872_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160761/gyungruk/20260513174811803_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160499",
+      "name": "김지혜",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100160499/gicho/thumbnail.100160499.JPG?ver=2025210",
+      "birth": "19870227",
+      "gender": "여",
+      "age": 39,
+      "job": "시민사회단체활동가",
+      "edu": [
+        "한경국립대학교 식품생물공학과 졸업"
+      ],
+      "career": [
+        "(전) 전국대학신문기자연합 의장",
+        "(전) 윤석열즉각퇴진사회대개혁비상행동 조직팀"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,838만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "514만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 세검정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160499/hakruk/20260325112851876_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160499/gyungruk/20260512202527688_1.PDF"
+      ]
+    }
+  ]
+}

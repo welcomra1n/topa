@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "강서구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156025",
+      "name": "박계홍",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100156025/gicho/thumbnail.100156025.JPG?ver=1999042",
+      "birth": "19690523",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "명지대학교 미래융합대학 법무행정학과 졸업"
+      ],
+      "career": [
+        "(전) 국회의원 보좌관",
+        "(전) 서울특별시 정무부시장 비서"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 1,041만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,813만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100156025/junkwa/20260224164253969_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100156025/byeonguk/20260515105522349_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100156025/byeonguk/20260515105522434_4.PDF"
+      ],
+      "addr": "서울특별시 강서구 방화동로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100156025/hakruk/20260224164254055_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100156025/gyungruk/20260515105522686_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162425",
+      "name": "최진혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100162425/gicho/thumbnail.100162425.JPG?ver=2130420",
+      "birth": "19810208",
+      "gender": "남",
+      "age": 45,
+      "job": "서울시의회의원",
+      "edu": [
+        "동국대학교 대학원 정치학과 수료(석·박사 통합과정)"
+      ],
+      "career": [
+        "(전) 국민의힘 서울시당 대변인",
+        "(현) 국민의힘 서울시당 주거사다리정상화특위 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 516만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "52만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162425/byeonguk/20260515160708873_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162425/byeonguk/20260515160708935_5.PDF"
+      ],
+      "addr": "서울특별시 강서구 남부순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162425/hakruk/20260415170945445_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162425/gyungruk/20260515160709168_9.PDF"
+      ]
+    }
+  ]
+}

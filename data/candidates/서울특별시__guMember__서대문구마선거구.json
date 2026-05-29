@@ -1,0 +1,363 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서대문구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157824",
+      "name": "허선경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100157824/gicho/thumbnail.100157824.JPG?ver=2009299",
+      "birth": "19930628",
+      "gender": "여",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 지방자치·도시행정전공 석사과정 제3학기 재학"
+      ],
+      "career": [
+        "(전)김영호 국회의원 비서관",
+        "(전)박홍근 국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,206만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "336만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 증가로28안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100157824/hakruk/20260310173855252_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100157824/gyungruk/20260513205328506_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160146",
+      "name": "이기복",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100160146/gicho/thumbnail.100160146.JPG?ver=2020991",
+      "birth": "19650811",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)신한은행 지점장",
+        "(현)더불어민주당 서대문(을)지역위원회 특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 6,258만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,906만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160146/junkwa/20260323163129163_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160146/byeonguk/20260511101310195_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160146/byeonguk/20260511101310290_7.PDF"
+      ],
+      "addr": "서울특별시 서대문구 증가로31길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160146/hakruk/20260323163129259_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160146/gyungruk/20260511101310565_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163249",
+      "name": "박진우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100163249/gicho/thumbnail.100163249.JPG?ver=2098882",
+      "birth": "19870806",
+      "gender": "남",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "경기대학교 정치전문대학원 박사과정 수료(정치법학과)"
+      ],
+      "career": [
+        "(전) 제9대 서대문구의회의원",
+        "(현) 국민의힘 서울시당 청년위원회 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "47억 4,157만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 8,639만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163249/junkwa/20260430151911212_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163249/byeonguk/20260514210044418_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163249/byeonguk/20260514210044497_5.PDF"
+      ],
+      "addr": "서울특별시 서대문구 증가로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163249/hakruk/20260430151911299_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163249/gyungruk/20260514210044858_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163458",
+      "name": "최재혁",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100163458/gicho/thumbnail.100163458.JPG?ver=2104927",
+      "birth": "19700403",
+      "gender": "남",
+      "age": 56,
+      "job": "공인회계사",
+      "edu": [
+        "연세대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)영우회계법인",
+        "(전)한영회계법인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 3,961만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,226만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163458/junkwa/20260504183637268_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163458/byeonguk/20260513144229395_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163458/byeonguk/20260513144229481_4.PDF"
+      ],
+      "addr": "서울특별시 서대문구 수색로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163458/hakruk/20260504183637354_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163458/gyungruk/20260513144229838_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156170",
+      "name": "전진희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100156170/gicho/thumbnail.100156170.JPEG?ver=2000036",
+      "birth": "19860712",
+      "gender": "여",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "서울여자대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)진보당 서대문구위원장",
+        "(전)방사능 없는 안전급식 지원조례 주민조례청구 대표발의자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 증가로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156170/hakruk/20260225142927817_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156170/gyungruk/20260514102908353_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100154691",
+      "name": "안일식",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100154691/gicho/thumbnail.100154691.JPG?ver=1992563",
+      "birth": "19620325",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 책임당원협의회 건설위원장",
+        "(현)자유와혁신 서대문(을)당협위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 3,269만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,602만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100154691/junkwa/20260220174247075_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100154691/byeonguk/20260515103808928_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100154691/byeonguk/20260515103809016_4.PDF"
+      ],
+      "addr": "서울특별시 서대문구 증가로24마길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100154691/hakruk/20260220174247232_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100154691/gyungruk/20260515103809113_5.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100155690",
+      "name": "황경산",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100155690/gicho/thumbnail.100155690.JPG?ver=1997086",
+      "birth": "19790721",
+      "gender": "여",
+      "age": 46,
+      "job": "시민단체활동가",
+      "edu": [
+        "성공회대학교 NGO대학원 실천여성학전공 졸업(여성학 석사)"
+      ],
+      "career": [
+        "(현) 서대문여성회 준비위원장",
+        "(현) 시민권력직접행동 서대문은평 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 1,569만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "35만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100155690/junkwa/20260223162513695_1.PDF"
+      ],
+      "addr": "서울특별시 서대문구 명지대5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100155690/hakruk/20260223162513891_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100155690/gyungruk/20260514200023126_7.PDF"
+      ]
+    },
+    {
+      "num": 8,
+      "cnddtId": "100163057",
+      "name": "이대준",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100163057/gicho/thumbnail.100163057.JPG?ver=2165277",
+      "birth": "19830209",
+      "gender": "남",
+      "age": 43,
+      "job": "미디어콘텐츠 기획자",
+      "edu": [
+        "서울미디어대학원대학교 졸업(미디어학석사)"
+      ],
+      "career": [
+        "(전)ELT Master 연구협력",
+        "(전)아이런이북 기획총괄"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,297만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "146만원",
+        "체납": "52만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163057/byeonguk/20260515165101380_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163057/byeonguk/20260515165101472_4.PDF"
+      ],
+      "addr": "서울특별시 서대문구 가재울미래로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163057/hakruk/20260427181952134_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100163057/gyungruk/20260515165101816_8.PDF"
+      ]
+    },
+    {
+      "num": 9,
+      "cnddtId": "100161813",
+      "name": "윤유현",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100161813/gicho/thumbnail.100161813.JPG?ver=2037663",
+      "birth": "19601005",
+      "gender": "남",
+      "age": 65,
+      "job": "구의원",
+      "edu": [
+        "명지대학교 경영대학원 경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)서대문구의회 의장",
+        "(현)전국해남윤씨중앙종친회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "9억 4,559만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,801만원",
+        "체납": "189만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161813/junkwa/20260406171504670_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161813/byeonguk/20260515141806951_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161813/byeonguk/20260515141806968_6.PDF"
+      ],
+      "addr": "서울특별시 서대문구 증가로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161813/hakruk/20260406171504768_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161813/gyungruk/20260515141807235_9.PDF"
+      ]
+    }
+  ]
+}

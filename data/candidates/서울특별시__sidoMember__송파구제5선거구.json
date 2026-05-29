@@ -1,0 +1,126 @@
+{
+  "electionType": "시·도의원",
+  "district": "송파구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161322",
+      "name": "정진철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100161322/gicho/thumbnail.100161322.JPG?ver=2032582",
+      "birth": "19680512",
+      "gender": "남",
+      "age": 58,
+      "job": "세무사",
+      "edu": [
+        "서울시립대학교 경영대학원 경영학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(전)서울시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "23억 2,696만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 8,955만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161322/byeonguk/20260513204048325_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161322/byeonguk/20260513204048415_5.PDF"
+      ],
+      "addr": "서울특별시 송파구 오금로54길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161322/hakruk/20260401115241980_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161322/gyungruk/20260513204048686_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162862",
+      "name": "유정인",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100162862/gicho/thumbnail.100162862.JPG?ver=2073641",
+      "birth": "19620913",
+      "gender": "남",
+      "age": 63,
+      "job": "서울특별시의회 의원",
+      "edu": [
+        "한양대학교 공공정책대학원 지방자치학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)서울특별시의회 의원",
+        "(전)송파구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "22억 4,020만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 5,235만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100162862/junkwa/20260423174111296_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100162862/byeonguk/20260513182104160_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100162862/byeonguk/20260513182104229_8.PDF"
+      ],
+      "addr": "서울특별시 송파구 송이로31길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100162862/hakruk/20260423174111384_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100162862/gyungruk/20260513182104549_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156436",
+      "name": "이용우",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100156436/gicho/thumbnail.100156436.JPG?ver=2001227",
+      "birth": "19800719",
+      "gender": "남",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 공공대학원 사회복지학과 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전)진보당 기획실장",
+        "(현)송파시민연대 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,406만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "576만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100156436/byeonguk/20260513170643454_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100156436/byeonguk/20260513170643534_5.PDF"
+      ],
+      "addr": "서울특별시 송파구 양산로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100156436/hakruk/20260226160505851_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100156436/gyungruk/20260513170643839_9.PDF"
+      ]
+    }
+  ]
+}

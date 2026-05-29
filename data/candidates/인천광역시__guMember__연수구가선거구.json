@@ -1,0 +1,160 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "연수구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155950",
+      "name": "구영미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100155950/gicho/thumbnail.100155950.JPEG?ver=1998884",
+      "birth": "19770801",
+      "gender": "여",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "마산대학 식품영양과 졸업"
+      ],
+      "career": [
+        "(전) 인천연수갑 박찬대 국회의원 후원회 사무원",
+        "(전) 더불어민주당 연수구갑 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "570만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155950/hakruk/20260224161202883_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155950/gyungruk/20260514101425598_8.PDF"
+      ],
+      "addr": "인천광역시 연수구 솔샘로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157977",
+      "name": "이정은",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100157977/gicho/thumbnail.100157977.JPG?ver=2010479",
+      "birth": "19870720",
+      "gender": "여",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "숙명여자대학교 화학-이학사(제1전공)졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 연수구갑 차세대여성위원장",
+        "(전) 국민의힘 인천광역시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "21억 5,273만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 8,421만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157977/junkwa/20260312105613469_1.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157977/hakruk/20260312105613627_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157977/gyungruk/20260514181858988_10.PDF"
+      ],
+      "addr": "인천광역시 연수구 한진로"
+    },
+    {
+      "num": 4,
+      "cnddtId": "100160595",
+      "name": "이영자",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100160595/gicho/thumbnail.100160595.JPEG?ver=2025788",
+      "birth": "19620710",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "성신여대 대학원 가정관리학과 졸업(가족학전공/이학박사)"
+      ],
+      "career": [
+        "(전) 인천대학교 겸임교수",
+        "(전) 강화군청 공무원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7,997만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "670만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100160595/junkwa/20260325155536545_1.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100160595/hakruk/20260325155605638_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100160595/gyungruk/20260514112619106_7.PDF"
+      ],
+      "addr": "인천광역시 연수구 독배로"
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158271",
+      "name": "황충하",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100158271/gicho/thumbnail.100158271.JPG?ver=2012116",
+      "birth": "19640312",
+      "gender": "남",
+      "age": 62,
+      "job": "(주)엄마손실버케어 대표이사",
+      "edu": [
+        "동방문화대학원대학교 불교문예학과 졸업(철학박사)"
+      ],
+      "career": [
+        "(현) 대한노인회 인천연수구지회 자문위원",
+        "(현) 인천광역시 사회복지협의회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "6건",
+        "재산": "8억 9,909만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,049만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158271/junkwa/20260401163921747_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158271/byeonguk/20260515173549860_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158271/byeonguk/20260515173549938_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158271/hakruk/20260401163921852_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158271/gyungruk/20260515173550332_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158271/gyungruk/20260515173550431_9.PDF"
+      ],
+      "addr": "인천광역시 연수구 계림로"
+    }
+  ]
+}

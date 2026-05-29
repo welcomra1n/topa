@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영종구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155527",
+      "name": "최미자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2811/Hb100155527/gicho/thumbnail.100155527.JPG?ver=1996130",
+      "birth": "19631124",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중구 강화군 옹진군 지역위원회 여성위원장",
+        "(전)인천광역시 중구 운서동 주민자치회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 420만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,439만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100155527/hakruk/20260511170212673_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100155527/gyungruk/20260513163017039_8.PDF"
+      ],
+      "addr": "인천광역시 중구 신도시남로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160975",
+      "name": "손은비",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2811/Hb100160975/gicho/thumbnail.100160975.JPG?ver=2028974",
+      "birth": "19921009",
+      "gender": "여",
+      "age": 33,
+      "job": "인천광역시 중구의회 의원",
+      "edu": [
+        "강남대학교 경영관리대학 세무학과 졸업(경영학사)"
+      ],
+      "career": [
+        "(현)인천광역시 중구의회 의원 운영총무위원장",
+        "(전)국민의힘 중앙여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "24만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100160975/hakruk/20260511170305901_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2811/Hb100160975/gyungruk/20260513193519009_7.PDF"
+      ],
+      "addr": "인천광역시 중구 남북로"
+    }
+  ]
+}

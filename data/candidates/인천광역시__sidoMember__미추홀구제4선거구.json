@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "미추홀구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154939",
+      "name": "강정선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100154939/gicho/thumbnail.100154939.JPG?ver=2119485",
+      "birth": "19800625",
+      "gender": "여",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 사회학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 동구미추홀구을 청년위원장",
+        "(전)제8회 동시지방선거 더불어민주당 인천광역시의원 후보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,833만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "400만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100154939/hakruk/20260220152844334_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100154939/gyungruk/20260513204304399_7.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 용정공원로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162091",
+      "name": "김성호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100162091/gicho/thumbnail.100162091.JPG?ver=2121108",
+      "birth": "19931023",
+      "gender": "남",
+      "age": 32,
+      "job": "변호사",
+      "edu": [
+        "부산대학교 법학전문대학원 졸업[법무석사(법학)]"
+      ],
+      "career": [
+        "(전)공군사관학교 전대장생도",
+        "(전)인천서운고등학교 학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,243만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,833만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100162091/byeonguk/20260513204500755_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100162091/byeonguk/20260513204500835_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100162091/hakruk/20260409171925779_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100162091/gyungruk/20260513204501157_9.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 인하로222번길"
+    }
+  ]
+}

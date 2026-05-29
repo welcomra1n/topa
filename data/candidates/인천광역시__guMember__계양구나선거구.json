@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "계양구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163969",
+      "name": "신지수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100163969/gicho/thumbnail.100163969.JPG?ver=2108751",
+      "birth": "19790426",
+      "gender": "여",
+      "age": 47,
+      "job": "계양구의회의원",
+      "edu": [
+        "서울여자간호대학 간호과 졸업"
+      ],
+      "career": [
+        "(현)계양구의회의원",
+        "(전)더불어민주당 계양구갑 여성청년특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 6,354만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7억 1,462만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100163969/hakruk/20260512171408845_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100163969/gyungruk/20260514180059971_12.PDF"
+      ],
+      "addr": "인천광역시 계양구 효서로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165109",
+      "name": "여재만",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100165109/gicho/thumbnail.100165109.JPG?ver=2118566",
+      "birth": "19840903",
+      "gender": "남",
+      "age": 41,
+      "job": "계양구의회의원",
+      "edu": [
+        "인천대학교 정책대학원 일반행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)계양구의회의원",
+        "(전)국민의힘 계양구갑 당협 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1,303만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "457만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100165109/byeonguk/20260514165520182_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100165109/byeonguk/20260514165520282_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100165109/hakruk/20260514165520648_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100165109/gyungruk/20260514165520748_11.PDF"
+      ],
+      "addr": "인천광역시 계양구 주부토로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161753",
+      "name": "박재성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100161753/gicho/thumbnail.100161753.JPG?ver=2037412",
+      "birth": "19770808",
+      "gender": "남",
+      "age": 48,
+      "job": "JSP 대표",
+      "edu": [
+        "국민대학교 삼림과학대학 산림자원학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 계양구갑 당원협의회 청년위원장",
+        "(현)국민의힘 인천광역시당 미래전략특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 585만원",
+        "체납": "46만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161753/junkwa/20260406153458566_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161753/byeonguk/20260514171231220_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161753/byeonguk/20260514171231320_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161753/hakruk/20260508172118406_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100161753/gyungruk/20260514171231610_10.PDF"
+      ],
+      "addr": "인천광역시 계양구 봉오대로"
+    }
+  ]
+}

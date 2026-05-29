@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "미추홀구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159011",
+      "name": "김오현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100159011/gicho/thumbnail.100159011.JPG?ver=2019929",
+      "birth": "19610713",
+      "gender": "여",
+      "age": 64,
+      "job": "미추홀구의회 의원",
+      "edu": [
+        "경인교육대학교 교육전문대학원 석사과정 졸업 (정치·시민교육)"
+      ],
+      "career": [
+        "(현)더불어민주당 동구미추홀구갑 여성위원장",
+        "(전)국현 어린이집·유치원 운영자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 8,572만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 1,030만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100159011/hakruk/20260319174849366_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100159011/gyungruk/20260513202918749_10.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 미추홀대로614번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156024",
+      "name": "이주형",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2803/Hb100156024/gicho/thumbnail.100156024.JPG?ver=1999054",
+      "birth": "19980127",
+      "gender": "남",
+      "age": 28,
+      "job": "정당인",
+      "edu": [
+        "인하대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(전)미추홀구청 정책비서관",
+        "(전)인천고등학교 학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,288만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "76만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156024/byeonguk/20260512194605020_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156024/byeonguk/20260512194605119_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156024/hakruk/20260224174950994_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2803/Hb100156024/gyungruk/20260512194605520_9.PDF"
+      ],
+      "addr": "인천광역시 미추홀구 경원대로"
+    }
+  ]
+}

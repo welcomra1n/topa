@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동대문구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158598",
+      "name": "서정인",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100158598/gicho/thumbnail.100158598.JPG?ver=2013761",
+      "birth": "19600115",
+      "gender": "남",
+      "age": 66,
+      "job": "동대문구의회 의원",
+      "edu": [
+        "남서울대학교대학원 대체치유학과 졸업(보건학 석사)"
+      ],
+      "career": [
+        "(현)제9대 동대문구 구의원",
+        "(현)동대문구의회 행정기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "17억 6,025만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,521만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100158598/junkwa/20260317154553866_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100158598/byeonguk/20260512101853074_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100158598/byeonguk/20260512101853161_5.PDF"
+      ],
+      "addr": "서울특별시 동대문구 하정로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100158598/hakruk/20260317154553954_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100158598/gyungruk/20260512101853414_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160212",
+      "name": "김남길",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100160212/gicho/thumbnail.100160212.JPG?ver=2021344",
+      "birth": "19620329",
+      "gender": "남",
+      "age": 64,
+      "job": "(주)지앤비 보안실장",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(전)제7대 동대문구의회의원(제7대 후반기 부의장)",
+        "(전)제8대 동대문구의회의원(전반기 운영위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,861만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "507만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100160212/byeonguk/20260512104745952_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100160212/byeonguk/20260512104746039_4.PDF"
+      ],
+      "addr": "서울특별시 동대문구 한빛로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100160212/hakruk/20260323173450823_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100160212/gyungruk/20260512104746403_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100160212/gyungruk/20260512104746491_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162286",
+      "name": "최영숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100162286/gicho/thumbnail.100162286.JPG?ver=2046243",
+      "birth": "19710520",
+      "gender": "여",
+      "age": 55,
+      "job": "동대문구의회의원",
+      "edu": [
+        "호원대학교 K-푸드창업학과 재학 중"
+      ],
+      "career": [
+        "(현)동대문구의회 운영위원장",
+        "(전)국민의힘 동대문(갑)당원협의회 여성부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 6,784만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "104만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100162286/junkwa/20260413162622077_1.PDF"
+      ],
+      "addr": "서울특별시 동대문구 무학로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100162286/hakruk/20260413162622090_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100162286/gyungruk/20260513224111637_9.PDF"
+      ]
+    }
+  ]
+}

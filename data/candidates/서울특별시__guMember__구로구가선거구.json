@@ -1,0 +1,194 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구로구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154426",
+      "name": "신승현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100154426/gicho/thumbnail.100154426.JPG?ver=2101882",
+      "birth": "19720326",
+      "gender": "남",
+      "age": 54,
+      "job": "유진상사 대표",
+      "edu": [
+        "서울사이버대학교 건축공간디자인학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 구로갑 소상공인위원장",
+        "(전)고척1동 주민자치위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 369만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,187만원",
+        "체납": "415만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100154426/byeonguk/20260514165943715_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100154426/byeonguk/20260514165943802_2.PDF"
+      ],
+      "addr": "서울특별시 구로구 경인로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100154426/hakruk/20260220102730750_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100154426/gyungruk/20260514120202686_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161240",
+      "name": "유경수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100161240/gicho/thumbnail.100161240.JPG?ver=2031258",
+      "birth": "19710315",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 구로갑 직능위원장",
+        "(전) 법무법인 수도 송무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,880만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,159만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161240/byeonguk/20260513210737123_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161240/byeonguk/20260513210737221_4.PDF"
+      ],
+      "addr": "서울특별시 구로구 중앙로15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161240/hakruk/20260331151403748_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161240/gyungruk/20260513210737560_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162049",
+      "name": "김철규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100162049/gicho/thumbnail.100162049.JPEG?ver=2040788",
+      "birth": "19981015",
+      "gender": "남",
+      "age": 27,
+      "job": "리오스 스튜디오(IT기업) 공동대표",
+      "edu": [
+        "한동대학교 상담심리사회복지학부 졸업"
+      ],
+      "career": [
+        "(현)리오스 스튜디오(IT기업) 공동대표",
+        "(전)한동대학교 28대 총학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "528만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "9,000원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162049/byeonguk/20260513211209460_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162049/byeonguk/20260513211209558_4.PDF"
+      ],
+      "addr": "서울특별시 구로구 개봉로17바길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162049/hakruk/20260409124104650_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100162049/gyungruk/20260513211209818_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158926",
+      "name": "이명숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100158926/gicho/thumbnail.100158926.JPG?ver=2019889",
+      "birth": "19611009",
+      "gender": "여",
+      "age": 64,
+      "job": "구로구의회의원",
+      "edu": [
+        "경희대학교 경영대학원 EMBA학과 경영학 석사 졸업"
+      ],
+      "career": [
+        "(현)구로구의회 국민의힘 대표의원",
+        "(전)민주평화통일자문회의구로구협의회 여성분과위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "43억 8,009만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,510만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 구로구 경인로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158926/hakruk/20260319150354635_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158926/gyungruk/20260513212242877_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158926/gyungruk/20260513212242968_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157022",
+      "name": "이근미",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100157022/gicho/thumbnail.100157022.JPG?ver=2004452",
+      "birth": "19760515",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "한신대학교 사회과학대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(현)구로구 교통비지원운동본부 공동본부장",
+        "(현)'카페함크'온종일 돌봄센터 센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,687만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "29만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 구로구 남부순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157022/hakruk/20260304131209364_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100157022/gyungruk/20260513212644009_8.PDF"
+      ]
+    }
+  ]
+}

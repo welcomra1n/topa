@@ -1,0 +1,82 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "은평구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163389",
+      "name": "신윤경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100163389/gicho/thumbnail.100163389.JPG?ver=2100391",
+      "birth": "19840109",
+      "gender": "여",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "명지고등학교 졸업"
+      ],
+      "career": [
+        "(전)국회의원 김우영 선임비서관",
+        "(전)제8대 은평구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 8,166만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "714만원",
+        "체납": "314만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 은평구 진관4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163389/hakruk/20260504151407606_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163389/gyungruk/20260515103125541_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163389/gyungruk/20260515103125628_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160826",
+      "name": "장경은",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100160826/gicho/thumbnail.100160826.JPG?ver=2113945",
+      "birth": "19941130",
+      "gender": "남",
+      "age": 31,
+      "job": "정당인",
+      "edu": [
+        "미국  파슨스 디자인 스쿨 응용과학 준학사(2019.08.~2022.05.)"
+      ],
+      "career": [
+        "(전)드레익스 뉴욕 리테일 엠디",
+        "(전)키태 뉴욕 프로덕션 매니저"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,005만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "25만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160826/byeonguk/20260515103612329_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160826/byeonguk/20260515103612419_4.PDF"
+      ],
+      "addr": "서울특별시 은평구 진관2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160826/hakruk/20260326180512987_2.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160826/hakruk/20260515103652255_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160826/gyungruk/20260515103612633_7.PDF"
+      ]
+    }
+  ]
+}

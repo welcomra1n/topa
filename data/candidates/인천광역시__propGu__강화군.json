@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "강화군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164560",
+      "name": "박승주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2809/Hb100164560/gicho/thumbnail.100164560.JPG?ver=2113087",
+      "birth": "19770913",
+      "gender": "여",
+      "age": 48,
+      "job": "주)송산에이앤씨 대표",
+      "edu": [
+        "숙명여자대학교 졸업(정보방송학 전공)"
+      ],
+      "career": [
+        "(전)강화초등학교 학부모 회장",
+        "(전)제20기민주평화통일자문회의인천강화군협의회여성분과위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,265만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,866만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100164560/hakruk/20260514081042340_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100164560/gyungruk/20260514081042440_14.PDF"
+      ],
+      "addr": "인천광역시 강화군 화도면 해안남로"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164084",
+      "name": "한진희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2809/Hb100164084/gicho/thumbnail.100164084.JPG?ver=2110443",
+      "birth": "19780527",
+      "gender": "여",
+      "age": 48,
+      "job": "자영업",
+      "edu": [
+        "한림대학교 일본학과(문학사) 졸업"
+      ],
+      "career": [
+        "(전) 하나투어 일본어 관광통역 안내사",
+        "(현) 선원초등학교 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,023만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "247만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100164084/hakruk/20260513210001486_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2809/Hb100164084/gyungruk/20260513210001586_10.PDF"
+      ],
+      "addr": "인천광역시 강화군 강화읍 강화대로471번길"
+    }
+  ]
+}

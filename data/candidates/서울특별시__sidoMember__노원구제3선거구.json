@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "노원구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161009",
+      "name": "봉양순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100161009/gicho/thumbnail.100161009.JPG?ver=2029490",
+      "birth": "19611123",
+      "gender": "여",
+      "age": 64,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "한양대학교 대학원 정책학과 박사과정 재학 중"
+      ],
+      "career": [
+        "(전) 제10대 서울시의원",
+        "(전) 제6, 7대 노원구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 3,628만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "645만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 공릉로59길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100161009/hakruk/20260514180215047_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100161009/gyungruk/20260514180215140_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158433",
+      "name": "김수정",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1111/Hb100158433/gicho/thumbnail.100158433.JPG?ver=2012780",
+      "birth": "19981109",
+      "gender": "여",
+      "age": 27,
+      "job": "대학생",
+      "edu": [
+        "한국항공대학교 항공전자정보공학부 4학년 수료"
+      ],
+      "career": [
+        "(전)서울 윤석열퇴진대학생행동 집행위원장",
+        "(현)진보당 대학생직접정치위원회사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "13만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 동일로186길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100158433/hakruk/20260514175657241_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1111/Hb100158433/gyungruk/20260514175657330_9.PDF"
+      ]
+    }
+  ]
+}

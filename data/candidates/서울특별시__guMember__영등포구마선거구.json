@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영등포구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156076",
+      "name": "박미영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100156076/gicho/thumbnail.100156076.JPG?ver=1999373",
+      "birth": "19630129",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 지리교육과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위 부의장",
+        "(전)7,8대 영등포구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "38억 4,357만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,541만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 영등포구 의사당대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100156076/hakruk/20260224175130098_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100156076/gyungruk/20260512211139848_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162839",
+      "name": "황진환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100162839/gicho/thumbnail.100162839.JPG?ver=2073185",
+      "birth": "19750422",
+      "gender": "남",
+      "age": 51,
+      "job": "교육서비스업(진로진학 상담)",
+      "edu": [
+        "동국대학교 일반대학원 경영학석사"
+      ],
+      "career": [
+        "(현)여의동 주민자치위원장",
+        "(전)21기 민주평통 영등포구협의회 2지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "28억 8,395만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,398만원",
+        "체납": "13만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100162839/byeonguk/20260512211235225_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100162839/byeonguk/20260512211235243_2.PDF"
+      ],
+      "addr": "서울특별시 영등포구 국제금융로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100162839/hakruk/20260423160136415_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100162839/gyungruk/20260512211235568_6.PDF"
+      ]
+    }
+  ]
+}

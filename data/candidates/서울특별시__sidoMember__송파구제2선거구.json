@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "송파구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161273",
+      "name": "정주리",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100161273/gicho/thumbnail.100161273.JPG?ver=2122693",
+      "birth": "19880731",
+      "gender": "여",
+      "age": 37,
+      "job": "송파구의회의원",
+      "edu": [
+        "중앙대학교 대학원 의회학과 석사과정 휴학중"
+      ],
+      "career": [
+        "(현)제9대 송파구의회의원",
+        "(현)더불어민주당 송파(갑) 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,934만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,019만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 마천로57길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161273/hakruk/20260331164043713_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161273/gyungruk/20260514211624677_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161583",
+      "name": "김광철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100161583/gicho/thumbnail.100161583.JPG?ver=2035570",
+      "birth": "19621004",
+      "gender": "남",
+      "age": 63,
+      "job": "송파구의회의원",
+      "edu": [
+        "성균관대학교 경영대학원 경영학과 졸업 (경영학 석사)"
+      ],
+      "career": [
+        "(현)제9대 송파구의회 의원",
+        "(전)제9대 전반기 송파구의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "75억 2,095만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "10억 1,746만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161583/byeonguk/20260513155755551_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161583/byeonguk/20260513155755602_2.PDF"
+      ],
+      "addr": "서울특별시 송파구 올림픽로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161583/hakruk/20260403161017108_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161583/gyungruk/20260513155921437_1.PDF"
+      ]
+    }
+  ]
+}

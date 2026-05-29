@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "강북구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163030",
+      "name": "이상훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100163030/gicho/thumbnail.100163030.JPG?ver=2085749",
+      "birth": "19690926",
+      "gender": "남",
+      "age": 56,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "경희대학교 사학과 졸업"
+      ],
+      "career": [
+        "(현) 제11대 서울특별시의회의원",
+        "(현) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 8,240만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "364만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100163030/junkwa/20260427163653914_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100163030/byeonguk/20260513210240272_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100163030/byeonguk/20260513210240362_4.PDF"
+      ],
+      "addr": "서울특별시 강북구 삼각산로4가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100163030/hakruk/20260427163653938_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100163030/gyungruk/20260513210240723_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161863",
+      "name": "정초립",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100161863/gicho/thumbnail.100161863.JPG?ver=2038237",
+      "birth": "19810409",
+      "gender": "여",
+      "age": 45,
+      "job": "제9대 강북구의회의원",
+      "edu": [
+        "성균관대학교 사회과학부 사회복지학 전공 졸업"
+      ],
+      "career": [
+        "(현) 제9대 강북구의회의원",
+        "(현) 국민의힘 중앙청년위원회 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "42억 8,513만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,781만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강북구 삼양로173길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100161863/hakruk/20260407131808931_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100161863/gyungruk/20260513202214063_12.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "관악구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157911",
+      "name": "손숙희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100157911/gicho/thumbnail.100157911.JPG?ver=2012587",
+      "birth": "19620901",
+      "gender": "여",
+      "age": 63,
+      "job": "제9대 관악구의회 의원",
+      "edu": [
+        "호원대학교 항공관광학과 재학"
+      ],
+      "career": [
+        "(현)제9대 관악구의회의원",
+        "(현)관악구의회 도시건설위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,019만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "270만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 관악구 난곡로34길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100157911/hakruk/20260510174457553_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100157911/gyungruk/20260515184716226_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156116",
+      "name": "이상옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100156116/gicho/thumbnail.100156116.JPG?ver=2000176",
+      "birth": "19660501",
+      "gender": "여",
+      "age": 60,
+      "job": "사회복지사",
+      "edu": [
+        "서정대학교 글로벌융합복지과 졸업"
+      ],
+      "career": [
+        "(전) 관악구의회의원",
+        "(현) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,421만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "40만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 관악구 난곡로35길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100156116/hakruk/20260510174534711_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100156116/gyungruk/20260515184904647_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163350",
+      "name": "백성원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100163350/gicho/thumbnail.100163350.JPEG?ver=2113389",
+      "birth": "19590625",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교대학원 의회학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)관악문화원 이사",
+        "(전)제7대 관악구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 9,517만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 8,902만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 관악구 문성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163350/hakruk/20260510174602123_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100163350/gyungruk/20260515184955841_1.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100158616",
+      "name": "민영진",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100158616/gicho/thumbnail.100158616.JPG?ver=2013862",
+      "birth": "19650806",
+      "gender": "남",
+      "age": 60,
+      "job": "관악구의회의원",
+      "edu": [
+        "서울시립대학교 도시과학대학원 행정학과 석사과정 수료"
+      ],
+      "career": [
+        "(현)관악구의회의원",
+        "(현)피해자 통합지원 사회적협동조합 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 278만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,467만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100158616/byeonguk/20260515185311469_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100158616/byeonguk/20260515185311559_7.PDF"
+      ],
+      "addr": "서울특별시 관악구 신원로3마길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100158616/hakruk/20260510174702301_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100158616/gyungruk/20260515185311907_11.PDF"
+      ]
+    }
+  ]
+}

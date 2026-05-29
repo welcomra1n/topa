@@ -1,0 +1,273 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "은평구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163003",
+      "name": "이동식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100163003/gicho/thumbnail.100163003.JPG?ver=2084181",
+      "birth": "19771110",
+      "gender": "남",
+      "age": 48,
+      "job": "은평구 의회의원",
+      "edu": [
+        "국민대학교 정치대학원 석사"
+      ],
+      "career": [
+        "(현) 은평구의회의원",
+        "(전) 더불어민주당 은평갑 박주민 국회의원 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 924만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "46만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163003/byeonguk/20260515142312505_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163003/byeonguk/20260515142312537_5.PDF"
+      ],
+      "addr": "서울특별시 은평구 녹번로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163003/hakruk/20260427144003495_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163003/gyungruk/20260515142312888_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163021",
+      "name": "김윤희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100163021/gicho/thumbnail.100163021.JPG?ver=2085081",
+      "birth": "19780607",
+      "gender": "여",
+      "age": 47,
+      "job": "은평구의원",
+      "edu": [
+        "청주대학교 예술대학 연극영화학과 졸업"
+      ],
+      "career": [
+        "(현)은평구의원",
+        "(전)더불어민주당 교육연수원 부원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,930만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,312만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 은평구 갈현로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163021/hakruk/20260427155053424_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100163021/gyungruk/20260515142416863_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158185",
+      "name": "남현우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100158185/gicho/thumbnail.100158185.JPG?ver=2011599",
+      "birth": "19950201",
+      "gender": "남",
+      "age": 31,
+      "job": "명태어장 쭈갑골 응암점 대표",
+      "edu": [
+        "스위스 호텔 경영학교 졸업(국제 호텔 경영학 학사) (2019.02.~2020.01.)"
+      ],
+      "career": [
+        "(현)명태어장 쭈갑골 응암점 대표",
+        "(현)국민의힘 서울시당 청년위 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1,020만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "397만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100158185/byeonguk/20260515142542124_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100158185/byeonguk/20260515142542204_4.PDF"
+      ],
+      "addr": "서울특별시 은평구 증산로15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100158185/hakruk/20260410161714880_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100158185/gyungruk/20260515142542455_7.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100157469",
+      "name": "김진회",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100157469/gicho/thumbnail.100157469.JPG?ver=2113166",
+      "birth": "19701106",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "서울신학대학교 교회음악과 졸업"
+      ],
+      "career": [
+        "(전) 은평구의회 의원",
+        "(현) 조국혁신당 은평구공동지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "50만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100157469/byeonguk/20260515143307178_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100157469/byeonguk/20260515143307263_4.PDF"
+      ],
+      "addr": "서울특별시 은평구 연서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100157469/hakruk/20260306175859389_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100157469/gyungruk/20260515143307503_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158094",
+      "name": "김진서",
+      "party": "기본소득당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100158094/gicho/thumbnail.100158094.JPG?ver=2114089",
+      "birth": "19970617",
+      "gender": "여",
+      "age": 28,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 미디어커뮤니케이션학과 졸업"
+      ],
+      "career": [
+        "(현) 기본소득당 청년 · 대학생위원장",
+        "(현) 기본소득당 은평구지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,787만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 은평구 은평로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100158094/hakruk/20260312170049673_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100158094/gyungruk/20260515142654553_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100162373",
+      "name": "한범진",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100162373/gicho/thumbnail.100162373.JPG?ver=2049733",
+      "birth": "19840128",
+      "gender": "남",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "동덕여자대학교 공연예술대학원 석사학위과정 수료"
+      ],
+      "career": [
+        "(현)자유와혁신 은평구갑 당협위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4,348만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "157만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162373/junkwa/20260420135959594_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162373/byeonguk/20260515144913416_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162373/byeonguk/20260515144913503_4.PDF"
+      ],
+      "addr": "서울특별시 은평구 은평터널로11길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162373/hakruk/20260414165809926_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162373/gyungruk/20260515144913647_7.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100162128",
+      "name": "이호영",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100162128/gicho/thumbnail.100162128.JPG?ver=2042796",
+      "birth": "19820105",
+      "gender": "남",
+      "age": 44,
+      "job": "활동가",
+      "edu": [
+        "서강대학교 신학대학원 가톨릭사회복지학과 석사과정 졸업"
+      ],
+      "career": [
+        "(현) 보건의료노조 서울지역본부 조직부장",
+        "(전) 스포츠 2.0 프로야구 담당기자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,785만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "26만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162128/byeonguk/20260515142840104_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162128/byeonguk/20260515142840194_4.PDF"
+      ],
+      "addr": "서울특별시 은평구 진흥로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162128/hakruk/20260515142840553_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100162128/gyungruk/20260515142840643_9.PDF"
+      ]
+    }
+  ]
+}

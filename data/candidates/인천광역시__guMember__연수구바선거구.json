@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "연수구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157122",
+      "name": "신선혜",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100157122/gicho/thumbnail.100157122.JPG?ver=2013073",
+      "birth": "19771231",
+      "gender": "여",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "광주여자대학교 사무자동화과 졸업"
+      ],
+      "career": [
+        "(전) 예송중학교 운영위원장",
+        "(전) 송도더샵퍼스트파크 입주자대표회의 감사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 8,900만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 9,997만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157122/hakruk/20260304172744674_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157122/gyungruk/20260515175855419_10.PDF"
+      ],
+      "addr": "인천광역시 연수구 컨벤시아대로252번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158414",
+      "name": "이상곤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100158414/gicho/thumbnail.100158414.JPG?ver=2103264",
+      "birth": "19620731",
+      "gender": "남",
+      "age": 63,
+      "job": "자영업",
+      "edu": [
+        "인천대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전) 연수구의회 사무국장",
+        "(현) 연수구축제추진위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 2,621만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,377만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158414/byeonguk/20260515110440427_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158414/byeonguk/20260515110440508_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158414/hakruk/20260316154231403_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158414/gyungruk/20260515110440826_9.PDF"
+      ],
+      "addr": "인천광역시 연수구 동곡재로117번길"
+    },
+    {
+      "num": 4,
+      "cnddtId": "100157558",
+      "name": "강신학",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100157558/gicho/thumbnail.100157558.JPG?ver=2007771",
+      "birth": "19690310",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 경제대학원 기업경제전공 석사과정 졸업(경제학석사)"
+      ],
+      "career": [
+        "(현) 연세대학교 총동문회 부회장",
+        "(전) 벤처기업 KBF TECH 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 834만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,362만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157558/junkwa/20260309151510544_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157558/byeonguk/20260514183637239_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157558/byeonguk/20260514183637338_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157558/hakruk/20260309151510648_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157558/gyungruk/20260514183637719_9.PDF"
+      ],
+      "addr": "인천광역시 연수구 학나래로"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "광진구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158563",
+      "name": "이상엽",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100158563/gicho/thumbnail.100158563.JPG?ver=2013659",
+      "birth": "19800520",
+      "gender": "남",
+      "age": 46,
+      "job": "고민정 국회의원 보좌관",
+      "edu": [
+        "건국대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)서울특별시 명예시장",
+        "(전)더불어민주당 중앙당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "13억 1,354만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,130만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100158563/junkwa/20260317144444342_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100158563/byeonguk/20260512143835576_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100158563/byeonguk/20260512143835667_5.PDF"
+      ],
+      "addr": "서울특별시 광진구 자양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100158563/hakruk/20260317144444428_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100158563/gyungruk/20260512143836038_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157973",
+      "name": "김영옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100157973/gicho/thumbnail.100157973.JPG?ver=2010501",
+      "birth": "19620501",
+      "gender": "여",
+      "age": 64,
+      "job": "서울특별시의회 의원",
+      "edu": [
+        "한양사이버대학교 사회복지학과 4학년 재학중"
+      ],
+      "career": [
+        "(현)서울특별시의회 보건복지위원장",
+        "(전)광진구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 198만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "409만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 광진구 아차산로40길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157973/hakruk/20260312150453206_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100157973/gyungruk/20260512165252657_7.PDF"
+      ]
+    }
+  ]
+}

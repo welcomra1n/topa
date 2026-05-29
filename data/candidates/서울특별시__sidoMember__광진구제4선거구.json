@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "광진구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158022",
+      "name": "김창현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100158022/gicho/thumbnail.100158022.JPG?ver=2010738",
+      "birth": "19631203",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 행정대학원 졸업(도시계획학석사)"
+      ],
+      "career": [
+        "(전)광진구의회 의장",
+        "(전)건국대학교 총동문회 상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 7,364만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "245만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100158022/junkwa/20260312150621960_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100158022/byeonguk/20260512171453161_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100158022/byeonguk/20260512171453248_4.PDF"
+      ],
+      "addr": "서울특별시 광진구 광나루로26길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100158022/hakruk/20260312150622092_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100158022/gyungruk/20260512171453600_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162962",
+      "name": "전은혜",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1105/Hb100162962/gicho/thumbnail.100162962.JPG?ver=2082628",
+      "birth": "19610102",
+      "gender": "여",
+      "age": 65,
+      "job": "광진구의회 의원",
+      "edu": [
+        "건국대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)광진구의회 의장",
+        "(전)광진구의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "32억 7,733만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 1,204만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 광진구 능동로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100162962/hakruk/20260427110335693_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1105/Hb100162962/gyungruk/20260513162545259_10.PDF"
+      ]
+    }
+  ]
+}

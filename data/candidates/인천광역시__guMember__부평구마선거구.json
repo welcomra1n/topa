@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부평구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154760",
+      "name": "박성미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100154760/gicho/thumbnail.100154760.JPG?ver=1993697",
+      "birth": "19701011",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 청소년교육복지상담학과 졸업"
+      ],
+      "career": [
+        "(전)부평구 지방행정주사보(임기제) 주민자치지원관",
+        "(전)청소년행복지원 희망두드림 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 611만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,276만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100154760/hakruk/20260220150052470_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100154760/gyungruk/20260513151703260_8.PDF"
+      ],
+      "addr": "인천광역시 부평구 길주로494번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160601",
+      "name": "김진웅",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100160601/gicho/thumbnail.100160601.JPG?ver=2025782",
+      "birth": "19870717",
+      "gender": "남",
+      "age": 38,
+      "job": "배론원격평생교육원 지도교수",
+      "edu": [
+        "서울시립대학교 대학원 사회복지학과 졸업(사회복지학박사)"
+      ],
+      "career": [
+        "(전)국회의원 비서",
+        "(현)배론원격평생교육원 지도교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,954만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "131만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100160601/byeonguk/20260513193705462_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100160601/byeonguk/20260513193705816_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100160601/hakruk/20260325154522256_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100160601/gyungruk/20260513193706288_8.PDF"
+      ],
+      "addr": "인천광역시 부평구 주부토로"
+    }
+  ]
+}

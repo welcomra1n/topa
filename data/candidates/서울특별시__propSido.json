@@ -1,0 +1,1971 @@
+{
+  "electionType": "시·도의원 비례",
+  "scope": "sido",
+  "party": true,
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164598",
+      "name": "이인애",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164598/gicho/thumbnail.100164598.JPG?ver=2120034",
+      "birth": "19950628",
+      "gender": "여",
+      "age": 30,
+      "job": "더불어민주당서울특별시당대변인",
+      "edu": [
+        "북한대학원대학교 북한학과 재학중(석사과정)"
+      ],
+      "career": [
+        "(현)더불어민주당 서울특별시당 대변인",
+        "(현)민주평화통일자문회의상임위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "910만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 구로구 구로중앙로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164598/hakruk/20260514170502721_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164598/gyungruk/20260514170502811_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164601",
+      "name": "함대건",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164601/gicho/thumbnail.100164601.JPG?ver=2120118",
+      "birth": "19890130",
+      "gender": "남",
+      "age": 37,
+      "job": "서울특별시 용산구의회의원",
+      "edu": [
+        "서울시립대학교 일반대학원 행정학과 박사과정 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 서울특별시당 청년위원장",
+        "(현)(사)한국청년의정사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,579만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "35만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164601/byeonguk/20260514171209714_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164601/byeonguk/20260514171209796_5.PDF"
+      ],
+      "addr": "서울특별시 용산구 청파로43길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164601/hakruk/20260514171210111_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164601/gyungruk/20260514171210140_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164604",
+      "name": "송윤정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164604/gicho/thumbnail.100164604.JPG?ver=2120121",
+      "birth": "19850113",
+      "gender": "여",
+      "age": 41,
+      "job": "나라살림연구소책임연구원",
+      "edu": [
+        "서울대학교행정대학원행정학과졸업(정책학석사)"
+      ],
+      "career": [
+        "(현)나라살림연구소책임연구원",
+        "(현)더불어민주당정책위원회부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,408만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "868만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 용산구 후암로48길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164604/hakruk/20260514225214964_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164604/gyungruk/20260514225215049_11.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100164606",
+      "name": "유주동",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164606/gicho/thumbnail.100164606.JPG?ver=2120122",
+      "birth": "19730720",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "건국대학교행정대학원정책·공공경영학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당정책위원회부의장",
+        "(현)더불어민주당당대표정책특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 2,554만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,379만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164606/junkwa/20260514225917130_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164606/byeonguk/20260514225916701_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164606/byeonguk/20260514225916792_5.PDF"
+      ],
+      "addr": "서울특별시 광진구 자양로26길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164606/hakruk/20260514225917172_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164606/gyungruk/20260514225917250_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164608",
+      "name": "허윤정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164608/gicho/thumbnail.100164608.JPG?ver=2120126",
+      "birth": "19670806",
+      "gender": "여",
+      "age": 58,
+      "job": "엔트로피프레스 대표",
+      "edu": [
+        "서울시립대학교 공과대학 화학공학과 졸업"
+      ],
+      "career": [
+        "(현)엔트로피프레스 대표",
+        "(현)더불어민주당 정책위원회부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 9,952만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,649만원",
+        "체납": "38만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164608/junkwa/20260514174308521_8.PDF"
+      ],
+      "addr": "서울특별시 동대문구 한천로30길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164608/hakruk/20260514174308603_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164608/gyungruk/20260514174308691_10.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100164641",
+      "name": "장세훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164641/gicho/thumbnail.100164641.JPG?ver=2120394",
+      "birth": "19590815",
+      "gender": "남",
+      "age": 66,
+      "job": "송죽문화사대표",
+      "edu": [
+        "광운대학교 국제통상학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙위원",
+        "(현)더불어민주당 전국노인위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,533만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "520만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164641/byeonguk/20260514175744674_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164641/byeonguk/20260514175744761_4.PDF"
+      ],
+      "addr": "서울특별시 은평구 백련산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164641/hakruk/20260514175745021_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164641/gyungruk/20260514175745111_9.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100164643",
+      "name": "최정은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164643/gicho/thumbnail.100164643.JPG?ver=2120395",
+      "birth": "19811107",
+      "gender": "여",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "서강대학교 공공정책대학원 정치경영학과 졸업(정치학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 당대표 특별보좌역 특보",
+        "(전)더불어민주당 당대표비서실메시지팀부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 7,633만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,858만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 성산로7안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164643/hakruk/20260514181601615_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164643/gyungruk/20260514181601654_11.PDF"
+      ]
+    },
+    {
+      "num": 8,
+      "cnddtId": "100164644",
+      "name": "한기성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164644/gicho/thumbnail.100164644.JPG?ver=2120398",
+      "birth": "19750410",
+      "gender": "남",
+      "age": 51,
+      "job": "물리치료사",
+      "edu": [
+        "대전대학교 일반대학원 물리치료학과 졸업(물리치료학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 서울특별시당 교육연수위원회 부위원장",
+        "(전)더불어민주당 서울특별시당직능위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 873만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "540만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164644/byeonguk/20260514163608368_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164644/byeonguk/20260514163608447_4.PDF"
+      ],
+      "addr": "서울특별시 노원구 노원로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164644/hakruk/20260514163608747_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164644/gyungruk/20260514163608776_9.PDF"
+      ]
+    },
+    {
+      "num": 9,
+      "cnddtId": "100164669",
+      "name": "송지현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164669/gicho/thumbnail.100164669.JPG?ver=2120401",
+      "birth": "19690318",
+      "gender": "여",
+      "age": 57,
+      "job": "구로함께살림연구소대표",
+      "edu": [
+        "서울시립대학교 도시과학대학원 도시행정학과 졸업(도시행정학석사)"
+      ],
+      "career": [
+        "(전)더불어민주당 서울특별시당 교육연수위원회 부위원장",
+        "(전)서울특별시마을공동체종합지원센터사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 9,118만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "451만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 구로구 디지털로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164669/hakruk/20260514164315056_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164669/gyungruk/20260514164315137_9.PDF"
+      ]
+    },
+    {
+      "num": 10,
+      "cnddtId": "100164672",
+      "name": "김광수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164672/gicho/thumbnail.100164672.JPG?ver=2120404",
+      "birth": "19671119",
+      "gender": "남",
+      "age": 58,
+      "job": "회사원",
+      "edu": [
+        "군산대학 산업디자인학과 졸업(현 국립군산대학교)"
+      ],
+      "career": [
+        "(전)육군본부소령",
+        "(전)서울특별시의회입법조사요원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,234만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,419만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164672/byeonguk/20260514165414267_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164672/byeonguk/20260514165414309_4.PDF"
+      ],
+      "addr": "서울특별시 관악구 남부순환로256길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164672/hakruk/20260514165414605_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164672/gyungruk/20260514165414615_10.PDF"
+      ]
+    },
+    {
+      "num": 11,
+      "cnddtId": "100164673",
+      "name": "강민숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164673/gicho/thumbnail.100164673.JPG?ver=2120405",
+      "birth": "19620416",
+      "gender": "여",
+      "age": 64,
+      "job": "시인",
+      "edu": [
+        "명지대학교대학원 문예창작학과졸업(문학박사)"
+      ],
+      "career": [
+        "(전)한국민족예술단체총연합 대변인",
+        "(전)(사)한국작가회의이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 5,900만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,925만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 우장산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164673/hakruk/20260514170155910_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164673/gyungruk/20260514170155929_9.PDF"
+      ]
+    },
+    {
+      "num": 12,
+      "cnddtId": "100164675",
+      "name": "김영웅",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164675/gicho/thumbnail.100164675.JPG?ver=2120429",
+      "birth": "19801011",
+      "gender": "남",
+      "age": 45,
+      "job": "장애인식개선교육강사",
+      "edu": [
+        "한림국제대학원대학교정치외교학과졸업(정치외교학 석사)"
+      ],
+      "career": [
+        "(현)한국장애인식개선교육원 원장",
+        "(전)제20대비례대표국회의원선거 후보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,905만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "517만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164675/byeonguk/20260514171224930_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164675/byeonguk/20260514171224995_4.PDF"
+      ],
+      "addr": "서울특별시 강서구 강서로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164675/hakruk/20260514171225214_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164675/gyungruk/20260514171225300_9.PDF"
+      ]
+    },
+    {
+      "num": 13,
+      "cnddtId": "100164684",
+      "name": "정윤경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164684/gicho/thumbnail.100164684.JPG?ver=2120433",
+      "birth": "19761125",
+      "gender": "여",
+      "age": 49,
+      "job": "(사)일과여가문화연구원 연구위원",
+      "edu": [
+        "중앙대학교 대학원 의회학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)금천구청구정연구단연구원",
+        "(현)(사)일과여가문화연구원연구위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,900만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "576만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 금천구 한내로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164684/hakruk/20260514172700129_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164684/gyungruk/20260514172700211_9.PDF"
+      ]
+    },
+    {
+      "num": 14,
+      "cnddtId": "100164686",
+      "name": "김옥란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164686/gicho/thumbnail.100164686.JPG?ver=2120439",
+      "birth": "19880914",
+      "gender": "여",
+      "age": 37,
+      "job": "(사)글로벌예술인협회대표",
+      "edu": [
+        "고려사이버대학교AI·데이터과학부 재학중"
+      ],
+      "career": [
+        "(현)(사)국민주권전국회의다문화위원회위원장",
+        "(현)더불어민주당서울특별시당청년위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,417만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "613만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 금천구 벚꽃로42길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164686/hakruk/20260514173905370_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164686/gyungruk/20260514173905419_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164648",
+      "name": "주수현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164648/gicho/thumbnail.100164648.JPG?ver=2125841",
+      "birth": "19820606",
+      "gender": "여",
+      "age": 43,
+      "job": "정신건강의학과 전문의",
+      "edu": [
+        "가톨릭대학교 의과대학 대학원 박사"
+      ],
+      "career": [
+        "(전)가톨릭대학교 서울성모병원 정신건강의학과 임상조교수",
+        "(전)서초구 치매안심센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 719만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "11억 5,832만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 선릉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164648/hakruk/20260515150618733_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164648/gyungruk/20260515150618785_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164649",
+      "name": "최종부",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164649/gicho/thumbnail.100164649.JPG?ver=2125866",
+      "birth": "19880821",
+      "gender": "남",
+      "age": 37,
+      "job": "국민의힘 부대변인",
+      "edu": [
+        "충북대학교 경영학부 졸업"
+      ],
+      "career": [
+        "(전)국회 선임비서관",
+        "(전)대통령실 행정관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,335만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,570만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164649/byeonguk/20260515151212273_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164649/byeonguk/20260515151212304_4.PDF"
+      ],
+      "addr": "서울특별시 강남구 삼성로85길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164649/hakruk/20260515151212633_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164649/gyungruk/20260515151212714_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164651",
+      "name": "최원선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164651/gicho/thumbnail.100164651.JPG?ver=2125870",
+      "birth": "19780616",
+      "gender": "여",
+      "age": 47,
+      "job": "(주)국제지역정책연구소소장",
+      "edu": [
+        "한양대학교 국제학대학원 중국학과 (국제학) 박사 졸업"
+      ],
+      "career": [
+        "(현)한양대학교 중국문제연구소 연구위원",
+        "(전)국민의힘 서울시당 차세대여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 5,565만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "179만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 신반포로45길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164651/hakruk/20260515152104692_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164651/gyungruk/20260515152104703_11.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100164657",
+      "name": "이문재",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164657/gicho/thumbnail.100164657.JPG?ver=2125874",
+      "birth": "19850313",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 사회·문화전공 석사과정 재학"
+      ],
+      "career": [
+        "(현)국민의힘 서울시당 청년위원장",
+        "(전)국민의힘 서울시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,306만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "866만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164657/byeonguk/20260515153016773_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164657/byeonguk/20260515153016824_4.PDF"
+      ],
+      "addr": "서울특별시 송파구 송이로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164657/hakruk/20260515153017173_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164657/gyungruk/20260515153017264_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164658",
+      "name": "오현주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164658/gicho/thumbnail.100164658.JPG?ver=2125932",
+      "birth": "19910226",
+      "gender": "여",
+      "age": 35,
+      "job": "대학교수",
+      "edu": [
+        "경희대학교 대학원 임상한의학과 졸업(한의학박사)"
+      ],
+      "career": [
+        "(현)상지대학교 한의과대학 조교수",
+        "(전)국무조정실 청년정책조정위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 997만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,348만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동대문구 답십리로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164658/hakruk/20260515153613023_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164658/gyungruk/20260515153613113_11.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100164661",
+      "name": "이종민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164661/gicho/thumbnail.100164661.JPG?ver=2125934",
+      "birth": "19940502",
+      "gender": "남",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 교육대학원 교육학 석사"
+      ],
+      "career": [
+        "(현)한국청년유권자연맹 이사",
+        "(전)사회적협동조합 청신호 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,516만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "54만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164661/byeonguk/20260515154734803_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164661/byeonguk/20260515154734824_4.PDF"
+      ],
+      "addr": "서울특별시 성북구 성북로14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164661/hakruk/20260515154735163_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164661/gyungruk/20260515154735256_9.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100164662",
+      "name": "손정화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164662/gicho/thumbnail.100164662.JPG?ver=2125936",
+      "birth": "19820930",
+      "gender": "여",
+      "age": 43,
+      "job": "공인회계사",
+      "edu": [
+        "서강대학교 경제대학원 석사과정 재학"
+      ],
+      "career": [
+        "(전)삼일회계법인 이사",
+        "(현)지방재정계획 심의위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 4,400만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 6,341만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 마포구 광성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164662/hakruk/20260515155350594_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164662/gyungruk/20260515155350685_9.PDF"
+      ]
+    },
+    {
+      "num": 8,
+      "cnddtId": "100164663",
+      "name": "위성찬",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164663/gicho/thumbnail.100164663.JPG?ver=2125937",
+      "birth": "19780911",
+      "gender": "남",
+      "age": 47,
+      "job": "엔씨에스미디어주식회사 부사장",
+      "edu": [
+        "고려대학교 언론대학원 신문방송학과 방송전공 언론학석사"
+      ],
+      "career": [
+        "(현)엔씨에스미디어주식회사 부사장",
+        "(전)서울특별시의회 에너지전략특별위원회 자문위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 7,295만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 6,288만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164663/byeonguk/20260515161036088_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164663/byeonguk/20260515161036178_5.PDF"
+      ],
+      "addr": "서울특별시 서초구 서초중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164663/hakruk/20260515161036527_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164663/gyungruk/20260515161036618_11.PDF"
+      ]
+    },
+    {
+      "num": 9,
+      "cnddtId": "100164664",
+      "name": "강나연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164664/gicho/thumbnail.100164664.JPG?ver=2125941",
+      "birth": "19650428",
+      "gender": "여",
+      "age": 61,
+      "job": "(주)피티엠에스이사",
+      "edu": [
+        "경기대학교 대학원 이벤트국제회의학과 수료(박사과정)"
+      ],
+      "career": [
+        "(전)제18대 대통령후보 중앙선거대책위원회 미디어본부 전문위원",
+        "(전)국회입법정책연구회부설 국회소통 아카데미 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 549만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 7,043만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 종로구 세검정로7나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164664/hakruk/20260515161903370_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164664/gyungruk/20260515161903437_10.PDF"
+      ]
+    },
+    {
+      "num": 10,
+      "cnddtId": "100164665",
+      "name": "하태욱",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164665/gicho/thumbnail.100164665.JPG?ver=2125942",
+      "birth": "19871020",
+      "gender": "남",
+      "age": 38,
+      "job": "행정사",
+      "edu": [
+        "성균관대학교 국정전문대학원 행정학과 수료(박사학위 과정)"
+      ],
+      "career": [
+        "(현)행정사법인 온빛 대표행정사",
+        "(현)대한행정사회 중앙교육연수원 전문교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,674만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "206만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164665/byeonguk/20260515164129717_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164665/byeonguk/20260515164129798_4.PDF"
+      ],
+      "addr": "서울특별시 노원구 마들로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164665/hakruk/20260515164130168_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164665/gyungruk/20260515164130247_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164640",
+      "name": "한가선",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164640/gicho/thumbnail.100164640.JPG?ver=2121157",
+      "birth": "19870901",
+      "gender": "여",
+      "age": 38,
+      "job": "프리랜서",
+      "edu": [
+        "성공회대학교 일반대학원 사회학과 석사 졸업"
+      ],
+      "career": [
+        "(현)조국혁신당 대변인",
+        "(현)조국혁신당 중앙당 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,050만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "182만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 마포구 희우정로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164640/hakruk/20260514192054188_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164640/gyungruk/20260514192054269_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164642",
+      "name": "박유성",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164642/gicho/thumbnail.100164642.JPG?ver=2121158",
+      "birth": "19911026",
+      "gender": "남",
+      "age": 34,
+      "job": "대학원생",
+      "edu": [
+        "동국대학교 대학원 북한학과 통일정책 석사과정 수료"
+      ],
+      "career": [
+        "(현)숭실평화통일스쿨 강사",
+        "(현)조국혁신당 중앙당 청년위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3,860만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "942만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164642/junkwa/20260514192339290_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164642/byeonguk/20260514192339030_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164642/byeonguk/20260514192339067_5.PDF"
+      ],
+      "addr": "서울특별시 강서구 곰달래로57가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164642/hakruk/20260514192339379_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164642/gyungruk/20260514192339449_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164645",
+      "name": "김지연",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164645/gicho/thumbnail.100164645.JPG?ver=2121164",
+      "birth": "19950921",
+      "gender": "여",
+      "age": 30,
+      "job": "무직",
+      "edu": [
+        "고려대학교 바이오시스템의과학부 졸업"
+      ],
+      "career": [
+        "(현)세무사 자격 보유자",
+        "(현)조국혁신당 중앙당 청년위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 968만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "898만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 영등포구 도림로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164645/hakruk/20260514192757329_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164645/gyungruk/20260514192757360_10.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100164646",
+      "name": "오인태",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164646/gicho/thumbnail.100164646.JPG?ver=2121186",
+      "birth": "19850407",
+      "gender": "남",
+      "age": 41,
+      "job": "(주)진짜대표이사",
+      "edu": [
+        "호원대학교 호텔관광학부 졸업"
+      ],
+      "career": [
+        "(전)선한영향력가게 의장",
+        "(전)빈곤아동정책자문위원회위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,482만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,775만원",
+        "체납": "174만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164646/byeonguk/20260514193051959_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164646/byeonguk/20260514193052048_4.PDF"
+      ],
+      "addr": "서울특별시 은평구 연서로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164646/hakruk/20260514193052400_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164646/gyungruk/20260514193052489_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164635",
+      "name": "김영임",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164635/gicho/thumbnail.100164635.JPG?ver=2121035",
+      "birth": "19830130",
+      "gender": "여",
+      "age": 43,
+      "job": "개혁연구원 원장 직무대행",
+      "edu": [
+        "경북대학교 대학원 물리학과 졸업(이학박사)"
+      ],
+      "career": [
+        "(전)기초과학연구원 연구위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 594만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,571만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 북악산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164635/hakruk/20260514203642153_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164635/gyungruk/20260514203642192_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164636",
+      "name": "류창현",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164636/gicho/thumbnail.100164636.JPG?ver=2121036",
+      "birth": "19850928",
+      "gender": "남",
+      "age": 40,
+      "job": "법인사업자 대표",
+      "edu": [
+        "미국 카네기멜론 대학교 정보시스템학과 졸업(2004.08~2011.05)(정보시스템학사)"
+      ],
+      "career": [
+        "(전)Kearney(글로벌 전략 컨실팅펌)시니어컨설턴트",
+        "(현)(주)세이보리 벤처스 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 6,869만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 249만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164636/byeonguk/20260514213140669_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164636/byeonguk/20260514213140758_5.PDF"
+      ],
+      "addr": "서울특별시 송파구 잠실로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164636/hakruk/20260514213141129_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164636/gyungruk/20260514213141217_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164629",
+      "name": "유혜진",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164629/gicho/thumbnail.100164629.JPG?ver=2121071",
+      "birth": "19730110",
+      "gender": "여",
+      "age": 53,
+      "job": "학교급식실 조리사",
+      "edu": [
+        "군산여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(현)전국학교비정규직노동조합서울지부장",
+        "(현)서울특별시교육청 산업안전보건위원회 노동자대표 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 200만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "221만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 관악구 난곡로26길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164629/hakruk/20260515181718066_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164629/gyungruk/20260515181718154_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164630",
+      "name": "김용연",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164630/gicho/thumbnail.100164630.JPG?ver=2121073",
+      "birth": "19760111",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "서울대학교 지리학과 졸업"
+      ],
+      "career": [
+        "(현)진보당 서울특별시당 위원장",
+        "(전)21대 대선 이재명후보 서울선대위 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 7,174만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,096만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164630/junkwa/20260515191238329_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164630/byeonguk/20260515191237999_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164630/byeonguk/20260515191238050_4.PDF"
+      ],
+      "addr": "서울특별시 은평구 백련산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164630/hakruk/20260515191238420_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164630/gyungruk/20260515191238509_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164632",
+      "name": "조항아",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164632/gicho/thumbnail.100164632.JPG?ver=2121077",
+      "birth": "19671117",
+      "gender": "여",
+      "age": 58,
+      "job": "민주노점상전국연합 사무총장",
+      "edu": [
+        "영등포여자고등학교 졸업"
+      ],
+      "career": [
+        "(현)민주노점상전국연합 사무총장",
+        "(전)내란청산·사회대개혁 비상행동 공동집행위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "1억 4,993만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "32만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164632/junkwa/20260515192141908_8.PDF"
+      ],
+      "addr": "서울특별시 마포구 마포대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164632/hakruk/20260515192141921_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164632/gyungruk/20260515192142001_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164627",
+      "name": "노서영",
+      "party": "기본소득당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164627/gicho/thumbnail.100164627.JPG?ver=2121194",
+      "birth": "19960613",
+      "gender": "여",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(현)기본소득당 청년최고위원 겸 대변인",
+        "(전)이재명 대통령 후보 서울선대위 서울형기본사회본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,307만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "116만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 마포구 성암로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164627/hakruk/20260514190822409_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164627/gyungruk/20260514190822500_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164628",
+      "name": "최승현",
+      "party": "기본소득당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164628/gicho/thumbnail.100164628.JPG?ver=2121195",
+      "birth": "19751228",
+      "gender": "남",
+      "age": 50,
+      "job": "노무법인삶 대표공인노무사",
+      "edu": [
+        "서강대학교 컴퓨터학과 졸업"
+      ],
+      "career": [
+        "(현)기본소득당 최고위원 겸 노동안전위원장(공인노무사)",
+        "(전)용혜인 국회의원 수석보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 7,202만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,034만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164628/junkwa/20260514191049709_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164628/byeonguk/20260514191049380_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164628/byeonguk/20260514191049459_5.PDF"
+      ],
+      "addr": "서울특별시 은평구 은평로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164628/hakruk/20260514191049801_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164628/gyungruk/20260514191049889_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164626",
+      "name": "정혜연",
+      "party": "사회민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164626/gicho/thumbnail.100164626.JPG?ver=2121197",
+      "birth": "19891121",
+      "gender": "여",
+      "age": 36,
+      "job": "약사",
+      "edu": [
+        "이화여자대학교 약학대학 약학과 졸업"
+      ],
+      "career": [
+        "(현)사회민주당 부대표",
+        "(현)전태일재단 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,812만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 공항대로42길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164626/hakruk/20260514191517669_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164626/gyungruk/20260514191517758_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164624",
+      "name": "원정실",
+      "party": "거지당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164624/gicho/thumbnail.100164624.JPG?ver=2128511",
+      "birth": "19790519",
+      "gender": "여",
+      "age": 47,
+      "job": "주부",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "없음"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,000만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강동구 구천면로60길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164624/hakruk/20260515192820051_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164624/gyungruk/20260515192820141_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164623",
+      "name": "박하린",
+      "party": "공화당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164623/gicho/thumbnail.100164623.JPG?ver=2121272",
+      "birth": "20041122",
+      "gender": "여",
+      "age": 21,
+      "job": "대학생",
+      "edu": [
+        "연세대학교 사회과학대학 정치외교학과 제4학년재학중"
+      ],
+      "career": [
+        "미기재"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "798만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "557만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 양천구 중앙로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164623/hakruk/20260514201405772_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164623/gyungruk/20260514201405833_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165801",
+      "name": "전경자",
+      "party": "국민대통합당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100165801/gicho/thumbnail.100165801.JPG?ver=2128564",
+      "birth": "19580305",
+      "gender": "여",
+      "age": 68,
+      "job": "공인중개사",
+      "edu": [
+        "세종대학교 호텔관광대학 관광경영학과 졸업"
+      ],
+      "career": [
+        "미기재"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,049만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,539만원",
+        "체납": "175만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 양천구 지양로9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100165801/hakruk/20260515193705820_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100165801/gyungruk/20260515193705911_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164470",
+      "name": "이명선",
+      "party": "국민연합",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164470/gicho/thumbnail.100164470.JPG?ver=2121121",
+      "birth": "19681106",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)국민연합 서울시당 대변인",
+        "(전)세계다문화엑스포 홍보대사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,760만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 바람드리28길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164470/hakruk/20260514224211611_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164470/gyungruk/20260514224211699_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164619",
+      "name": "장온유",
+      "party": "대한국민당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164619/gicho/thumbnail.100164619.JPG?ver=2129386",
+      "birth": "19570215",
+      "gender": "여",
+      "age": 69,
+      "job": "사회복지사",
+      "edu": [
+        "한세대학교 사회복지대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전)보험업 지사장",
+        "(전)제이엠신용정보 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,867만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "306만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강남구 광평로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164619/hakruk/20260515181134554_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164619/gyungruk/20260515181134635_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164620",
+      "name": "김승윤",
+      "party": "대한국민당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164620/gicho/thumbnail.100164620.JPG?ver=2129388",
+      "birth": "19660418",
+      "gender": "남",
+      "age": 60,
+      "job": "자영업",
+      "edu": [
+        "고흥중학교 졸업"
+      ],
+      "career": [
+        "(현)대리운전콜센터운영"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "154만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164620/junkwa/20260515181418646_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164620/byeonguk/20260515181418376_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164620/byeonguk/20260515181418466_4.PDF"
+      ],
+      "addr": "서울특별시 강남구 봉은사로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164620/hakruk/20260515181418735_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164620/gyungruk/20260515181418827_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164617",
+      "name": "김자영",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164617/gicho/thumbnail.100164617.JPG?ver=2121146",
+      "birth": "19831028",
+      "gender": "여",
+      "age": 42,
+      "job": "프라임에셋성남8지점지사장",
+      "edu": [
+        "경인여자대학 디지털미디어디자인학부 커뮤니케이션디자인전공 졸업"
+      ],
+      "career": [
+        "(현)프라임에셋성남8지점지사장",
+        "(현)자유와혁신중앙당 사이버대응기획단부단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 5,511만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "168만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164617/junkwa/20260514202400745_9.PDF"
+      ],
+      "addr": "서울특별시 송파구 충민로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164617/hakruk/20260514202400833_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164617/gyungruk/20260514202400923_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164618",
+      "name": "정종태",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164618/gicho/thumbnail.100164618.JPG?ver=2121147",
+      "birth": "19740414",
+      "gender": "남",
+      "age": 52,
+      "job": "무역인",
+      "edu": [
+        "서강대학교 정보통신대학원 정보시스템및보호전공석사 졸업"
+      ],
+      "career": [
+        "(현)주식회사이든인터내셔널 대표이사",
+        "(전)현대커머셜주식회사 과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "18억 8,829만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,182만원",
+        "체납": "2,027만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164618/junkwa/20260514202619301_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164618/byeonguk/20260514202618912_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164618/byeonguk/20260514202618991_4.PDF"
+      ],
+      "addr": "서울특별시 강남구 양재대로49길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164618/hakruk/20260514202619382_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164618/gyungruk/20260514202619472_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164605",
+      "name": "원유희",
+      "party": "자유통일당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164605/gicho/thumbnail.100164605.JPG?ver=2128477",
+      "birth": "19670812",
+      "gender": "여",
+      "age": 58,
+      "job": "성직자",
+      "edu": [
+        "백석대학교 신학대학원 졸업(목회학석사)"
+      ],
+      "career": [
+        "미기재"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 1,924만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강북구 오패산로30길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164605/hakruk/20260515195243517_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164605/gyungruk/20260515195243538_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164609",
+      "name": "황보희득",
+      "party": "자유통일당",
+      "photo": "",
+      "birth": "19510506",
+      "gender": "남",
+      "age": 75,
+      "job": "부동산 임대업",
+      "edu": [
+        "명지대학교 중어중문학과 졸업"
+      ],
+      "career": [
+        "(전)동대문구의원",
+        "(전)국민의힘서울시당부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164612",
+      "name": "허정숙",
+      "party": "자유통일당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164612/gicho/thumbnail.100164612.JPG?ver=2129242",
+      "birth": "19641210",
+      "gender": "여",
+      "age": 61,
+      "job": "주부",
+      "edu": [
+        "마산여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(전)(주)엠베스트 재택 상담교사",
+        "(전)(주)교원하이% 재택관리교사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,092만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,194만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 화랑로22나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164612/hakruk/20260515212505476_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164612/gyungruk/20260515212505566_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100164615",
+      "name": "강윤열",
+      "party": "자유통일당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164615/gicho/thumbnail.100164615.JPG?ver=2128478",
+      "birth": "19610216",
+      "gender": "남",
+      "age": 65,
+      "job": "목사",
+      "edu": [
+        "단국대학교 행정법무대학원 법학석사"
+      ],
+      "career": [
+        "(전)노동부서기관",
+        "(현)목사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 31만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "294만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164615/byeonguk/20260515215151818_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164615/byeonguk/20260515215151909_4.PDF"
+      ],
+      "addr": "서울특별시 구로구 구로동로7다길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164615/hakruk/20260515215152257_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164615/gyungruk/20260515215152346_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164602",
+      "name": "김혜정",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164602/gicho/thumbnail.100164602.JPG?ver=2121201",
+      "birth": "19700524",
+      "gender": "여",
+      "age": 56,
+      "job": "민주노총 서울본부 수석 부본부장",
+      "edu": [
+        "신흥전문대학(현 신한대학교) 유아교육과 졸업(2년제)"
+      ],
+      "career": [
+        "(현)정의당 당대표 노동특보",
+        "(현)서울시 일자리위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 2,068만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,127만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 한글비석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164602/hakruk/20260514185705107_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164602/gyungruk/20260514185705156_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165862",
+      "name": "유경숙",
+      "party": "친미연합",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100165862/gicho/thumbnail.100165862.JPG?ver=2129445",
+      "birth": "19611111",
+      "gender": "여",
+      "age": 64,
+      "job": "보험설계사",
+      "edu": [
+        "동원대학교 소방안전관리과 재학"
+      ],
+      "career": [
+        "(전)삼성생명 보험설계사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 4,528만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "113만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100165862/junkwa/20260515220631189_7.PDF"
+      ],
+      "addr": "서울특별시 중구 동호로17길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100165862/hakruk/20260515220631273_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100165862/gyungruk/20260515220631360_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165803",
+      "name": "서혜주",
+      "party": "국민당",
+      "photo": "",
+      "birth": "19700316",
+      "gender": "여",
+      "age": 56,
+      "job": "(사)대한청소년문화체육진흥원 이사",
+      "edu": [
+        "서강대학교 교육대학원졸업 교육학석사"
+      ],
+      "career": [
+        "(전)삼성전자 근무",
+        "(전)서울시여성가족재단 근무"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165863",
+      "name": "김경아",
+      "party": "한국독립당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100165863/gicho/thumbnail.100165863.JPG?ver=2129472",
+      "birth": "19670208",
+      "gender": "여",
+      "age": 59,
+      "job": "동시통역사·번역가(영어)",
+      "edu": [
+        "서울대학교 대학원 졸업(문학박사)"
+      ],
+      "career": [
+        "(전)삼성전자(반도체) 기획실 근무",
+        "(전)대학교 교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,350만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "197만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 종로구 백석동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100165863/hakruk/20260515223140900_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100165863/gyungruk/20260515223140993_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165864",
+      "name": "공도현",
+      "party": "한국독립당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100165864/gicho/thumbnail.100165864.JPG?ver=2130589",
+      "birth": "19570318",
+      "gender": "남",
+      "age": 69,
+      "job": "행정사",
+      "edu": [
+        "한양대학교 환경대학원 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)송파구청정책연구단장",
+        "(현)행정사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,189만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100165864/byeonguk/20260515223911861_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100165864/byeonguk/20260515223911952_4.PDF"
+      ],
+      "addr": "서울특별시 노원구 한글비석로52길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100165864/hakruk/20260516165643500_3.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100165864/gyungruk/20260515223912390_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164599",
+      "name": "이현숙",
+      "party": "한나라당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1100/Hb100164599/gicho/thumbnail.100164599.JPG?ver=2121204",
+      "birth": "19590912",
+      "gender": "여",
+      "age": 66,
+      "job": "무직",
+      "edu": [
+        "학력인정 청암고등학교 졸업"
+      ],
+      "career": [
+        "(전)원자력병원 영양과 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,700만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,011만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 노원구 공릉로46길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164599/hakruk/20260514190220819_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1100/Hb100164599/gyungruk/20260514190220909_9.PDF"
+      ]
+    }
+  ]
+}

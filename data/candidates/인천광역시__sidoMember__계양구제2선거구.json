@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "계양구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157827",
+      "name": "임현주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100157827/gicho/thumbnail.100157827.JPG?ver=2009345",
+      "birth": "19811023",
+      "gender": "여",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "한서대학교 문예창작학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 계양갑 홍보소통위원회 위원장",
+        "(현)민주평화통일자문회의 계양구협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,840만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "555만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100157827/hakruk/20260310174728323_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100157827/gyungruk/20260514111309134_9.PDF"
+      ],
+      "addr": "인천광역시 계양구 봉오대로651번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163342",
+      "name": "황순남",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100163342/gicho/thumbnail.100163342.JPEG?ver=2100287",
+      "birth": "19700215",
+      "gender": "남",
+      "age": 56,
+      "job": "계양구의회의원",
+      "edu": [
+        "인천대학교 공학대학원 도시공학전공(석사과정 제1차) 재학중"
+      ],
+      "career": [
+        "(현)인천부평초등학교 학교운영위원회 위원장",
+        "(현)계양구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "1억 5,931만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "32만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100163342/junkwa/20260504131332220_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100163342/byeonguk/20260514182556142_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100163342/byeonguk/20260514182556233_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100163342/hakruk/20260504131332318_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100163342/gyungruk/20260514182556530_8.PDF"
+      ],
+      "addr": "인천광역시 계양구 계산천동로33번길"
+    }
+  ]
+}

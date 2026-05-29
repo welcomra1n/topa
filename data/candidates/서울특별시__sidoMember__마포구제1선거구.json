@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "마포구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160550",
+      "name": "고병준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100160550/gicho/thumbnail.100160550.JPG?ver=2025507",
+      "birth": "19861119",
+      "gender": "남",
+      "age": 39,
+      "job": "마포구의회의원",
+      "edu": [
+        "홍익대학교대학원 경영학과 수료(박사학위과정)"
+      ],
+      "career": [
+        "(전)인문예술놀이터 포레스트상담소 대표",
+        "(현)마포구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,629만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "155만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100160550/byeonguk/20260514191551446_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100160550/byeonguk/20260514191551533_4.PDF"
+      ],
+      "addr": "서울특별시 마포구 월드컵북로48길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100160550/hakruk/20260325141935892_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100160550/gyungruk/20260514191551779_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160030",
+      "name": "이민석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100160030/gicho/thumbnail.100160030.JPG?ver=2020481",
+      "birth": "19810222",
+      "gender": "남",
+      "age": 45,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "경희대학교 경영대학원 경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)11대 서울특별시의회의원",
+        "(전)8대 마포구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 1,134만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 9,047만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100160030/byeonguk/20260514195138227_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100160030/byeonguk/20260514195138306_5.PDF"
+      ],
+      "addr": "서울특별시 마포구 독막로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100160030/hakruk/20260323145859848_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100160030/gyungruk/20260514195138559_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159195",
+      "name": "이현숙",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100159195/gicho/thumbnail.100159195.JPG?ver=2016166",
+      "birth": "19740716",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "국립부경대학교 해양학전공 졸업"
+      ],
+      "career": [
+        "(전)민주노총 전국서비스산업노동조합연맹 비정규특별위원장",
+        "(현)진보당 노동국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 3,693만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "13만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100159195/junkwa/20260320144904363_1.PDF"
+      ],
+      "addr": "서울특별시 중구 만리재로37길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100159195/hakruk/20260320144917448_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100159195/gyungruk/20260514210338594_8.PDF"
+      ]
+    }
+  ]
+}

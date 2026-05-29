@@ -1,0 +1,115 @@
+{
+  "electionType": "시·도의원",
+  "district": "중랑구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161099",
+      "name": "임규호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100161099/gicho/thumbnail.100161099.JPG?ver=2029882",
+      "birth": "19930317",
+      "gender": "남",
+      "age": 33,
+      "job": "서울시의회의원",
+      "edu": [
+        "동국대학교 사학과 졸업"
+      ],
+      "career": [
+        "(전) 서영교 국회의원 비서관",
+        "(전) 이재명 대통령후보 특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,899만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,081만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161099/byeonguk/20260513230817627_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161099/byeonguk/20260513230817718_4.PDF"
+      ],
+      "addr": "서울특별시 중랑구 중랑천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161099/hakruk/20260330154657222_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161099/gyungruk/20260513230818078_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162793",
+      "name": "박예진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100162793/gicho/thumbnail.100162793.JPG?ver=2072106",
+      "birth": "20001217",
+      "gender": "여",
+      "age": 25,
+      "job": "주부",
+      "edu": [
+        "중국 영광국제학교 졸업 (2018.9.1.~2021.06.20.)"
+      ],
+      "career": [
+        "(현) 국민의힘 중랑갑 당협위원회 차세대 여성위원장",
+        "(현) 중랑의길 봉사단체 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "47만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 상봉중앙로6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162793/hakruk/20260423104519749_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162793/gyungruk/20260513110515803_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163572",
+      "name": "정윤서",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100163572/gicho/thumbnail.100163572.JPG?ver=2103160",
+      "birth": "20051003",
+      "gender": "여",
+      "age": 20,
+      "job": "대학생",
+      "edu": [
+        "국민대학교 사회과학대학 행정학과 3학년 재학중"
+      ],
+      "career": [
+        "(현) 국민대학교 행정학과 재학",
+        "(전) 윤석열 탄핵 요구 국민대 시국선언 제안자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "27억 355만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4억 1,900만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 용마산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163572/hakruk/20260507114333896_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163572/gyungruk/20260513230959455_8.PDF"
+      ]
+    }
+  ]
+}

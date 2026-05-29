@@ -1,0 +1,158 @@
+{
+  "electionType": "시·도의원",
+  "district": "강북구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161353",
+      "name": "허광행",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100161353/gicho/thumbnail.100161353.JPG?ver=2032739",
+      "birth": "19781022",
+      "gender": "남",
+      "age": 47,
+      "job": "강북구의회의원",
+      "edu": [
+        "성균관대학교 국정전문대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 서울시당 대변인",
+        "(전)강북구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,273만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,724만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100161353/byeonguk/20260513103909143_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100161353/byeonguk/20260513103909231_5.PDF"
+      ],
+      "addr": "서울특별시 강북구 오패산로60길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100161353/hakruk/20260401135840331_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100161353/gyungruk/20260513103909586_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158591",
+      "name": "강경덕",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100158591/gicho/thumbnail.100158591.JPG?ver=2135533",
+      "birth": "19740911",
+      "gender": "남",
+      "age": 51,
+      "job": "(주) 탑 오성스틸 대표",
+      "edu": [
+        "대전동아공업고등학교 토목과 졸업"
+      ],
+      "career": [
+        "전)한국자유총연맹 강북구지회 지회장",
+        "현)강북구장애인단체총연합회 후원회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,646만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,658만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158591/byeonguk/20260513104047323_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158591/byeonguk/20260513104047413_5.PDF"
+      ],
+      "addr": "서울특별시 강북구 월계로37길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158591/hakruk/20260317153340461_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158591/gyungruk/20260513104047642_8.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100165755",
+      "name": "문모은",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100165755/gicho/thumbnail.100165755.JPG?ver=2127936",
+      "birth": "19940715",
+      "gender": "여",
+      "age": 31,
+      "job": "정당인",
+      "edu": [
+        "하버드신학대학원 중퇴(2019.9. ~ 2021.9.)"
+      ],
+      "career": [
+        "(현)개혁신당 강북구 지역발전특별위원회 위원장",
+        "(현)인권운동가"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "20만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강북구 도봉로20길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100165755/hakruk/20260518195109920_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100165755/gyungruk/20260515165308354_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161472",
+      "name": "이승원",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100161472/gicho/thumbnail.100161472.JPG?ver=2034227",
+      "birth": "19841121",
+      "gender": "남",
+      "age": 41,
+      "job": "한국정치문화교육 연구원 원장",
+      "edu": [
+        "고려대학교 대학원 석, 박사통합과정 교육학과 재학"
+      ],
+      "career": [
+        "(현)한국영어독서교육학회 이사",
+        "(현)전국외국어교육협회 북부 지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,000원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100161472/byeonguk/20260514182059718_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100161472/byeonguk/20260514182059795_2.PDF"
+      ],
+      "addr": "서울특별시 강북구 도봉로49길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100161472/hakruk/20260402150913313_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100161472/gyungruk/20260514182059975_5.PDF"
+      ]
+    }
+  ]
+}

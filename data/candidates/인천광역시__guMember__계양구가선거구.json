@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "계양구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155752",
+      "name": "백승화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100155752/gicho/thumbnail.100155752.JPG?ver=1997418",
+      "birth": "19841215",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 노동대학원 노동복지·정책학과 재학중(석사과정)"
+      ],
+      "career": [
+        "(전)서울시교육청 서울창의예술교육센터 본부장",
+        "(현)더불어민주당 청년정책연구소 연구위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,852만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "412만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100155752/byeonguk/20260514102645399_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100155752/byeonguk/20260514102645429_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100155752/hakruk/20260223173902002_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100155752/gyungruk/20260514102645826_9.PDF"
+      ],
+      "addr": "인천광역시 계양구 봉오대로477번길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154986",
+      "name": "조덕제",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100154986/gicho/thumbnail.100154986.JPG?ver=1993050",
+      "birth": "19630125",
+      "gender": "남",
+      "age": 63,
+      "job": "계양구의회의원",
+      "edu": [
+        "문일중학교 졸업"
+      ],
+      "career": [
+        "(현)계양구의회의원",
+        "(전)더불어민주당 계양구갑 조직사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "8,878만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100154986/junkwa/20260220175843649_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100154986/byeonguk/20260514104524856_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100154986/byeonguk/20260514104524947_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100154986/hakruk/20260220175843744_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100154986/gyungruk/20260514104525247_8.PDF"
+      ],
+      "addr": "인천광역시 계양구 새풀로7번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155208",
+      "name": "김연자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100155208/gicho/thumbnail.100155208.JPG?ver=1993381",
+      "birth": "19650515",
+      "gender": "여",
+      "age": 61,
+      "job": "교육·보육행정 전문가",
+      "edu": [
+        "인하대학교 정책대학원 사회복지학과 졸업(석사과정)"
+      ],
+      "career": [
+        "(현)국제사이버대학교 특임교수(노인복지학)",
+        "(전)인천지방법원 위탁보호위원(비행청소년심리상담)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 9,505만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 6,423만원",
+        "체납": "160만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100155208/hakruk/20260220180043154_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100155208/gyungruk/20260514162545072_4.PDF"
+      ],
+      "addr": "인천광역시 계양구 봉오대로463번길"
+    }
+  ]
+}

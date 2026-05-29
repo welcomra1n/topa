@@ -1,0 +1,81 @@
+{
+  "electionType": "시·도의원",
+  "district": "성북구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161506",
+      "name": "목소영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100161506/gicho/thumbnail.100161506.JPG?ver=2034541",
+      "birth": "19790725",
+      "gender": "여",
+      "age": 46,
+      "job": "서경대학교 특임교수",
+      "edu": [
+        "중앙대학교 대학원 의회학과 수료(박사과정)"
+      ],
+      "career": [
+        "(전) 김영배 국회의원 보좌관",
+        "(전) 성북구의회의원(제6, 7대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,371만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,971만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 서경로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161506/hakruk/20260402164955368_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100161506/gyungruk/20260515113539561_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157910",
+      "name": "김종길",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100157910/gicho/thumbnail.100157910.JPG?ver=2010030",
+      "birth": "19581205",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 무역학과 졸업(경제학사)"
+      ],
+      "career": [
+        "(현) 길음중앙새마을금고 이사",
+        "(현) 부동산써브(02-943-8500)공인중개사 사무소 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "27억 8,333만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,568만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100157910/byeonguk/20260515113924333_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100157910/byeonguk/20260515113924422_5.PDF"
+      ],
+      "addr": "서울특별시 성북구 길음로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100157910/hakruk/20260311164734289_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100157910/gyungruk/20260515113924785_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100157910/gyungruk/20260515113924872_10.PDF"
+      ]
+    }
+  ]
+}

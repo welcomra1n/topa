@@ -1,0 +1,121 @@
+{
+  "electionType": "시·도의원",
+  "district": "중구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161770",
+      "name": "박순규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100161770/gicho/thumbnail.100161770.JPG?ver=2037370",
+      "birth": "19600719",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "서울시립대학교 도시과학대학원 도시행정학과 석사 졸업"
+      ],
+      "career": [
+        "(전)제10대 서울시의회 의원",
+        "(전)제21대 대통령선거 이재명후보 조직기획총괄단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 1,547만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,842만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100161770/junkwa/20260406155649882_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100161770/byeonguk/20260514135434500_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100161770/byeonguk/20260514135434548_2.PDF"
+      ],
+      "addr": "서울특별시 중구 다산로42길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100161770/hakruk/20260406155739887_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100161770/gyungruk/20260513113415634_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162292",
+      "name": "이정미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100162292/gicho/thumbnail.100162292.JPG?ver=2046274",
+      "birth": "19680102",
+      "gender": "여",
+      "age": 58,
+      "job": "서울특별시 중구의회 의원",
+      "edu": [
+        "한국방송통신대학교 융합경영학부 마케팅·애널리틱스전공 재학"
+      ],
+      "career": [
+        "(전)제9대 서울특별시 중구의회 전반기 운영위원장",
+        "(현)제9대 서울특별시 중구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,870만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,017만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중구 퇴계로90길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162292/hakruk/20260413164048005_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100162292/gyungruk/20260514141955652_3.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160970",
+      "name": "이희온",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100160970/gicho/thumbnail.100160970.JPG?ver=2028924",
+      "birth": "19890226",
+      "gender": "남",
+      "age": 37,
+      "job": "(사)평화주권행동 평화너머 총무팀장",
+      "edu": [
+        "홍익대학교 경제학부 중퇴 (2008.03.01 ~ 2017.03.01)"
+      ],
+      "career": [
+        "미기재"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,012만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "169만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160970/byeonguk/20260512160618618_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160970/byeonguk/20260512160618714_2.PDF"
+      ],
+      "addr": "서울특별시 서대문구 독립문로12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160970/hakruk/20260327171712255_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100160970/gyungruk/20260512161001312_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "동대문구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158566",
+      "name": "이영남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100158566/gicho/thumbnail.100158566.JPG?ver=2013640",
+      "birth": "19640912",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "한국외국어대학교 정치행정언론대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)동대문구의회 복지건설,행정기획위원장",
+        "(현)민주당 서울시당 민생실천위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "8억 3,438만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "242만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100158566/junkwa/20260422173330232_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100158566/byeonguk/20260512153204495_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100158566/byeonguk/20260512153204585_5.PDF"
+      ],
+      "addr": "서울특별시 동대문구 제기로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100158566/hakruk/20260317143727734_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100158566/gyungruk/20260512153204917_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161023",
+      "name": "이병윤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100161023/gicho/thumbnail.100161023.JPG?ver=2029539",
+      "birth": "19610602",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 정책대학원 행정학 석사"
+      ],
+      "career": [
+        "(현)서울특별시의회 교통위원장",
+        "(전)동대문구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,686만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 5,482만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161023/byeonguk/20260514094029786_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161023/byeonguk/20260514094029877_6.PDF"
+      ],
+      "addr": "서울특별시 동대문구 한빛로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161023/hakruk/20260330115336254_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100161023/gyungruk/20260514094030224_10.PDF"
+      ]
+    }
+  ]
+}

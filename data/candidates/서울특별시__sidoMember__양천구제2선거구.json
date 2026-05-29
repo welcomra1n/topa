@@ -1,0 +1,82 @@
+{
+  "electionType": "시·도의원",
+  "district": "양천구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158933",
+      "name": "윤종철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100158933/gicho/thumbnail.100158933.JPG?ver=2015280",
+      "birth": "19920214",
+      "gender": "남",
+      "age": 34,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 대학원 정치학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)사단법인 한국스마트안전보건기술협회 과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,726만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "69만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100158933/byeonguk/20260514211228794_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100158933/byeonguk/20260514211228887_4.PDF"
+      ],
+      "addr": "서울특별시 양천구 목동중앙본로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100158933/hakruk/20260319152741164_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100158933/gyungruk/20260514211229079_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162353",
+      "name": "송건우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100162353/gicho/thumbnail.100162353.JPG?ver=2049339",
+      "birth": "19930908",
+      "gender": "남",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "한국외국어대학교 졸업(서아프리카어전공, 국제경영학 부전공)"
+      ],
+      "career": [
+        "(현)국민의힘 양천구갑 당원협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,046만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "148만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162353/byeonguk/20260514211259185_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162353/byeonguk/20260514211259299_4.PDF"
+      ],
+      "addr": "서울특별시 강서구 개화동로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162353/hakruk/20260414145828414_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162353/gyungruk/20260514211259637_7.PDF"
+      ]
+    }
+  ]
+}

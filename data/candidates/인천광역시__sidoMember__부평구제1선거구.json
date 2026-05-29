@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "부평구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155483",
+      "name": "강순화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100155483/gicho/thumbnail.100155483.JPG?ver=2111184",
+      "birth": "19580428",
+      "gender": "여",
+      "age": 68,
+      "job": "무직",
+      "edu": [
+        "인하대학교 정책대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전) 부평구의회의원( 6대, 7대 )",
+        "(현) 호남향우회 부평구지회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 8,339만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "805만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100155483/hakruk/20260223114820555_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100155483/gyungruk/20260513195256510_8.PDF"
+      ],
+      "addr": "인천광역시 부평구 부평문화로53번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162077",
+      "name": "이명규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100162077/gicho/thumbnail.100162077.JPG?ver=2041287",
+      "birth": "19680503",
+      "gender": "남",
+      "age": 58,
+      "job": "한의사",
+      "edu": [
+        "경희대학교 대학원 한의학과 졸업(한의학박사)"
+      ],
+      "career": [
+        "(현)인천광역시의회 의원",
+        "(전)인천광역시 한의사회 회장 직무대행"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "20억 9,538만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,371만원",
+        "체납": "37만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100162077/junkwa/20260409161347223_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100162077/byeonguk/20260514175310059_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100162077/byeonguk/20260514175310160_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100162077/hakruk/20260409161347321_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100162077/gyungruk/20260514175310420_10.PDF"
+      ],
+      "addr": "인천광역시 부평구 부개로"
+    }
+  ]
+}

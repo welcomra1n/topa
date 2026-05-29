@@ -1,0 +1,154 @@
+{
+  "electionType": "시·도의원",
+  "district": "중랑구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155395",
+      "name": "최형규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100155395/gicho/thumbnail.100155395.JPG?ver=2042745",
+      "birth": "19871001",
+      "gender": "남",
+      "age": 38,
+      "job": "법률사무소부광 대표 변호사",
+      "edu": [
+        "성균관대학교 법과대학 법학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 2025년 중앙위원회 1,2차 중앙위원",
+        "(현)더불어민주당 중랑구(을) 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 7,924만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 2,014만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100155395/byeonguk/20260514092240124_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100155395/byeonguk/20260514092240216_5.PDF"
+      ],
+      "addr": "서울특별시 중랑구 양원역로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100155395/hakruk/20260410131756966_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100155395/gyungruk/20260514092240578_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162837",
+      "name": "전유정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100162837/gicho/thumbnail.100162837.JPEG?ver=2073361",
+      "birth": "19921118",
+      "gender": "여",
+      "age": 33,
+      "job": "중랑구의회의원",
+      "edu": [
+        "서울시립대학교 대학원 국제관계학과 석사 수료"
+      ],
+      "career": [
+        "(현)중랑구의회의원",
+        "(전)국민의힘 중앙청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,911만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 봉우재로59길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162837/hakruk/20260423163811624_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100162837/gyungruk/20260513104840466_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163621",
+      "name": "김도영",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100163621/gicho/thumbnail.100163621.JPG?ver=2103594",
+      "birth": "19800720",
+      "gender": "여",
+      "age": 45,
+      "job": "교육공무직",
+      "edu": [
+        "대진대학교 사회과학대학 중국학과 졸업"
+      ],
+      "career": [
+        "(현) 전국학교비정규직노동조합 서울지부 과학실무사 분과장",
+        "(전) 과학고등학교 과학실무사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,307만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "509만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 면목로84가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163621/hakruk/20260507164916024_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163621/gyungruk/20260514092834222_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100156235",
+      "name": "민병주",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100156235/gicho/thumbnail.100156235.JPG?ver=2000289",
+      "birth": "19600225",
+      "gender": "남",
+      "age": 66,
+      "job": "서울특별시의회 의원(도시계획위원회)",
+      "edu": [
+        "한양대학교 법과대학 법학과 졸업"
+      ],
+      "career": [
+        "(전)제7대 서울특별시의회 의원",
+        "(현)제 11대 서울특별시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 4,414만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,616만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100156235/byeonguk/20260514183816976_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100156235/byeonguk/20260514183817016_5.PDF"
+      ],
+      "addr": "서울특별시 중랑구 봉우재로57길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100156235/hakruk/20260403164123063_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100156235/gyungruk/20260514183817266_8.PDF"
+      ]
+    }
+  ]
+}

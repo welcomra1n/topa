@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "동대문구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157344",
+      "name": "박규남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100157344/gicho/thumbnail.100157344.JPG?ver=2160263",
+      "birth": "19830223",
+      "gender": "남",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "세종대학교 수리물리학부 졸업(경제통상학 복수전공)"
+      ],
+      "career": [
+        "(전)국회의원 비서관",
+        "(전)서울시 협치지원관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,281만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "412만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100157344/byeonguk/20260512205040529_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100157344/byeonguk/20260512205040623_4.PDF"
+      ],
+      "addr": "서울특별시 동대문구 장한로26가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100157344/hakruk/20260306130836859_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100157344/gyungruk/20260512205040971_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159239",
+      "name": "신복자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100159239/gicho/thumbnail.100159239.JPG?ver=2016279",
+      "birth": "19530618",
+      "gender": "여",
+      "age": 72,
+      "job": "서울특별시의회 의원",
+      "edu": [
+        "한국방송통신대학교 생활과학부(가정복지상담학전공)졸업"
+      ],
+      "career": [
+        "(전)동대문구의회 제6,7,8대 의원",
+        "(현)서울특별시의회 예산정책위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 3,237만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "543만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동대문구 전농로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100159239/hakruk/20260320154635070_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100159239/gyungruk/20260513191711291_9.PDF"
+      ]
+    }
+  ]
+}

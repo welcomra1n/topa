@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성북구사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154801",
+      "name": "김규일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100154801/gicho/thumbnail.100154801.JPG?ver=1996630",
+      "birth": "19820726",
+      "gender": "남",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "서울시립대 대학원 도시공학과 박사과정 수료"
+      ],
+      "career": [
+        "(현) 더불어민주당 성북(을)지역위원회 좋은학교만들기 위원장",
+        "(전) 국회의원 비서"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,680만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "682만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100154801/byeonguk/20260515111349564_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100154801/byeonguk/20260515111349663_4.PDF"
+      ],
+      "addr": "서울특별시 성북구 장위로15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100154801/hakruk/20260508141535537_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100154801/gyungruk/20260515111349905_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165066",
+      "name": "정기혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100165066/gicho/thumbnail.100165066.JPEG?ver=2117408",
+      "birth": "19740404",
+      "gender": "남",
+      "age": 52,
+      "job": "성북구의회의원",
+      "edu": [
+        "국민대학교 정치대학원 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(현)제9대 성북구의회 후반기 부의장",
+        "(전)국민의힘 서울시당 자치발전위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "3억 8,334만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "363만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100165066/junkwa/20260515133502107_10.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100165066/byeonguk/20260515133501717_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100165066/byeonguk/20260515133501807_6.PDF"
+      ],
+      "addr": "서울특별시 성북구 화랑로22가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100165066/hakruk/20260515133502187_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100165066/gyungruk/20260515133502278_12.PDF"
+      ]
+    }
+  ]
+}

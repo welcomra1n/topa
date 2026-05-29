@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "양천구아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161373",
+      "name": "곽고은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100161373/gicho/thumbnail.100161373.JPG?ver=2032935",
+      "birth": "19840124",
+      "gender": "여",
+      "age": 42,
+      "job": "양천구의회의원",
+      "edu": [
+        "서강대학교 대학원 정치외교학과 석사 수료"
+      ],
+      "career": [
+        "(전)제9대 양천구의회 예결위원장",
+        "(현)더불어민주당 양천구을 지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,211만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,803만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 양천구 신정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100161373/hakruk/20260401155508831_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100161373/gyungruk/20260515174032286_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162726",
+      "name": "최혜숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100162726/gicho/thumbnail.100162726.JPG?ver=2068824",
+      "birth": "19660627",
+      "gender": "여",
+      "age": 59,
+      "job": "양천구의회의원",
+      "edu": [
+        "성덕전문대학 사회복지계열 졸업(현 성운대학교)"
+      ],
+      "career": [
+        "(현)제9대 양천구의회의원",
+        "(전)제7대 양천구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,282만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "783만원",
+        "체납": "303만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 양천구 중앙로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162726/hakruk/20260422111505119_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162726/gyungruk/20260514223253750_10.PDF"
+      ]
+    }
+  ]
+}

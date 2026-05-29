@@ -1,0 +1,121 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강서구아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161820",
+      "name": "강선영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100161820/gicho/thumbnail.100161820.JPG?ver=2037823",
+      "birth": "19650430",
+      "gender": "여",
+      "age": 61,
+      "job": "강서구의회의원",
+      "edu": [
+        "명지대학교 대학원 사회복지학전공(박사수료)"
+      ],
+      "career": [
+        "(현) 더불어민주당 서울특별시당 강서구의회 원내대표",
+        "(현) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "31억 980만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,537만원",
+        "체납": "179만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 공항대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161820/hakruk/20260406182217426_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161820/gyungruk/20260515133003993_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157665",
+      "name": "김용정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100157665/gicho/thumbnail.100157665.JPG?ver=2008312",
+      "birth": "19700313",
+      "gender": "여",
+      "age": 56,
+      "job": "기업인",
+      "edu": [
+        "국민대학교 정치대학원 석사과정 휴학(의회·지방정치전공)"
+      ],
+      "career": [
+        "(현) 더불어민주당 전략기획위원회 부위원장",
+        "(현) 더불어민주당 서울시당 강서병지역위원회 사회적경제위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 3,170만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,397만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100157665/junkwa/20260310133812113_1.PDF"
+      ],
+      "addr": "서울특별시 강서구 화곡로58길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100157665/hakruk/20260310133844439_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100157665/gyungruk/20260515133353029_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162263",
+      "name": "김현진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100162263/gicho/thumbnail.100162263.JPEG?ver=2046642",
+      "birth": "19770910",
+      "gender": "남",
+      "age": 48,
+      "job": "서울특별시 강서구의회 의원",
+      "edu": [
+        "경희대학교 경영대학원(석사과정) EMBA학과 재학중"
+      ],
+      "career": [
+        "(전) 국민의힘 서울시당 홍보위원장",
+        "(현) 강서구 재향군인회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 3,818만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "794만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162263/junkwa/20260413171510622_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162263/byeonguk/20260515143602797_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162263/byeonguk/20260515143602835_5.PDF"
+      ],
+      "addr": "서울특별시 강서구 공항대로46길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162263/hakruk/20260416165538533_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162263/gyungruk/20260515143603172_9.PDF"
+      ]
+    }
+  ]
+}

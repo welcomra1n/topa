@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "종로구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162863",
+      "name": "김종보",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100162863/gicho/thumbnail.100162863.JPG?ver=2073633",
+      "birth": "19660729",
+      "gender": "남",
+      "age": 59,
+      "job": "종로구의회의원",
+      "edu": [
+        "동국대학교 행정대학원 졸업 (행정학 석사)"
+      ],
+      "career": [
+        "(현)종로구의회의원",
+        "(전)제21대 대통령선거 후보직속 지방자치특보단 종로본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,124만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,955만원",
+        "체납": "937만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100162863/byeonguk/20260515093217974_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100162863/byeonguk/20260515093218065_6.PDF"
+      ],
+      "addr": "서울특별시 종로구 동망산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100162863/hakruk/20260515093218432_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100162863/gyungruk/20260515093218480_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159054",
+      "name": "유양순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100159054/gicho/thumbnail.100159054.JPEG?ver=2015849",
+      "birth": "19600320",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "국제사이버대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)제8대 종로구의원",
+        "(현)민주당 참좋은지방정부위원회 상임위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 6,700만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,890만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 종로구 숭인동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100159054/hakruk/20260320103227465_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100159054/gyungruk/20260515093952834_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160164",
+      "name": "이시훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100160164/gicho/thumbnail.100160164.JPG?ver=2021386",
+      "birth": "19680606",
+      "gender": "남",
+      "age": 57,
+      "job": "자영업",
+      "edu": [
+        "온석대학원대학교 사회복지학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)종로구의회 행정문화위원회 위원장",
+        "(전)자유총연맹 종로구지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,986만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "313만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100160164/byeonguk/20260515094524582_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100160164/byeonguk/20260515094524658_8.PDF"
+      ],
+      "addr": "서울특별시 종로구 청계천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100160164/hakruk/20260323180848155_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100160164/gyungruk/20260515094524935_12.PDF"
+      ]
+    }
+  ]
+}

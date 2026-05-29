@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "남동구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154349",
+      "name": "조성민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100154349/gicho/thumbnail.100154349.JPG?ver=1993355",
+      "birth": "19871216",
+      "gender": "남",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 대학원 도시계획·정책학과(협동과정) 박사과정 수료"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(전)제8대 남동구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 7,463만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "950만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154349/byeonguk/20260512194007986_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154349/byeonguk/20260512194008078_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154349/hakruk/20260220153750198_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100154349/gyungruk/20260512194008508_10.PDF"
+      ],
+      "addr": "인천광역시 남동구 남동대로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163347",
+      "name": "신동섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2805/Hb100163347/gicho/thumbnail.100163347.JPG?ver=2100178",
+      "birth": "19610419",
+      "gender": "남",
+      "age": 65,
+      "job": "인천광역시의회 의원",
+      "edu": [
+        "인하대학교 대학원 행정학과 졸업(행정학 박사)"
+      ],
+      "career": [
+        "(현) 인천광역시의회 의원",
+        "(전) 인하대학교 정책대학원 행정학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "40억 7,379만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,366만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100163347/junkwa/20260504131356038_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100163347/byeonguk/20260512151633201_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100163347/byeonguk/20260512151633296_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100163347/hakruk/20260504131356105_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2805/Hb100163347/gyungruk/20260512151633601_9.PDF"
+      ],
+      "addr": "인천광역시 남동구 석산로"
+    }
+  ]
+}

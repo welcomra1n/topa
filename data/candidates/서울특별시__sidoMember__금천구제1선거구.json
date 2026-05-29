@@ -1,0 +1,79 @@
+{
+  "electionType": "시·도의원",
+  "district": "금천구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161564",
+      "name": "이인식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100161564/gicho/thumbnail.100161564.JPG?ver=2035313",
+      "birth": "19610408",
+      "gender": "남",
+      "age": 65,
+      "job": "금천구의회의원",
+      "edu": [
+        "건국대학교 일반대학원 졸업(행정학박사)"
+      ],
+      "career": [
+        "(전)건국대학교 행정대학원 겸임교수",
+        "(현)금천구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "61억 3,876만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,651만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100161564/byeonguk/20260514165605066_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100161564/byeonguk/20260514165605161_2.PDF"
+      ],
+      "addr": "서울특별시 금천구 한내로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100161564/hakruk/20260403112716322_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100161564/gyungruk/20260514083320945_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157655",
+      "name": "손민지",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100157655/gicho/thumbnail.100157655.JPG?ver=2008159",
+      "birth": "19860506",
+      "gender": "여",
+      "age": 40,
+      "job": "사단법인 한국응급상황대응교육원 이사장",
+      "edu": [
+        "부산경상대학 방송엔터테이너모델과 졸업"
+      ],
+      "career": [
+        "(현)금천구 국민의힘 당원협의회 차세대여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,523만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,150만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 금천구 벚꽃로14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100157655/hakruk/20260309173145134_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100157655/gyungruk/20260514131052701_9.PDF"
+      ]
+    }
+  ]
+}

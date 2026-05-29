@@ -1,0 +1,165 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161066",
+      "name": "임기현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100161066/gicho/thumbnail.100161066.JPG?ver=2029776",
+      "birth": "19940721",
+      "gender": "남",
+      "age": 31,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 정책대학원 사회복지학과 재학중(석사과정)"
+      ],
+      "career": [
+        "(현)더불어민주당 인천서구을 홍보소통위원장",
+        "(현)더불어민주당 인천서구을 청년위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,260만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "27만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161066/byeonguk/20260515145527828_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161066/byeonguk/20260515145527911_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161066/hakruk/20260330150257300_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161066/gyungruk/20260515145528178_7.PDF"
+      ],
+      "addr": "인천광역시 서구 승학로512번길"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164239",
+      "name": "김춘수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100164239/gicho/thumbnail.100164239.JPG?ver=2111100",
+      "birth": "19620805",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "청운대학교 실용음악과 졸업"
+      ],
+      "career": [
+        "(현)서구의회 의원",
+        "(현)대인고등학교 운영위원회 지역위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 486만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 5,377만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100164239/byeonguk/20260515145613969_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100164239/byeonguk/20260515145614103_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100164239/hakruk/20260513181505485_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100164239/gyungruk/20260515145614438_9.PDF"
+      ],
+      "addr": "인천광역시 서구 승학로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162662",
+      "name": "김학엽",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100162662/gicho/thumbnail.100162662.JPG?ver=2062660",
+      "birth": "19620829",
+      "gender": "남",
+      "age": 63,
+      "job": "현대자동차 블루핸즈 검암점 대표",
+      "edu": [
+        "인천대학교 대학원 도시건설공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현) 인천광역시 서구의회 의원",
+        "(현) 국민의힘 서구을 당원협의회 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 8,409만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 565만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162662/byeonguk/20260515145436338_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162662/byeonguk/20260515145436409_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162662/hakruk/20260420174806012_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100162662/gyungruk/20260515145436750_9.PDF"
+      ],
+      "addr": "인천광역시 서구 모월곶로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157185",
+      "name": "하기정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100157185/gicho/thumbnail.100157185.JPG?ver=2005430",
+      "birth": "19770325",
+      "gender": "남",
+      "age": 49,
+      "job": "개인택시사업자",
+      "edu": [
+        "부평고등기술학교(현: 인평자동차고등학교) 졸업"
+      ],
+      "career": [
+        "(현)경서환경봉사단 회장",
+        "(현)인천광역시 개인택시운송사업조합 대의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1,932만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "62만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100157185/junkwa/20260305131841853_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100157185/byeonguk/20260515143300448_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100157185/byeonguk/20260515143300558_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100157185/hakruk/20260305131842011_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100157185/gyungruk/20260515143300997_8.PDF"
+      ],
+      "addr": "인천광역시 서구 경서로35번길"
+    }
+  ]
+}

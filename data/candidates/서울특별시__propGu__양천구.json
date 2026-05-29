@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "양천구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165289",
+      "name": "김임옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100165289/gicho/thumbnail.100165289.JPG?ver=2120457",
+      "birth": "19741230",
+      "gender": "여",
+      "age": 51,
+      "job": "㈜메드랩 대표이사",
+      "edu": [
+        "경상국립대학교 대학원 석사과정 화학과 졸업"
+      ],
+      "career": [
+        "(현)㈜메드랩 대표이사",
+        "(현)더불어민주당 양천구 (갑) 지역위원회 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 2,740만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,446만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 양천구 목동서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165289/hakruk/20260514223450881_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165289/gyungruk/20260514223450974_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165636",
+      "name": "양찬효",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100165636/gicho/thumbnail.100165636.JPG?ver=2126768",
+      "birth": "19691211",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 예술대학원 예술학석사"
+      ],
+      "career": [
+        "(전)(사)한국예술문화단체총연합회 정책기획본부 실장",
+        "(현)민주평화통일자문회의 서울양천구협의회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 4,353만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,005만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 양천구 신목로14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165636/hakruk/20260515150420221_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165636/gyungruk/20260515150420282_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165637",
+      "name": "조연이",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100165637/gicho/thumbnail.100165637.JPG?ver=2126773",
+      "birth": "19700917",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "서울사이버대학교 상담심리학과 졸업"
+      ],
+      "career": [
+        "(현)현대푸른마을2단지아파트 동대표 회장",
+        "(전)지향초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,654만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "140만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 양천구 신정로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165637/hakruk/20260515215826594_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100165637/gyungruk/20260515215826681_10.PDF"
+      ]
+    }
+  ]
+}

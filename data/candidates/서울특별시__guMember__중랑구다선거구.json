@@ -1,0 +1,199 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중랑구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163496",
+      "name": "김대형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100163496/gicho/thumbnail.100163496.JPG?ver=2102449",
+      "birth": "19810212",
+      "gender": "남",
+      "age": 45,
+      "job": "중랑구의원",
+      "edu": [
+        "서울과학기술대학교 헬스피트니스학과 중퇴 (2022.03~2025.04)"
+      ],
+      "career": [
+        "(전)이재명 대통령후보 유세본부장 (중랑갑)",
+        "(현)서영교 국회의원 정책특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 690만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,241만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163496/junkwa/20260506164814243_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163496/byeonguk/20260514094631934_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163496/byeonguk/20260514094631973_5.PDF"
+      ],
+      "addr": "서울특별시 중랑구 겸재로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163496/hakruk/20260506164814275_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100163496/gyungruk/20260514094632183_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161048",
+      "name": "최은주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100161048/gicho/thumbnail.100161048.JPG?ver=2029677",
+      "birth": "19740119",
+      "gender": "여",
+      "age": 52,
+      "job": "중랑구의회의원",
+      "edu": [
+        "혜원여자고등학교 졸업"
+      ],
+      "career": [
+        "(전)서영교국회의원비서관",
+        "(현)중랑구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 4,910만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "291만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 겸재로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161048/hakruk/20260330140417575_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161048/gyungruk/20260513214312557_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160978",
+      "name": "황정순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100160978/gicho/thumbnail.100160978.JPG?ver=2114131",
+      "birth": "19720115",
+      "gender": "남",
+      "age": 54,
+      "job": "디자인푸른 대표",
+      "edu": [
+        "경희대학교 경영대학원졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전)국민의힘 중랑갑 당원협의회 부위원장",
+        "(현)사가정센트럴아이파크 입주자대표회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 2,037만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "723만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100160978/byeonguk/20260513220732054_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100160978/byeonguk/20260513220732145_2.PDF"
+      ],
+      "addr": "서울특별시 중랑구 동일로92길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100160978/hakruk/20260327174816049_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100160978/gyungruk/20260513141408900_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100161943",
+      "name": "민경준",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100161943/gicho/thumbnail.100161943.JPG?ver=2039191",
+      "birth": "19940622",
+      "gender": "남",
+      "age": 31,
+      "job": "개발자",
+      "edu": [
+        "인덕대학교 컴퓨터소프트웨어학과 졸업"
+      ],
+      "career": [
+        "(현)개혁신당 중랑구 지역발전특별위원회 부위원장",
+        "(전)광동제약 자회사 헬스포트 개발자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,305만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161943/byeonguk/20260513140903524_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161943/byeonguk/20260513140903614_4.PDF"
+      ],
+      "addr": "서울특별시 중랑구 봉우재로16길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161943/hakruk/20260407175355335_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100161943/gyungruk/20260513140903853_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155187",
+      "name": "노혜령",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100155187/gicho/thumbnail.100155187.JPG?ver=1993322",
+      "birth": "19781115",
+      "gender": "여",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "홍익대학교 사범대학 영어교육과 4학년 제적(1997.03.01~2003.03.02)"
+      ],
+      "career": [
+        "(현)진보당 중랑구위원회 위원장",
+        "(현)중랑주민대회 공동조직위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 2,766만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,205만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100155187/junkwa/20260220170806668_1.PDF"
+      ],
+      "addr": "서울특별시 중랑구 동일로92길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100155187/hakruk/20260220171340080_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100155187/gyungruk/20260513215306797_8.PDF"
+      ]
+    }
+  ]
+}

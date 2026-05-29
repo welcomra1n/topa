@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강동구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157928",
+      "name": "박원서",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100157928/gicho/thumbnail.100157928.JPEG?ver=2010143",
+      "birth": "19670324",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "한국체육대학교 사회체육대학원 졸업(체육학 석사)"
+      ],
+      "career": [
+        "(전)한국체육대학교 특임교수",
+        "(현)강동구의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 1,251만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 6,805만원",
+        "체납": "21만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157928/junkwa/20260516112049102_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157928/byeonguk/20260515135157406_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157928/byeonguk/20260515135157495_5.PDF"
+      ],
+      "addr": "서울특별시 강동구 고덕로97길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157928/hakruk/20260516112111900_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157928/gyungruk/20260515135157855_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160880",
+      "name": "문현섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100160880/gicho/thumbnail.100160880.JPG?ver=2028278",
+      "birth": "19700523",
+      "gender": "남",
+      "age": 56,
+      "job": "강동구의원",
+      "edu": [
+        "한국열린사이버대학교 사회복지학과 재학중"
+      ],
+      "career": [
+        "(현)강동구의회 국민의힘 원내대표",
+        "(현)국민의힘 강동(갑) 전주혜당협위원장 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 6,463만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,438만원",
+        "체납": "80만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100160880/byeonguk/20260515162635089_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100160880/byeonguk/20260515162635173_7.PDF"
+      ],
+      "addr": "서울특별시 강동구 아리수로93나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100160880/hakruk/20260516112150372_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100160880/gyungruk/20260515162635513_11.PDF"
+      ]
+    }
+  ]
+}

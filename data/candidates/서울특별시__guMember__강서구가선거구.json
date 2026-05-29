@@ -1,0 +1,227 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강서구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161871",
+      "name": "최동철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100161871/gicho/thumbnail.100161871.JPG?ver=2038241",
+      "birth": "19641219",
+      "gender": "남",
+      "age": 61,
+      "job": "강서구의회의원",
+      "edu": [
+        "경기대학교 정치전문대학원 정치학 박사"
+      ],
+      "career": [
+        "(전) 더불어민주당 서울시당 대변인",
+        "(전) 강서대학교, 호원대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 973만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,119만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161871/junkwa/20260407135805950_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161871/byeonguk/20260514184423109_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161871/byeonguk/20260514184423195_6.PDF"
+      ],
+      "addr": "서울특별시 강서구 초록마을로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161871/hakruk/20260407135806046_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161871/gyungruk/20260514184423447_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156578",
+      "name": "김영회",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100156578/gicho/thumbnail.100156578.JPG?ver=2002183",
+      "birth": "19680715",
+      "gender": "여",
+      "age": 57,
+      "job": "교육서비스업",
+      "edu": [
+        "중원대학교대학원 사회복지학 박사과정 수료"
+      ],
+      "career": [
+        "(현) 더불어민주당 강서구갑 자치분권위원장",
+        "(현) 더불어민주당 전략기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 732만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,647만원",
+        "체납": "4,854만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 등촌로39나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100156578/hakruk/20260227134131344_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100156578/gyungruk/20260514184218504_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162757",
+      "name": "김순옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100162757/gicho/thumbnail.100162757.JPG?ver=2069483",
+      "birth": "19880302",
+      "gender": "여",
+      "age": 38,
+      "job": "강서구의회의원",
+      "edu": [
+        "중국인민대학 정치학과(행정학)졸업 (2006.09~2010.07)"
+      ],
+      "career": [
+        "(현) 국민의힘 서울특별시당 부대변인",
+        "(전) 청년이만드는세상 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 9,208만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "130만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 곰달래로31마길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162757/hakruk/20260422153309068_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162757/gyungruk/20260516114948357_4.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100161495",
+      "name": "이상빈",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100161495/gicho/thumbnail.100161495.JPG?ver=2035312",
+      "birth": "19800617",
+      "gender": "남",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 중국학전공(중국학사)"
+      ],
+      "career": [
+        "(전) 한겨레신문 노동조합 사무국장",
+        "(현) 조국혁신당 서울시당 청년주거혁신위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,555만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 3,139만원",
+        "체납": "3,097만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161495/byeonguk/20260514184528483_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161495/byeonguk/20260514184528556_4.PDF"
+      ],
+      "addr": "서울특별시 강서구 양천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161495/hakruk/20260402160947688_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161495/gyungruk/20260514184528840_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154478",
+      "name": "김수림",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100154478/gicho/thumbnail.100154478.JPG?ver=1991043",
+      "birth": "19890125",
+      "gender": "여",
+      "age": 37,
+      "job": "정책연구원",
+      "edu": [
+        "덕성여자대학교 국제통상학과 졸업"
+      ],
+      "career": [
+        "(전) 강서구 전세사기 피해주택 실태조사 단장",
+        "(전) 강서양천청년네트워크 청년보라 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,377만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "561만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 곰달래로23길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100154478/hakruk/20260220135438412_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100154478/gyungruk/20260514184617083_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163905",
+      "name": "신은숙",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100163905/gicho/thumbnail.100163905.JPG?ver=2107287",
+      "birth": "19590401",
+      "gender": "여",
+      "age": 67,
+      "job": "어린이집원장",
+      "edu": [
+        "명지대학교 산업대학원 상담복지학과 졸업(상담복지학석사)"
+      ],
+      "career": [
+        "(현)강서구 구립 작은도서관 관장",
+        "(전)더불어민주당 서울시당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 2,130만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,179만원",
+        "체납": "75만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 화곡로20길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100163905/hakruk/20260511175940983_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100163905/gyungruk/20260516101018565_9.PDF"
+      ]
+    }
+  ]
+}

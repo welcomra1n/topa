@@ -1,0 +1,272 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강서구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157043",
+      "name": "김현희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100157043/gicho/thumbnail.100157043.JPG?ver=2105125",
+      "birth": "19641207",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "호원대학교 건축학과 졸업(건축학 전공, 사회복지학 복수전공)"
+      ],
+      "career": [
+        "(전) 더불어민주당 정책위원회 부의장",
+        "(전) 8대 강서구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,429만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "568만원",
+        "체납": "1,391만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 양천로14나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100157043/hakruk/20260304142146828_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100157043/gyungruk/20260513212905258_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156471",
+      "name": "양진석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100156471/gicho/thumbnail.100156471.JPG?ver=2148629",
+      "birth": "19901002",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "캘리포니아대학교 데이비스 졸업(전자공학 학사, 201809~202009)"
+      ],
+      "career": [
+        "(현) 더불어민주당 서울 강서(을) 청년위원장",
+        "(현) 대통령직속 민주평화통일 자문회의 자문위원 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,961만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "859만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100156471/byeonguk/20260513213216298_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100156471/byeonguk/20260513213216370_4.PDF"
+      ],
+      "addr": "서울특별시 강서구 양천로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100156471/hakruk/20260226164241591_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100156471/gyungruk/20260513213216659_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160765",
+      "name": "김민석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100160765/gicho/thumbnail.100160765.JPEG?ver=2027334",
+      "birth": "19921210",
+      "gender": "남",
+      "age": 33,
+      "job": "강서구의회의원",
+      "edu": [
+        "경희대학교 경영대학원 EMBA학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전) 국회의원 (정책)비서",
+        "(현) 강서구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 5,464만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "313만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160765/junkwa/20260326171231887_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160765/byeonguk/20260514172532813_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160765/byeonguk/20260514172532833_5.PDF"
+      ],
+      "addr": "서울특별시 강서구 양천로14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160765/hakruk/20260326171231931_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160765/gyungruk/20260514172533201_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165666",
+      "name": "안도연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100165666/gicho/thumbnail.100165666.JPG?ver=2126803",
+      "birth": "19911113",
+      "gender": "여",
+      "age": 34,
+      "job": "무직",
+      "edu": [
+        "부천대학교 FX애니매이션과 졸업"
+      ],
+      "career": [
+        "(전)동광 건설 설비 공정 관리"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 금낭화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165666/hakruk/20260515145556471_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100165666/gyungruk/20260515145556562_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100160079",
+      "name": "김삼렬",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100160079/gicho/thumbnail.100160079.JPG?ver=2020658",
+      "birth": "19750524",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "서울시립대학교 도시과학대학원 행정학과 수료(석사)"
+      ],
+      "career": [
+        "(전)강서구자원봉사센터장",
+        "(전)희망브리지 전국재해구호협회 사업국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 149만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,046만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160079/byeonguk/20260513213441255_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160079/byeonguk/20260513213441329_4.PDF"
+      ],
+      "addr": "서울특별시 강서구 방화대로7나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160079/hakruk/20260323154644482_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160079/gyungruk/20260513213441688_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154990",
+      "name": "김유리",
+      "party": "녹색당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100154990/gicho/thumbnail.100154990.JPG?ver=1992513",
+      "birth": "19851016",
+      "gender": "여",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "서강대학교대학원 정치외교학과 석사과정 수료"
+      ],
+      "career": [
+        "(현) 녹색당 강서양천지역 위원장",
+        "(현) 강서마을버스 이용경험 조사단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,823만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "41만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 초원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100154990/hakruk/20260220153556768_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100154990/gyungruk/20260514143659214_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163091",
+      "name": "김동수",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100163091/gicho/thumbnail.100163091.JPG?ver=2095928",
+      "birth": "19601026",
+      "gender": "남",
+      "age": 65,
+      "job": "자영업",
+      "edu": [
+        "전주공업전문대학(현 전주비전대학교) 기계과 졸업"
+      ],
+      "career": [
+        "(현) 방신전통시장홍보대사",
+        "(현) 강서구 상생정책협의체위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "450만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "158만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100163091/junkwa/20260428144012855_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100163091/byeonguk/20260514135938789_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100163091/byeonguk/20260514135938868_4.PDF"
+      ],
+      "addr": "서울특별시 강서구 송정로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100163091/hakruk/20260428144012904_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100163091/gyungruk/20260514135939079_7.PDF"
+      ]
+    }
+  ]
+}

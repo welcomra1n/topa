@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "서초구제3선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100162435",
+      "name": "고광민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100162435/gicho/thumbnail.100162435.JPG?ver=2052423",
+      "birth": "19730814",
+      "gender": "남",
+      "age": 52,
+      "job": "제11대 서울특별시의회의원",
+      "edu": [
+        "연세대학교 행정대학원 정치학석사"
+      ],
+      "career": [
+        "(전) 서울시의회 교육위원회 부위원장",
+        "(전) 명지대학교 행정학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 1,377만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "572만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162435/byeonguk/20260513154819578_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162435/byeonguk/20260513154819667_5.PDF"
+      ],
+      "addr": "서울특별시 서초구 서초대로40길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162435/hakruk/20260415173128730_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162435/gyungruk/20260513154819939_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165821",
+      "name": "강여정",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100165821/gicho/thumbnail.100165821.JPG?ver=2128710",
+      "birth": "19850111",
+      "gender": "여",
+      "age": 41,
+      "job": "공인노무사",
+      "edu": [
+        "가톨릭대학교 대학원 심리학과 문학석사"
+      ],
+      "career": [
+        "(현) 서초구의회의원",
+        "(현) 노무법인 창대 대표노무사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 7,114만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,644만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100165821/junkwa/20260515170823208_1.PDF"
+      ],
+      "addr": "서울특별시 서초구 신반포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100165821/hakruk/20260515170833426_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100165821/gyungruk/20260515170841690_1.PDF"
+      ]
+    }
+  ]
+}

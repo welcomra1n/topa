@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "도봉구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155092",
+      "name": "김명희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100155092/gicho/thumbnail.100155092.JPG?ver=1992783",
+      "birth": "19771022",
+      "gender": "여",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "상명대학교 소비자.주거학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 도봉갑 여성위원장",
+        "(현)민주평화통일자문회의 상임위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 8,646만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,231만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 도봉구 노해로66길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100155092/hakruk/20260220164404856_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100155092/gyungruk/20260515133900552_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160793",
+      "name": "양덕모",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100160793/gicho/thumbnail.100160793.JPG?ver=2027442",
+      "birth": "19550121",
+      "gender": "남",
+      "age": 71,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 경영학사(경영학 전공)"
+      ],
+      "career": [
+        "(전)서울특별시의회부의장 비서관",
+        "(전)도봉구 일자리센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 4,465만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,090만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100160793/byeonguk/20260515134134322_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100160793/byeonguk/20260515134134402_4.PDF"
+      ],
+      "addr": "서울특별시 도봉구 마들로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100160793/hakruk/20260326165801902_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100160793/gyungruk/20260515134134665_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158491",
+      "name": "강혜란",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100158491/gicho/thumbnail.100158491.JPG?ver=2118005",
+      "birth": "19730603",
+      "gender": "여",
+      "age": 53,
+      "job": "도봉구의회의원",
+      "edu": [
+        "중앙대학교 행정대학원 복지행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)도봉구의회 운영위원회 부위원장",
+        "(전)국민의힘 도봉갑 당원협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,496만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,445만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 도봉구 해등로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100158491/hakruk/20260316175201453_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100158491/gyungruk/20260515134345545_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159049",
+      "name": "안병건",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100159049/gicho/thumbnail.100159049.JPG?ver=2015832",
+      "birth": "19641029",
+      "gender": "남",
+      "age": 61,
+      "job": "도봉구의회 의장",
+      "edu": [
+        "서일대학교 사회체육골프과 졸업"
+      ],
+      "career": [
+        "(전)순흥목공기계 대표",
+        "(현)도봉구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 7,426만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "602만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100159049/byeonguk/20260515135043842_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100159049/byeonguk/20260515135043882_7.PDF"
+      ],
+      "addr": "서울특별시 도봉구 도봉로136길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100159049/hakruk/20260320102359385_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100159049/gyungruk/20260515135044177_11.PDF"
+      ]
+    }
+  ]
+}

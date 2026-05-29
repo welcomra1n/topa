@@ -1,0 +1,119 @@
+{
+  "electionType": "시·도의원",
+  "district": "송파구제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161348",
+      "name": "신영재",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100161348/gicho/thumbnail.100161348.JPG?ver=2032914",
+      "birth": "19651025",
+      "gender": "남",
+      "age": 60,
+      "job": "송파구의회의원",
+      "edu": [
+        "국립목포대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(현)송파구의회 재정복지 위원장",
+        "(전)더불어민주당 송파구(병) 지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,459만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "306만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161348/byeonguk/20260513115744562_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161348/byeonguk/20260513115744663_5.PDF"
+      ],
+      "addr": "서울특별시 송파구 위례성대로22나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161348/hakruk/20260401144303118_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161348/gyungruk/20260513115744934_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156359",
+      "name": "이수진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100156359/gicho/thumbnail.100156359.JPG?ver=2114275",
+      "birth": "19900331",
+      "gender": "여",
+      "age": 36,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 문과대학 노어노문학과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 중앙당 차세대여성위원회 부위원장",
+        "(현)제22기 민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 616만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,421만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 오금로35길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100156359/hakruk/20260226132050941_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100156359/gyungruk/20260513183443508_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158089",
+      "name": "이규랑",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100158089/gicho/thumbnail.100158089.JPG?ver=2126331",
+      "birth": "19881107",
+      "gender": "남",
+      "age": 37,
+      "job": "택배노동자",
+      "edu": [
+        "동국대학교 사범대학 국어교육과 수료"
+      ],
+      "career": [
+        "(현)전국택배노동조합 롯데서초지회장",
+        "(현)진보당 강동송파위원회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,392만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "24만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100158089/byeonguk/20260515104556979_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100158089/byeonguk/20260515104557038_4.PDF"
+      ],
+      "addr": "서울특별시 송파구 마천로33길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100158089/hakruk/20260323114605194_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100158089/gyungruk/20260515104557312_7.PDF"
+      ]
+    }
+  ]
+}

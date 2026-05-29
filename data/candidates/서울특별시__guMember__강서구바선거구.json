@@ -1,0 +1,114 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강서구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161757",
+      "name": "이충숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100161757/gicho/thumbnail.100161757.JPG?ver=2037277",
+      "birth": "19590803",
+      "gender": "여",
+      "age": 66,
+      "job": "(주) 센타투어 대표이사",
+      "edu": [
+        "국민대학교 정치대학원 의회·지방정치전공(정치학 석사)"
+      ],
+      "career": [
+        "(현) 서울특별시 강서구 강북횡단선 추진위원",
+        "(전) 제8대 강서구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "33억 5,471만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5억 4,116만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161757/junkwa/20260406153722134_1.PDF"
+      ],
+      "addr": "서울특별시 강서구 양천로77길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161757/hakruk/20260406153722152_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100161757/gyungruk/20260515132125734_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162412",
+      "name": "김희선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100162412/gicho/thumbnail.100162412.JPG?ver=2052148",
+      "birth": "19960302",
+      "gender": "여",
+      "age": 30,
+      "job": "정당인",
+      "edu": [
+        "한양사이버대학교 법·공무행정학과 재학중"
+      ],
+      "career": [
+        "(전) 국민의힘 서울특별시당 수석부대변인",
+        "(현) 국민의힘 강서병 당원협의회 전략기획위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,110만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "40만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 공항대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162412/hakruk/20260415163130719_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162412/gyungruk/20260515132711943_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100162623",
+      "name": "한명희",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100162623/gicho/thumbnail.100162623.JPG?ver=2061730",
+      "birth": "19520419",
+      "gender": "여",
+      "age": 74,
+      "job": "시민사회운동가",
+      "edu": [
+        "성공회대학교 NGO대학원 비정부기구학 석사"
+      ],
+      "career": [
+        "(전) 21대 대통령선거 이재명후보 시민정책제안특보단 공동단장",
+        "(전) 제8대, 9대 서울시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 5,582만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,198만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 공항대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162623/hakruk/20260420154837372_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100162623/gyungruk/20260515132821545_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "중랑구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164985",
+      "name": "복경옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100164985/gicho/thumbnail.100164985.JPG?ver=2118852",
+      "birth": "19801001",
+      "gender": "여",
+      "age": 45,
+      "job": "무직",
+      "edu": [
+        "국민대학교 정치대학원 의회·지방정치 전공 재학중(석사과정)"
+      ],
+      "career": [
+        "(전)국회의원 서영교 의원실 비서관",
+        "(현)민주평화통일자문회의자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 9,012만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,637만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 동일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100164985/hakruk/20260514162043280_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100164985/gyungruk/20260514162043329_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164990",
+      "name": "이춘재",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100164990/gicho/thumbnail.100164990.JPG?ver=2118857",
+      "birth": "19571120",
+      "gender": "여",
+      "age": 68,
+      "job": "무직",
+      "edu": [
+        "강원대학교 사회학 석사 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중랑구 (을) 지역위원회 여성위원회 위원장",
+        "(전)중랑구공직자윤리위원회위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 4,782만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "722만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 공릉로2라길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100164990/hakruk/20260514162654972_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100164990/gyungruk/20260514162655062_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164429",
+      "name": "차영숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1107/Hb100164429/gicho/thumbnail.100164429.JPG?ver=2112159",
+      "birth": "19631120",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 사회학과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 서울시당 여성위원회 부위원장",
+        "(전)인덕과학기술고등학교 외부강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 7,858만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,247만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중랑구 용마산로139나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100164429/hakruk/20260513212430453_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1107/Hb100164429/gyungruk/20260513212430542_11.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "은평구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155930",
+      "name": "박유진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100155930/gicho/thumbnail.100155930.JPG?ver=1998681",
+      "birth": "19741217",
+      "gender": "남",
+      "age": 51,
+      "job": "제11대 서울시의원",
+      "edu": [
+        "성균관대학교 국가전략대학원 정치학 석사학위 수여예정"
+      ],
+      "career": [
+        "(현)서울시의원 기획경제위 위원",
+        "(전)중기부 창업진흥원 비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 2,733만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,981만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100155930/byeonguk/20260514174602030_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100155930/byeonguk/20260514174602122_5.PDF"
+      ],
+      "addr": "서울특별시 은평구 진관3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100155930/hakruk/20260519091047686_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100155930/gyungruk/20260515135535264_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160942",
+      "name": "김영웅",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1112/Hb100160942/gicho/thumbnail.100160942.JPG?ver=2028725",
+      "birth": "20000408",
+      "gender": "남",
+      "age": 26,
+      "job": "노랑통닭 연신내점 대표",
+      "edu": [
+        "강서대학교 사회복지학과 졸업예정"
+      ],
+      "career": [
+        "(현)국민의힘 은평구을 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 925만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "19만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160942/byeonguk/20260514175011414_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160942/byeonguk/20260514175011503_4.PDF"
+      ],
+      "addr": "서울특별시 은평구 서오릉로21길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160942/hakruk/20260514175011661_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1112/Hb100160942/gyungruk/20260514175011748_8.PDF"
+      ]
+    }
+  ]
+}

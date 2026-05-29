@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강북구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162194",
+      "name": "최미경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100162194/gicho/thumbnail.100162194.JPG?ver=2043325",
+      "birth": "19670224",
+      "gender": "여",
+      "age": 59,
+      "job": "강북구의회의원",
+      "edu": [
+        "서울대학교 약학대학 약학과 졸업"
+      ],
+      "career": [
+        "(현)제9대 강북구의회의원",
+        "(전)제8대 강북구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "39억 8,147만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,622만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강북구 한천로159길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162194/hakruk/20260410172445600_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100162194/gyungruk/20260512203209671_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160885",
+      "name": "이상수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100160885/gicho/thumbnail.100160885.JPG?ver=2028297",
+      "birth": "19590519",
+      "gender": "남",
+      "age": 67,
+      "job": "강북구의회의원",
+      "edu": [
+        "경민대학교 자치행정과 졸업"
+      ],
+      "career": [
+        "(전)강북경찰서 인수·수유2파출소장",
+        "(현)제9대 강북구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,323만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "591만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100160885/byeonguk/20260513211835851_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100160885/byeonguk/20260513211835940_5.PDF"
+      ],
+      "addr": "서울특별시 강북구 인수봉로79길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100160885/hakruk/20260327143229764_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100160885/gyungruk/20260513211836299_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159160",
+      "name": "신동걸",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100159160/gicho/thumbnail.100159160.JPG?ver=2016054",
+      "birth": "19841015",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "광운대학교 대학원 도시계획부동산학과 박사 학위과정 재학"
+      ],
+      "career": [
+        "(현) 국민의힘 서울특별시장선거 청년본부 강북구 위원장",
+        "(현) 국민의힘 강북구(갑) 당원협의회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,492만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "13만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100159160/byeonguk/20260513151126279_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100159160/byeonguk/20260513151126358_5.PDF"
+      ],
+      "addr": "서울특별시 강북구 삼양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100159160/hakruk/20260320135503636_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100159160/gyungruk/20260513151126607_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158695",
+      "name": "조윤섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100158695/gicho/thumbnail.100158695.JPG?ver=2014308",
+      "birth": "19650306",
+      "gender": "남",
+      "age": 61,
+      "job": "제9대 강북구의회의원",
+      "edu": [
+        "한국열린사이버대학교 부동산금융자산학과 휴학"
+      ],
+      "career": [
+        "(전)제8대 강북구의회의원",
+        "(현)제9대 강북구의회의원 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5,167만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "58만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158695/junkwa/20260318132344337_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158695/byeonguk/20260512203606431_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158695/byeonguk/20260512203606522_4.PDF"
+      ],
+      "addr": "서울특별시 강북구 인수봉로82길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158695/hakruk/20260318132344374_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158695/gyungruk/20260512203606790_7.PDF"
+      ]
+    }
+  ]
+}

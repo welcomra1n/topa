@@ -1,0 +1,186 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강동구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159123",
+      "name": "이원국",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100159123/gicho/thumbnail.100159123.JPG?ver=2016008",
+      "birth": "19640802",
+      "gender": "남",
+      "age": 61,
+      "job": "강동구의회의원",
+      "edu": [
+        "단국대학교 행정법무대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)강동구의회의원",
+        "(현)강동구의회 행정재경위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "38억 7,514만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 5,730만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100159123/byeonguk/20260514175942872_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100159123/byeonguk/20260514175942912_7.PDF"
+      ],
+      "addr": "서울특별시 강동구 양재대로111길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100159123/hakruk/20260320132642039_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100159123/gyungruk/20260515134721622_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157713",
+      "name": "이준재",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100157713/gicho/thumbnail.100157713.JPG?ver=2008814",
+      "birth": "19650126",
+      "gender": "남",
+      "age": 61,
+      "job": "미래기획 대표",
+      "edu": [
+        "사이버한국외국어대학교 경영학부 지방의정전공 졸업"
+      ],
+      "career": [
+        "(전)상일1동 주민자치회 분과장",
+        "(현)더불어민주당강동구(갑) 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 8,621만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "76만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157713/byeonguk/20260514170422032_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157713/byeonguk/20260514170422119_4.PDF"
+      ],
+      "addr": "서울특별시 강동구 상암로81길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157713/hakruk/20260310140344152_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157713/gyungruk/20260515134610158_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165336",
+      "name": "김솔샘",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19890429",
+      "gender": "여",
+      "age": 37,
+      "job": "재무설계사",
+      "edu": [
+        "서경대학교 예술대학 디자인학부 졸업(미술학사)"
+      ],
+      "career": [
+        "(전) 선거대책위원회 강동구 청년부 부본부장",
+        "(현)22기 민주평통 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161442",
+      "name": "최진유",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100161442/gicho/thumbnail.100161442.JPG?ver=2034111",
+      "birth": "19970424",
+      "gender": "남",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "서울시립대학교 경영대학 경영학부 졸업(경영학 전공, 행정학 복수전공)"
+      ],
+      "career": [
+        "(전)전주혜 국회의원 비서관",
+        "(현)서울특별시 강동구 청년정책위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,558만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "104만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100161442/byeonguk/20260514170531762_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100161442/byeonguk/20260514170531851_4.PDF"
+      ],
+      "addr": "서울특별시 강동구 동남로75길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100161442/hakruk/20260402131316650_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100161442/gyungruk/20260515135050869_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162731",
+      "name": "서회원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100162731/gicho/thumbnail.100162731.JPG?ver=2069087",
+      "birth": "19600214",
+      "gender": "남",
+      "age": 66,
+      "job": "르노코리아자동차지정정비센터 강동정비(주)대표",
+      "edu": [
+        "고려사이버대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전)길동주민자치위원회 위원장",
+        "(현)강동구의회 문화복지위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "88억 7,028만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "8억 4,489만원",
+        "체납": "172만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162731/junkwa/20260422131619886_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162731/byeonguk/20260515161841753_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162731/byeonguk/20260515161841772_8.PDF"
+      ],
+      "addr": "서울특별시 강동구 구천면로78길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162731/hakruk/20260422131633019_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100162731/gyungruk/20260515163638621_1.PDF"
+      ]
+    }
+  ]
+}

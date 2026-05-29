@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "성북구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160148",
+      "name": "이소라",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100160148/gicho/thumbnail.100160148.JPG?ver=2021081",
+      "birth": "19940830",
+      "gender": "여",
+      "age": 31,
+      "job": "서울시의원",
+      "edu": [
+        "성신여자대학교 정치외교학과 졸업(사회복지학과 복수전공)"
+      ],
+      "career": [
+        "(현) 서울시의원",
+        "(현) 더불어민주당 서울시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,709만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "456만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 성북구 돌곶이로27길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100160148/hakruk/20260323170654488_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100160148/gyungruk/20260515114856121_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163133",
+      "name": "김태수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100163133/gicho/thumbnail.100163133.JPG?ver=2097647",
+      "birth": "19640205",
+      "gender": "남",
+      "age": 62,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "서울시립대학교 도시과학대학원 졸업(부동산학석사)"
+      ],
+      "career": [
+        "(전) 제5,6,7대 성북구의회 의원",
+        "(현) 서울특별시의회 주택공간위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 265만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,108만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100163133/byeonguk/20260515115134107_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100163133/byeonguk/20260515115134202_6.PDF"
+      ],
+      "addr": "서울특별시 성북구 월계로40길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100163133/hakruk/20260429164532836_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100163133/gyungruk/20260515115134403_9.PDF"
+      ]
+    }
+  ]
+}

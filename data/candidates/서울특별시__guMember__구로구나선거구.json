@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구로구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158423",
+      "name": "양명희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100158423/gicho/thumbnail.100158423.JPG?ver=2103469",
+      "birth": "19820813",
+      "gender": "여",
+      "age": 43,
+      "job": "구로구의회의원",
+      "edu": [
+        "이화여자대학교 사회복지대학원 사회복지학과 석사 졸업"
+      ],
+      "career": [
+        "(현)구로구의회 더불어민주당 대표의원",
+        "(전)국회의원 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,686만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "155만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 구로구 개봉로20길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158423/hakruk/20260316161220057_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158423/gyungruk/20260513213016113_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161578",
+      "name": "김용권",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100161578/gicho/thumbnail.100161578.JPG?ver=2035398",
+      "birth": "19681014",
+      "gender": "남",
+      "age": 57,
+      "job": "구로구의회의원",
+      "edu": [
+        "세종대학교 대학원 행정학과 박사과정수료"
+      ],
+      "career": [
+        "(현)구로구의회 예산결산특별위원장",
+        "(전)여의도연구원 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 4,571만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "9,142만원",
+        "체납": "822만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161578/byeonguk/20260514164030654_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161578/byeonguk/20260514164030743_8.PDF"
+      ],
+      "addr": "서울특별시 구로구 경인로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161578/hakruk/20260403131506237_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161578/gyungruk/20260513213506541_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158039",
+      "name": "신만철",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100158039/gicho/thumbnail.100158039.JPG?ver=2010773",
+      "birth": "19660909",
+      "gender": "남",
+      "age": 59,
+      "job": "(주)동연에프엔씨 대표이사",
+      "edu": [
+        "동국대학교 경영대학원 경영학과 마아케팅전공 경영학석사 졸업"
+      ],
+      "career": [
+        "(현)개봉2동 지역사회보장협의체 고문",
+        "(전)개봉2동 주민자치위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 2,323만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "689만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158039/byeonguk/20260514165359357_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158039/byeonguk/20260514165359456_5.PDF"
+      ],
+      "addr": "서울특별시 구로구 개봉로20길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158039/hakruk/20260514165359833_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100158039/gyungruk/20260514165359931_11.PDF"
+      ]
+    }
+  ]
+}

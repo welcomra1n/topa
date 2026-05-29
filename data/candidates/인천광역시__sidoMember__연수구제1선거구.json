@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "연수구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156080",
+      "name": "장시춘",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100156080/gicho/thumbnail.100156080.JPG?ver=1999466",
+      "birth": "19621225",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "한국디지털대학교 부동산경제학과 졸업(현 고려사이버대학교)"
+      ],
+      "career": [
+        "(전) 박찬대 국회의원 정책특보",
+        "(현) 민주평화통일자문회의 인천지역회의 국민소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,830만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "495만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100156080/byeonguk/20260514112058566_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100156080/byeonguk/20260514112058628_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100156080/hakruk/20260224181123230_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100156080/gyungruk/20260514112058935_8.PDF"
+      ],
+      "addr": "인천광역시 연수구 함박로87번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163125",
+      "name": "정해권",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100163125/gicho/thumbnail.100163125.JPG?ver=2097525",
+      "birth": "19631103",
+      "gender": "남",
+      "age": 62,
+      "job": "인천광역시의회의원",
+      "edu": [
+        "인하대학교 대학원 졸업(행정학 박사)"
+      ],
+      "career": [
+        "(현) 인천광역시의회 의장",
+        "(현) 대한민국시도의회의장협의회 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 5,001만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,965만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100163125/junkwa/20260429094710969_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100163125/byeonguk/20260515132133614_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100163125/byeonguk/20260515132133715_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100163125/hakruk/20260429094711022_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100163125/gyungruk/20260515132134034_10.PDF"
+      ],
+      "addr": "인천광역시 연수구 계림로"
+    }
+  ]
+}

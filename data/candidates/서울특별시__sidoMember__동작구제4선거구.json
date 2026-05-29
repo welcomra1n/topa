@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "동작구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155647",
+      "name": "유용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100155647/gicho/thumbnail.100155647.JPG?ver=1997008",
+      "birth": "19610823",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 대학원 법학과 졸업(법학박사)"
+      ],
+      "career": [
+        "(전) 서울특별시의회 제9대, 제10대 의원",
+        "(전) 중앙대학교 특임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "31억 6,466만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,130만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100155647/byeonguk/20260515114232068_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100155647/byeonguk/20260515114232151_5.PDF"
+      ],
+      "addr": "서울특별시 동작구 동작대로29가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100155647/hakruk/20260223161007314_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100155647/gyungruk/20260515114232410_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159976",
+      "name": "이희원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100159976/gicho/thumbnail.100159976.JPG?ver=2020160",
+      "birth": "19881204",
+      "gender": "남",
+      "age": 37,
+      "job": "서울특별시의회 의원",
+      "edu": [
+        "연세대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현) 서울특별시의회 후반기 원내부대표(대외협력부대표)",
+        "(현) 제11대 서울특별시의회 교육위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 7,172만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "540만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100159976/byeonguk/20260515114337434_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100159976/byeonguk/20260515114337519_7.PDF"
+      ],
+      "addr": "서울특별시 동작구 현충로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100159976/hakruk/20260323133953388_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100159976/gyungruk/20260515114337820_11.PDF"
+      ]
+    }
+  ]
+}

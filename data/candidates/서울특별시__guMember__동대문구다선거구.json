@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동대문구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156007",
+      "name": "이도연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100156007/gicho/thumbnail.100156007.JPG?ver=2160225",
+      "birth": "19670103",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "경희사이버대학교 사회복지학부 졸업"
+      ],
+      "career": [
+        "(전)새마을문고 동대문구 연합회회장",
+        "(현)더불어민주당동대문구(갑)지역위원회 상무위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 7,460만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "487만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100156007/junkwa/20260224164626900_1.PDF"
+      ],
+      "addr": "서울특별시 동대문구 외대역동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100156007/hakruk/20260224164627045_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100156007/gyungruk/20260512203840849_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159311",
+      "name": "이강숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100159311/gicho/thumbnail.100159311.JPG?ver=2016450",
+      "birth": "19591104",
+      "gender": "여",
+      "age": 66,
+      "job": "동대문구의회의원",
+      "edu": [
+        "사이버한국외국어대학교 경영학부(구 지방행정·의회학부) 졸업"
+      ],
+      "career": [
+        "(현)동대문구의회의원",
+        "(전)동대문구의회 전반기 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,960만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,549만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 동대문구 서울시립대로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100159311/hakruk/20260320164411629_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100159311/gyungruk/20260512203658819_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162676",
+      "name": "박영훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100162676/gicho/thumbnail.100162676.JPG?ver=2147601",
+      "birth": "19901228",
+      "gender": "남",
+      "age": 35,
+      "job": "사업가",
+      "edu": [
+        "한림대학교 대학원 생명과학과 졸업(이학박사)"
+      ],
+      "career": [
+        "(현)국민의힘 서울시당 청년부위원장",
+        "(현)(주)웰비온 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,354만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,727만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100162676/byeonguk/20260514094318054_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100162676/byeonguk/20260514094318135_4.PDF"
+      ],
+      "addr": "서울특별시 동대문구 약령중앙로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100162676/hakruk/20260421130722140_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100162676/gyungruk/20260514094318486_8.PDF"
+      ]
+    }
+  ]
+}

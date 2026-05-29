@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "도봉구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158458",
+      "name": "이성민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100158458/gicho/thumbnail.100158458.JPG?ver=2012894",
+      "birth": "19650508",
+      "gender": "남",
+      "age": 61,
+      "job": "도봉구의회의원",
+      "edu": [
+        "경희사이버대학교 노인복지전공 졸업(사회복지학사)"
+      ],
+      "career": [
+        "(전)제8대 도봉구의회 행정기획위원장",
+        "(전)제9대 도봉구의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 1,315만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "290만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100158458/junkwa/20260316165017672_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100158458/byeonguk/20260515141638066_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100158458/byeonguk/20260515141638161_5.PDF"
+      ],
+      "addr": "서울특별시 도봉구 도봉로183길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100158458/hakruk/20260316165017867_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100158458/gyungruk/20260515141638362_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161643",
+      "name": "김복상",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100161643/gicho/thumbnail.100161643.JPG?ver=2035882",
+      "birth": "19700124",
+      "gender": "남",
+      "age": 56,
+      "job": "한신금빛공인중개사 대표",
+      "edu": [
+        "전주우석대학(현 우석대학교) 영어영문학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 도봉을지역위원회 상무위원",
+        "(현)도봉산옛길상인회 고문"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "13억 7,833만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,490만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100161643/junkwa/20260403165323999_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100161643/byeonguk/20260515141434561_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100161643/byeonguk/20260515141434651_5.PDF"
+      ],
+      "addr": "서울특별시 도봉구 도봉로191길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100161643/hakruk/20260403165324057_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100161643/gyungruk/20260515141434982_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155457",
+      "name": "조미애",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1110/Hb100155457/gicho/thumbnail.100155457.JPG?ver=2130472",
+      "birth": "19630606",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "서울사이버대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전) 제8대 도봉구의회의원",
+        "(전) 도봉문화재단 상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 7,464만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,980만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 도봉구 도봉로154길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100155457/hakruk/20260223110909048_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1110/Hb100155457/gyungruk/20260515141924292_10.PDF"
+      ]
+    }
+  ]
+}

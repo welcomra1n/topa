@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "연수구제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157373",
+      "name": "정채훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100157373/gicho/thumbnail.100157373.JPG?ver=2007807",
+      "birth": "19801027",
+      "gender": "남",
+      "age": 45,
+      "job": "국회의원 보좌관(4급상당)",
+      "edu": [
+        "인하대학교 대학원 이민·다문화학수료(석사과정)"
+      ],
+      "career": [
+        "(현) 국회의원 정일영의원실 보좌관(4급상당)",
+        "(전) 더불어민주당 연수구을 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,678만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,658만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157373/byeonguk/20260514110546107_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157373/byeonguk/20260514110546207_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157373/hakruk/20260423174010269_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100157373/gyungruk/20260514110546595_10.PDF"
+      ],
+      "addr": "인천광역시 연수구 아트센터대로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163157",
+      "name": "서정호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100163157/gicho/thumbnail.100163157.JPG?ver=2097854",
+      "birth": "19740601",
+      "gender": "남",
+      "age": 52,
+      "job": "(주)제이에이치대표",
+      "edu": [
+        "인하대학교 교육대학원 생활체육교육학과 석사과정제적(2002.09.02~2007.10.01)"
+      ],
+      "career": [
+        "(전) 제8대 인천광역시의회의원",
+        "(전) 제8회 동시지방선거 인천광역시교육감 후보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "25만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100163157/byeonguk/20260514173951970_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100163157/byeonguk/20260514173952043_4.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100163157/hakruk/20260429140515381_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100163157/gyungruk/20260514173952341_7.PDF"
+      ],
+      "addr": "인천광역시 연수구 랜드마크로"
+    }
+  ]
+}

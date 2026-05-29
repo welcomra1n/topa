@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "연수구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154659",
+      "name": "조민경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100154659/gicho/thumbnail.100154659.JPG?ver=1992427",
+      "birth": "19920801",
+      "gender": "여",
+      "age": 33,
+      "job": "정치인",
+      "edu": [
+        "서울대학교 정치외교학부 정치학전공 졸업"
+      ],
+      "career": [
+        "(전) 제8대 인천광역시 연수구의회 의원",
+        "(전)더불어민주당 인천광역시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,441만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "341만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154659/hakruk/20260220171211196_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100154659/gyungruk/20260514105205108_7.PDF"
+      ],
+      "addr": "인천광역시 연수구 해송로"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155783",
+      "name": "송인창",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100155783/gicho/thumbnail.100155783.JPG?ver=2001133",
+      "birth": "19660415",
+      "gender": "남",
+      "age": 60,
+      "job": "회사원",
+      "edu": [
+        "한국외국어대학교 경영대학원 졸업(경제학석사)"
+      ],
+      "career": [
+        "(전) 연수구 송도관리단장",
+        "(현) 재단법인 연수구청소년재단 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "30억 9,719만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "9,692만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155783/byeonguk/20260514174919149_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155783/byeonguk/20260514174919240_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155783/hakruk/20260223174431700_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100155783/gyungruk/20260514174919589_10.PDF"
+      ],
+      "addr": "인천광역시 연수구 송도과학로27번길"
+    }
+  ]
+}

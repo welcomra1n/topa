@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "강서구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155813",
+      "name": "송순효",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100155813/gicho/thumbnail.100155813.JPEG?ver=1997658",
+      "birth": "19610223",
+      "gender": "여",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "이화여자대학교 정책과학대학원 정책과학과 졸업(공공정책학 석사)"
+      ],
+      "career": [
+        "(전) 제8대 강서구의회의원",
+        "(전) 대통령소속 자치분권위원회 정책자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 6,983만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,780만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강서구 강서로68길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100155813/hakruk/20260223175620719_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100155813/gyungruk/20260515141211904_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160613",
+      "name": "김춘곤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1116/Hb100160613/gicho/thumbnail.100160613.JPG?ver=2150959",
+      "birth": "19671208",
+      "gender": "남",
+      "age": 58,
+      "job": "단국대학교 경영대학원 초빙교수",
+      "edu": [
+        "경희대학교대학원 한방재료가공학과 졸업(이학박사)"
+      ],
+      "career": [
+        "(현) 제11대 서울특별시의회 의원",
+        "(전) 대통령 소속 개인정보보호위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "23억 1,554만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,739만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160613/junkwa/20260325160844364_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160613/byeonguk/20260515110919134_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160613/byeonguk/20260515110919223_6.PDF"
+      ],
+      "addr": "서울특별시 강서구 양천로55길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160613/hakruk/20260325160912123_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1116/Hb100160613/gyungruk/20260515110919573_10.PDF"
+      ]
+    }
+  ]
+}

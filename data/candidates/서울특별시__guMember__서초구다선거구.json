@@ -1,0 +1,198 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서초구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162143",
+      "name": "박은경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100162143/gicho/thumbnail.100162143.JPG?ver=2042893",
+      "birth": "19800213",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "한국외국어대학교 체코 슬로바키아학과 졸업"
+      ],
+      "career": [
+        "(전) 김영사 출판사 콘텐츠기획팀 차장",
+        "(현) 더불어민주당 서초을 문화예술위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 5,640만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,300만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서초구 바우뫼로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162143/hakruk/20260410144528813_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162143/gyungruk/20260513153442274_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163516",
+      "name": "조현선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100163516/gicho/thumbnail.100163516.JPG?ver=2102177",
+      "birth": "19650310",
+      "gender": "여",
+      "age": 61,
+      "job": "주식회사 케이앤엘대표",
+      "edu": [
+        "연세대학교 이과대학 전산과학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 서초구을 여성위원장",
+        "(전)LG전자 연구원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "45억 5,185만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,639만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163516/junkwa/20260506151125905_1.PDF"
+      ],
+      "addr": "서울특별시 서초구 서초대로64길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163516/hakruk/20260506151125998_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163516/gyungruk/20260514141527991_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163110",
+      "name": "이은경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100163110/gicho/thumbnail.100163110.JPG?ver=2096573",
+      "birth": "19730407",
+      "gender": "여",
+      "age": 53,
+      "job": "서초구의회의원",
+      "edu": [
+        "안양대학교 경영행정대학원 사회복지학과 석사과정 재학중"
+      ],
+      "career": [
+        "(현) 서초구의회의원(운영부위원장)",
+        "(전) 민주평화통일자문회의 서초구협의회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "8억 106만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,778만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163110/junkwa/20260428162848640_1.PDF"
+      ],
+      "addr": "서울특별시 서초구 서초대로50길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163110/hakruk/20260506171120210_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100163110/gyungruk/20260513162431772_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162493",
+      "name": "유지웅",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100162493/gicho/thumbnail.100162493.JPG?ver=2054516",
+      "birth": "19800705",
+      "gender": "남",
+      "age": 45,
+      "job": "서초구의회의원",
+      "edu": [
+        "고려대학교 정책대학원 석사과정 도시및지방행정학과 재학중"
+      ],
+      "career": [
+        "(현) 서초구의회의원 (운영위원장)",
+        "(전) 민주평화통일자문회의 서초구협의회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 582만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,460만원",
+        "체납": "384만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162493/junkwa/20260416162426335_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162493/byeonguk/20260513154933939_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162493/byeonguk/20260513154934030_6.PDF"
+      ],
+      "addr": "서울특별시 서초구 반포대로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162493/hakruk/20260421180224910_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100162493/gyungruk/20260513154934319_10.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100159218",
+      "name": "안병두",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1122/Hb100159218/gicho/thumbnail.100159218.JPG?ver=2016179",
+      "birth": "19561116",
+      "gender": "남",
+      "age": 69,
+      "job": "서초구의회의원",
+      "edu": [
+        "건국대학교 행정대학원 석사과정 노사행정학과 노동정책 전공 (행정학 석사)"
+      ],
+      "career": [
+        "(전) 새누리당 서초을 사무국장",
+        "(현) 서초구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,193만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,492만원",
+        "체납": "102만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100159218/byeonguk/20260515171825297_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100159218/byeonguk/20260515171825376_2.PDF"
+      ],
+      "addr": "서울특별시 서초구 효령로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100159218/hakruk/20260416173142986_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1122/Hb100159218/gyungruk/20260515171907346_1.PDF"
+      ]
+    }
+  ]
+}

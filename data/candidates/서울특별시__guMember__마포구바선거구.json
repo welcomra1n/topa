@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "마포구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162494",
+      "name": "차해영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100162494/gicho/thumbnail.100162494.JPG?ver=2054589",
+      "birth": "19860810",
+      "gender": "여",
+      "age": 39,
+      "job": "마포구의회의원",
+      "edu": [
+        "홍익대학교 건축도시대학원 도시디자인전공 4차학기 재학중(석사과정)"
+      ],
+      "career": [
+        "(현)마포구의회 더불어민주당 대표의원",
+        "(현)김대중재단 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,970만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,132만원",
+        "체납": "264만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 마포구 동교로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100162494/hakruk/20260515101435701_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100162494/gyungruk/20260515101452828_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161893",
+      "name": "안미자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100161893/gicho/thumbnail.100161893.JPEG?ver=2038477",
+      "birth": "19650516",
+      "gender": "여",
+      "age": 61,
+      "job": "마포구의회의원(서교동, 망원1동)",
+      "edu": [
+        "호원대학교 경영학 전공 졸업"
+      ],
+      "career": [
+        "(현)마포구의원(예산결산특별위원회 위원장)",
+        "(전)민주평화통일자문회의 마포구협의회 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,650만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,744만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 마포구 월드컵북로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100161893/hakruk/20260407150515724_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100161893/gyungruk/20260515102013212_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165835",
+      "name": "최근성",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100165835/gicho/thumbnail.100165835.JPG?ver=2128830",
+      "birth": "19690310",
+      "gender": "남",
+      "age": 57,
+      "job": "건설업 (하늘땅종합공사 이사)",
+      "edu": [
+        "서울사이버대학교 사회과학대학 통일안보북한학과 1학년 재학중"
+      ],
+      "career": [
+        "(현)한국자유총연맹 마포구지회 사무국장",
+        "(전)한국자유총연맹 미래발전위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 2,310만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "56만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165835/junkwa/20260515174415845_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165835/byeonguk/20260515174309607_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165835/byeonguk/20260515174309687_2.PDF"
+      ],
+      "addr": "서울특별시 마포구 희우정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165835/hakruk/20260515174432894_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100165835/gyungruk/20260515174635890_1.PDF"
+      ]
+    }
+  ]
+}

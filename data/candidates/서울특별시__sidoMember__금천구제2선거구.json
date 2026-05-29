@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "금천구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157403",
+      "name": "박희정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100157403/gicho/thumbnail.100157403.JPG?ver=2006826",
+      "birth": "19850817",
+      "gender": "여",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "서울대학교 환경대학원 도시계획학과 석사 수료"
+      ],
+      "career": [
+        "(전)최기상 국회의원 보좌관",
+        "(전)더불어민주당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,248만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "261만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 금천구 독산로36길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100157403/hakruk/20260306152922563_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100157403/gyungruk/20260514131929795_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158562",
+      "name": "오봉수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1118/Hb100158562/gicho/thumbnail.100158562.JPG?ver=2013615",
+      "birth": "19590722",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "숭실대학교대학원 경제학과 수료"
+      ],
+      "career": [
+        "(전)서울시의회의원 제8,9대",
+        "(현)국민의힘 중앙위원회 사회복지분과 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,113만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "179만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100158562/byeonguk/20260514132036284_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100158562/byeonguk/20260514132036375_4.PDF"
+      ],
+      "addr": "서울특별시 금천구 독산로24길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100158562/hakruk/20260317141539237_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1118/Hb100158562/gyungruk/20260514132036634_7.PDF"
+      ]
+    }
+  ]
+}

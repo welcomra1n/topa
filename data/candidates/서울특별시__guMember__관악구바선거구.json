@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "관악구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156038",
+      "name": "김영미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100156038/gicho/thumbnail.100156038.JPG?ver=1999222",
+      "birth": "19710220",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "호원대학교 사회복지상담학과 재학"
+      ],
+      "career": [
+        "(현) 더불어민주당 관악을 운영위원",
+        "(현) 관악주민공동체함께 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,777만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "123만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 관악구 신림로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100156038/hakruk/20260510173048901_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100156038/gyungruk/20260515182429433_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155067",
+      "name": "안진섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100155067/gicho/thumbnail.100155067.JPG?ver=1992871",
+      "birth": "19800118",
+      "gender": "남",
+      "age": 46,
+      "job": "개인사업자(태성E&C)",
+      "edu": [
+        "고려대학교 정책대학원 석사과정 국제관계학과 재학"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)더불어민주당 관악을 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7,526만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "94만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100155067/junkwa/20260510174036519_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100155067/byeonguk/20260515182224758_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100155067/byeonguk/20260515182224849_4.PDF"
+      ],
+      "addr": "서울특별시 관악구 서림3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100155067/hakruk/20260510174036610_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100155067/gyungruk/20260515182225154_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162714",
+      "name": "이원상",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1121/Hb100162714/gicho/thumbnail.100162714.JPG?ver=2066686",
+      "birth": "20050507",
+      "gender": "남",
+      "age": 21,
+      "job": "대학생",
+      "edu": [
+        "강남대학교 정경학부 재학"
+      ],
+      "career": [
+        "(전)국민의힘 관악구을 대학생위원장",
+        "(전)신림고등학교 학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162714/byeonguk/20260515182115673_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162714/byeonguk/20260515182115784_4.PDF"
+      ],
+      "addr": "서울특별시 관악구 남부순환로190길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162714/hakruk/20260510174313978_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1121/Hb100162714/gyungruk/20260515182116047_7.PDF"
+      ]
+    }
+  ]
+}

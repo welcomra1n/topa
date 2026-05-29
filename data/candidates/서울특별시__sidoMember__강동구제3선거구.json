@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "강동구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157801",
+      "name": "이준형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100157801/gicho/thumbnail.100157801.JPG?ver=2009201",
+      "birth": "19711020",
+      "gender": "남",
+      "age": 54,
+      "job": "(주)들무새 이사",
+      "edu": [
+        "서울시립대학교 도시과학대학원 졸업(도시행정학석사)"
+      ],
+      "career": [
+        "(전)진선미 국회의원 보좌관",
+        "(전)서울시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 5,300만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "569만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157801/junkwa/20260310171029431_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157801/byeonguk/20260514163724276_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157801/byeonguk/20260514163724379_4.PDF"
+      ],
+      "addr": "서울특별시 강동구 상일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157801/hakruk/20260311154855686_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100157801/gyungruk/20260515120624087_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163154",
+      "name": "김현석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1125/Hb100163154/gicho/thumbnail.100163154.JPG?ver=2097785",
+      "birth": "19910304",
+      "gender": "남",
+      "age": 35,
+      "job": "대학원생",
+      "edu": [
+        "연세대학교 정경대학 경제학 졸업"
+      ],
+      "career": [
+        "(전)주식회사 금봉 대표이사",
+        "(전)대통령직속 지방시대위원회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,080만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,436만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100163154/byeonguk/20260514163525513_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100163154/byeonguk/20260514163525597_4.PDF"
+      ],
+      "addr": "서울특별시 강동구 양재대로138길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100163154/hakruk/20260429134353399_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1125/Hb100163154/gyungruk/20260515120716191_1.PDF"
+      ]
+    }
+  ]
+}

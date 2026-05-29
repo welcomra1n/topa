@@ -1,0 +1,153 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부평구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156494",
+      "name": "손대중",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100156494/gicho/thumbnail.100156494.JPG?ver=2001609",
+      "birth": "19711001",
+      "gender": "남",
+      "age": 54,
+      "job": "르노코리아부품대리점(주)태오 대표이사",
+      "edu": [
+        "호원대학교 공연미디어학부 1학년 제적(2024.3.~2025.6.)"
+      ],
+      "career": [
+        "(현)제9대 부평구의회의원",
+        "(현)르노코리아부품대리점(주)태오 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 1,266만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,340만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100156494/junkwa/20260226173029502_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100156494/byeonguk/20260513143001112_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100156494/byeonguk/20260513143001164_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100156494/hakruk/20260226173029682_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100156494/gyungruk/20260513140554074_9.PDF"
+      ],
+      "addr": "인천광역시 부평구 세월천로"
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155429",
+      "name": "이용우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100155429/gicho/thumbnail.100155429.JPG?ver=1996301",
+      "birth": "19730225",
+      "gender": "여",
+      "age": 53,
+      "job": "사회활동가",
+      "edu": [
+        "경희사이버대학교 후마니타스학과 1학년 제적(2018.3. ~2018.9.)"
+      ],
+      "career": [
+        "(현)더불어민주당 부평구을 상무위원",
+        "(전)여럿이함께하는동네야놀자 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,555만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "984만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100155429/hakruk/20260513202232077_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100155429/gyungruk/20260513202232159_9.PDF"
+      ],
+      "addr": "인천광역시 부평구 길주로326번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162439",
+      "name": "강연숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100162439/gicho/thumbnail.100162439.JPG?ver=2052511",
+      "birth": "19600904",
+      "gender": "여",
+      "age": 65,
+      "job": "제9대 부평구의회의원",
+      "edu": [
+        "한영대학(현 한영대학교)보건전공 졸업"
+      ],
+      "career": [
+        "(현)부평구의회 행정복지위원장",
+        "(현)국민의힘 부평구을 당원협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,982만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "467만원",
+        "체납": "22만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100162439/hakruk/20260415175217315_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100162439/gyungruk/20260514160622502_1.PDF"
+      ],
+      "addr": "인천광역시 부평구 안남로"
+    },
+    {
+      "num": 3,
+      "cnddtId": "100160515",
+      "name": "정한솔",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2806/Hb100160515/gicho/thumbnail.100160515.JPG?ver=2025303",
+      "birth": "19960926",
+      "gender": "여",
+      "age": 29,
+      "job": "부평구의회 의원",
+      "edu": [
+        "커틴대학교 졸업(경영학 학사) (2016.02-2019.02)"
+      ],
+      "career": [
+        "(현) 부평구의회 의원",
+        "(전) 명신여자고등학교 학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,079만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,398만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100160515/hakruk/20260325131743622_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2806/Hb100160515/gyungruk/20260513151419996_7.PDF"
+      ],
+      "addr": "인천광역시 부평구 원적로"
+    }
+  ]
+}

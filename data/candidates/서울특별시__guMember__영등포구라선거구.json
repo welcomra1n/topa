@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영등포구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156279",
+      "name": "하혜진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100156279/gicho/thumbnail.100156279.JPG?ver=2000444",
+      "birth": "19800201",
+      "gender": "여",
+      "age": 46,
+      "job": "온동네협동조합 대표이사",
+      "edu": [
+        "숙명여자대학교 정책대학원 석사과정(3학기 재학)"
+      ],
+      "career": [
+        "(현)더불어민주당 지역대의원",
+        "(현)더불어민주당 양평2동 여성회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 6,923만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,097만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 영등포구 선유로43가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100156279/hakruk/20260306142619864_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100156279/gyungruk/20260512210644891_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156693",
+      "name": "윤준용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100156693/gicho/thumbnail.100156693.JPG?ver=2002625",
+      "birth": "19591112",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "전북과학대학 방송영상계열(디지털영상전공) 졸업"
+      ],
+      "career": [
+        "(현)사단법인 기본사회 영등포본부 공동대표",
+        "(전)제8대 전반기 영등포구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 4,659만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "654만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100156693/junkwa/20260227170954347_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100156693/byeonguk/20260513212707994_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100156693/byeonguk/20260513212708030_2.PDF"
+      ],
+      "addr": "서울특별시 영등포구 양평로24길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100156693/hakruk/20260227170954521_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100156693/gyungruk/20260513212708394_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163933",
+      "name": "임헌호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100163933/gicho/thumbnail.100163933.JPG?ver=2111382",
+      "birth": "19720630",
+      "gender": "남",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "서경대학교 경영문화대학원 경영학과 석사 졸업"
+      ],
+      "career": [
+        "(현)영등포구 제9대 구의원 (윤리특별위원장)",
+        "(현)영등포농협 사회공헌실천재단 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "33억 4,870만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,063만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163933/byeonguk/20260513212551686_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163933/byeonguk/20260513212551773_2.PDF"
+      ],
+      "addr": "서울특별시 영등포구 양평로28바길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163933/hakruk/20260515093332050_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100163933/gyungruk/20260513212552041_5.PDF"
+      ]
+    }
+  ]
+}

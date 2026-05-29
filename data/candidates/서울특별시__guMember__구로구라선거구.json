@@ -1,0 +1,79 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구로구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161710",
+      "name": "조미향",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100161710/gicho/thumbnail.100161710.JPEG?ver=2102144",
+      "birth": "19590808",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 정치대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(전)구로구의회의원",
+        "(전)더불어민주당 서울시당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 8,134만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 4,453만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161710/junkwa/20260406120748504_1.PDF"
+      ],
+      "addr": "서울특별시 구로구 경인로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161710/hakruk/20260406120748597_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100161710/gyungruk/20260513220455554_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156021",
+      "name": "전미숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1117/Hb100156021/gicho/thumbnail.100156021.JPG?ver=1999501",
+      "birth": "19750109",
+      "gender": "여",
+      "age": 51,
+      "job": "구의원",
+      "edu": [
+        "중앙대학교 일반대학원 의회학과 석사과정 재학중"
+      ],
+      "career": [
+        "(현)구로구의회의원",
+        "(전)국민의힘 구로구을 당원협의회 여성부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 8,224만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,827만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 구로구 신도림로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100156021/hakruk/20260303175549126_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1117/Hb100156021/gyungruk/20260514075404475_11.PDF"
+      ]
+    }
+  ]
+}

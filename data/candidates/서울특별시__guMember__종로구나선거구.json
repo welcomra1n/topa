@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "종로구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155608",
+      "name": "노진경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100155608/gicho/thumbnail.100155608.JPG?ver=2056480",
+      "birth": "19580611",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 사회복지대학원 사회복지학과 졸업 (사회복지학석사)"
+      ],
+      "career": [
+        "(전) 제8대 종로구의회 의원",
+        "(전) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 9,796만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,471만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 종로구 평창4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100155608/hakruk/20260223150428513_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100155608/gyungruk/20260515094845269_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156573",
+      "name": "김호준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100156573/gicho/thumbnail.100156573.JPG?ver=2002494",
+      "birth": "20000317",
+      "gender": "남",
+      "age": 26,
+      "job": "대학생",
+      "edu": [
+        "고려대학교 재학(세종캠 통일외교안보전공,안암캠 정치외교학 이중전공)"
+      ],
+      "career": [
+        "(현)국민의힘 종로구 당원협의회 차세대위원회 위원장",
+        "(전)21대 대통령선거 국민의힘 중앙선거대책위원회 조직총괄본부 청년정책국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,132만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100156573/byeonguk/20260515095955588_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100156573/byeonguk/20260515095955681_4.PDF"
+      ],
+      "addr": "서울특별시 종로구 평창문화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100156573/hakruk/20260227172820706_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100156573/gyungruk/20260515095955934_7.PDF"
+      ]
+    }
+  ]
+}

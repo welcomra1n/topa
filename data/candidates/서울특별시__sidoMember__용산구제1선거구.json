@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "용산구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159876",
+      "name": "백준석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100159876/gicho/thumbnail.100159876.JPG?ver=2019650",
+      "birth": "19770603",
+      "gender": "남",
+      "age": 49,
+      "job": "정치인",
+      "edu": [
+        "한양대학교 도시대학원 졸업(도시공학박사)"
+      ],
+      "career": [
+        "(현)용산구의회 부의장",
+        "(현)더불어민주당 중앙위원회 중앙위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 450만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,322만원",
+        "체납": "33만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100159876/junkwa/20260323095648973_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100159876/byeonguk/20260515094653910_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100159876/byeonguk/20260515094653990_5.PDF"
+      ],
+      "addr": "서울특별시 용산구 이촌로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100159876/hakruk/20260323095649064_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100159876/gyungruk/20260515094654350_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159015",
+      "name": "오천진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1103/Hb100159015/gicho/thumbnail.100159015.JPG?ver=2015669",
+      "birth": "19611213",
+      "gender": "남",
+      "age": 64,
+      "job": "용산구의회의원",
+      "edu": [
+        "한양대학교 도시대학원 졸업 (도시공학박사)"
+      ],
+      "career": [
+        "(현)용산구의회의원",
+        "(현)한양대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 5,299만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,640만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100159015/junkwa/20260319180330627_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100159015/byeonguk/20260514114949419_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100159015/byeonguk/20260514114949508_5.PDF"
+      ],
+      "addr": "서울특별시 용산구 원효로25길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100159015/hakruk/20260319180330721_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1103/Hb100159015/gyungruk/20260514114949870_9.PDF"
+      ]
+    }
+  ]
+}

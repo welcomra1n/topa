@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "송파구자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161416",
+      "name": "위정희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100161416/gicho/thumbnail.100161416.JPG?ver=2033256",
+      "birth": "19670117",
+      "gender": "여",
+      "age": 59,
+      "job": "사회복지사",
+      "edu": [
+        "성균관대학교 국정전문대학원 박사학위과정 수료(행정학과)"
+      ],
+      "career": [
+        "(전)서울시교육청 정책보좌관",
+        "(전)송파여성문화회관장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "29억 7,700만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 8,372만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 송파구 위례성대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161416/hakruk/20260401170536563_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100161416/gyungruk/20260513202018885_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165630",
+      "name": "김성호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100165630/gicho/thumbnail.100165630.JPG?ver=2126167",
+      "birth": "19610103",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 상경대학 경제학과 졸업"
+      ],
+      "career": [
+        "(전)송파월드장학재단 이사장",
+        "(현)송파구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "44억 6,760만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 6,478만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100165630/byeonguk/20260515135012519_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100165630/byeonguk/20260515135012608_7.PDF"
+      ],
+      "addr": "서울특별시 송파구 중대로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100165630/hakruk/20260515135013049_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100165630/gyungruk/20260515135013069_13.PDF"
+      ]
+    }
+  ]
+}

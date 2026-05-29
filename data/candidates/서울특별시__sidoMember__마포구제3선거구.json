@@ -1,0 +1,105 @@
+{
+  "electionType": "시·도의원",
+  "district": "마포구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160695",
+      "name": "채우진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100160695/gicho/thumbnail.100160695.JPG?ver=2026786",
+      "birth": "19870311",
+      "gender": "남",
+      "age": 39,
+      "job": "마포구의회의원",
+      "edu": [
+        "고려대학교 정책대학원 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(현)마포구의회의원(재선)",
+        "(전)국회의원 정청래의원실 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,571만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100160695/byeonguk/20260515150156144_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100160695/byeonguk/20260515150156239_4.PDF"
+      ],
+      "addr": "서울특별시 마포구 희우정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100160695/hakruk/20260326113549061_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100160695/gyungruk/20260515150156477_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156814",
+      "name": "한일용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1114/Hb100156814/gicho/thumbnail.100156814.JPG?ver=2120220",
+      "birth": "19620620",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 정치행정리더십전공 졸업(정치학석사)"
+      ],
+      "career": [
+        "(전)마포구의회 7대 후반기 의장",
+        "(전)마포구 시설관리공단 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "35억 4,435만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "10억 7,694만원",
+        "체납": "6억 5,107만원",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100156814/byeonguk/20260514211414314_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100156814/byeonguk/20260514211414397_7.PDF"
+      ],
+      "addr": "서울특별시 마포구 동교로27길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100156814/hakruk/20260303151913432_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1114/Hb100156814/gyungruk/20260514211414738_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159168",
+      "name": "이상옥",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19780102",
+      "gender": "남",
+      "age": 48,
+      "job": "노점상",
+      "edu": [
+        "광주인성고등학교 졸업"
+      ],
+      "career": [
+        "(현)진보당 빈민당 조직부장",
+        "(전)윤석열 퇴진광장 '퇴진 어묵 포차'운영"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

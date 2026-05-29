@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강북구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154847",
+      "name": "최성례",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100154847/gicho/thumbnail.100154847.JPG?ver=1991995",
+      "birth": "19661014",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "일신여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 강북(을) 지역위원회 송중동협의회장",
+        "(전)서울시 녹색어머니연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,658만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,217만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 강북구 오현로9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100154847/hakruk/20260220143433717_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100154847/gyungruk/20260513165700958_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160787",
+      "name": "최치효",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100160787/gicho/thumbnail.100160787.JPG?ver=2027432",
+      "birth": "19630213",
+      "gender": "남",
+      "age": 63,
+      "job": "강북구의회의원",
+      "edu": [
+        "경희사이버대학교 사회복지전공 (사회복지학사) 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 국민소통위원회 부위원장",
+        "(현)강북구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,356만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,643만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100160787/byeonguk/20260513105614816_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100160787/byeonguk/20260513105614898_6.PDF"
+      ],
+      "addr": "서울특별시 강북구 오현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100160787/hakruk/20260326165230198_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100160787/gyungruk/20260513105615256_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158243",
+      "name": "김민섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1109/Hb100158243/gicho/thumbnail.100158243.JPG?ver=2011973",
+      "birth": "19650326",
+      "gender": "남",
+      "age": 61,
+      "job": "오마니오리구이 대표",
+      "edu": [
+        "서울사이버대학교 사회과학대학 부동산학과 졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 강북(을) 당원협의회 운영위원",
+        "(현) (사)한국외식업중앙회 강북구지회 부지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,659만원",
+        "체납": "375만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158243/junkwa/20260313172059011_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158243/byeonguk/20260513105134296_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158243/byeonguk/20260513105134386_5.PDF"
+      ],
+      "addr": "서울특별시 강북구 도봉로10라길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158243/hakruk/20260313172059151_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1109/Hb100158243/gyungruk/20260513105134755_9.PDF"
+      ]
+    }
+  ]
+}

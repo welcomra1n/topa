@@ -1,0 +1,119 @@
+{
+  "electionType": "시·도의원",
+  "district": "옹진군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157602",
+      "name": "백종빈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2810/Hb100157602/gicho/thumbnail.100157602.JPG?ver=2007980",
+      "birth": "19580513",
+      "gender": "남",
+      "age": 68,
+      "job": "숙박업 대표",
+      "edu": [
+        "한국방송통신대학교 도시콘텐츠·관광학과 졸업"
+      ],
+      "career": [
+        "(전)제 8대 인천광역시 의회의원 (하반기 부의장)",
+        "(전)제 5대·6대 옹진군 의회의원(제 6대 상반기 부의장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "23억 6,151만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 1,451만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100157602/byeonguk/20260514204525450_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100157602/byeonguk/20260514204525548_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100157602/hakruk/20260309165057349_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100157602/gyungruk/20260514204525859_9.PDF"
+      ],
+      "addr": "인천광역시 옹진군 영흥면 선재로170번안길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161332",
+      "name": "신영희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2810/Hb100161332/gicho/thumbnail.100161332.JPG?ver=2032650",
+      "birth": "19550214",
+      "gender": "여",
+      "age": 71,
+      "job": "농업",
+      "edu": [
+        "인하대학교 교육대학원 교육학과 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(전)인천옹진농협(금창. 인현. 연안. 시도)지점장",
+        "(현)제9대 인천광역시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 520만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 5,119만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100161332/hakruk/20260401113825929_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100161332/gyungruk/20260514163145564_1.PDF"
+      ],
+      "addr": "인천광역시 옹진군 북도면 신도로"
+    },
+    {
+      "num": 4,
+      "cnddtId": "100160783",
+      "name": "장경석",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2810/Hb100160783/gicho/thumbnail.100160783.JPG?ver=2066652",
+      "birth": "19791122",
+      "gender": "남",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 보건과학대학 보건과학과(물리치료학분야) 졸업"
+      ],
+      "career": [
+        "(전) 옹진군청 정무소통비서",
+        "(전) 배준영 국회의원실 대외협력팀장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,280만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "452만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100160783/byeonguk/20260513115429769_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100160783/byeonguk/20260513115429825_2.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100160783/hakruk/20260513133324493_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2810/Hb100160783/gyungruk/20260513115525367_1.PDF"
+      ],
+      "addr": "인천광역시 옹진군 북도면 신도로"
+    }
+  ]
+}

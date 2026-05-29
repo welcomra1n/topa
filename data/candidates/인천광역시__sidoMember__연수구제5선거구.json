@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "연수구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158158",
+      "name": "장성숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100158158/gicho/thumbnail.100158158.JPG?ver=2011530",
+      "birth": "19560210",
+      "gender": "여",
+      "age": 70,
+      "job": "인천광역시의회 의원",
+      "edu": [
+        "중앙대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전) 대한간호협회인천광역시간호사회회장",
+        "(현) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 9,174만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5억 392만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158158/hakruk/20260313142704346_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158158/gyungruk/20260514183104629_9.PDF"
+      ],
+      "addr": "인천광역시 연수구 해돋이로6번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158368",
+      "name": "이강구",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2804/Hb100158368/gicho/thumbnail.100158368.JPG?ver=2012562",
+      "birth": "19730228",
+      "gender": "남",
+      "age": 53,
+      "job": "인천광역시의회 의원",
+      "edu": [
+        "인하대학교 정책대학원 행정학과 졸업(석사과정)"
+      ],
+      "career": [
+        "(현) 인천광역시의회 의원",
+        "(전) 7,8대 연수구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 5,067만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,509만원",
+        "체납": "10만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158368/byeonguk/20260514191048129_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158368/byeonguk/20260514191048227_6.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158368/hakruk/20260316143633236_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2804/Hb100158368/gyungruk/20260514191048546_10.PDF"
+      ],
+      "addr": "인천광역시 연수구 해돋이로84번길"
+    }
+  ]
+}

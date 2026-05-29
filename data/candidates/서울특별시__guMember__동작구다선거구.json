@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동작구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161653",
+      "name": "오성민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100161653/gicho/thumbnail.100161653.JPEG?ver=2035919",
+      "birth": "19950912",
+      "gender": "남",
+      "age": 30,
+      "job": "정당인",
+      "edu": [
+        "전주대학교 운동처방학과 졸업(체육학사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 서울특별시당 청년위원회 사무차장",
+        "(전) 제21대 대통령선거대책위원회 청년본부 부본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "110만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161653/byeonguk/20260515130447048_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161653/byeonguk/20260515130447140_4.PDF"
+      ],
+      "addr": "서울특별시 동작구 국사봉6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161653/hakruk/20260403170655422_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100161653/gyungruk/20260515130447576_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162014",
+      "name": "정동연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100162014/gicho/thumbnail.100162014.JPG?ver=2040028",
+      "birth": "19660303",
+      "gender": "남",
+      "age": 60,
+      "job": "직장인",
+      "edu": [
+        "전남공업고등학교 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 서울시당 노동위원회 부위원장",
+        "(전) 제21대 이재명 대통령후보 동작갑 노동본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 2,410만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,606만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162014/junkwa/20260408175658458_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162014/byeonguk/20260515130722266_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162014/byeonguk/20260515130722356_4.PDF"
+      ],
+      "addr": "서울특별시 동작구 상도로15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162014/hakruk/20260408175658500_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100162014/gyungruk/20260515130722586_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158176",
+      "name": "최무근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100158176/gicho/thumbnail.100158176.JPEG?ver=2011574",
+      "birth": "19670701",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "서울벤처대학원대학교 융합산업학과 졸업(경영학 박사)"
+      ],
+      "career": [
+        "(현) 동작중장년경제연대 대표",
+        "(전) 국무총리실 규제개선추진단 중기·소상공인지원팀장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 1,733만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 4,273만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158176/byeonguk/20260515130817907_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158176/byeonguk/20260515130817996_5.PDF"
+      ],
+      "addr": "서울특별시 동작구 여의대방로44길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158176/hakruk/20260313172507246_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100158176/gyungruk/20260515130818279_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163952",
+      "name": "민경희",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1120/Hb100163952/gicho/thumbnail.100163952.JPEG?ver=2108075",
+      "birth": "19710715",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "한양사이버대학교 졸업(부동산학사)"
+      ],
+      "career": [
+        "(현) 제9대 동작구의회 의원",
+        "(전) 제8대 동작구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 6,547만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,193만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100163952/junkwa/20260512130421399_1.PDF"
+      ],
+      "addr": "서울특별시 동작구 성대로10다길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100163952/hakruk/20260512130421423_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1120/Hb100163952/gyungruk/20260515131758529_8.PDF"
+      ]
+    }
+  ]
+}

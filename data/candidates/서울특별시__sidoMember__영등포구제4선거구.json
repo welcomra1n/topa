@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "영등포구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161398",
+      "name": "양송이",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100161398/gicho/thumbnail.100161398.JPG?ver=2033108",
+      "birth": "19760816",
+      "gender": "여",
+      "age": 49,
+      "job": "영등포구의회의원",
+      "edu": [
+        "건국대학교 일반대학원 교육학박사"
+      ],
+      "career": [
+        "(현)영등포구의회 행정위원장",
+        "(현)더불어민주당 정책위원회부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 8,165만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,495만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 영등포구 대림로34나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100161398/hakruk/20260401160756835_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100161398/gyungruk/20260513213551972_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160917",
+      "name": "김지향",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1119/Hb100160917/gicho/thumbnail.100160917.JPG?ver=2028571",
+      "birth": "19700907",
+      "gender": "남",
+      "age": 55,
+      "job": "서울특별시의회의원",
+      "edu": [
+        "서울시립대학교 일반대학원 행정학과 박사과정 재학 중"
+      ],
+      "career": [
+        "(현)서울특별시의회의원",
+        "(전)국회정책연구위원 (2급 상당)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 9,674만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "947만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100160917/byeonguk/20260513090438440_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100160917/byeonguk/20260513090438518_2.PDF"
+      ],
+      "addr": "서울특별시 영등포구 신풍로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100160917/hakruk/20260327153244209_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1119/Hb100160917/gyungruk/20260513090438765_6.PDF"
+      ]
+    }
+  ]
+}

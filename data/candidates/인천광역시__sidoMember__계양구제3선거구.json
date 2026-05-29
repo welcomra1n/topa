@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "계양구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162630",
+      "name": "석정규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100162630/gicho/thumbnail.100162630.JPG?ver=2061825",
+      "birth": "19800826",
+      "gender": "남",
+      "age": 45,
+      "job": "인천광역시의회의원",
+      "edu": [
+        "인하대학교 대학원 행정학과 재학중(박사과정 제4차)"
+      ],
+      "career": [
+        "(현)인천광역시의회의원",
+        "(현)더불어민주당 청년미래연석회의 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 9,541만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "663만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100162630/junkwa/20260420153756574_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100162630/byeonguk/20260514163037181_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100162630/byeonguk/20260514163037264_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100162630/hakruk/20260420153756681_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100162630/gyungruk/20260514163037493_8.PDF"
+      ],
+      "addr": "인천광역시 계양구 봉오대로651번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158124",
+      "name": "김인희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2807/Hb100158124/gicho/thumbnail.100158124.JPG?ver=2011401",
+      "birth": "19790608",
+      "gender": "여",
+      "age": 46,
+      "job": "비영리단체 인천의꿈대한민국의미래 대표이사",
+      "edu": [
+        "숭실사이버대학교 상담심리학과 졸업"
+      ],
+      "career": [
+        "(현)인천광역시 인권위원회 위원",
+        "(현)인천광역시의회 윤리심사자문위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,510만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "23만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100158124/hakruk/20260313101723127_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2807/Hb100158124/gyungruk/20260515105844934_8.PDF"
+      ],
+      "addr": "인천광역시 연수구 비류대로294번길"
+    }
+  ]
+}

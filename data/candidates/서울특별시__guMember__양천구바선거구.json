@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "양천구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160377",
+      "name": "오해정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100160377/gicho/thumbnail.100160377.JPEG?ver=2023111",
+      "birth": "19631210",
+      "gender": "여",
+      "age": 62,
+      "job": "양천구의회의원",
+      "edu": [
+        "부천대학교 행정과 졸업"
+      ],
+      "career": [
+        "(현)제9대 양천구의회 의회운영위원장",
+        "(현)더불어민주당 양천을 지역위원회 여성수석 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 186만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,202만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 양천구 지양로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100160377/hakruk/20260324155058205_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100160377/gyungruk/20260515094120185_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156114",
+      "name": "박종호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100156114/gicho/thumbnail.100156114.JPG?ver=1999836",
+      "birth": "19691109",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "사이버한국외국어대학교 지방 행정·의회 학부 졸업"
+      ],
+      "career": [
+        "(전)제8대 양천구의회의원",
+        "(전)양천구시설관리공단 신월센터관장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "827만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100156114/byeonguk/20260514223121598_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100156114/byeonguk/20260514223121683_4.PDF"
+      ],
+      "addr": "서울특별시 양천구 남부순환로80길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100156114/hakruk/20260225131856920_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100156114/gyungruk/20260514223122043_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162576",
+      "name": "정택진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1115/Hb100162576/gicho/thumbnail.100162576.JPEG?ver=2060287",
+      "birth": "19670410",
+      "gender": "남",
+      "age": 59,
+      "job": "양천구의회의원",
+      "edu": [
+        "서울기독대학교 치유상담대학원(치유상담학과) 석사"
+      ],
+      "career": [
+        "(현)국민의힘 양천구의회 원내대표",
+        "(전)국민의힘 서울시당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,765만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,100만원",
+        "체납": "112만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162576/byeonguk/20260514223149485_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162576/byeonguk/20260514223149568_5.PDF"
+      ],
+      "addr": "서울특별시 양천구 지양로14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162576/hakruk/20260420105830597_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1115/Hb100162576/gyungruk/20260514223149919_9.PDF"
+      ]
+    }
+  ]
+}

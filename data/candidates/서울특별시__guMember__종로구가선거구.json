@@ -1,0 +1,123 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "종로구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159165",
+      "name": "여봉무",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100159165/gicho/thumbnail.100159165.JPG?ver=2020536",
+      "birth": "19520319",
+      "gender": "남",
+      "age": 74,
+      "job": "종로구의회의원",
+      "edu": [
+        "한국방송통신대학교 행정학과 재학중"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 자문위원",
+        "(현)제9대 종로구의회 도시복지위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 1,931만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,538만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100159165/byeonguk/20260515091444301_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100159165/byeonguk/20260515091444378_2.PDF"
+      ],
+      "addr": "서울특별시 종로구 옥인길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100159165/hakruk/20260323154745067_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100159165/gyungruk/20260515091651298_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156145",
+      "name": "신기수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100156145/gicho/thumbnail.100156145.JPG?ver=2107147",
+      "birth": "19660114",
+      "gender": "남",
+      "age": 60,
+      "job": "회사원",
+      "edu": [
+        "한국열린사이버대학교 통합치유학과 4학년 재학"
+      ],
+      "career": [
+        "(현)국민의힘 종로구당원협의회 조직부장",
+        "(전)제21대 대통령선거 국민의힘 서울종로구 정당선거사무소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 2,697만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,443만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100156145/byeonguk/20260515093147339_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100156145/byeonguk/20260515093147427_5.PDF"
+      ],
+      "addr": "서울특별시 종로구 통일로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100156145/hakruk/20260511202903594_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100156145/gyungruk/20260515093147756_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162204",
+      "name": "라도균",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1101/Hb100162204/gicho/thumbnail.100162204.JPG?ver=2043422",
+      "birth": "19560817",
+      "gender": "남",
+      "age": 69,
+      "job": "종로구의회의원",
+      "edu": [
+        "한양대학교 환경대학원 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)종로구의회의장",
+        "(전)창신제2동 · 종로5 · 6가동장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 8,960만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,508만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100162204/byeonguk/20260515092636595_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100162204/byeonguk/20260515092636690_2.PDF"
+      ],
+      "addr": "서울특별시 종로구 필운대로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100162204/hakruk/20260410180721334_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1101/Hb100162204/gyungruk/20260515092636962_5.PDF"
+      ]
+    }
+  ]
+}

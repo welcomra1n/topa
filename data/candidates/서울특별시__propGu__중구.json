@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "중구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164069",
+      "name": "강운희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100164069/gicho/thumbnail.100164069.JPG?ver=2110393",
+      "birth": "19740508",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "신경여자실업고등학교 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중구성동구(을)지역위원회 청구동 협의회장",
+        "(전)서울특별시중부교육지원청 학교폭력대책심의윈원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 5,441만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,501만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중구 청구로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100164069/hakruk/20260514133522587_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100164069/gyungruk/20260514133504283_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164207",
+      "name": "오서희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1102/Hb100164207/gicho/thumbnail.100164207.JPG?ver=2111019",
+      "birth": "19821220",
+      "gender": "여",
+      "age": 43,
+      "job": "프리랜서",
+      "edu": [
+        "고려사이버대학교 디자인공학과 졸업"
+      ],
+      "career": [
+        "(전)래미안신당하이베르 제7기 입주자대표회의 회장",
+        "(현)서울중구구립 합창단 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "339만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 중구 퇴계로90길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100164207/hakruk/20260513180450137_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1102/Hb100164207/gyungruk/20260513180522384_1.PDF"
+      ]
+    }
+  ]
+}

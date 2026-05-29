@@ -1,0 +1,162 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동대문구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160010",
+      "name": "김창규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100160010/gicho/thumbnail.100160010.JPG?ver=2020312",
+      "birth": "19630802",
+      "gender": "남",
+      "age": 62,
+      "job": "동대문구의회 의원",
+      "edu": [
+        "한국외국어대학교 정치행정언론대학원 행정학 석사"
+      ],
+      "career": [
+        "(현)동대문구의회 의원",
+        "(전)안규백국회의원 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 1,457만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4,767만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100160010/byeonguk/20260512162402419_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100160010/byeonguk/20260512162402507_6.PDF"
+      ],
+      "addr": "서울특별시 동대문구 신이문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100160010/hakruk/20260324170820880_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100160010/gyungruk/20260512162402844_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155125",
+      "name": "강성학",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100155125/gicho/thumbnail.100155125.JPG?ver=1992937",
+      "birth": "19821008",
+      "gender": "남",
+      "age": 43,
+      "job": "자영업",
+      "edu": [
+        "서울시립대학교 경제학부 졸업"
+      ],
+      "career": [
+        "(현)민주당 동대문(갑) 청년부위원장",
+        "(현)김대중재단 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,783만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,355만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100155125/byeonguk/20260514092852215_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100155125/byeonguk/20260514092852243_5.PDF"
+      ],
+      "addr": "서울특별시 동대문구 외대역동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100155125/hakruk/20260220161958002_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100155125/gyungruk/20260514092852574_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162901",
+      "name": "전범일",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100162901/gicho/thumbnail.100162901.JPG?ver=2076582",
+      "birth": "19640929",
+      "gender": "남",
+      "age": 61,
+      "job": "(사)대한노인회 동대문구지회 사무국장",
+      "edu": [
+        "경북대학교 화학과 졸업"
+      ],
+      "career": [
+        "(전)한화그룹 근무",
+        "(전)제8대 동대문구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 4,820만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "199만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100162901/byeonguk/20260513224819737_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100162901/byeonguk/20260513224819819_5.PDF"
+      ],
+      "addr": "서울특별시 동대문구 한천로58길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100162901/hakruk/20260424152340141_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100162901/gyungruk/20260513224820137_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100153951",
+      "name": "오준석",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1106/Hb100153951/gicho/thumbnail.100153951.JPG?ver=1997143",
+      "birth": "19850228",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 경제학과 졸업"
+      ],
+      "career": [
+        "(현)진보당 동대문구 달빛어린이병원 추진 운동본부장",
+        "(현)진보당 동대문구 지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,517만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "289만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100153951/byeonguk/20260515144414838_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100153951/byeonguk/20260515144414930_4.PDF"
+      ],
+      "addr": "서울특별시 동대문구 이문로12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100153951/hakruk/20260223165535937_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1106/Hb100153951/gyungruk/20260515144415288_8.PDF"
+      ]
+    }
+  ]
+}

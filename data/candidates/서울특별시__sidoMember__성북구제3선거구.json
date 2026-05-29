@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "성북구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162229",
+      "name": "강동길",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100162229/gicho/thumbnail.100162229.JPG?ver=2045273",
+      "birth": "19640821",
+      "gender": "남",
+      "age": 61,
+      "job": "서울시의원",
+      "edu": [
+        "성균관대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현) 서울시의원",
+        "(전) 경복대학교 복지행정학과 산업체겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "30억 6,437만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,549만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162229/byeonguk/20260515114313982_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162229/byeonguk/20260515114314072_7.PDF"
+      ],
+      "addr": "서울특별시 성북구 오패산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162229/hakruk/20260413172316379_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100162229/gyungruk/20260515114314431_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163155",
+      "name": "권민성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1108/Hb100163155/gicho/thumbnail.100163155.JPG?ver=2097821",
+      "birth": "19811028",
+      "gender": "남",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "고려사이버대학교 실용외국어학과 졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 중앙위원회 청년분과 부위원장",
+        "(전) 국민의힘 서울특별시당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,632만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "404만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100163155/byeonguk/20260515114553853_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100163155/byeonguk/20260515114553944_5.PDF"
+      ],
+      "addr": "서울특별시 성북구 정릉로21가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100163155/hakruk/20260429164435766_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1108/Hb100163155/gyungruk/20260515114554203_8.PDF"
+      ]
+    }
+  ]
+}

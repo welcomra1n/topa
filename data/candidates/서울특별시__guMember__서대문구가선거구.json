@@ -1,0 +1,231 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서대문구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156482",
+      "name": "김해숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100156482/gicho/thumbnail.100156482.JPG?ver=2001453",
+      "birth": "19601011",
+      "gender": "여",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 서대문갑 탄소중립위원장",
+        "(전)서대문구의회 구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6,733만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "149만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156482/junkwa/20260226170422553_1.PDF"
+      ],
+      "addr": "서울특별시 서대문구 북아현로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156482/hakruk/20260226170422750_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156482/gyungruk/20260514161137954_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156183",
+      "name": "김선우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100156183/gicho/thumbnail.100156183.JPG?ver=2000062",
+      "birth": "20011110",
+      "gender": "여",
+      "age": 24,
+      "job": "정당인",
+      "edu": [
+        "숙명여자대학교 정치외교학과 휴학"
+      ],
+      "career": [
+        "(현)더불어민주당 부대변인",
+        "(현)더불어민주당 전국대학생위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,105만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,000원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 이화여대1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156183/hakruk/20260225150352933_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156183/gyungruk/20260514120256522_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161142",
+      "name": "이진삼",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100161142/gicho/thumbnail.100161142.JPG?ver=2030158",
+      "birth": "19600211",
+      "gender": "남",
+      "age": 66,
+      "job": "서대문구의회의원",
+      "edu": [
+        "사이버한국외국어대학교 지방행정·의회학부 졸업"
+      ],
+      "career": [
+        "(현)서대문구의회 재정건설위원장",
+        "(전)북아현동 주민자치위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,676만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "281만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161142/byeonguk/20260514144657878_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161142/byeonguk/20260514144657969_5.PDF"
+      ],
+      "addr": "서울특별시 서대문구 북아현로22길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161142/hakruk/20260330170234520_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100161142/gyungruk/20260514144658248_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100155261",
+      "name": "김성우",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100155261/gicho/thumbnail.100155261.JPG?ver=1993687",
+      "birth": "19850611",
+      "gender": "남",
+      "age": 40,
+      "job": "공인중개사",
+      "edu": [
+        "연세대학교 중어중문학, 정치외교학(복수전공) 졸업"
+      ],
+      "career": [
+        "(현) 우리부동산(북아현동) 공인중개사",
+        "(전) 스카이에듀, 비타에듀, 파고다어학원 영어 강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 3,420만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,083만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100155261/byeonguk/20260511103225185_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100155261/byeonguk/20260511103225274_5.PDF"
+      ],
+      "addr": "서울특별시 서대문구 북아현로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100155261/hakruk/20260220173138282_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100155261/gyungruk/20260511103225534_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156761",
+      "name": "이민지",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100156761/gicho/thumbnail.100156761.JPG?ver=2165276",
+      "birth": "20001220",
+      "gender": "여",
+      "age": 25,
+      "job": "정당인",
+      "edu": [
+        "한국외국어대학교 사회과학대학 언론·정보전공 휴학"
+      ],
+      "career": [
+        "(전) 대통령직속 국가교육위원회 위원",
+        "(전) 한국외국어대학교 총학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "737만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "서울특별시 서대문구 북아현로18길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156761/hakruk/20260303112911396_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100156761/gyungruk/20260514133350630_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100160327",
+      "name": "이호석",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1113/Hb100160327/gicho/thumbnail.100160327.JPG?ver=2022771",
+      "birth": "19910330",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "신진과학기술고등학교 졸업"
+      ],
+      "career": [
+        "(전)전국자동차노동조합연맹 인천지역본부 인천교통공사지부 사무장 겸 총무",
+        "(현)자유와혁신당 서울 은평(을) 당협위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,369만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160327/byeonguk/20260512161324165_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160327/byeonguk/20260512161324259_4.PDF"
+      ],
+      "addr": "서울특별시 서대문구 연대동문길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160327/hakruk/20260324142835749_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1113/Hb100160327/gyungruk/20260512161324534_8.PDF"
+      ]
+    }
+  ]
+}

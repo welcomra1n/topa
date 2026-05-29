@@ -1,0 +1,165 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "송파구사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162869",
+      "name": "정동배",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100162869/gicho/thumbnail.100162869.JPG?ver=2097978",
+      "birth": "19680401",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "경기대학교 대학원 법학과 졸업(법학석사)"
+      ],
+      "career": [
+        "(전)국회의원 남인순의원실 선임비서관",
+        "(현)호원대학교 초빙교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 4,950만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "33만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100162869/junkwa/20260429155449995_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100162869/byeonguk/20260513201206995_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100162869/byeonguk/20260513201207086_5.PDF"
+      ],
+      "addr": "서울특별시 송파구 성내천로47길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100162869/hakruk/20260429155450090_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100162869/gyungruk/20260513201207357_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165431",
+      "name": "박인섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100165431/gicho/thumbnail.100165431.JPG?ver=2120536",
+      "birth": "19540924",
+      "gender": "남",
+      "age": 71,
+      "job": "한국교통안전공단 비상임이사",
+      "edu": [
+        "한양대학교 지방자치대학원 지방행정전공 졸업(지방자치학 석사)"
+      ],
+      "career": [
+        "(전)서울특별시청.송파구청 공무원 25년 근무",
+        "(전)송파구의회 부의장.도시건설위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 675만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 6,562만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100165431/byeonguk/20260514205324021_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100165431/byeonguk/20260514205324107_2.PDF"
+      ],
+      "addr": "서울특별시 송파구 동남로23나길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100165431/hakruk/20260514205324446_6.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100165431/gyungruk/20260514205324525_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163503",
+      "name": "이명섭",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100163503/gicho/thumbnail.100163503.JPEG?ver=2102342",
+      "birth": "19750706",
+      "gender": "남",
+      "age": 50,
+      "job": "정보 보안 강사",
+      "edu": [
+        "군산동고등학교 졸업"
+      ],
+      "career": [
+        "(전)국가 정보원 직원",
+        "(현)삼성전자 정보 보안 강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,500만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,034만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163503/byeonguk/20260515173359525_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163503/byeonguk/20260515173359608_4.PDF"
+      ],
+      "addr": "서울특별시 송파구 거마로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163503/hakruk/20260506163826100_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163503/gyungruk/20260515173359956_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163648",
+      "name": "이하식",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg1124/Hb100163648/gicho/thumbnail.100163648.JPG?ver=2104304",
+      "birth": "19590422",
+      "gender": "남",
+      "age": 67,
+      "job": "송파구의회의원",
+      "edu": [
+        "사상국민학교(현,사상초등학교) 졸업"
+      ],
+      "career": [
+        "(현)제9대 송파구의회 의원",
+        "(전)제9대 송파구의회 전반기 도시건설위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 349만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,875만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163648/byeonguk/20260515104102350_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163648/byeonguk/20260515104102383_2.PDF"
+      ],
+      "addr": "서울특별시 송파구 성내천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163648/hakruk/20260508145823069_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg1124/Hb100163648/gyungruk/20260515101805487_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161549",
+      "name": "전재운",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100161549/gicho/thumbnail.100161549.JPG?ver=2035120",
+      "birth": "19710802",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "인천대학교 정책대학원 일반행정학과 석사과정 제적(2022년3월2일~2023년9월1일)"
+      ],
+      "career": [
+        "(전)인천광역시 서구의회의원",
+        "(전)인천광역시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "2억 8,116만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "271만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161549/junkwa/20260403104106217_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161549/byeonguk/20260515154703274_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161549/byeonguk/20260515154703354_5.PDF"
+      ],
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161549/hakruk/20260403104106292_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100161549/gyungruk/20260515154703657_8.PDF"
+      ],
+      "addr": "인천광역시 서구 서곶로369번길"
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160969",
+      "name": "정성미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2813/Hb100160969/gicho/thumbnail.100160969.JPG?ver=2028967",
+      "birth": "19690524",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 교육학과 졸업"
+      ],
+      "career": [
+        "(현)검암경서동 주민자치회 회장",
+        "(현)인천광역시 주민참여예산위원회 기획행정분과위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,023만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "319만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100160969/hakruk/20260327171734879_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2813/Hb100160969/gyungruk/20260515154303220_10.PDF"
+      ],
+      "addr": "인천광역시 서구 승학로402번길"
+    }
+  ]
+}
