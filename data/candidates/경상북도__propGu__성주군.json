@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "성주군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165007",
+      "name": "유정자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4716/Hb100165007/gicho/thumbnail.100165007.JPG?ver=2116885",
+      "birth": "19700113",
+      "gender": "여",
+      "age": 56,
+      "job": "(주)식원 대표이사",
+      "edu": [
+        "대구과학대학교 3D실용주얼리창업과 재학"
+      ],
+      "career": [
+        "(전)국제로타리 3700 지구 성주참외로타리클럽 회장",
+        "(현)국민의힘 고령성주칠곡당원협의회 성주군여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,540만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,726만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 성주군 성주읍 성주로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100165007/hakruk/20260514162309420_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100165007/gyungruk/20260514162309522_8.PDF"
+      ]
+    }
+  ]
+}

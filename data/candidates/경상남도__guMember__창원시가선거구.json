@@ -1,0 +1,203 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "창원시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155522",
+      "name": "권순재",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100155522/gicho/thumbnail.100155522.JPG?ver=2001274",
+      "birth": "19810316",
+      "gender": "남",
+      "age": 45,
+      "job": "돈엔터테인먼트 대표",
+      "edu": [
+        "국립창원대학교 대학원 문화융합기술협동과정 석사과정 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 경남도당 부위원장",
+        "(현)더불어민주당 창원시 의창구 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,112만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "109만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100155522/byeonguk/20260512165940433_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100155522/byeonguk/20260512165940467_2.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 북면 감계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100155522/hakruk/20260223165618567_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100155522/gyungruk/20260512170041465_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156270",
+      "name": "장소영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100156270/gicho/thumbnail.100156270.JPG?ver=2000385",
+      "birth": "19730520",
+      "gender": "여",
+      "age": 53,
+      "job": "장스디자인 대표",
+      "edu": [
+        "동아대학교 언론홍보대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(전)퓨전디자인학원 대표",
+        "(현)더불어민주당 창원시의창구지역위 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,237만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "136만원",
+        "체납": "35만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 의창구 대산면 유등로359번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100156270/hakruk/20260225173827179_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100156270/gyungruk/20260514103125731_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161228",
+      "name": "김우진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100161228/gicho/thumbnail.100161228.JPG?ver=2031158",
+      "birth": "19641023",
+      "gender": "남",
+      "age": 61,
+      "job": "창원시의회의원",
+      "edu": [
+        "동아대학교 경영학 학사"
+      ],
+      "career": [
+        "(현)창원시의회 국민의힘 원내대표",
+        "(전)창원시 축구협회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,413만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "926만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100161228/byeonguk/20260513145618720_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100161228/byeonguk/20260513145618820_6.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 동읍 용정길46번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100161228/hakruk/20260331160803326_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100161228/gyungruk/20260513145619216_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163555",
+      "name": "이무식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100163555/gicho/thumbnail.100163555.JPG?ver=2102545",
+      "birth": "19620302",
+      "gender": "남",
+      "age": 64,
+      "job": "자영업",
+      "edu": [
+        "경남대학교 공과대학 화학공학 학사"
+      ],
+      "career": [
+        "(전)바르게살기운동 창원시의창구협의회장",
+        "(전)북면이장협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 1,287만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,765만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100163555/junkwa/20260506182112274_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100163555/byeonguk/20260513113848808_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100163555/byeonguk/20260513113848861_2.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 북면 백월로277번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100163555/hakruk/20260506182112346_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100163555/gyungruk/20260513114000565_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154729",
+      "name": "김지현",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100154729/gicho/thumbnail.100154729.JPG?ver=1991853",
+      "birth": "19861019",
+      "gender": "남",
+      "age": 39,
+      "job": "정치인",
+      "edu": [
+        "창원대학교 사회학과 졸업"
+      ],
+      "career": [
+        "(현) 국회의원 정혜경 사무소 사무장",
+        "(전) 창원청년비전센터 센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "94만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154729/junkwa/20260220154527626_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154729/byeonguk/20260513094711268_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154729/byeonguk/20260513094711319_4.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 북면 감계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154729/hakruk/20260220154527878_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154729/gyungruk/20260513094711580_7.PDF"
+      ]
+    }
+  ]
+}

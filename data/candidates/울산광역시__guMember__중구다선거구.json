@@ -1,0 +1,231 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153834",
+      "name": "김시현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100153834/gicho/thumbnail.100153834.JPG?ver=2112467",
+      "birth": "19890930",
+      "gender": "여",
+      "age": 36,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 경찰사법대학원 경찰학 석사 졸업"
+      ],
+      "career": [
+        "(전)7대 울산시의원 비례대표",
+        "(전)더불어민주당 울산시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,608만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "159만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 종가5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100153834/hakruk/20260220172412574_4.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100153834/gyungruk/20260513091523642_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155461",
+      "name": "김수정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100155461/gicho/thumbnail.100155461.JPEG?ver=1997050",
+      "birth": "19690904",
+      "gender": "여",
+      "age": 56,
+      "job": "무직",
+      "edu": [
+        "울산과학대학교 사회복지상담학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당중구여성위원장",
+        "(현)더불어민주당 울산시당 여성위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 9,460만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,364만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 다운5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100155461/hakruk/20260223110904331_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100155461/gyungruk/20260513092331296_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158697",
+      "name": "홍영진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100158697/gicho/thumbnail.100158697.JPG?ver=2014334",
+      "birth": "19720201",
+      "gender": "여",
+      "age": 54,
+      "job": "울산광역시중구의회의원",
+      "edu": [
+        "부산대학교대학원 예술문화와영상매체협동과정 석사수료"
+      ],
+      "career": [
+        "(현)울산광역시중구의회의원",
+        "(전)경상일보 문화부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 3,126만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,598만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 종가2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100158697/hakruk/20260318135609856_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100158697/gyungruk/20260513093149325_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100158697/gyungruk/20260513093149412_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161254",
+      "name": "박경흠",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100161254/gicho/thumbnail.100161254.JPG?ver=2031733",
+      "birth": "19760524",
+      "gender": "남",
+      "age": 50,
+      "job": "중구의원",
+      "edu": [
+        "울산대학교 인문대학 문학사(철학)"
+      ],
+      "career": [
+        "(전)울산중구의회 의회운영위원장",
+        "(현)울산중구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 2,299만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "285만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161254/junkwa/20260331154504829_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161254/byeonguk/20260513093937712_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161254/byeonguk/20260513093937812_5.PDF"
+      ],
+      "addr": "울산광역시 중구 난곡13길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161254/hakruk/20260331154504931_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161254/gyungruk/20260513093938182_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160649",
+      "name": "문기호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100160649/gicho/thumbnail.100160649.JPG?ver=2026272",
+      "birth": "19741004",
+      "gender": "남",
+      "age": 51,
+      "job": "중구의회의원",
+      "edu": [
+        "울산대학교 산업대학원 체육학석사"
+      ],
+      "career": [
+        "(현)중구의회 의원",
+        "(전)태화동 주민자치회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 6,570만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,317만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100160649/junkwa/20260325171921230_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100160649/byeonguk/20260513093714353_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100160649/byeonguk/20260513093714443_6.PDF"
+      ],
+      "addr": "울산광역시 중구 신기2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100160649/hakruk/20260325171930364_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100160649/gyungruk/20260513093714802_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154197",
+      "name": "황미래",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100154197/gicho/thumbnail.100154197.JPG?ver=1991626",
+      "birth": "19930309",
+      "gender": "여",
+      "age": 33,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 사회과학대학 사회과학부 법학사(법학)"
+      ],
+      "career": [
+        "(현)진보당 중구지역위원회 청년위원장",
+        "(현)시내버스 개편반대 중구 집행위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,017만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 신기1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100154197/hakruk/20260220172440454_4.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100154197/gyungruk/20260513094157543_7.PDF"
+      ]
+    }
+  ]
+}

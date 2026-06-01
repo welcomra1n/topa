@@ -1,0 +1,174 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "공주시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154978",
+      "name": "김명환",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19661220",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "충남도립대학교 자치행정학과(전공심화) 졸업"
+      ],
+      "career": [
+        "(전)국회의원 박수현의원 비서관",
+        "(현)신관초등학교 총동문회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 번영1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100154978/hakruk/20260220200332706_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100154978/gyungruk/20260514180915363_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157275",
+      "name": "조휘제",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19880509",
+      "gender": "남",
+      "age": 38,
+      "job": "농·축산업",
+      "edu": [
+        "공주대학교(현 국립공주대학교) 동물자원학과 대학원 수료"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)더불어민주당 공주지역위원회 청년국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 의당면 아래태실길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100157275/hakruk/20260305164923137_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100157275/gyungruk/20260515133012084_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155340",
+      "name": "오재원",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19841206",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "목원대학교 금융보험부동산학과 졸업"
+      ],
+      "career": [
+        "(현)공주시 학교운영위원장 협의회장",
+        "(현)국민의힘 충남도당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 신금1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100155340/hakruk/20260220200623585_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100155340/gyungruk/20260514161347343_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157936",
+      "name": "이범수",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19650608",
+      "gender": "남",
+      "age": 60,
+      "job": "공주시의회의원",
+      "edu": [
+        "공주대학교사범대학부설고등학교 졸업"
+      ],
+      "career": [
+        "(전)공주시학교운영위원장협의회 회장",
+        "(현)공주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 무령로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100157936/hakruk/20260311171530065_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100157936/gyungruk/20260514163949018_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163189",
+      "name": "고광철",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19580724",
+      "gender": "남",
+      "age": 67,
+      "job": "충청남도의회의원",
+      "edu": [
+        "공주대학교 경영행정대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)제6대 전 · 후반기 공주시의회의장",
+        "(현)충청남도의회 건설소방위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 공주대학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100163189/hakruk/20260429172541467_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100163189/gyungruk/20260514165141065_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100154574",
+      "name": "임종섭",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19680420",
+      "gender": "남",
+      "age": 58,
+      "job": "주식회사 가원 대표",
+      "edu": [
+        "공주대학교(현 국립공주대학교)경영대학원 경영학전공 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)대한전문건설협회 세종시·충청남도회 공주시운영위원장",
+        "(현)공주시강북발전협의회 수석부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 신금2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100154574/hakruk/20260403141717927_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100154574/gyungruk/20260514153944219_1.PDF"
+      ]
+    }
+  ]
+}

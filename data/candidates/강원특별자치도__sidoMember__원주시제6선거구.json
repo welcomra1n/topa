@@ -1,0 +1,111 @@
+{
+  "electionType": "시·도의원",
+  "district": "원주시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155531",
+      "name": "신재섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100155531/gicho/thumbnail.100155531.JPG?ver=1996519",
+      "birth": "19650906",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 정경·창업대학원 정치학전공 석사과정(4학기 휴학만료제적)"
+      ],
+      "career": [
+        "(전)제6,7,8대 원주시의원",
+        "(전)제8대 원주시의장(전반기)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 4,655만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "486만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 번재길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155531/hakruk/20260422175650376_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155531/gyungruk/20260514220734133_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100153953",
+      "name": "하석균",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100153953/gicho/thumbnail.100153953.JPG?ver=1990279",
+      "birth": "19620815",
+      "gender": "남",
+      "age": 63,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "연세대학교 정경·창업대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)원주시의회 의원",
+        "(현)강원특별자치도의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "24억 1,519만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,545만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 서원대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100153953/hakruk/20260422175401837_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100153953/gyungruk/20260514220835866_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162000",
+      "name": "함경호",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100162000/gicho/thumbnail.100162000.JPG?ver=2039787",
+      "birth": "19590525",
+      "gender": "남",
+      "age": 67,
+      "job": "원주 신협 이사",
+      "edu": [
+        "대성고등학교 졸업"
+      ],
+      "career": [
+        "(전)원주 대안학교 교감",
+        "(현)원주 신협 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 144만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,908만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 행구로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100162000/hakruk/20260422175829235_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100162000/gyungruk/20260514220919129_9.PDF"
+      ]
+    }
+  ]
+}

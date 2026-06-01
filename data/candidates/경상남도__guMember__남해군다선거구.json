@@ -1,0 +1,129 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남해군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161238",
+      "name": "최경진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4816/Hb100161238/gicho/thumbnail.100161238.JPG?ver=2031310",
+      "birth": "19640315",
+      "gender": "남",
+      "age": 62,
+      "job": "농업",
+      "edu": [
+        "한국방송통신대학교 농학과 졸업"
+      ],
+      "career": [
+        "(현)농어촌기본소득남해군추진연대 상임대표",
+        "(전)한국후계농업경영인남해군연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,375만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,235만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100161238/byeonguk/20260514172730806_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100161238/byeonguk/20260514172730915_6.PDF"
+      ],
+      "addr": "경상남도 남해군 남면 남서대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100161238/hakruk/20260331163621699_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100161238/gyungruk/20260514172731255_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163441",
+      "name": "박종식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4816/Hb100163441/gicho/thumbnail.100163441.JPG?ver=2101009",
+      "birth": "19621003",
+      "gender": "남",
+      "age": 63,
+      "job": "남해군의회의원",
+      "edu": [
+        "경남공업전문대학(현 경남정보대학교) 토목과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘남해군당원협의회 연락소장",
+        "(현)남해군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,241만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100163441/junkwa/20260504174455566_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100163441/byeonguk/20260514165649101_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100163441/byeonguk/20260514165649217_6.PDF"
+      ],
+      "addr": "경상남도 남해군 이동면 무림로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100163441/hakruk/20260504174455615_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100163441/gyungruk/20260514165649566_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162695",
+      "name": "박종길",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4816/Hb100162695/gicho/thumbnail.100162695.JPEG?ver=2066072",
+      "birth": "19590917",
+      "gender": "남",
+      "age": 66,
+      "job": "남해군의회의원",
+      "edu": [
+        "경남도립남해대학 비즈니스사무과 졸업"
+      ],
+      "career": [
+        "(전)남해군의회의원(7대, 8대) ",
+        "(현)남해군의회의원(9대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 9,517만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,991만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100162695/junkwa/20260421160548294_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100162695/byeonguk/20260514151600097_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100162695/byeonguk/20260514151600174_5.PDF"
+      ],
+      "addr": "경상남도 남해군 상주면 남해대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100162695/hakruk/20260421160548408_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100162695/gyungruk/20260514151600503_9.PDF"
+      ]
+    }
+  ]
+}

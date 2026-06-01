@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "제천시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156666",
+      "name": "김영중",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19610111",
+      "gender": "남",
+      "age": 65,
+      "job": "주식회사케이드론 대표",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)제천시공공기관유치 범시민 추진위원회 홍보 미디어 부위원장",
+        "(현)제천시 체육회 용두동 체육회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 용두대로15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100156666/hakruk/20260303132035062_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100156666/gyungruk/20260514181014629_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155584",
+      "name": "원승희",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19670420",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "국가평생교육진흥원 행정학사(사회복지학전공)"
+      ],
+      "career": [
+        "(현) 제천시사회복지협의회 이사",
+        "(전) 제천발전 시민모임 의림포럼 사무처장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 하소로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100155584/hakruk/20260223163246258_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100155584/gyungruk/20260514190359858_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155834",
+      "name": "김성휘",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19810129",
+      "gender": "남",
+      "age": 45,
+      "job": "닥스제천점 대표",
+      "edu": [
+        "청주대학교 호텔경영학과 졸업"
+      ],
+      "career": [
+        "(전) 제천청년회의소 회장",
+        "(현) 민주평화통일자문회의 제천시협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 용두대로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100155834/hakruk/20260223193828814_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100155834/gyungruk/20260514180702698_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서산시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155005",
+      "name": "김혜림",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19951101",
+      "gender": "여",
+      "age": 30,
+      "job": "정당인",
+      "edu": [
+        "캐나다 밴쿠버 브리티시 컬럼비아 대학교(UBC) 졸업(미술학사)(2015.9~2020.5)"
+      ],
+      "career": [
+        "(전) 더불어민주당 정책위원회 부의장",
+        "(현) 더불어민주당 충남도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 예천5로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100155005/hakruk/20260220154903169_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100155005/gyungruk/20260512132701631_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154914",
+      "name": "조병완",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19650313",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "천안공업전문대학 전자계산과 졸업(현 국립공주대학교)"
+      ],
+      "career": [
+        "(전) 국제라이온스협회 동서산라이온스클럽회장",
+        "(전) 서산시 석남동 체육회회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 문화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100154914/hakruk/20260220145730174_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100154914/gyungruk/20260513194738183_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162202",
+      "name": "안원기",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19610510",
+      "gender": "남",
+      "age": 65,
+      "job": "서산시의회의원",
+      "edu": [
+        "공주대학교(현, 국립공주대학교) 산업과학대학원 작물과학전공(농학석사)"
+      ],
+      "career": [
+        "(전)서산시의회의원(제8대)",
+        "(현)서산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 동서1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100162202/hakruk/20260410173431148_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100162202/gyungruk/20260514165947716_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155105",
+      "name": "김정이",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19740510",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "성신여자대학교 사회과학대학 법학과 졸업"
+      ],
+      "career": [
+        "(현) 진보당 서산시/태안군 지역위원장",
+        "(전) 윤석열 퇴진 서산/태안 시민행동 공동대표 겸 집행위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 예천5로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100155105/hakruk/20260220161320302_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100155105/gyungruk/20260513173926908_9.PDF"
+      ]
+    }
+  ]
+}

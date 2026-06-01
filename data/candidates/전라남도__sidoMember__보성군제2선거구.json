@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "보성군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155068",
+      "name": "강경윤",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4613/Hb100155068/gicho/thumbnail.100155068.JPG?ver=1992827",
+      "birth": "19661012",
+      "gender": "남",
+      "age": 59,
+      "job": "농업인",
+      "edu": [
+        "전남과학대학(현 전남과학대학교) 화훼원예과 졸업"
+      ],
+      "career": [
+        "(현)사)한국후계농업경영인보성군지부 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "59억 8,170만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,101만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100155068/byeonguk/20260513144917093_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100155068/byeonguk/20260513144917203_8.PDF"
+      ],
+      "addr": "전라남도 보성군 벌교읍 태백산맥길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100155068/hakruk/20260220161211534_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100155068/gyungruk/20260513144917646_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162732",
+      "name": "한순철",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4613/Hb100162732/gicho/thumbnail.100162732.JPEG?ver=2069068",
+      "birth": "19660103",
+      "gender": "남",
+      "age": 60,
+      "job": "한가축인공수정소 대표",
+      "edu": [
+        "순천대학교 농과대학 축산학과 졸업"
+      ],
+      "career": [
+        "(현)한가축인공수정소 대표 ",
+        "(현)육장갈비 운영"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 860만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,865만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100162732/byeonguk/20260513201910388_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100162732/byeonguk/20260513201910500_2.PDF"
+      ],
+      "addr": "전라남도 보성군 벌교읍 조정래길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100162732/hakruk/20260422130504477_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100162732/gyungruk/20260513201910850_6.PDF"
+      ]
+    }
+  ]
+}

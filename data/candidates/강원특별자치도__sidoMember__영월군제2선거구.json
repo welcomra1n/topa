@@ -1,0 +1,111 @@
+{
+  "electionType": "시·도의원",
+  "district": "영월군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153919",
+      "name": "유영일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5214/Hb100153919/gicho/thumbnail.100153919.JPEG?ver=1990256",
+      "birth": "19731017",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "명지대학교 교육대학원 졸업 (교육학 석사)"
+      ],
+      "career": [
+        "(전) 파주여자중.고등학교 수학교사",
+        "(전) 주식회사 COMfurni 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 283만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,020만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 영월군 무릉도원면 도안지길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100153919/hakruk/20260220144457713_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100153919/gyungruk/20260514210051751_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158024",
+      "name": "김학조",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5214/Hb100158024/gicho/thumbnail.100158024.JPG?ver=2010770",
+      "birth": "19690817",
+      "gender": "남",
+      "age": 56,
+      "job": "강원대학교 경영회계학부 교원(강사)",
+      "edu": [
+        "강원대학교 일반대학원 경영학 박사"
+      ],
+      "career": [
+        "(전) 영월군도시재생지원센터 센터장",
+        "(전) 대통령직속 국가균형발전 규제혁신 전문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "1억 9,730만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,499만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 영월군 북면 봉래산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100158024/hakruk/20260312154753351_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100158024/gyungruk/20260514210152792_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162814",
+      "name": "윤길로",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5214/Hb100162814/gicho/thumbnail.100162814.JPG?ver=2073550",
+      "birth": "19630328",
+      "gender": "남",
+      "age": 63,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "세경대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)영월군의회의원(7대, 8대)",
+        "(전)영월군의회 8대 전반기의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,268만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "560만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 영월군 주천면 송학주천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100162814/hakruk/20260423175115640_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100162814/gyungruk/20260514210759932_7.PDF"
+      ]
+    }
+  ]
+}

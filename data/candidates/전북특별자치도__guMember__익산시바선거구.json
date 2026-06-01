@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "익산시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154841",
+      "name": "김선남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100154841/gicho/thumbnail.100154841.JPG?ver=1992014",
+      "birth": "19750715",
+      "gender": "남",
+      "age": 50,
+      "job": "자영업",
+      "edu": [
+        "원광대학교 대학원 사회복지학과 석사과정 3학기 재학중"
+      ],
+      "career": [
+        "(현)삼성동 주민자치회장",
+        "(현)민주당 전북특별자치도당 사회복지특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,532만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "368만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154841/byeonguk/20260514214218821_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154841/byeonguk/20260514214218930_4.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 무왕로19길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154841/hakruk/20260220143206985_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154841/gyungruk/20260514214219328_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158410",
+      "name": "정영미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100158410/gicho/thumbnail.100158410.JPG?ver=2012700",
+      "birth": "19640517",
+      "gender": "여",
+      "age": 62,
+      "job": "전북특별자치도 익산시의회의원",
+      "edu": [
+        "원광보건대학교 사회복지과(야) 졸업"
+      ],
+      "career": [
+        "(현)전북특별자치도 익산시의회의원",
+        "(현)한국걸스카우트연맹 전북연맹 연맹장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,473만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,151만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 무왕로25길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158410/hakruk/20260316154056547_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158410/gyungruk/20260514214923587_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155426",
+      "name": "이충열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100155426/gicho/thumbnail.100155426.JPG?ver=1995698",
+      "birth": "19781123",
+      "gender": "남",
+      "age": 47,
+      "job": "개념원리수학전문학원 원장",
+      "edu": [
+        "원광대학교 교육대학원졸업(수학교육전공, 교육학 석사)"
+      ],
+      "career": [
+        "(전)농협 근무",
+        "(현)더불어민주당 익산시을 교육연수위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,091만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,886만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155426/byeonguk/20260514214435028_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155426/byeonguk/20260514214435108_5.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 동서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155426/hakruk/20260223103335119_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155426/gyungruk/20260514214435528_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156452",
+      "name": "손문선",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100156452/gicho/thumbnail.100156452.JPG?ver=2001309",
+      "birth": "19671226",
+      "gender": "남",
+      "age": 58,
+      "job": "시민단체 대표",
+      "edu": [
+        "전북대학교 회계학과 졸업"
+      ],
+      "career": [
+        "(전)익산시의회 제4·5·6대 의원",
+        "(전)익산시 환경정책위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 3,237만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "113만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100156452/junkwa/20260226160938130_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100156452/byeonguk/20260514215159340_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100156452/byeonguk/20260514215159451_4.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 무왕로22길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100156452/hakruk/20260226160938248_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100156452/gyungruk/20260514215159682_7.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "electionType": "시·도의원",
+  "district": "군위군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163560",
+      "name": "정유석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2709/Hb100163560/gicho/thumbnail.100163560.JPG?ver=2102676",
+      "birth": "19650301",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업(참조은친환경)",
+      "edu": [
+        "경북대학교 농업생명융합대학원 졸업(농학석사)"
+      ],
+      "career": [
+        "(전)군위군 통합신공항추진위원회 대구편입추진단장",
+        "(현)대구지방가정법원의성지원 군위조정위원회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 4,887만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,916만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163560/byeonguk/20260513171230901_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163560/byeonguk/20260513171231004_5.PDF"
+      ],
+      "addr": "대구광역시 군위군 군위읍 중앙길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163560/hakruk/20260506181007981_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163560/gyungruk/20260513171231356_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164450",
+      "name": "박창석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2709/Hb100164450/gicho/thumbnail.100164450.JPG?ver=2112273",
+      "birth": "19651222",
+      "gender": "남",
+      "age": 60,
+      "job": "대구광역시의원",
+      "edu": [
+        "경북대학교 대학원 관광학과 수료"
+      ],
+      "career": [
+        "(현)대구광역시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "7건",
+        "재산": "15억 3,685만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,268만원",
+        "체납": "287만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100164450/junkwa/20260513212300478_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100164450/byeonguk/20260513212300096_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100164450/byeonguk/20260513212300172_5.PDF"
+      ],
+      "addr": "대구광역시 군위군 의흥면 원산금양길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100164450/hakruk/20260513212300544_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100164450/gyungruk/20260513212300642_10.PDF"
+      ]
+    }
+  ]
+}

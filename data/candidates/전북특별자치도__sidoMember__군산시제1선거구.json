@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "군산시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162312",
+      "name": "강태창",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19570102",
+      "gender": "남",
+      "age": 69,
+      "job": "전북특별자치도의회의원",
+      "edu": [
+        "한국방송통신대학교대학원 행정학과 재학(석사과정)"
+      ],
+      "career": [
+        "(전)제6대 군산시의회 의장(후반기)",
+        "(현)전북특별자치도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 회현면 회현초교1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100162312/hakruk/20260414131837269_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100162312/gyungruk/20260514205517569_14.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100159065",
+      "name": "나기학",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19620218",
+      "gender": "남",
+      "age": 64,
+      "job": "건설업",
+      "edu": [
+        "호원대학교대학원 경영학과 재학"
+      ],
+      "career": [
+        "(전)제11대 전라북도의회의원",
+        "(전)성은종합건설 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 동아로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100159065/hakruk/20260325173518631_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100159065/gyungruk/20260515175048527_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161545",
+      "name": "고명석",
+      "party": "기본소득당",
+      "photo": "",
+      "birth": "19621229",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 대학원 교육학과 졸업(교육학박사)"
+      ],
+      "career": [
+        "(현)기본소득당 군산시지역위원장",
+        "(현)고려대학교 창업경영대학원 원우회장(제39대)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 칠성5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100161545/hakruk/20260403161109978_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100161545/gyungruk/20260514205822704_9.PDF"
+      ]
+    }
+  ]
+}

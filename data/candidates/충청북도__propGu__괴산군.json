@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "괴산군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164448",
+      "name": "박수연",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19730408",
+      "gender": "여",
+      "age": 53,
+      "job": "간호조무사",
+      "edu": [
+        "주성대학(현 충북보건과학대학교) 청소년문화복지과 졸업"
+      ],
+      "career": [
+        "(현)조내과의원 실장",
+        "(현)더불어민주당 충북도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 감물면 광전5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100164448/hakruk/20260515093220236_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100164448/gyungruk/20260515093220314_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164461",
+      "name": "김영희",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19771209",
+      "gender": "여",
+      "age": 48,
+      "job": "농업",
+      "edu": [
+        "충북보건과학대학교 창업경영과 졸업"
+      ],
+      "career": [
+        "(전)사리면 용암마을 이장",
+        "(현)(사)한국여성농업인 괴산군연합회 수석부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 사리면 노송길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100164461/hakruk/20260514204702556_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100164461/gyungruk/20260514204702637_13.PDF"
+      ]
+    }
+  ]
+}

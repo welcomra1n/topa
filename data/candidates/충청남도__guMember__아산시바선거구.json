@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "아산시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159292",
+      "name": "전준범",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19850123",
+      "gender": "남",
+      "age": 41,
+      "job": "이브이드림 주식회사 대표이사",
+      "edu": [
+        "대전대학교 경영대학 무역통상학과 졸업(경영학사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 충남도당 청소년교육 특별위원회 공동위원장",
+        "(전) 아산시 음봉면 동암3리 이장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 음봉면 음봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100159292/hakruk/20260320164501277_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100159292/gyungruk/20260514184326929_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155119",
+      "name": "홍순철",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19591204",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "아산고등학교 졸업"
+      ],
+      "career": [
+        "(현) 아산시의회 의원",
+        "(현) 아산시의회 국민의힘 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 둔포면 아산밸리남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100155119/hakruk/20260220165407619_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100155119/gyungruk/20260514183737446_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158270",
+      "name": "윤예숙",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19660319",
+      "gender": "여",
+      "age": 60,
+      "job": "유원대학교 협력교수",
+      "edu": [
+        "나사렛대학교 일반대학원 졸업(재활학박사)"
+      ],
+      "career": [
+        "(현)유원대학교 협력교수",
+        "(현)국민의힘 충남도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 음봉면 음봉로681번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158270/hakruk/20260313180943626_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158270/gyungruk/20260514115344230_7.PDF"
+      ]
+    }
+  ]
+}

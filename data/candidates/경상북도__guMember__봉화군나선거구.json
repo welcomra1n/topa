@@ -1,0 +1,88 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "봉화군나선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100160206",
+      "name": "이양재",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4723/Hb100160206/gicho/thumbnail.100160206.JPG?ver=2021353",
+      "birth": "19630115",
+      "gender": "남",
+      "age": 63,
+      "job": "농업",
+      "edu": [
+        "영남대학교 경제금융전공 4년 제적(2024.03.-2026.02)"
+      ],
+      "career": [
+        "(전)봉성면장",
+        "(현)봉성면 사과발전협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 4,607만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 3만원",
+        "체납": "13만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100160206/byeonguk/20260514101432492_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100160206/byeonguk/20260514101432547_5.PDF"
+      ],
+      "addr": "경상북도 봉화군 봉성면 창평본마길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100160206/hakruk/20260514101433015_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100160206/gyungruk/20260514101433106_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163505",
+      "name": "금동윤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4723/Hb100163505/gicho/thumbnail.100163505.JPG?ver=2102087",
+      "birth": "19681121",
+      "gender": "남",
+      "age": 57,
+      "job": "봉화군의회의원",
+      "edu": [
+        "원주중학교부설방송통신중학교 졸업"
+      ],
+      "career": [
+        "(전)청량산 비나리마을 영농조합 대표이사",
+        "(현)봉화군의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 5,670만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,618만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100163505/junkwa/20260514135015857_10.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100163505/byeonguk/20260514135015450_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100163505/byeonguk/20260514135015505_6.PDF"
+      ],
+      "addr": "경상북도 봉화군 명호면 만리산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100163505/hakruk/20260514135015968_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100163505/gyungruk/20260514135016086_12.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100163505/gyungruk/20260514135016128_13.PDF"
+      ]
+    }
+  ]
+}

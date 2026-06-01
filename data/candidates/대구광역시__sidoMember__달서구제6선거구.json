@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "달서구제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163559",
+      "name": "김정희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163559/gicho/thumbnail.100163559.JPG?ver=2103275",
+      "birth": "19640608",
+      "gender": "여",
+      "age": 61,
+      "job": "달서구의회의원",
+      "edu": [
+        "이화여자대학교 정책과학대학원 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(현)달서구의회의원",
+        "(전)더불어민주당 대구광역시당 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 1,184만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "480만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 장기로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163559/hakruk/20260506180404151_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163559/gyungruk/20260512192232209_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161699",
+      "name": "김주범",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100161699/gicho/thumbnail.100161699.JPG?ver=2036821",
+      "birth": "19760801",
+      "gender": "남",
+      "age": 49,
+      "job": "대구광역시의원",
+      "edu": [
+        "계명대학교 정책대학원 정책학과 행정학석사 졸업"
+      ],
+      "career": [
+        "(현)대구광역시의회의원",
+        "(전)제5대, 제6대 달서구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 9,577만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,519만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161699/byeonguk/20260511195552121_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161699/byeonguk/20260511195552191_6.PDF"
+      ],
+      "addr": "대구광역시 달서구 송현로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161699/hakruk/20260406105101061_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161699/gyungruk/20260511195552532_10.PDF"
+      ]
+    }
+  ]
+}

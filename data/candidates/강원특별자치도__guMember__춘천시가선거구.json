@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "춘천시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155604",
+      "name": "이범준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100155604/gicho/thumbnail.100155604.JPG?ver=1996811",
+      "birth": "19910306",
+      "gender": "남",
+      "age": 35,
+      "job": "농업인",
+      "edu": [
+        "강원대학교 일반대학원 생명과학과 졸업(이학석사)"
+      ],
+      "career": [
+        "(전)춘천시 4-H 연합회 회장",
+        "(전)문화도시춘천 시민협의체 봄바람 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,968만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "149만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 동면 가락재로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100155604/hakruk/20260223150513297_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100155604/gyungruk/20260514162120824_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157359",
+      "name": "박남수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100157359/gicho/thumbnail.100157359.JPG?ver=2006595",
+      "birth": "19790825",
+      "gender": "남",
+      "age": 46,
+      "job": "춘천시의회의원",
+      "edu": [
+        "강원대학교 녹색생명산업정책대학원 녹색생명산업정책학과 졸업(농학석사)"
+      ],
+      "career": [
+        "(현)춘천시의원",
+        "(전)더불어민주당중앙당 국민통합위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 4,902만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,646만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 스포츠타운길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100157359/hakruk/20260306133723896_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100157359/gyungruk/20260513171209949_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162982",
+      "name": "김보건",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100162982/gicho/thumbnail.100162982.JPG?ver=2083414",
+      "birth": "19790528",
+      "gender": "남",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "한림성심대학교 복지공공행정학과 졸업"
+      ],
+      "career": [
+        "(현)춘천시의회의원",
+        "(전)춘천시의회전반기 기획행정위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,879만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "597만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 후석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100162982/hakruk/20260427131511973_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100162982/gyungruk/20260513171435357_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156312",
+      "name": "정경옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100156312/gicho/thumbnail.100156312.JPG?ver=2000857",
+      "birth": "19720521",
+      "gender": "여",
+      "age": 54,
+      "job": "춘천시의회의원",
+      "edu": [
+        "한림성심대학교 복지공공행정학과 졸업"
+      ],
+      "career": [
+        "(현) 제 11대 춘천시의회의원",
+        "(현) 국제로타리 3730 (강원)지구 여성발전 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 4,399만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,446만원",
+        "체납": "12만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 스포츠타운길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100156312/hakruk/20260226095335022_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100156312/gyungruk/20260513171538905_9.PDF"
+      ]
+    }
+  ]
+}

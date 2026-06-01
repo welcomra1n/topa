@@ -1,0 +1,86 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "대덕구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155931",
+      "name": "서미경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100155931/gicho/thumbnail.100155931.JPG?ver=1998687",
+      "birth": "19651111",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "대전과학기술대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(전) 제 7대 대덕구의원",
+        "(전) 제 8대 전반기 대덕구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 2,326만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,837만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100155931/junkwa/20260224141333304_1.PDF"
+      ],
+      "addr": "대전광역시 대덕구 동춘당로114번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100155931/hakruk/20260224141333470_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100155931/gyungruk/20260513205309763_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163266",
+      "name": "전석광",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100163266/gicho/thumbnail.100163266.JPG?ver=2099040",
+      "birth": "19690704",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "한남대학교 미래인재대학원 석사과정 재학(사회복지학과 전공)"
+      ],
+      "career": [
+        "(전)대덕구의회 경제도시위원장",
+        "(현)대덕구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 3,644만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "806만원",
+        "체납": "50만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100163266/junkwa/20260430163053339_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100163266/byeonguk/20260513202756364_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100163266/byeonguk/20260513202756456_7.PDF"
+      ],
+      "addr": "대전광역시 대덕구 동춘당로114번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100163266/hakruk/20260430163053434_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100163266/gyungruk/20260513202756734_10.PDF"
+      ]
+    }
+  ]
+}

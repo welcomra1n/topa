@@ -1,0 +1,89 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "아산시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164967",
+      "name": "정란홍",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630818",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "복자여자고등학교 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당전략기획위원회부위원장",
+        "(현)더불어민주당충남도당 아산갑 노동위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 법곡길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100164967/hakruk/20260515154807247_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100164967/gyungruk/20260515154807317_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165851",
+      "name": "이강미",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19790821",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "수원과학대학(현수원과학대학교)졸업"
+      ],
+      "career": [
+        "(현)아산갑차세대여성위원장",
+        "(현)신창비상라이온스 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 신창면 온천대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100165851/hakruk/20260515185322470_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100165851/gyungruk/20260515185322559_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165852",
+      "name": "김예진",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19931210",
+      "gender": "여",
+      "age": 32,
+      "job": "디자이너",
+      "edu": [
+        "온양여자고등학교졸업"
+      ],
+      "career": [
+        "(현)충남청년위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 시민로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100165852/hakruk/20260515185608298_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100165852/gyungruk/20260516102926975_1.PDF"
+      ]
+    }
+  ]
+}

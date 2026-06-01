@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163973",
+      "name": "고경애",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100163973/gicho/thumbnail.100163973.JPEG?ver=2111437",
+      "birth": "19591001",
+      "gender": "여",
+      "age": 66,
+      "job": "서구의회의원",
+      "edu": [
+        "광주대학교 경상복지대학 디지털경영학부 디지털경영회계학 졸업"
+      ],
+      "career": [
+        "(전) 제9대 서구의회 전반기 의장",
+        "(현) 더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 6,688만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,416만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163973/junkwa/20260513180538677_9.PDF"
+      ],
+      "addr": "광주광역시 서구 염화로57번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163973/hakruk/20260513180538732_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163973/gyungruk/20260513180538820_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164071",
+      "name": "김형남",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100164071/gicho/thumbnail.100164071.JPG?ver=2113964",
+      "birth": "19700811",
+      "gender": "남",
+      "age": 55,
+      "job": "회사원",
+      "edu": [
+        "고금종합고등학교 졸업"
+      ],
+      "career": [
+        "(전) 기아자동차 근무",
+        "(전) 틘세상 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "105만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "27만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164071/byeonguk/20260513181211773_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164071/byeonguk/20260513181211872_4.PDF"
+      ],
+      "addr": "광주광역시 서구 풍암신흥로62번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164071/hakruk/20260514105545600_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164071/gyungruk/20260513181212201_8.PDF"
+      ]
+    }
+  ]
+}

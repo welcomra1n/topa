@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "울주군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160526",
+      "name": "정재훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3105/Hb100160526/gicho/thumbnail.100160526.JPG?ver=2025374",
+      "birth": "19750716",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 수송시스템공학부 졸업"
+      ],
+      "career": [
+        "(현) 대통령직속 민주평화통일자문회의 울주군협의회 국민소통분과위원장",
+        "(현) 더불어민주당 울주군지역위원회 직능위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "28억 6,573만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,113만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100160526/byeonguk/20260513192136823_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100160526/byeonguk/20260513192136902_7.PDF"
+      ],
+      "addr": "울산광역시 울주군 범서읍 구영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100160526/hakruk/20260325132846668_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100160526/gyungruk/20260513192137290_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160259",
+      "name": "박기홍",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3105/Hb100160259/gicho/thumbnail.100160259.JPG?ver=2022117",
+      "birth": "19660809",
+      "gender": "남",
+      "age": 59,
+      "job": "울주군의회의원",
+      "edu": [
+        "울산대학교 체육학과 졸업"
+      ],
+      "career": [
+        "(현) 울주군의회의원",
+        "(전) 범서읍체육회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 2,463만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,717만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100160259/junkwa/20260324114530448_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100160259/byeonguk/20260513191931803_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100160259/byeonguk/20260513191931847_6.PDF"
+      ],
+      "addr": "울산광역시 울주군 범서읍 대리로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100160259/hakruk/20260324114530553_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100160259/gyungruk/20260513191931932_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159069",
+      "name": "강귀전",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3105/Hb100159069/gicho/thumbnail.100159069.JPG?ver=2019015",
+      "birth": "19700221",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 불어불문학과 졸업"
+      ],
+      "career": [
+        "(현) 울주군주민대회 조직위원회 버스노선개편담당",
+        "(현) 진보당울산광역시당 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 6,154만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "192만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100159069/junkwa/20260322141441084_1.PDF"
+      ],
+      "addr": "울산광역시 울주군 범서읍 대리로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100159069/hakruk/20260322141441188_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100159069/gyungruk/20260513191150373_8.PDF"
+      ]
+    }
+  ]
+}

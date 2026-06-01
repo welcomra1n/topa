@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "청양군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164039",
+      "name": "박미나",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4414/Hb100164039/gicho/thumbnail.100164039.JPG?ver=2115096",
+      "birth": "19860317",
+      "gender": "여",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "청양대학(현 충남도립대학교) 뷰티코디네이션학과 졸업(보건전문학사)"
+      ],
+      "career": [
+        "(전)더불어민주당 부대변인",
+        "(현)더불어민주당 당대표 특별보좌역"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 718만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "218만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 청양군 청양읍 중앙로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100164039/hakruk/20260514172121751_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100164039/gyungruk/20260514172121850_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164046",
+      "name": "손미옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4414/Hb100164046/gicho/thumbnail.100164046.JPG?ver=2115098",
+      "birth": "19700120",
+      "gender": "여",
+      "age": 56,
+      "job": "무직",
+      "edu": [
+        "예산여자고등학교 졸업"
+      ],
+      "career": [
+        "(전)25대 청양군여성단체 협의회 회장",
+        "(현)사단법인 대한어머니회 청양군지회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,549만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "314만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 청양군 청양읍 청산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100164046/hakruk/20260515091656348_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100164046/gyungruk/20260515091656459_11.PDF"
+      ]
+    }
+  ]
+}

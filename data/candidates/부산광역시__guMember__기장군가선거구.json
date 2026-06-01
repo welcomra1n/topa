@@ -1,0 +1,249 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "기장군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161352",
+      "name": "허준섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100161352/gicho/thumbnail.100161352.JPG?ver=2032726",
+      "birth": "19751122",
+      "gender": "남",
+      "age": 50,
+      "job": "정치인",
+      "edu": [
+        "부산경상대학(현 부산경상대학교) 행정과 졸업"
+      ],
+      "career": [
+        "(현)기장군의회의원",
+        "(전)기장군의회 더불어민주당 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,017만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "60만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161352/byeonguk/20260514164322784_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161352/byeonguk/20260514164322877_5.PDF"
+      ],
+      "addr": "부산광역시 기장군 기장읍 차성동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161352/hakruk/20260401135017729_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161352/gyungruk/20260514164323246_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160319",
+      "name": "김명원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100160319/gicho/thumbnail.100160319.JPG?ver=2022578",
+      "birth": "19880916",
+      "gender": "남",
+      "age": 37,
+      "job": "(주)대원종합토건 대표이사",
+      "edu": [
+        "경남정보대학교 토목환경과  졸업"
+      ],
+      "career": [
+        "(현)국민의힘 기장군당원협의회 청년위원장",
+        "(현)국민의힘 부산시당 청년부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,462만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,326만원",
+        "체납": "1,023만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160319/byeonguk/20260514114604291_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160319/byeonguk/20260514114604392_5.PDF"
+      ],
+      "addr": "부산광역시 기장군 기장읍 대청로22번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160319/hakruk/20260324141947383_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160319/gyungruk/20260514114604782_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161636",
+      "name": "박기조",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100161636/gicho/thumbnail.100161636.JPG?ver=2062257",
+      "birth": "19780220",
+      "gender": "남",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "동의대학교 국가안전정책대학원 정책학석사"
+      ],
+      "career": [
+        "(현)기장군의회 문화복지행정 위원장",
+        "(전)부산지구청년회의소 지구회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 8,347만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,246만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161636/junkwa/20260403163003668_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161636/byeonguk/20260514131212530_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161636/byeonguk/20260514131212599_5.PDF"
+      ],
+      "addr": "부산광역시 기장군 기장읍 동암1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161636/hakruk/20260403163003780_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161636/gyungruk/20260514131212967_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100161060",
+      "name": "김종구",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100161060/gicho/thumbnail.100161060.JPEG?ver=2029760",
+      "birth": "19740525",
+      "gender": "남",
+      "age": 52,
+      "job": "(주)포스원시티 대표이사",
+      "edu": [
+        "금정전자공업학교(현 금샘고등학교) 졸업"
+      ],
+      "career": [
+        "(전)대한장애인 탁구회 제8대회장",
+        "(현)(주)포스원시티 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "193만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161060/byeonguk/20260515095616505_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161060/byeonguk/20260515095616604_4.PDF"
+      ],
+      "addr": "부산광역시 기장군 기장읍 차성남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161060/hakruk/20260330144716665_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161060/gyungruk/20260515095616975_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161778",
+      "name": "김순종",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100161778/gicho/thumbnail.100161778.JPEG?ver=2037398",
+      "birth": "19580210",
+      "gender": "남",
+      "age": 68,
+      "job": "환경운동가",
+      "edu": [
+        "김해대학교 사회복지상담과 졸업"
+      ],
+      "career": [
+        "(현)NGO지구환경운동연합 기장군지회장",
+        "(현)기장군을 지키는 사람들의모임 정책개발연구소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 8,100만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,806만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161778/junkwa/20260406160035403_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161778/byeonguk/20260514130451820_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161778/byeonguk/20260514130451861_4.PDF"
+      ],
+      "addr": "부산광역시 기장군 기장읍 차성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161778/hakruk/20260406160035513_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161778/gyungruk/20260514130452249_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100160802",
+      "name": "김정우",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100160802/gicho/thumbnail.100160802.JPG?ver=2027604",
+      "birth": "19640516",
+      "gender": "남",
+      "age": 62,
+      "job": "기장발전 연구소장",
+      "edu": [
+        "영산대학교 법무대학원 행정학석사"
+      ],
+      "career": [
+        "(전)국회의원 보좌관",
+        "(전)기장군의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 2,214만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,175만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160802/junkwa/20260326172533198_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160802/byeonguk/20260514165349176_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160802/byeonguk/20260514165349286_4.PDF"
+      ],
+      "addr": "부산광역시 기장군 기장읍 차성남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160802/hakruk/20260326172533269_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160802/gyungruk/20260514165349464_7.PDF"
+      ]
+    }
+  ]
+}

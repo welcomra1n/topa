@@ -1,0 +1,309 @@
+{
+  "electionType": "시·도의원",
+  "district": "북구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161101",
+      "name": "이숙희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100161101/gicho/thumbnail.100161101.JPG?ver=2165895",
+      "birth": "19690315",
+      "gender": "여",
+      "age": 57,
+      "job": "광주광역시 북구의회의원",
+      "edu": [
+        "호남대학교 대학원 유아교육학과 수료(박사과정)"
+      ],
+      "career": [
+        "(현)광주광역시 북구의회 안전도시위원회 위원장",
+        "(전)더불어민주당 중앙당 보육특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 2,989만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 3,858만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 동문대로249번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161101/hakruk/20260429100101121_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161101/gyungruk/20260515091000911_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161297",
+      "name": "김건안",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100161297/gicho/thumbnail.100161297.JPG?ver=2118647",
+      "birth": "19651020",
+      "gender": "남",
+      "age": 60,
+      "job": "광주광역시 북구의회의원",
+      "edu": [
+        "전남대학교 정책대학원 졸업(정책학석사)"
+      ],
+      "career": [
+        "(현)광주광역시 북구의회의원",
+        "(현)대통령직속 민주평화통일 자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 7,695만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,752만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161297/byeonguk/20260515090613013_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161297/byeonguk/20260515090613102_5.PDF"
+      ],
+      "addr": "광주광역시 북구 호동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161297/hakruk/20260429095951640_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161297/gyungruk/20260515090613193_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161864",
+      "name": "안평환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100161864/gicho/thumbnail.100161864.JPG?ver=2113137",
+      "birth": "19680812",
+      "gender": "남",
+      "age": 57,
+      "job": "광주광역시의원",
+      "edu": [
+        "전남대학교 일반대학원 행정학과 수료(석사과정)"
+      ],
+      "career": [
+        "(현)광주시의회 행정자치위원장",
+        "(전)더불어민주당 광주시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 9,869만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,674만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161864/byeonguk/20260515090907952_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161864/byeonguk/20260515090908024_5.PDF"
+      ],
+      "addr": "광주광역시 북구 자미로6번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161864/hakruk/20260429095819032_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161864/gyungruk/20260515090908092_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155880",
+      "name": "박수민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100155880/gicho/thumbnail.100155880.JPG?ver=2151049",
+      "birth": "19850106",
+      "gender": "여",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 대학원 사회학과 수료(석사과정)"
+      ],
+      "career": [
+        "(전)대통령비서실 청년미래자문단 위원",
+        "(현)더불어민주당 광주북구갑 지역위원회 을지키는 민생실천위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,001만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,907만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 삼정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155880/hakruk/20260429175612203_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155880/gyungruk/20260515090709902_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163138",
+      "name": "양혜령",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100163138/gicho/thumbnail.100163138.JPG?ver=2097680",
+      "birth": "19621213",
+      "gender": "여",
+      "age": 63,
+      "job": "치과의사",
+      "edu": [
+        "전남대학교 일반대학원 치의학과 졸업(치의학박사)"
+      ],
+      "career": [
+        "(전)제5대 광주광역시의회 문화수도특별위원장",
+        "(전)제8회 지방선거 국민의힘 광주동구청장 후보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "45억 7,582만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4억 3,839만원",
+        "체납": "없음",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 서암대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100163138/hakruk/20260429113252622_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100163138/gyungruk/20260515091733783_7.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164336",
+      "name": "김상훈",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100164336/gicho/thumbnail.100164336.JPG?ver=2111748",
+      "birth": "19660405",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "호남대학교 신문방송학과 졸업"
+      ],
+      "career": [
+        "(현)광주광역시 북구 재향군인회 회장",
+        "(전)제7대 북구의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 5,269만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,057만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100164336/byeonguk/20260515091834931_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100164336/byeonguk/20260515091835021_5.PDF"
+      ],
+      "addr": "광주광역시 북구 동문대로249번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100164336/hakruk/20260515091835191_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100164336/gyungruk/20260515091835282_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162915",
+      "name": "이재광",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100162915/gicho/thumbnail.100162915.JPG?ver=2076839",
+      "birth": "19670909",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 무역학과 졸업"
+      ],
+      "career": [
+        "(전)전국공무원노동조합 광주지역본부 북구지부장",
+        "(전)문화동행정복지센터 복지행정팀장(북구청30년)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 2,806만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,083만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100162915/junkwa/20260424161728773_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100162915/byeonguk/20260515142617179_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100162915/byeonguk/20260515142617242_2.PDF"
+      ],
+      "addr": "광주광역시 북구 군왕로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100162915/hakruk/20260424161728878_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100162915/gyungruk/20260515092006891_6.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163240",
+      "name": "문현철",
+      "party": "기본소득당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100163240/gicho/thumbnail.100163240.JPG?ver=2098805",
+      "birth": "19950126",
+      "gender": "남",
+      "age": 31,
+      "job": "정당인",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)기본소득당 광주광역시당 사무처장",
+        "(전)제8회 전국동시지방선거 기본소득당 광주광역시장 후보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "604만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "66만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100163240/byeonguk/20260515092416883_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100163240/byeonguk/20260515092416971_4.PDF"
+      ],
+      "addr": "광주광역시 북구 군왕로207번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100163240/hakruk/20260430164210657_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100163240/gyungruk/20260515092417065_5.PDF"
+      ]
+    }
+  ]
+}

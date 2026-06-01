@@ -1,0 +1,44 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "청송군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164442",
+      "name": "황성경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4720/Hb100164442/gicho/thumbnail.100164442.JPG?ver=2112501",
+      "birth": "19580413",
+      "gender": "여",
+      "age": 68,
+      "job": "농업",
+      "edu": [
+        "한국복지사이버대학교 사회복지상담학과 2학년 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 의성청송영덕울진당원협의회 청송군여성위원장",
+        "(현)청송군 황씨종친회 여성부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 4,121만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "477만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100164442/junkwa/20260515111749449_10.PDF"
+      ],
+      "addr": "경상북도 청송군 부남면 부남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100164442/hakruk/20260515111749552_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100164442/gyungruk/20260515111749649_12.PDF"
+      ]
+    }
+  ]
+}

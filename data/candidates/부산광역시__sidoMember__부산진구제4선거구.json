@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "부산진구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161105",
+      "name": "한일태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100161105/gicho/thumbnail.100161105.JPG?ver=2030020",
+      "birth": "19560602",
+      "gender": "남",
+      "age": 70,
+      "job": "부산진구의회의원",
+      "edu": [
+        "경남정보대학(현:경남정보대학교) 전자정보통신과 졸업"
+      ],
+      "career": [
+        "(현)부산진구의회의원",
+        "(전)KT 32년 근속"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,062만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,214만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100161105/byeonguk/20260515113322406_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100161105/byeonguk/20260515113322507_5.PDF"
+      ],
+      "addr": "부산광역시 부산진구 개금본동로22번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100161105/hakruk/20260330160436956_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100161105/gyungruk/20260515113322866_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160879",
+      "name": "배영숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100160879/gicho/thumbnail.100160879.JPG?ver=2028231",
+      "birth": "19681230",
+      "gender": "여",
+      "age": 57,
+      "job": "정치인",
+      "edu": [
+        "동아대학교 사회복지대학원 사회복지학과 석사 졸업"
+      ],
+      "career": [
+        "(현)부산광역시의회 의원",
+        "(전)부산진구의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 95만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,721만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 부산진구 엄광로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100160879/hakruk/20260327141428945_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100160879/gyungruk/20260515112934356_9.PDF"
+      ]
+    }
+  ]
+}

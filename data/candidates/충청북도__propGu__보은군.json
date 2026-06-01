@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "보은군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164255",
+      "name": "정은숙",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19731106",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "충북대학교 가정관리학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 충북도당 여성위원회 부위원장",
+        "(현) 더불어민주당 충북도당 예산결산위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 보은읍 삼산로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100164255/hakruk/20260513192317224_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100164255/gyungruk/20260513192317324_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164028",
+      "name": "신정아",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19751027",
+      "gender": "여",
+      "age": 50,
+      "job": "주부",
+      "edu": [
+        "경희사이버대학교 청소년·가족전공 재학중"
+      ],
+      "career": [
+        "(전) 보은군교육발전협의회 회장",
+        "(전) 보은군학부모연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 보은읍 남부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100164028/hakruk/20260513192102766_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100164028/gyungruk/20260513192102877_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "포항시제4선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100163625",
+      "name": "연규식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100163625/gicho/thumbnail.100163625.JPG?ver=2103672",
+      "birth": "19600601",
+      "gender": "남",
+      "age": 66,
+      "job": "경상북도의회의원",
+      "edu": [
+        "신경주대학교 문화관광복지대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)포항환경학교 교장",
+        "(현)경상북도의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "29억 7,599만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 221만원",
+        "체납": "78만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163625/byeonguk/20260511201943820_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163625/byeonguk/20260511201943932_8.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 새천년대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163625/hakruk/20260507170828193_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163625/gyungruk/20260511201944390_12.PDF"
+      ]
+    }
+  ]
+}

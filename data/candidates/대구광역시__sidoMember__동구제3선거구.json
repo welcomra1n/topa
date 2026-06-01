@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "동구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158802",
+      "name": "이종현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100158802/gicho/thumbnail.100158802.JPG?ver=2125601",
+      "birth": "19740121",
+      "gender": "여",
+      "age": 52,
+      "job": "주식회사진현건설대표",
+      "edu": [
+        "한국방송통신대학교 경제학과 졸업"
+      ],
+      "career": [
+        "(전)경상북도 보육정책위원회 위원",
+        "(현)유네스코대구협회이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 8,750만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "332만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100158802/junkwa/20260514214829136_8.PDF"
+      ],
+      "addr": "대구광역시 동구 동촌로25길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100158802/hakruk/20260514214829241_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100158802/gyungruk/20260514214829262_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155798",
+      "name": "김정민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100155798/gicho/thumbnail.100155798.JPG?ver=1997563",
+      "birth": "19710527",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 행정전문대학원 정책학과 박사과정(재학)"
+      ],
+      "career": [
+        "(현) 국민의힘 대구시당 부위원장",
+        "(전) 경북대 외래교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "27억 8,867만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,346만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100155798/byeonguk/20260514211917540_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100155798/byeonguk/20260514211917615_5.PDF"
+      ],
+      "addr": "대구광역시 동구 파계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100155798/hakruk/20260514211918021_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100155798/gyungruk/20260514211918099_11.PDF"
+      ]
+    }
+  ]
+}

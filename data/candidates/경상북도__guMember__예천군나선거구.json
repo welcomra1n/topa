@@ -1,0 +1,130 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "예천군나선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100161628",
+      "name": "김홍년",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100161628/gicho/thumbnail.100161628.JPG?ver=2035701",
+      "birth": "19581225",
+      "gender": "남",
+      "age": 67,
+      "job": "농업",
+      "edu": [
+        "상주대학교 생명자원과학대학 축산학과 졸업"
+      ],
+      "career": [
+        "(전)농업경영인 예천군 연합회 회장",
+        "(현)예천군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 6,776만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,620만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161628/byeonguk/20260514133504163_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161628/byeonguk/20260514133504252_6.PDF"
+      ],
+      "addr": "경상북도 예천군 감천면 도평길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161628/hakruk/20260403160033454_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161628/gyungruk/20260514133504604_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161628/gyungruk/20260514133504702_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161049",
+      "name": "박종철",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100161049/gicho/thumbnail.100161049.JPG?ver=2029711",
+      "birth": "19650501",
+      "gender": "남",
+      "age": 61,
+      "job": "농업",
+      "edu": [
+        "호산대학교 휴먼복지학부(2년제) 노인보건복지전공 졸업"
+      ],
+      "career": [
+        "(전)제8대 예천군의회의원",
+        "(전)사)한국농업경영인 예천군연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "10억 4,359만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,043만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161049/junkwa/20260330142133748_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161049/byeonguk/20260514131710940_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161049/byeonguk/20260514131711050_6.PDF"
+      ],
+      "addr": "경상북도 예천군 유천면 유용로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161049/hakruk/20260330142133846_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161049/gyungruk/20260514131711362_10.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163671",
+      "name": "강영구",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100163671/gicho/thumbnail.100163671.JPG?ver=2104757",
+      "birth": "19761125",
+      "gender": "남",
+      "age": 49,
+      "job": "예천군의회의원",
+      "edu": [
+        "경도대학 산업디자인과 졸업"
+      ],
+      "career": [
+        "(현)예천군의회 후반기 의장",
+        "(현)예천군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "11억 4,164만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,606만원",
+        "체납": "10만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100163671/junkwa/20260511164312152_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100163671/byeonguk/20260514162935108_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100163671/byeonguk/20260514162935201_8.PDF"
+      ],
+      "addr": "경상북도 예천군 효자면 도촌길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100163671/hakruk/20260511164328431_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100163671/gyungruk/20260514162935602_12.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "서산시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157257",
+      "name": "장승재",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4405/Hb100157257/gicho/thumbnail.100157257.JPG?ver=2005819",
+      "birth": "19630215",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 농과대학 낙농학과 졸업"
+      ],
+      "career": [
+        "(전) 제7대 서산시의회 전반기 의장",
+        "(전) 충청남도의회 안전건설해양소방 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 1,267만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "996만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100157257/junkwa/20260305155303638_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100157257/byeonguk/20260512090759127_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100157257/byeonguk/20260512090759205_6.PDF"
+      ],
+      "addr": "충청남도 서산시 성연면 솔예로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100157257/hakruk/20260305155303803_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100157257/gyungruk/20260512090759584_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159222",
+      "name": "이용국",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4405/Hb100159222/gicho/thumbnail.100159222.JPG?ver=2109932",
+      "birth": "19810831",
+      "gender": "남",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "지곡고등학교 졸업 (현 서일고등학교)"
+      ],
+      "career": [
+        "(현) 12대 충청남도의회의원",
+        "(현) 초록어린이재단 서산후원회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,741만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,993만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100159222/byeonguk/20260512175934427_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100159222/byeonguk/20260512175934527_6.PDF"
+      ],
+      "addr": "충청남도 서산시 서령로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100159222/hakruk/20260320151742549_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100159222/gyungruk/20260512175934885_10.PDF"
+      ]
+    }
+  ]
+}

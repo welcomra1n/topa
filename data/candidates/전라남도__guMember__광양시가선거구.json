@@ -1,0 +1,165 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "광양시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154900",
+      "name": "이기연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4607/Hb100154900/gicho/thumbnail.100154900.JPG?ver=1995930",
+      "birth": "19620227",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "한려대학교 보건대학원 경영정보학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전)제4대 광양시의회 의원",
+        "(전)제7대 광양시의회 전반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 5,606만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,061만원",
+        "체납": "없음",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100154900/byeonguk/20260514164122789_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100154900/byeonguk/20260514164122902_2.PDF"
+      ],
+      "addr": "전라남도 광양시 광양읍 와룡길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100154900/hakruk/20260220165625080_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100154900/gyungruk/20260514164155446_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155776",
+      "name": "정회기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4607/Hb100155776/gicho/thumbnail.100155776.JPG?ver=1997492",
+      "birth": "19620409",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "홍익대학교 대학원졸업(문학박사)"
+      ],
+      "career": [
+        "(현)광양시의회 의원",
+        "(전)광양시마을공동체지원센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "27억 5,339만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 6,262만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100155776/junkwa/20260223172628530_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100155776/byeonguk/20260514163429877_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100155776/byeonguk/20260514163429957_7.PDF"
+      ],
+      "addr": "전라남도 광양시 광양읍 용강6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100155776/hakruk/20260223172628647_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100155776/gyungruk/20260514163430277_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158076",
+      "name": "박문섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4607/Hb100158076/gicho/thumbnail.100158076.JPG?ver=2010921",
+      "birth": "19680729",
+      "gender": "남",
+      "age": 57,
+      "job": "광양시의회의원",
+      "edu": [
+        "광주대학교 사회복지전문대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)광양시의회 총무위원장",
+        "(전)더불어민주당 전국장애인위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,706만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "527만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100158076/byeonguk/20260514163328710_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100158076/byeonguk/20260514163328807_4.PDF"
+      ],
+      "addr": "전라남도 광양시 광양읍 호북길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100158076/hakruk/20260312163611735_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100158076/gyungruk/20260514163329097_7.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100154930",
+      "name": "정우범",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4607/Hb100154930/gicho/thumbnail.100154930.JPG?ver=1992333",
+      "birth": "19640824",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "부산대학교 환경대학원 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)포스코 광양제철소 근무",
+        "(현)연세인테리어프린팅 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 7,278만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,146만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100154930/byeonguk/20260514163558927_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100154930/byeonguk/20260514163559038_5.PDF"
+      ],
+      "addr": "전라남도 광양시 광양읍 서북2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100154930/hakruk/20260220155302464_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100154930/gyungruk/20260514163905326_1.PDF"
+      ]
+    }
+  ]
+}

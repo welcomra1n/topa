@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "울릉군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165001",
+      "name": "최윤정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4703/Hb100165001/gicho/thumbnail.100165001.JPG?ver=2117190",
+      "birth": "19660426",
+      "gender": "여",
+      "age": 60,
+      "job": "어린이집 원장",
+      "edu": [
+        "대구공업전문대학 유아교육과 졸업"
+      ],
+      "career": [
+        "(전) 울릉군 여성단체협의회 회장",
+        "(현) 꿈나무어린이집 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 5,621만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,895만원",
+        "체납": "18만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 울릉군 울릉읍 도동7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100165001/hakruk/20260514212107614_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100165001/gyungruk/20260514212107693_11.PDF"
+      ]
+    }
+  ]
+}

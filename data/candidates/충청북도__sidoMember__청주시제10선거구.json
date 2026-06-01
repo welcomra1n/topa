@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "청주시제10선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158620",
+      "name": "이상식",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19681218",
+      "gender": "남",
+      "age": 57,
+      "job": "충청북도의회 정책복지위원장",
+      "edu": [
+        "청주대학교 산업경영대학원 관광학과 졸업[경영학석사(관광경영)]"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)충청북도의회의원(제11대,12대)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 증안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100158620/hakruk/20260423200118005_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100158620/gyungruk/20260514185007856_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165529",
+      "name": "이화정",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19680402",
+      "gender": "여",
+      "age": 58,
+      "job": "청주시의회의원",
+      "edu": [
+        "청주대학교 대학원 사회복지학과 졸업(사회복지학박사)"
+      ],
+      "career": [
+        "(현)청주시의회의원",
+        "(현)국민의힘 충청북도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 대신로38번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100165529/hakruk/20260515104936936_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100165529/gyungruk/20260515104937034_9.PDF"
+      ]
+    }
+  ]
+}

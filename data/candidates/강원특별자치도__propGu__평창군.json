@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "평창군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164018",
+      "name": "김복준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5215/Hb100164018/gicho/thumbnail.100164018.JPG?ver=2114173",
+      "birth": "19641021",
+      "gender": "여",
+      "age": 61,
+      "job": "무직",
+      "edu": [
+        "세경대학 사회복지행정과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당강원특별자치도당 여성위원회부위원장",
+        "(전)평창군여성단체협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,572만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "213만원",
+        "체납": "28만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 평창군 평창읍 평창새싹길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5215/Hb100164018/hakruk/20260513151353585_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5215/Hb100164018/gyungruk/20260513151353659_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164013",
+      "name": "김진옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5215/Hb100164013/gicho/thumbnail.100164013.JPG?ver=2114050",
+      "birth": "19660311",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 녹색생면산업 정책학과 졸업 [농학석사(녹색생명산업정책학)]"
+      ],
+      "career": [
+        "(전)평창군 의료지원과장",
+        "(전)평창군 건강생활지원센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,521만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,826만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 평창군 진부면 진벌길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5215/Hb100164013/hakruk/20260513151527960_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5215/Hb100164013/gyungruk/20260513151528071_9.PDF"
+      ]
+    }
+  ]
+}

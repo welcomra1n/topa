@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부여군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159822",
+      "name": "김병철",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19701111",
+      "gender": "남",
+      "age": 55,
+      "job": "자영업",
+      "edu": [
+        "화산중학교 졸업"
+      ],
+      "career": [
+        "(전)박수현국회의원 재난안전특보",
+        "(현)부여군 의용소방대 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 세도면 부흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159822/hakruk/20260322164805386_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159822/gyungruk/20260514183639977_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158610",
+      "name": "조덕연",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19650501",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "한밭대학교 인문과학대학 졸업 (중국어전공)"
+      ],
+      "career": [
+        "(전)부여군충남국악단 공연기획실장",
+        "(현)부여군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 세도면 동사로195번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100158610/hakruk/20260322094910860_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100158610/gyungruk/20260514095108568_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158122",
+      "name": "조재범",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19590716",
+      "gender": "남",
+      "age": 66,
+      "job": "부여군의회의원",
+      "edu": [
+        "논산농공업고등학교(현 국방항공고등학교) 졸업"
+      ],
+      "career": [
+        "(전)석성면 농촌지도자회 회장",
+        "(현)부여군의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 석성면 종북로144번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100158122/hakruk/20260324161144838_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100158122/gyungruk/20260514112102116_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159963",
+      "name": "김지숙",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19810201",
+      "gender": "여",
+      "age": 45,
+      "job": "농업인",
+      "edu": [
+        "단국대학교 상경학부 졸업(경영학사)"
+      ],
+      "career": [
+        "(전)충남 농민수당 조례제정 추진 운동본부 부여군대표",
+        "(전)부여군 여성친화도시 군민참여단 단장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 초촌면 금백로810번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159963/hakruk/20260323131714306_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159963/gyungruk/20260514142254761_10.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100160433",
+      "name": "김종수",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19630521",
+      "gender": "남",
+      "age": 63,
+      "job": "법무사",
+      "edu": [
+        "원광대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전)부여군의회 의원",
+        "(현)김종수법무사사무소 소장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 임천면 성흥로179번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100160433/hakruk/20260324172323014_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100160433/gyungruk/20260514203247425_9.PDF"
+      ]
+    }
+  ]
+}

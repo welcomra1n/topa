@@ -1,0 +1,235 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157098",
+      "name": "이지애",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100157098/gicho/thumbnail.100157098.JPG?ver=2004855",
+      "birth": "19691216",
+      "gender": "여",
+      "age": 56,
+      "job": "광주광역시 동구의회의원",
+      "edu": [
+        "한국교원대학교 대학원 국어교육학과 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 중앙당 정책위원회 부의장",
+        "(현) 광주광역시 동구의회 기획총무위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 5,341만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,317만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 동구 동계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100157098/hakruk/20260304164346466_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100157098/gyungruk/20260514170813235_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100157098/gyungruk/20260514170813274_2.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156376",
+      "name": "문선화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100156376/gicho/thumbnail.100156376.JPG?ver=2001328",
+      "birth": "19751020",
+      "gender": "여",
+      "age": 50,
+      "job": "광주광역시 동구의회의원(9대 후반기 의장)",
+      "edu": [
+        "전남대학교 일반대학원 수료(NGO 협동과정 석사)"
+      ],
+      "career": [
+        "(현) 광주광역시 동구의회 의장(9대 후반기)",
+        "(현) 더불어민주당 중앙당 정책위부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 5,716만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,902만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156376/junkwa/20260226134701049_1.PDF"
+      ],
+      "addr": "광주광역시 동구 밤실로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156376/hakruk/20260226134701313_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156376/gyungruk/20260514170505625_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157088",
+      "name": "홍두석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100157088/gicho/thumbnail.100157088.JPG?ver=2004744",
+      "birth": "19660912",
+      "gender": "남",
+      "age": 59,
+      "job": "자영업",
+      "edu": [
+        "전남대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 동남을 사회적경제위원장",
+        "(현)동구 재향군인회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 4,357만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,298만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100157088/byeonguk/20260514171813258_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100157088/byeonguk/20260514171813307_2.PDF"
+      ],
+      "addr": "광주광역시 동구 동계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100157088/hakruk/20260304164316133_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100157088/gyungruk/20260514171856855_4.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156071",
+      "name": "조성오",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100156071/gicho/thumbnail.100156071.JPG?ver=1999300",
+      "birth": "19830927",
+      "gender": "남",
+      "age": 42,
+      "job": "자영업",
+      "edu": [
+        "전남대학교 정책대학원 재학중(사회문화복지정책전공)"
+      ],
+      "career": [
+        "(현)조국혁신당 광주시당 복지국가특별위원장",
+        "(현)조국혁신당 광주시당 동구지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,105만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "265만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156071/junkwa/20260224173946411_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156071/byeonguk/20260514171947970_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156071/byeonguk/20260514171948012_2.PDF"
+      ],
+      "addr": "광주광역시 동구 계림로30번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156071/hakruk/20260318112843475_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156071/gyungruk/20260514172122716_1.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100154708",
+      "name": "박진우",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100154708/gicho/thumbnail.100154708.JPG?ver=1992075",
+      "birth": "19930620",
+      "gender": "남",
+      "age": 32,
+      "job": "회사원 (주식회사크리티컬매스)",
+      "edu": [
+        "초당대학교 정보통신공학과 졸업"
+      ],
+      "career": [
+        "(전) 개혁신당 광주광역시 동구남구을 당협위원장",
+        "(현) 개혁신당 광주광역시 지역발전특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,649만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "27만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100154708/byeonguk/20260514172216660_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100154708/byeonguk/20260514172216754_2.PDF"
+      ],
+      "addr": "광주광역시 동구 동계로13번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100154708/hakruk/20260220140827996_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100154708/gyungruk/20260514172315012_4.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154523",
+      "name": "박현정",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100154523/gicho/thumbnail.100154523.JPG?ver=1991190",
+      "birth": "19731124",
+      "gender": "여",
+      "age": 52,
+      "job": "광주광역시 동구의회 의원",
+      "edu": [
+        "목포대학교 인문과학대학 영어영문학과 졸업"
+      ],
+      "career": [
+        "(현)동구의회 의원",
+        "(전)제9대 동구의회 후반기 예산결산특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,680만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "629만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 동구 밤실로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100154523/hakruk/20260220114458442_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100154523/gyungruk/20260514172636675_4.PDF"
+      ]
+    }
+  ]
+}

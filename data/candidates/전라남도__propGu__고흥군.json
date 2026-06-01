@@ -1,0 +1,110 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "고흥군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165107",
+      "name": "김인자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4612/Hb100165107/gicho/thumbnail.100165107.JPG?ver=2118012",
+      "birth": "19680707",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "순천제일대학 토목과 졸업"
+      ],
+      "career": [
+        "(현) 사)바르게살기운동 고흥군 협의회 여성회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 1,370만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "582만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 고흥군 고흥읍 고흥군청로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100165107/hakruk/20260514174003067_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100165107/gyungruk/20260514174003156_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165117",
+      "name": "김지연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4612/Hb100165117/gicho/thumbnail.100165117.JPG?ver=2118687",
+      "birth": "19680820",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "호남대학교 자연과학대학 졸업(가정관리학과)"
+      ],
+      "career": [
+        "(전) 고흥군 지역사회보장협의체 위원",
+        "(현) 고흥 종로엠스쿨 부원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "274만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 고흥군 고흥읍 흥양길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100165117/hakruk/20260514173423239_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100165117/gyungruk/20260514173423327_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165123",
+      "name": "박순엽",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4612/Hb100165123/gicho/thumbnail.100165123.JPG?ver=2119447",
+      "birth": "19620730",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "국립순천대학교 미래융합대학 졸업(사회서비스상담학과)"
+      ],
+      "career": [
+        "(전) 고흥군 여성단체 협의회장",
+        "(전) 민주당 전남도당 여성위부위원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "900만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 고흥군 고흥읍 흥양길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100165123/hakruk/20260514173203088_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100165123/gyungruk/20260514173203187_9.PDF"
+      ]
+    }
+  ]
+}

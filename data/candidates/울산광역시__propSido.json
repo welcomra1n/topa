@@ -1,0 +1,406 @@
+{
+  "electionType": "시·도의원 비례",
+  "scope": "sido",
+  "party": true,
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164034",
+      "name": "허희정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3100/Hb100164034/gicho/thumbnail.100164034.JPG?ver=2111481",
+      "birth": "19721225",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 교육대학원 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(현)울산시당 여성위원장",
+        "(현)대통령직속 지방시대위원회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 6,853만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 7,891만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164034/junkwa/20260513214033292_4.PDF"
+      ],
+      "addr": "울산광역시 울주군 범서읍 장검길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164034/hakruk/20260513214033361_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164034/gyungruk/20260513214033391_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164038",
+      "name": "김태우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3100/Hb100164038/gicho/thumbnail.100164038.JPG?ver=2111483",
+      "birth": "19860530",
+      "gender": "남",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "경동대학교 경영학부 졸업"
+      ],
+      "career": [
+        "(전)모닝사회적협동조합이사",
+        "(전)국회의원실 비서관(더불어민주당)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,570만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "6만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164038/byeonguk/20260513214816872_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164038/byeonguk/20260514111721115_1.PDF"
+      ],
+      "addr": "울산광역시 남구 남부순환도로27번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164038/hakruk/20260513220037729_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164038/gyungruk/20260513214817431_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164075",
+      "name": "성현정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3100/Hb100164075/gicho/thumbnail.100164075.JPG?ver=2111485",
+      "birth": "19720217",
+      "gender": "여",
+      "age": 54,
+      "job": "사회복지사",
+      "edu": [
+        "경성대학교 사회복지대학원 수료(석사과정)"
+      ],
+      "career": [
+        "(전)울산장애인자립생활센터장",
+        "(현)울산뇌병변장애인인권협회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,875만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "80만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 북구 아진로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164075/hakruk/20260513215443250_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164075/gyungruk/20260513215443352_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165542",
+      "name": "권영애",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3100/Hb100165542/gicho/thumbnail.100165542.JPG?ver=2127121",
+      "birth": "19691220",
+      "gender": "여",
+      "age": 56,
+      "job": "유아교육시설 직원",
+      "edu": [
+        "위덕대학교 대학원 교육학과 박사 수료"
+      ],
+      "career": [
+        "(전)한자녀더갖기운동본부중구지회장",
+        "(현)종갓집도서관운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "49억 6,220만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 7,754만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 종가로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100165542/hakruk/20260515141542116_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100165542/gyungruk/20260515141542216_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100165542/gyungruk/20260515141542295_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165546",
+      "name": "정나윤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3100/Hb100165546/gicho/thumbnail.100165546.JPG?ver=2127123",
+      "birth": "19710715",
+      "gender": "여",
+      "age": 54,
+      "job": "리엔케이 울산삼산지사지사장",
+      "edu": [
+        "부산디지털대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)울산시여성단체협의회 이사",
+        "(현)국민의힘 울산남구을당원협의회여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 7,002만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,447만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 남구 번영로16번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100165546/hakruk/20260515142040367_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100165546/gyungruk/20260515142040457_6.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165568",
+      "name": "강민서",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3100/Hb100165568/gicho/thumbnail.100165568.JPG?ver=2127146",
+      "birth": "20020717",
+      "gender": "여",
+      "age": 23,
+      "job": "무직",
+      "edu": [
+        "춘해보건대학교 방사선과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 울산시당청년위원회 위원",
+        "(현)국민의힘 울주군당원협의회 대학생위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "300만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 옥교9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100165568/hakruk/20260515144514238_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100165568/gyungruk/20260515144514287_3.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164526",
+      "name": "박해선",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3100/Hb100164526/gicho/thumbnail.100164526.JPG?ver=2112754",
+      "birth": "19770225",
+      "gender": "여",
+      "age": 49,
+      "job": "자영업",
+      "edu": [
+        "경희사이버대학교 AI사이버보안전공 재학중"
+      ],
+      "career": [
+        "(현)조국혁신당성평등위원회 부위원장",
+        "(현)민주평화통일자문회의울주군협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,701만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,028만원",
+        "체납": "95만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 울주군 언양읍 방천7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164526/hakruk/20260514144332987_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164526/gyungruk/20260514144333075_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164916",
+      "name": "유다영",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3100/Hb100164916/gicho/thumbnail.100164916.JPEG?ver=2119270",
+      "birth": "19900601",
+      "gender": "여",
+      "age": 36,
+      "job": "크리에이터",
+      "edu": [
+        "울산컴퓨터과학고등학교 영상전자과 졸업"
+      ],
+      "career": [
+        "(전)(주)영그룹컴퍼니 대표",
+        "(현)SNS 크리에이터"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 1,125만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "810만원",
+        "체납": "16만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164916/junkwa/20260514163230655_4.PDF"
+      ],
+      "addr": "울산광역시 남구 중앙로17번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164916/hakruk/20260514163309999_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164916/gyungruk/20260514163310037_2.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164777",
+      "name": "김민경",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3100/Hb100164777/gicho/thumbnail.100164777.JPG?ver=2114877",
+      "birth": "19860814",
+      "gender": "여",
+      "age": 39,
+      "job": "문화예술기획자",
+      "edu": [
+        "울산대학교 정책대학원 졸업(문화예술학 석사)"
+      ],
+      "career": [
+        "(현)진보당울산시당 청년대변인",
+        "(현)울산문화예술인권익보호센터 센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,047만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "546만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164777/junkwa/20260514141446745_9.PDF"
+      ],
+      "addr": "울산광역시 북구 효정8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164777/hakruk/20260514141446839_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164777/gyungruk/20260514142505368_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165040",
+      "name": "남혜윤",
+      "party": "기본소득당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3100/Hb100165040/gicho/thumbnail.100165040.JPG?ver=2119231",
+      "birth": "20011010",
+      "gender": "여",
+      "age": 24,
+      "job": "대학원생",
+      "edu": [
+        "서울대학교대학원 국어국문학과 석사과정 재학 중"
+      ],
+      "career": [
+        "(현)국회의원 용혜인 청년특보",
+        "(현)기본소득당 청년대학생위원회 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,230만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "49만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 남구 돋질로306번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100165040/hakruk/20260514163700091_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100165040/gyungruk/20260514163700187_2.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164931",
+      "name": "박민자",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3100/Hb100164931/gicho/thumbnail.100164931.JPG?ver=2115629",
+      "birth": "19780114",
+      "gender": "여",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "성신여자대학교 졸업"
+      ],
+      "career": [
+        "(현)정의당사무국장(울산광역시당)",
+        "(현)탈핵울산시민공동행동집행위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,246만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "338만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 남구 문수로335번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164931/hakruk/20260514151830842_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3100/Hb100164931/gyungruk/20260514151830943_3.PDF"
+      ]
+    }
+  ]
+}

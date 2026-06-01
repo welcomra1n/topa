@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "충주시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156412",
+      "name": "박장수",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19730625",
+      "gender": "남",
+      "age": 52,
+      "job": "요식업",
+      "edu": [
+        "충주대원고등학교 졸업"
+      ],
+      "career": [
+        "(전)한국외식업중앙회 충북지회 대외협력부위원장",
+        "(현)한국외식업중앙회 충북지회 충주시지부 부지부장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 호암토성5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100156412/hakruk/20260226164122031_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100156412/gyungruk/20260513134647842_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162034",
+      "name": "권정희",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19580826",
+      "gender": "여",
+      "age": 67,
+      "job": "어린이집 대표",
+      "edu": [
+        "건국대학교 창의융합대학원 졸업 (사회복지학 석사)"
+      ],
+      "career": [
+        "(전)제7대, 8대 충주시의원",
+        "(현)충청북도충주의료원 사외이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 남산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100162034/hakruk/20260409112627171_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100162034/gyungruk/20260513134200804_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157752",
+      "name": "이옥순",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19600720",
+      "gender": "여",
+      "age": 65,
+      "job": "충주시의회의원",
+      "edu": [
+        "평생교육법 제40조에 의한 중학교 졸업 학력 취득 (인정)"
+      ],
+      "career": [
+        "(현)비례대표충주시의회의원",
+        "(전)충주시자원봉사센터장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 금봉3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100157752/hakruk/20260310154958649_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100157752/gyungruk/20260513134826356_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160832",
+      "name": "정용학",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19680710",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "국립한국교통대학교 환경산업공학과 석사과정 재학중"
+      ],
+      "career": [
+        "(현)제9대 충주시의회의원",
+        "(전)국회사무처 이종배국회의원 4급 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 형설로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100160832/hakruk/20260327114334770_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100160832/gyungruk/20260513155452808_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154591",
+      "name": "이기웅",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19880611",
+      "gender": "남",
+      "age": 37,
+      "job": "회사원",
+      "edu": [
+        "충북대학교 경영학부 졸업 (경영학교육인증전공)"
+      ],
+      "career": [
+        "(현) 진보당 충주지역공동위원장",
+        "(현) 진보당 충북도당 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 호암수청1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100154591/hakruk/20260220155722037_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100154591/gyungruk/20260513143752586_7.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "천안시차선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154327",
+      "name": "김재구",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19730130",
+      "gender": "남",
+      "age": 53,
+      "job": "건설업",
+      "edu": [
+        "행정전문학사(사회복지전공)"
+      ],
+      "career": [
+        "(전)천안시 청룡동 주민자치위원회 위원장",
+        "(현)더불어민주당 천안시갑 청룡동 당원협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 청수4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154327/hakruk/20260220181527162_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154327/gyungruk/20260515112935236_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154338",
+      "name": "강환봉",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19720915",
+      "gender": "남",
+      "age": 53,
+      "job": "회사원",
+      "edu": [
+        "행정학사학위취득예정"
+      ],
+      "career": [
+        "(현)더불어민주당 천안시갑 직능위원장",
+        "(현)천안시축구협회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 통정3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154338/hakruk/20260517112538651_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154338/gyungruk/20260515113021153_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154329",
+      "name": "장래홍",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19690120",
+      "gender": "남",
+      "age": 57,
+      "job": "주식회사청당한얼 대표이사",
+      "edu": [
+        "경희대학교 태권도학과 졸업"
+      ],
+      "career": [
+        "(전) 청룡동 행복키움지원단 단장",
+        "(현)충청남도 정책특별 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 청당3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154329/hakruk/20260220181559510_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154329/gyungruk/20260514202501533_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100158418",
+      "name": "조상기",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19820102",
+      "gender": "남",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "한양사이버대학교 정보통신공학과 졸업"
+      ],
+      "career": [
+        "(현)조국혁신당 충남도당 부위원장",
+        "(현)조국혁신당 충남도당 천안시 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 청당4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100158418/hakruk/20260316154058374_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100158418/gyungruk/20260514195214706_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154331",
+      "name": "권오대",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19710701",
+      "gender": "남",
+      "age": 54,
+      "job": "노동자",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(전)윤석열퇴진 천안비상시국회의 공동대표",
+        "(현)진보당 천안시위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 청당3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154331/hakruk/20260220181626465_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154331/gyungruk/20260514195546634_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100158000",
+      "name": "김행금",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19540330",
+      "gender": "여",
+      "age": 72,
+      "job": "천안시의회의원",
+      "edu": [
+        "호서대학교 사회복지학 학사학위취득"
+      ],
+      "career": [
+        "(전)천안시의회의장",
+        "(현)천안시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 청수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100158000/hakruk/20260420140310074_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100158000/gyungruk/20260514195827806_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "춘천시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155097",
+      "name": "윤지영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100155097/gicho/thumbnail.100155097.JPEG?ver=1992854",
+      "birth": "19690818",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "한림대학교 대학원 졸업(사회복지학 박사)"
+      ],
+      "career": [
+        "(전)제10대 강원특별자치도의회 의원",
+        "(현)더불어민주당 정책위 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,626만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,772만원",
+        "체납": "1,317만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 방송길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100155097/hakruk/20260220161104101_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100155097/gyungruk/20260513165726178_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163296",
+      "name": "한중일",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100163296/gicho/thumbnail.100163296.JPG?ver=2099246",
+      "birth": "19680402",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 일반대학원 평화학과 박사과정 수료(인문평화학 전공)"
+      ],
+      "career": [
+        "(전)춘천시의회 8,9,10대 의원",
+        "(현)한림성심대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "16억 6,978만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,864만원",
+        "체납": "266만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 영서로2277번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100163296/hakruk/20260430172457397_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100163296/gyungruk/20260513192532185_8.PDF"
+      ]
+    }
+  ]
+}

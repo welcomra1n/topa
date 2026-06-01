@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서천군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160440",
+      "name": "조성훈",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19750125",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "국립공주대학교 경영대학원 경영학전공 경영학석사 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 충남도당 직능위원회 부위원장",
+        "(전)더불어민주당 보령서천 지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서천군 장항읍 성화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100160440/hakruk/20260324173022627_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100160440/gyungruk/20260515154353265_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159598",
+      "name": "박노찬",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19650517",
+      "gender": "남",
+      "age": 61,
+      "job": "정치인",
+      "edu": [
+        "공주대학교 정책융합전문대학원 지속가능정책전공 졸업(정책학 석사)"
+      ],
+      "career": [
+        "(전)서천군의원(제6대, 제7대)",
+        "(전)서천군사회복지협의회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서천군 장항읍 장항로201번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100159598/hakruk/20260322123114294_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100159598/gyungruk/20260515151248488_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159573",
+      "name": "노성철",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19570820",
+      "gender": "남",
+      "age": 68,
+      "job": "자영업",
+      "edu": [
+        "군산대학교 해양생명과학부 졸업 (현 국립군산대학교)"
+      ],
+      "career": [
+        "(전) 서천군의회의원",
+        "(전) 서천소방서 의용소방대연합회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서천군 장항읍 성화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100159573/hakruk/20260322122758252_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100159573/gyungruk/20260515170228273_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161651",
+      "name": "김원섭",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19590814",
+      "gender": "남",
+      "age": 66,
+      "job": "서천군의회의원",
+      "edu": [
+        "청양대학(현 충남도립대학교) 자치행정과(야) 졸업"
+      ],
+      "career": [
+        "(현) 서천군의회의원",
+        "(전) 한산면체육회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서천군 한산면 한마로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100161651/hakruk/20260403165848353_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100161651/gyungruk/20260515163540619_4.PDF"
+      ]
+    }
+  ]
+}

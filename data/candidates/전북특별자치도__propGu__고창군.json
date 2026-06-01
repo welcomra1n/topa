@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "고창군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165652",
+      "name": "최선례",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19661105",
+      "gender": "여",
+      "age": 59,
+      "job": "무직",
+      "edu": [
+        "호남대학교 산업경영대학원 석사"
+      ],
+      "career": [
+        "(현)더불어민주당 정읍고창지역위원회 고창지역 노동위원장",
+        "(전)전국공무직노동조합고창군지부장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 고창군 고창읍 상월1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100165652/hakruk/20260515143306158_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100165652/gyungruk/20260515143306267_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165653",
+      "name": "최은서",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19640520",
+      "gender": "여",
+      "age": 62,
+      "job": "무직",
+      "edu": [
+        "조선대학교 음악교육과 졸업"
+      ],
+      "career": [
+        "(전)강호항공고등학교 교감",
+        "(현)더불어민주당 정읍고창지역위원회교육연수위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 고창군 고창읍 석정1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100165653/hakruk/20260515143529929_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100165653/gyungruk/20260515143530037_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165113",
+      "name": "김영원",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19650725",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 언론정보대학원 졸업(언론학 석사)"
+      ],
+      "career": [
+        "(전) 한국식품산업클러스터진흥원 투자유치 전문위원",
+        "(현)조국혁신당 고창지역위원회 대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 고창군 심원면 궁산1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100165113/hakruk/20260515131951551_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100165113/gyungruk/20260515131951624_10.PDF"
+      ]
+    }
+  ]
+}

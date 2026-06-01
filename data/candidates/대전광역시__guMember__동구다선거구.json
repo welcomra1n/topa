@@ -1,0 +1,114 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162840",
+      "name": "이지현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100162840/gicho/thumbnail.100162840.JPG?ver=2073178",
+      "birth": "19730619",
+      "gender": "여",
+      "age": 52,
+      "job": "동구의회의원",
+      "edu": [
+        "충남대학교 행정대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)대전동구의회의원",
+        "(전)(사)대전광역시 동구자원봉사센터 사무국장(센터장 권한대행)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,566만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,876만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 동구 동서대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100162840/hakruk/20260423163351717_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100162840/gyungruk/20260515112006134_3.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160274",
+      "name": "김영희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100160274/gicho/thumbnail.100160274.JPG?ver=2022183",
+      "birth": "19720703",
+      "gender": "여",
+      "age": 53,
+      "job": "대전광역시 동구의회의원",
+      "edu": [
+        "건양사이버대학교 다문화한국어학과 졸업"
+      ],
+      "career": [
+        "(현)9대 동구의회의원 기획행정위원장",
+        "(현)국민의힘 대전동구당협 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 7,827만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "524만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 동구 충정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100160274/hakruk/20260324132123060_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100160274/gyungruk/20260515092622891_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163890",
+      "name": "문정호",
+      "party": "새미래민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100163890/gicho/thumbnail.100163890.JPG?ver=2106791",
+      "birth": "19900731",
+      "gender": "남",
+      "age": 35,
+      "job": "장애인 활동지원사",
+      "edu": [
+        "한국방송통신대학교 대학원 영상문화콘텐츠학과 재학(석사학위과정)"
+      ],
+      "career": [
+        "(전)대전광역시 동구 가양2동 주민자치회 마을안전분과 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,858만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "81만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100163890/byeonguk/20260515092703271_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100163890/byeonguk/20260515092703307_2.PDF"
+      ],
+      "addr": "대전광역시 동구 충정로130번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100163890/hakruk/20260511154714043_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100163890/gyungruk/20260515092734549_1.PDF"
+      ]
+    }
+  ]
+}

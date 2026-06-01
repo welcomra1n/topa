@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "동구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164010",
+      "name": "김은지",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100164010/gicho/thumbnail.100164010.JPG?ver=2110287",
+      "birth": "19900208",
+      "gender": "여",
+      "age": 36,
+      "job": "대전대학교 강사",
+      "edu": [
+        "대전대학교 대학원 경영학과 졸업(경영학박사)"
+      ],
+      "career": [
+        "(현)대전대학교 강사",
+        "(현)대전 동구 교육연수위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,446만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,268만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 동구 대학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100164010/hakruk/20260515143155383_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100164010/gyungruk/20260515143155474_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165749",
+      "name": "김성락",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100165749/gicho/thumbnail.100165749.JPG?ver=2128424",
+      "birth": "19771005",
+      "gender": "남",
+      "age": 48,
+      "job": "대전시청 공무직",
+      "edu": [
+        "우송공업대학(현 우송대학교)기계설계과 졸업(공업전문학사)"
+      ],
+      "career": [
+        "(현)한국노총 공공연맹 대전광역시·구 공무직 노동조합 시설.운영위원장",
+        "(현)대전광역시당 노동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,717만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "76만원",
+        "체납": "22만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100165749/byeonguk/20260515155825863_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100165749/byeonguk/20260515155825952_4.PDF"
+      ],
+      "addr": "대전광역시 동구 송촌남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100165749/hakruk/20260515155826192_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100165749/gyungruk/20260515155826252_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164014",
+      "name": "김혜원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100164014/gicho/thumbnail.100164014.JPG?ver=2110288",
+      "birth": "19801014",
+      "gender": "여",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "배재대학교 대학원 행정학과 박사과정 재학 중"
+      ],
+      "career": [
+        "(전)배재대학교 공연예술학과 실용음악과 보컬 겸임교수",
+        "(현)국민의힘 대전시당 문예진흥위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,200만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "216만원",
+        "체납": "490만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 동구 성동로13번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100164014/hakruk/20260515172418957_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100164014/gyungruk/20260515172419041_9.PDF"
+      ]
+    }
+  ]
+}

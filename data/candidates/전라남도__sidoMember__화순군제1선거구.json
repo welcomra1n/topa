@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "화순군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159310",
+      "name": "하성동",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4614/Hb100159310/gicho/thumbnail.100159310.JPG?ver=2016534",
+      "birth": "19640925",
+      "gender": "남",
+      "age": 61,
+      "job": "화순군의회의원",
+      "edu": [
+        "전남대학교 정책대학원 일반행정전공 3학년 재학중"
+      ],
+      "career": [
+        "(전)제9대 화순군의회 의장(전반기)",
+        "(현)화순군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "3억 8,636만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "103만원",
+        "체납": "14만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159310/junkwa/20260320165417585_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159310/byeonguk/20260514201538353_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159310/byeonguk/20260514201538465_6.PDF"
+      ],
+      "addr": "전라남도 화순군 화순읍 대리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159310/hakruk/20260320165417687_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159310/gyungruk/20260514201538907_10.PDF"
+      ]
+    }
+  ]
+}

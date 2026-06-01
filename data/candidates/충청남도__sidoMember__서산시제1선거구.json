@@ -1,0 +1,126 @@
+{
+  "electionType": "시·도의원",
+  "district": "서산시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157446",
+      "name": "유해중",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4405/Hb100157446/gicho/thumbnail.100157446.JPG?ver=2007077",
+      "birth": "19690330",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 행정대학원 행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)서산시의회 의원",
+        "(전)서산시 정무비서실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 2,438만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "261만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100157446/byeonguk/20260512081454498_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100157446/byeonguk/20260512081454609_5.PDF"
+      ],
+      "addr": "충청남도 서산시 인지면 둔산2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100157446/hakruk/20260306171544620_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100157446/gyungruk/20260512084730765_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161159",
+      "name": "김옥수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4405/Hb100161159/gicho/thumbnail.100161159.JPG?ver=2030205",
+      "birth": "19590728",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "삼성여자고등학교 졸업"
+      ],
+      "career": [
+        "(전) 서산시 새마을 회장",
+        "(현) 충청남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "24억 3,168만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,674만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100161159/junkwa/20260330172415743_1.PDF"
+      ],
+      "addr": "충청남도 서산시 인지면 둔당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100161159/hakruk/20260330172415850_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100161159/gyungruk/20260512165712187_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100161159/gyungruk/20260512165712297_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162792",
+      "name": "김일환",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4405/Hb100162792/gicho/thumbnail.100162792.JPG?ver=2071970",
+      "birth": "19570301",
+      "gender": "남",
+      "age": 69,
+      "job": "무직",
+      "edu": [
+        "한서대학교 일반대학원 행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)서산시 배구협회 회장",
+        "(전)국민의힘 충청남도 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 4,829만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,201만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100162792/junkwa/20260423102551369_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100162792/byeonguk/20260515105058578_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100162792/byeonguk/20260515105058679_4.PDF"
+      ],
+      "addr": "충청남도 서산시 지곡면 충의로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100162792/hakruk/20260423102551438_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100162792/gyungruk/20260515105059005_8.PDF"
+      ]
+    }
+  ]
+}

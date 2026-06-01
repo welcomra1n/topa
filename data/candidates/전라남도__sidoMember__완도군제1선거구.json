@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "완도군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160213",
+      "name": "박재선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100160213/gicho/thumbnail.100160213.JPG?ver=2021512",
+      "birth": "19731217",
+      "gender": "남",
+      "age": 52,
+      "job": "완도군의회의원",
+      "edu": [
+        "남부대학교 스포츠레저학과 3학년 재학"
+      ],
+      "career": [
+        "(전) 제8대 완도군의회 부의장",
+        "(현) 제9대 완도군의회 행정자치위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 3,170만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 4,553만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160213/byeonguk/20260514222309100_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160213/byeonguk/20260514222309167_2.PDF"
+      ],
+      "addr": "전라남도 완도군 노화읍 당산2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160213/hakruk/20260323173959547_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160213/gyungruk/20260514222410293_1.PDF"
+      ]
+    }
+  ]
+}

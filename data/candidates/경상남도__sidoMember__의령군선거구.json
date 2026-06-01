@@ -1,0 +1,44 @@
+{
+  "electionType": "시·도의원",
+  "district": "의령군선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100159331",
+      "name": "김봉남",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100159331/gicho/thumbnail.100159331.JPG?ver=2016572",
+      "birth": "19671109",
+      "gender": "여",
+      "age": 58,
+      "job": "의령군의회의원",
+      "edu": [
+        "경남대학교 문과대학 심리학과 졸업"
+      ],
+      "career": [
+        "(현)9대 의령군의회의원",
+        "(전)7.8대 의령군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "78억 3,918만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 7,140만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100159331/junkwa/20260320171543251_1.PDF"
+      ],
+      "addr": "경상남도 의령군 의령읍 의병로25길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100159331/hakruk/20260320171543358_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100159331/gyungruk/20260515154509569_15.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157398",
+      "name": "서용덕",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2701/Hb100157398/gicho/thumbnail.100157398.JPG?ver=2006804",
+      "birth": "19801113",
+      "gender": "남",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "서강대학교 졸업(심리학 전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 대구광역시당 소상공인위원회 위원장",
+        "(현)대구과학대학교 강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "40억 1,774만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,016만원",
+        "체납": "1,495만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100157398/byeonguk/20260514165339495_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100157398/byeonguk/20260514165339597_7.PDF"
+      ],
+      "addr": "대구광역시 중구 중앙대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100157398/hakruk/20260515090754937_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100157398/gyungruk/20260514165339976_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163568",
+      "name": "김결이",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2701/Hb100163568/gicho/thumbnail.100163568.JPG?ver=2103027",
+      "birth": "19730723",
+      "gender": "여",
+      "age": 52,
+      "job": "겸임교수(대구가톨릭대학교, 계명문화대학교)",
+      "edu": [
+        "대구가톨릭대학교 대학원 졸업(언론학 박사)"
+      ],
+      "career": [
+        "(현) 대구광역시 중구의회의원",
+        "(현) 겸임교수(대구가톨릭대학교, 계명문화대학교)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,856만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 중구 국채보상로150길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100163568/hakruk/20260514163052461_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100163568/gyungruk/20260514162905558_3.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164380",
+      "name": "임태훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2701/Hb100164380/gicho/thumbnail.100164380.JPEG?ver=2111866",
+      "birth": "19800706",
+      "gender": "남",
+      "age": 45,
+      "job": "중구의회의원",
+      "edu": [
+        "계명대학교 관광경영학과 졸업"
+      ],
+      "career": [
+        "(현)중구청년위원회 위원",
+        "(현)중구의회 운영행정위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "23억 2,691만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,801만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100164380/junkwa/20260514170235803_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100164380/byeonguk/20260514170015391_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100164380/byeonguk/20260514170015488_5.PDF"
+      ],
+      "addr": "대구광역시 중구 대봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100164380/hakruk/20260514170015995_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100164380/gyungruk/20260514170016123_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163497",
+      "name": "박지용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2701/Hb100163497/gicho/thumbnail.100163497.JPG?ver=2101941",
+      "birth": "19751010",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "대경대학(현 대경대학교) 시각정보디자인과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 대구시당 수석 부대변인",
+        "(현)대구광역시 체육회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 7,961만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "779만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100163497/junkwa/20260506131509213_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100163497/byeonguk/20260514163328532_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100163497/byeonguk/20260514163328599_2.PDF"
+      ],
+      "addr": "대구광역시 중구 중앙대로66길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100163497/hakruk/20260506143923901_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100163497/gyungruk/20260514163328989_7.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100156122",
+      "name": "성진영",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2701/Hb100156122/gicho/thumbnail.100156122.JPG?ver=2020559",
+      "birth": "20010115",
+      "gender": "남",
+      "age": 25,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 인문대학 사학과 휴학"
+      ],
+      "career": [
+        "(현) 개혁신당 대구광역시 중구 지역발전특별위원회 부위원장 ",
+        "(현) 개혁신당 대구광역시당 미래희망위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "14만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100156122/byeonguk/20260514163457201_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100156122/byeonguk/20260514163457300_4.PDF"
+      ],
+      "addr": "대구광역시 중구 동성로12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100156122/hakruk/20260515130149073_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100156122/gyungruk/20260514163457676_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157201",
+      "name": "안정호",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2701/Hb100157201/gicho/thumbnail.100157201.JPG?ver=2005962",
+      "birth": "19510416",
+      "gender": "남",
+      "age": 75,
+      "job": "자영업",
+      "edu": [
+        "대구공업대학교 골프지도과 졸업"
+      ],
+      "career": [
+        "(현)사)학교폭력예방범국민운동본부 학교폭력예방신문 대구 중구 회장",
+        "(현)바르게살기협의회 대봉2동 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 7,452만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "774만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100157201/byeonguk/20260514164426214_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100157201/byeonguk/20260514164426279_4.PDF"
+      ],
+      "addr": "대구광역시 중구 명륜로28길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100157201/hakruk/20260305132827267_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100157201/gyungruk/20260514164426779_11.PDF"
+      ]
+    }
+  ]
+}

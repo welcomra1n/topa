@@ -1,0 +1,158 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154733",
+      "name": "주경민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2704/Hb100154733/gicho/thumbnail.100154733.JPG?ver=1992136",
+      "birth": "20030904",
+      "gender": "남",
+      "age": 22,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 사회과학대학 정치외교학과 재학"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)더불어민주당 대구광역시당 대학생위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100154733/byeonguk/20260515095134350_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100154733/byeonguk/20260515095134422_4.PDF"
+      ],
+      "addr": "대구광역시 남구 명덕로26길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100154733/hakruk/20260311174735357_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100154733/gyungruk/20260515095134662_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163241",
+      "name": "김재겸",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2704/Hb100163241/gicho/thumbnail.100163241.JPG?ver=2098847",
+      "birth": "19790827",
+      "gender": "남",
+      "age": 46,
+      "job": "정당인(구의원)",
+      "edu": [
+        "대구가톨릭대학교 상담심리학과 재학중"
+      ],
+      "career": [
+        "(현) 남구의회 구의원(도시복지위원장)",
+        "(현) 민주평화통일자문회의 대구남구협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 42만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "26만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100163241/byeonguk/20260515100035997_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100163241/byeonguk/20260515100036078_6.PDF"
+      ],
+      "addr": "대구광역시 남구 장전1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100163241/hakruk/20260430145556887_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100163241/gyungruk/20260515100036466_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161461",
+      "name": "송민선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2704/Hb100161461/gicho/thumbnail.100161461.JPG?ver=2034115",
+      "birth": "19660425",
+      "gender": "여",
+      "age": 60,
+      "job": "대구남구의회 의장",
+      "edu": [
+        "영남대학교 환경보건대학원 졸업(영양관리학석사)"
+      ],
+      "career": [
+        "(현)남구의회 의장",
+        "(현)한국외식업중앙회 대구시지회 남구지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,862만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,290만원",
+        "체납": "42만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 남구 현충서길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100161461/hakruk/20260402130351785_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100161461/gyungruk/20260515101427407_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161967",
+      "name": "도희환",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2704/Hb100161967/gicho/thumbnail.100161967.JPG?ver=2039976",
+      "birth": "19650707",
+      "gender": "남",
+      "age": 60,
+      "job": "개인사업자",
+      "edu": [
+        "영남대학교 경제학과 졸업"
+      ],
+      "career": [
+        "(전)서울시 세종문화회관 팀장",
+        "(전)농협중앙회 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,423만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,589만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100161967/byeonguk/20260515103132375_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100161967/byeonguk/20260515103132466_5.PDF"
+      ],
+      "addr": "대구광역시 남구 대명로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100161967/hakruk/20260408141154912_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100161967/gyungruk/20260515103132788_9.PDF"
+      ]
+    }
+  ]
+}

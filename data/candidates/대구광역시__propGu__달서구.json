@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "달서구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165162",
+      "name": "백경해",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100165162/gicho/thumbnail.100165162.JPG?ver=2121915",
+      "birth": "19750205",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현)더불어기본소득민주네트워크 대표",
+        "(현)더불어민주당 달서구갑지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 8,826만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,845만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 장기로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100165162/hakruk/20260514183314313_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100165162/gyungruk/20260514183314383_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165191",
+      "name": "배무연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100165191/gicho/thumbnail.100165191.JPG?ver=2121919",
+      "birth": "19591211",
+      "gender": "여",
+      "age": 66,
+      "job": "주부",
+      "edu": [
+        "달성중학교 졸업"
+      ],
+      "career": [
+        "(전)상인2동 24통 통장",
+        "(현)누리봉사단 상인2동 팀장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,600만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,925만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 상화북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100165191/hakruk/20260514184722313_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100165191/gyungruk/20260514184722396_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165199",
+      "name": "김철희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100165199/gicho/thumbnail.100165199.JPG?ver=2118986",
+      "birth": "19630128",
+      "gender": "남",
+      "age": 63,
+      "job": "삼일병원 대외협력 이사",
+      "edu": [
+        "계명대학교 스포츠산업 대학원 졸업(체육학 석사)"
+      ],
+      "career": [
+        "(전)달서구의회 제5대, 제6대 의원",
+        "(전)대구산업정보대학 외래교수(현. 수성대학교)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,131만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "336만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100165199/byeonguk/20260514185210224_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100165199/byeonguk/20260514185210312_5.PDF"
+      ],
+      "addr": "대구광역시 달서구 구마로36길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100165199/hakruk/20260514185210756_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100165199/gyungruk/20260514185210847_11.PDF"
+      ]
+    }
+  ]
+}

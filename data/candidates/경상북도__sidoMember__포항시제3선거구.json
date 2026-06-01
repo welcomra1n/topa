@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "포항시제3선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100163656",
+      "name": "김상일",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100163656/gicho/thumbnail.100163656.JPG?ver=2104828",
+      "birth": "19751012",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "대구가톨릭대학교 부동산경영학과 졸업"
+      ],
+      "career": [
+        "(현)포항시의회의원",
+        "(전)포항향토청년회 회장(35대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 7,907만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,718만원",
+        "체납": "126만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163656/junkwa/20260508164925959_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163656/byeonguk/20260511201724588_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163656/byeonguk/20260511201724686_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 학전로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163656/hakruk/20260508164926064_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163656/gyungruk/20260511201725090_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163587",
+      "name": "정승곤",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100163587/gicho/thumbnail.100163587.JPG?ver=2103308",
+      "birth": "19581201",
+      "gender": "남",
+      "age": 67,
+      "job": "산림업",
+      "edu": [
+        "동국대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전)(사)전국아파트입주자대표회의연합회 포항지회장",
+        "(현)포항시 문화가족연합회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "17억 5,127만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "987만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163587/junkwa/20260507140407191_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163587/byeonguk/20260514205332737_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163587/byeonguk/20260514205332848_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 학전로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163587/hakruk/20260507140407301_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163587/gyungruk/20260514205333070_8.PDF"
+      ]
+    }
+  ]
+}

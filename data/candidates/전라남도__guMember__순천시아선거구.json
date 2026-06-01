@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "순천시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154852",
+      "name": "김성하",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100154852/gicho/thumbnail.100154852.JPG?ver=1992094",
+      "birth": "19860813",
+      "gender": "여",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 사회과학대학 정치사회학부(정치외교학)졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 사회적경제위원회 부위원장",
+        "(현)더불어민주당 순천·광양·곡성·구례(을)지역위원회 해룡면여성부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 1,023만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,899만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 순천시 해룡면 신대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154852/hakruk/20260220211322870_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154852/gyungruk/20260514000543787_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161155",
+      "name": "양동진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100161155/gicho/thumbnail.100161155.JPG?ver=2030252",
+      "birth": "19771030",
+      "gender": "남",
+      "age": 48,
+      "job": "순천시의회의원",
+      "edu": [
+        "순천대학교 중어중문학과 졸업(현, 국립순천대학교)"
+      ],
+      "career": [
+        "(현)순천시의회의원 도시건설위원회 위원",
+        "(전)순천시의회 예산결산특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,409만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,256만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100161155/byeonguk/20260514184036843_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100161155/byeonguk/20260514184036947_2.PDF"
+      ],
+      "addr": "전라남도 순천시 해룡면 좌야로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100161155/hakruk/20260330172551017_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100161155/gyungruk/20260514184037316_6.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155884",
+      "name": "조대익",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100155884/gicho/thumbnail.100155884.JPEG?ver=1998551",
+      "birth": "19780105",
+      "gender": "남",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "순천대학교 농업경제학과 4학년 제적(현 국립순천대학교) 1996.3.4.~2006. 10. 25"
+      ],
+      "career": [
+        "(현)진보당 전남도당 부위원장",
+        "(현)민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "1억 3,091만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155884/junkwa/20260224115217812_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155884/byeonguk/20260514174417701_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155884/byeonguk/20260514174417801_4.PDF"
+      ],
+      "addr": "전라남도 순천시 해룡면 신대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155884/hakruk/20260224115217986_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155884/gyungruk/20260514174418101_7.PDF"
+      ]
+    }
+  ]
+}

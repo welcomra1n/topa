@@ -1,0 +1,162 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성주군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159341",
+      "name": "이강태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4716/Hb100159341/gicho/thumbnail.100159341.JPG?ver=2021317",
+      "birth": "19751113",
+      "gender": "남",
+      "age": 50,
+      "job": "자영업",
+      "edu": [
+        "사이버한국외국어대학교 지방행정·의회학부(지방의정전공)졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 중앙당 과학기술혁신특별위원회 부위원장",
+        "(전)더불어민주당 경북도당 을 지키는 민생실천위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 3,493만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "240만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100159341/byeonguk/20260514141505987_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100159341/byeonguk/20260514141506089_6.PDF"
+      ],
+      "addr": "경상북도 성주군 성주읍 경산2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100159341/hakruk/20260323172506297_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100159341/gyungruk/20260514141506415_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158588",
+      "name": "배재억",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4716/Hb100158588/gicho/thumbnail.100158588.JPG?ver=2020654",
+      "birth": "19660712",
+      "gender": "남",
+      "age": 59,
+      "job": "무직",
+      "edu": [
+        "상주대학교 이공대학 응용화학공학과 졸업"
+      ],
+      "career": [
+        "(전)성주읍장",
+        "(전)성주군자원순환사업소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 5,532만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,215만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100158588/byeonguk/20260514144019934_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100158588/byeonguk/20260514144020033_6.PDF"
+      ],
+      "addr": "경상북도 성주군 성주읍 성주순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100158588/hakruk/20260323145208591_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100158588/gyungruk/20260514144020423_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161722",
+      "name": "김경호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4716/Hb100161722/gicho/thumbnail.100161722.JPG?ver=2037525",
+      "birth": "19590527",
+      "gender": "남",
+      "age": 67,
+      "job": "성주군의회의원",
+      "edu": [
+        "경운대학교 탄소중립생태전공 재학"
+      ],
+      "career": [
+        "(전)성주군 농정과장",
+        "(현)성주군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 7,194만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,812만원",
+        "체납": "50만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161722/byeonguk/20260514142418204_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161722/byeonguk/20260514142418315_8.PDF"
+      ],
+      "addr": "경상북도 성주군 선남면 신부길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161722/hakruk/20260406134342598_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161722/gyungruk/20260514142418614_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161867",
+      "name": "김성우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4716/Hb100161867/gicho/thumbnail.100161867.JPG?ver=2038222",
+      "birth": "19640522",
+      "gender": "남",
+      "age": 62,
+      "job": "성주군의회 의원",
+      "edu": [
+        "경일대학교 경찰행정학부(행정학 전공) 졸업"
+      ],
+      "career": [
+        "(현)성주군의회 의원",
+        "(전)성주군 학교운영위원장 협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 6,908만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,998만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161867/byeonguk/20260514143139389_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161867/byeonguk/20260514143139495_6.PDF"
+      ],
+      "addr": "경상북도 성주군 성주읍 성주순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161867/hakruk/20260407132141587_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161867/gyungruk/20260514143139873_10.PDF"
+      ]
+    }
+  ]
+}

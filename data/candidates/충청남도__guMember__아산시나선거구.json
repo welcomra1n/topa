@@ -1,0 +1,117 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "아산시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156298",
+      "name": "윤영숙",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19720101",
+      "gender": "여",
+      "age": 54,
+      "job": "아산시 관광통역가이드",
+      "edu": [
+        "순천향대학교 중어중문학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(현)더불어민주당 충남도당 원도심활성화특위 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 문화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100156298/hakruk/20260516112359454_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100156298/gyungruk/20260516112359561_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154449",
+      "name": "유수영",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19740311",
+      "gender": "남",
+      "age": 52,
+      "job": "건국측량설계공사 대표",
+      "edu": [
+        "전주공업전문대학 졸업"
+      ],
+      "career": [
+        "(현)아산시탁구협회장",
+        "(현)대전지방검찰청천안지청형사조정위원회 조정위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 남산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100154449/hakruk/20260220151512332_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100154449/gyungruk/20260514133518078_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159362",
+      "name": "이윤규",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19970228",
+      "gender": "남",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 국가전략대학원 휴학중(석사학위과정)"
+      ],
+      "career": [
+        "(현)국민의힘 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 모종로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100159362/hakruk/20260320183043225_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100159362/gyungruk/20260514165606587_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158597",
+      "name": "박효진",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19851025",
+      "gender": "여",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "순천향대학교 일반대학원 법학과 졸업(석사과정)"
+      ],
+      "career": [
+        "(전)국회의원 비서",
+        "(현)아산시의회의원 "
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 삼동로70번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158597/hakruk/20260317170005254_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158597/gyungruk/20260514180138306_8.PDF"
+      ]
+    }
+  ]
+}

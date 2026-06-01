@@ -1,0 +1,150 @@
+{
+  "electionType": "시·도의원",
+  "district": "남구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160011",
+      "name": "노소영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2903/Hb100160011/gicho/thumbnail.100160011.JPG?ver=2020477",
+      "birth": "19731220",
+      "gender": "여",
+      "age": 52,
+      "job": "제9대 남구의회의원",
+      "edu": [
+        "전남대학교 자연과학대학 생명과학부 졸업"
+      ],
+      "career": [
+        "(현) 제9대 남구의회의원 운영위원장",
+        "(현) 유네스코광주전남협의회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,052만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,071만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 남구 효우2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100160011/hakruk/20260515103942154_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100160011/gyungruk/20260514181101777_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155814",
+      "name": "강원호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2903/Hb100155814/gicho/thumbnail.100155814.JPG?ver=1998596",
+      "birth": "19670912",
+      "gender": "남",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "조선대학교 정책대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전) 제7대 광주광역시 남구의회의장",
+        "(전) 대통령직속 국가균형발전위원회 국민소통특별위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 9,483만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,892만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100155814/byeonguk/20260515131207006_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100155814/byeonguk/20260515131207109_6.PDF"
+      ],
+      "addr": "광주광역시 남구 수박등로48번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100155814/hakruk/20260224154742117_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100155814/gyungruk/20260515131207478_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157517",
+      "name": "임미란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2903/Hb100157517/gicho/thumbnail.100157517.JPG?ver=2007576",
+      "birth": "19650806",
+      "gender": "여",
+      "age": 60,
+      "job": "광주광역시의회 의원",
+      "edu": [
+        "조선대학교 대학원 디자인경영학과 졸업(디자인학 박사)"
+      ],
+      "career": [
+        "(현) 제9대 광주광역시의회 의원",
+        "(전) 더불어민주당 광주광역시당 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "55억 2,872만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,346만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 남구 노대실로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100157517/hakruk/20260515104011897_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100157517/gyungruk/20260514183222298_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163163",
+      "name": "김혜란",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2903/Hb100163163/gicho/thumbnail.100163163.JPG?ver=2097974",
+      "birth": "19761215",
+      "gender": "여",
+      "age": 49,
+      "job": "간호사",
+      "edu": [
+        "광주대학교 사회복지전문대학원 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현) 진보당 광주광역시당 남구지역위원회 운영위원",
+        "(전) 전남대학교병원노동조합 지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 8,369만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,985만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 남구 서문대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100163163/hakruk/20260429145027070_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100163163/gyungruk/20260514164426797_6.PDF"
+      ]
+    }
+  ]
+}

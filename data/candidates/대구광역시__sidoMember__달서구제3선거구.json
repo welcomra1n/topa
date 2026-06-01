@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "달서구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162898",
+      "name": "차우미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100162898/gicho/thumbnail.100162898.JPG?ver=2112296",
+      "birth": "19650821",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "대구대학교 대학원 상담학과(상담 및 임상심리전공) 박사과정 수료"
+      ],
+      "career": [
+        "(현)대구지방법원 민사조정위원",
+        "(전)사단법인 대구여성의전화 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "45억 4,978만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 5,683만원",
+        "체납": "315만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 조암남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162898/hakruk/20260424151128353_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162898/gyungruk/20260513182523238_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163459",
+      "name": "오명환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163459/gicho/thumbnail.100163459.JPG?ver=2101147",
+      "birth": "19670505",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 국제대학원 국제지역학과 재학(국제정치학 석사과정)"
+      ],
+      "career": [
+        "(전)아성주택 대표",
+        "(전)2022-2023 국제라이온스협회 356-A(대구)지구 총재"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "35억 5,393만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,032만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163459/junkwa/20260504184349788_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163459/byeonguk/20260512190054670_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163459/byeonguk/20260512190054773_5.PDF"
+      ],
+      "addr": "대구광역시 달서구 상화북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163459/hakruk/20260514201027718_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163459/gyungruk/20260512190055162_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163361",
+      "name": "박왕규",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163361/gicho/thumbnail.100163361.JPG?ver=2100540",
+      "birth": "19520327",
+      "gender": "남",
+      "age": 74,
+      "job": "달서구의회의원",
+      "edu": [
+        "경북대학교 행정대학원 정책.도시 전공 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)협성상업고등학교(현 협성고등학교) 교사",
+        "(현)대구광역시달서구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 8,884만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 7,779만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163361/byeonguk/20260511192720635_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163361/byeonguk/20260511192720732_6.PDF"
+      ],
+      "addr": "대구광역시 달서구 조암남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163361/hakruk/20260504145548218_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163361/gyungruk/20260511192721132_10.PDF"
+      ]
+    }
+  ]
+}

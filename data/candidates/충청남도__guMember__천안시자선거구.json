@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "천안시자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161384",
+      "name": "박종갑",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19721105",
+      "gender": "남",
+      "age": 53,
+      "job": "천안시의회의원",
+      "edu": [
+        "단국대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)이정문 국회의원 보좌관",
+        "(전)양승조 국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 용곡2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100161384/hakruk/20260401153640733_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100161384/gyungruk/20260514202210705_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162798",
+      "name": "김영한",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19670221",
+      "gender": "남",
+      "age": 59,
+      "job": "천안시의회 의원",
+      "edu": [
+        "호서대학교 사회복지학 학사학위취득"
+      ],
+      "career": [
+        "(전)신방동 주민자치위원장",
+        "(현)천안시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 서부대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100162798/hakruk/20260423112756336_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100162798/gyungruk/20260514203440317_9.PDF"
+      ]
+    }
+  ]
+}

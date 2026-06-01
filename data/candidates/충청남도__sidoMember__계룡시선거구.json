@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "계룡시선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157388",
+      "name": "윤재은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4410/Hb100157388/gicho/thumbnail.100157388.JPG?ver=2007091",
+      "birth": "19750921",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 졸업 (정치학석사)"
+      ],
+      "career": [
+        "(전)계룡시의회 의장",
+        "(전)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,057만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,672만원",
+        "체납": "888만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 계룡시 두마면 사계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100157388/hakruk/20260306173019017_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100157388/gyungruk/20260513160626378_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156216",
+      "name": "이재운",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4410/Hb100156216/gicho/thumbnail.100156216.JPG?ver=2000195",
+      "birth": "19650320",
+      "gender": "남",
+      "age": 61,
+      "job": "충청남도의회의원",
+      "edu": [
+        "대전대학교 대학원 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)계룡시의회 의장",
+        "(현)충청남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 9,167만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "329만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100156216/junkwa/20260225162141974_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100156216/byeonguk/20260513161144985_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100156216/byeonguk/20260513161145075_4.PDF"
+      ],
+      "addr": "충청남도 계룡시 두마면 대실남북3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100156216/hakruk/20260225162142149_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100156216/gyungruk/20260513161145344_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165728",
+      "name": "조기성",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4410/Hb100165728/gicho/thumbnail.100165728.JPG?ver=2128077",
+      "birth": "19660809",
+      "gender": "남",
+      "age": 59,
+      "job": "무직",
+      "edu": [
+        "건양사이버대학교 산업안전소방학과 졸업(소방학사)"
+      ],
+      "career": [
+        "(전)심대평도지사 비서",
+        "(현)재향군인회 회원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "23만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100165728/byeonguk/20260515170345259_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100165728/byeonguk/20260515170345369_4.PDF"
+      ],
+      "addr": "충청남도 계룡시 엄사면 양정향한길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100165728/hakruk/20260515170345704_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100165728/gyungruk/20260515170345759_8.PDF"
+      ]
+    }
+  ]
+}

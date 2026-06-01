@@ -1,0 +1,257 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "전주시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165824",
+      "name": "김수민",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19880504",
+      "gender": "여",
+      "age": 38,
+      "job": "국회의원 선임비서관",
+      "edu": [
+        "고려대학교 공공행정학부 졸업"
+      ],
+      "career": [
+        "(현)국회의원 선임비서관",
+        "(현)더불어민주당 전주갑지역위원회 교육특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 범안1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165824/hakruk/20260515180335742_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165824/gyungruk/20260515180335858_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165825",
+      "name": "정승인",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19820603",
+      "gender": "여",
+      "age": 44,
+      "job": "국회의원 6급 비서관",
+      "edu": [
+        "전북대학교 대학원 법학과 박사과정 재학"
+      ],
+      "career": [
+        "(현)국회의원 6급 비서관",
+        "(현)(사)기본사회대외협력본부 공공협력본부장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 가리내로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165825/hakruk/20260515180242805_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165825/gyungruk/20260515180242919_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165826",
+      "name": "유시선",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19700402",
+      "gender": "여",
+      "age": 56,
+      "job": "사회복지사",
+      "edu": [
+        "전주기전대학사회복지과졸업"
+      ],
+      "career": [
+        "(전)(사)전북여성장애인연대 대표",
+        "(전)(사)전북여성단체연합 이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 안덕원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165826/hakruk/20260515180600309_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165826/gyungruk/20260515180600398_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100165827",
+      "name": "신재석",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19671124",
+      "gender": "남",
+      "age": 58,
+      "job": "무직",
+      "edu": [
+        "예원예술대학교 사회복지대학원 사회복지학석사"
+      ],
+      "career": [
+        "(현)(사)전라북도 지체장애인협회 사업본부장",
+        "(현)더불어민주당 전북도당 전주시병지역위원회장애인위원회위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 매봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165827/hakruk/20260515180651119_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165827/gyungruk/20260515180651214_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165828",
+      "name": "송정옥",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19730501",
+      "gender": "여",
+      "age": 53,
+      "job": "지역정책전략 연구자",
+      "edu": [
+        "전주대학교 일반대학원 박사학위과정 재학"
+      ],
+      "career": [
+        "(현)지역이음연구소 대표",
+        "(현)(사)전북희망 나눔재단 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 강변로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165828/hakruk/20260515180841134_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165828/gyungruk/20260515180841197_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164955",
+      "name": "최미영",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19961102",
+      "gender": "여",
+      "age": 29,
+      "job": "정치인",
+      "edu": [
+        "전북대학교 공공정책 대학원 행정학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전) 정운천 국회의원실 비서관",
+        "(현) 국민의힘 전북도당 차세대여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 장승배기8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100164955/hakruk/20260514181429294_6.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100164955/gyungruk/20260514181429385_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165694",
+      "name": "이수진",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19910328",
+      "gender": "여",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 프랑스학과 졸업"
+      ],
+      "career": [
+        "(현)소셜임팩트유니온전략기획본부장",
+        "(현)조국혁신당 전북특별자치도당 청년국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 소리로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165694/hakruk/20260515150044019_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165694/gyungruk/20260515150044129_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164304",
+      "name": "오송희",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19810209",
+      "gender": "여",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "원광보건대학(현 원광대학교) 치위생과 졸업"
+      ],
+      "career": [
+        "(현) 진보당 전북특별자치도당 총무국장",
+        "(현) 진보당 전주시지역위원회 지방차지위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 세병로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100164304/hakruk/20260514181754896_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100164304/gyungruk/20260514181755008_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164996",
+      "name": "임소희",
+      "party": "노동당",
+      "photo": "",
+      "birth": "20041005",
+      "gender": "여",
+      "age": 21,
+      "job": "웹툰어시스턴트",
+      "edu": [
+        "전북대학교사범대학부설고등학교졸업"
+      ],
+      "career": [
+        "(현)전북지역공동청년위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 권삼득로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100164996/hakruk/20260514181416908_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100164996/gyungruk/20260514181417017_9.PDF"
+      ]
+    }
+  ]
+}

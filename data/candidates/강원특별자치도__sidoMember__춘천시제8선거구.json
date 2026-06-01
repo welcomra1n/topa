@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "춘천시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155906",
+      "name": "김산",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100155906/gicho/thumbnail.100155906.JPG?ver=1998600",
+      "birth": "19700216",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "동우전문대학 행정과 졸업(행정전문학사) (현)경동대학교"
+      ],
+      "career": [
+        "(전)허영국회의원 보좌관",
+        "(전)따뜻한 한반도 사랑의연탄나눔운동 강원본부 지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,919만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,501만원",
+        "체납": "84만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 우묵길52번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100155906/hakruk/20260423144810234_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100155906/gyungruk/20260513172527627_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162703",
+      "name": "박관희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100162703/gicho/thumbnail.100162703.JPG?ver=2066183",
+      "birth": "19640524",
+      "gender": "남",
+      "age": 62,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "강원대학교 사회학과 졸업"
+      ],
+      "career": [
+        "(전)춘천시의원",
+        "(현)강원특별자치도의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 3,475만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,163만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 안마산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100162703/hakruk/20260422144419026_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100162703/gyungruk/20260513172701435_8.PDF"
+      ]
+    }
+  ]
+}

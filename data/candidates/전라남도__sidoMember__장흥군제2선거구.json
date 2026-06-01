@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "장흥군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159527",
+      "name": "윤명희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4615/Hb100159527/gicho/thumbnail.100159527.JPG?ver=2110801",
+      "birth": "19600823",
+      "gender": "여",
+      "age": 65,
+      "job": "전라남도의회의원",
+      "edu": [
+        "목포대학교 일반대학원 전기공학과(공학석사) 졸업(현 국립목포대학교)"
+      ],
+      "career": [
+        "(전)11대 전라남도의회의원",
+        "(현)12대 전라남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 1,482만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,031만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 장흥군 안양면 수문전원길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100159527/hakruk/20260323095444454_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100159527/gyungruk/20260513174001507_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164035",
+      "name": "최기순",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19630716",
+      "gender": "여",
+      "age": 62,
+      "job": "에이스에셋 장흥지사 대표",
+      "edu": [
+        "고구려대학교 재활스포츠과 졸업"
+      ],
+      "career": [
+        "(전) 장흥군여성단체협의회 회장",
+        "(현) 장흥군 체육회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

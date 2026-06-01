@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "전주시자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157642",
+      "name": "은영표",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19660118",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 대학원 건축도시공학과 석사과정 수료"
+      ],
+      "career": [
+        "(전) 국회의원 비서관",
+        "(현) 더불어민주당 전북특별자치도당 피지컬AI산업발전특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 편운로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100157642/hakruk/20260310101653663_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100157642/gyungruk/20260515115624327_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156981",
+      "name": "최지은",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19770727",
+      "gender": "여",
+      "age": 48,
+      "job": "전주시의회의원",
+      "edu": [
+        "전주대학교 일반대학원 졸업 (부동산학 석사)"
+      ],
+      "career": [
+        "(현)탄소중립전북행동 운영위원",
+        "(현)솔내고등학교 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 용소로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100156981/hakruk/20260304171824524_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100156981/gyungruk/20260513141742382_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154554",
+      "name": "김재범",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19740420",
+      "gender": "남",
+      "age": 52,
+      "job": "공인중개사",
+      "edu": [
+        "전주대학교 행정대학원 졸업(부동산학 석사)"
+      ],
+      "career": [
+        "(현)한국공인중개사협회 전임교수",
+        "(현)더불어민주당 전북특별자치도당 도시관리계획 특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 송천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100154554/hakruk/20260220190146761_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100154554/gyungruk/20260515155715030_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156712",
+      "name": "경현철",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19761021",
+      "gender": "남",
+      "age": 49,
+      "job": "조국혁신당 전북특별자치도당 조직국장",
+      "edu": [
+        "전북대 행정대학원 사회복지학과 졸업 (사회복지학석사)"
+      ],
+      "career": [
+        "(현)조국혁신당 전북특별자치도당 조직국장",
+        "(현)전북특별자치도 에코매니저연합회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 송천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100156712/hakruk/20260227182344190_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100156712/gyungruk/20260514170202035_8.PDF"
+      ]
+    }
+  ]
+}

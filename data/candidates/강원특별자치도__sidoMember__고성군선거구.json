@@ -1,0 +1,111 @@
+{
+  "electionType": "시·도의원",
+  "district": "고성군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157480",
+      "name": "이지영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5209/Hb100157480/gicho/thumbnail.100157480.JPG?ver=2007408",
+      "birth": "19890502",
+      "gender": "여",
+      "age": 37,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "한국외국어대학교 법과대학 법학과 졸업"
+      ],
+      "career": [
+        "(현)강원특별자치도의회의원",
+        "(전)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "948만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,597만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 고성군 간성읍 금수리2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5209/Hb100157480/hakruk/20260514140453655_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5209/Hb100157480/gyungruk/20260514140453763_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161716",
+      "name": "용광열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5209/Hb100161716/gicho/thumbnail.100161716.JPG?ver=2036926",
+      "birth": "19660803",
+      "gender": "남",
+      "age": 59,
+      "job": "고성군의회의원",
+      "edu": [
+        "청주대학교 이공대학 산업공학과 졸업"
+      ],
+      "career": [
+        "(현) 제9대 고성군의회후반기의장",
+        "(전) 제7대 고성군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 9,438만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "798만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 고성군 토성면 광포1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5209/Hb100161716/hakruk/20260514135503299_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5209/Hb100161716/gyungruk/20260514135503400_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158843",
+      "name": "김용복",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5209/Hb100158843/gicho/thumbnail.100158843.JPEG?ver=2015035",
+      "birth": "19551005",
+      "gender": "남",
+      "age": 70,
+      "job": "정치인",
+      "edu": [
+        "동광중학교 졸업"
+      ],
+      "career": [
+        "(전) 제9대 강원도의회의원",
+        "(현) 강원특별자치도의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "2억 9,535만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,027만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 고성군 토성면 아야진옛1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5209/Hb100158843/hakruk/20260514133919001_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5209/Hb100158843/gyungruk/20260514133919090_10.PDF"
+      ]
+    }
+  ]
+}

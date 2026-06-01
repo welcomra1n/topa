@@ -1,0 +1,82 @@
+{
+  "electionType": "시·도의원",
+  "district": "순천시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158838",
+      "name": "오행숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100158838/gicho/thumbnail.100158838.JPG?ver=2015139",
+      "birth": "19601105",
+      "gender": "여",
+      "age": 65,
+      "job": "순천시의회의원",
+      "edu": [
+        "순천여자고등학교 졸업"
+      ],
+      "career": [
+        "(현)제9대 순천시의회 부의장",
+        "(현)제9대 순천시의회 윤리특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 4,793만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,621만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 순천시 주암면 둔터길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100158838/hakruk/20260319105707802_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100158838/gyungruk/20260513233624863_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162865",
+      "name": "김일중",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100162865/gicho/thumbnail.100162865.JPG?ver=2073807",
+      "birth": "19670607",
+      "gender": "남",
+      "age": 58,
+      "job": "(주)일중여행사 대표",
+      "edu": [
+        "한려대학교 멀티미디어정보통신공학과 졸업"
+      ],
+      "career": [
+        "(전)순천시 자원봉사센터 소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "8억 7,595만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "416만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162865/junkwa/20260423175755410_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162865/byeonguk/20260514160006882_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162865/byeonguk/20260514160007001_2.PDF"
+      ],
+      "addr": "전라남도 순천시 서면 삼산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162865/hakruk/20260423175755514_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162865/gyungruk/20260514173122361_7.PDF"
+      ]
+    }
+  ]
+}

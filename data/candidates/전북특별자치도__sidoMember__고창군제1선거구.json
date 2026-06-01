@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "고창군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159373",
+      "name": "김성수",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19761007",
+      "gender": "남",
+      "age": 49,
+      "job": "세무사",
+      "edu": [
+        "전북대학교 상과대학 경영학부(경영학) 졸업"
+      ],
+      "career": [
+        "(현)전북특별자치도의회의원",
+        "(현)세무사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 고창군 고창읍 석정1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100159373/hakruk/20260514212404379_15.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100159373/gyungruk/20260514212404452_16.PDF"
+      ]
+    }
+  ]
+}

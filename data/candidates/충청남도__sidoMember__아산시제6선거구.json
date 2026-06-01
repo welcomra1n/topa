@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "아산시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161091",
+      "name": "김희영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4404/Hb100161091/gicho/thumbnail.100161091.JPG?ver=2030138",
+      "birth": "19671215",
+      "gender": "여",
+      "age": 58,
+      "job": "아산시의원",
+      "edu": [
+        "호서대학교 문학사(사회복지학전공)"
+      ],
+      "career": [
+        "(전) 제7대, 제8대 아산시의원",
+        "(현) 제9대 아산시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 6,357만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,359만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 음봉면 신수리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100161091/hakruk/20260330160232074_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100161091/gyungruk/20260514214228839_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157385",
+      "name": "현인배",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4404/Hb100157385/gicho/thumbnail.100157385.JPG?ver=2007095",
+      "birth": "19581225",
+      "gender": "남",
+      "age": 67,
+      "job": "주식회사 하나환경 수석고문",
+      "edu": [
+        "호서대학교 문화복지상담대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)아산 스마트펙토리 마이스터 고등학교 성과관리위원장",
+        "(전)아산시의회의원 (4,5,6,7,8대 5선)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,367만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,678만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100157385/byeonguk/20260514140754262_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100157385/byeonguk/20260514140754372_5.PDF"
+      ],
+      "addr": "충청남도 아산시 둔포면 둔포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100157385/hakruk/20260306150251379_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100157385/gyungruk/20260514140754814_10.PDF"
+      ]
+    }
+  ]
+}

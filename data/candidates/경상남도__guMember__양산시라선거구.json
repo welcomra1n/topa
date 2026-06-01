@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "양산시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158449",
+      "name": "신재향",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100158449/gicho/thumbnail.100158449.JPG?ver=2012893",
+      "birth": "19701021",
+      "gender": "여",
+      "age": 55,
+      "job": "양산시의회의원",
+      "edu": [
+        "동의대학교 교육대학원 평생교육전공 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(현) 양산시의회의원",
+        "(전) 더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 7,765만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,055만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 양산시 옥곡2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100158449/hakruk/20260316163251731_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100158449/gyungruk/20260514183946357_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155990",
+      "name": "문신우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100155990/gicho/thumbnail.100155990.JPG?ver=1999202",
+      "birth": "19681201",
+      "gender": "남",
+      "age": 57,
+      "job": "건축업",
+      "edu": [
+        "동원과학기술대학교 제적(2018. 2. - 2018. 9.)"
+      ],
+      "career": [
+        "(전) 제7대 양산시의회의원",
+        "(전) 양산시의회 도시건설위원장 직무대리"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 7,070만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "339만원",
+        "체납": "591만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100155990/junkwa/20260224154358734_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100155990/byeonguk/20260514191023751_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100155990/byeonguk/20260514191023812_4.PDF"
+      ],
+      "addr": "경상남도 양산시 북정서길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100155990/hakruk/20260224154358843_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100155990/gyungruk/20260514191024242_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161762",
+      "name": "공유신",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100161762/gicho/thumbnail.100161762.JPG?ver=2037249",
+      "birth": "19740924",
+      "gender": "남",
+      "age": 51,
+      "job": "양산시의회의원",
+      "edu": [
+        "신라대학교 리더십대학원 졸업(리더십학석사)"
+      ],
+      "career": [
+        "(현) 제8대 양산시의회의원",
+        "(전) 윤영석국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "18억 3,908만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,056만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161762/junkwa/20260406153227439_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161762/byeonguk/20260516113524504_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161762/byeonguk/20260516113524616_9.PDF"
+      ],
+      "addr": "경상남도 양산시 고향의봄로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161762/hakruk/20260406153227545_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161762/gyungruk/20260516113822449_1.PDF"
+      ]
+    }
+  ]
+}

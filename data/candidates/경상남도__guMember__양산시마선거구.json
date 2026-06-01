@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "양산시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162298",
+      "name": "박선주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100162298/gicho/thumbnail.100162298.JPG?ver=2046406",
+      "birth": "19750109",
+      "gender": "여",
+      "age": 51,
+      "job": "놀담터yoyo대표(놀이활동가)",
+      "edu": [
+        "동아대학교 사회복지대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전) 더불어민주당 양산을 여성위원장",
+        "(전) 양산시학부모연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,457만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "396만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 양산시 동면 금오16길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162298/hakruk/20260413164034752_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162298/gyungruk/20260515094216008_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162445",
+      "name": "정숙남",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100162445/gicho/thumbnail.100162445.JPG?ver=2052596",
+      "birth": "19690621",
+      "gender": "여",
+      "age": 56,
+      "job": "양산시의원",
+      "edu": [
+        "부경대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현) 양산시의원 (제7대, 제8대)",
+        "(전) 한국양성평등교육진흥원 남부센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 1,662만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,026만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 양산시 물금읍 신주로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162445/hakruk/20260415182128984_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162445/gyungruk/20260514163334054_1.PDF"
+      ]
+    }
+  ]
+}

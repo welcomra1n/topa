@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "충주시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154692",
+      "name": "조중근",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19740730",
+      "gender": "남",
+      "age": 51,
+      "job": "충주희망택시협동조합 택시운전사",
+      "edu": [
+        "세명대학교 디자인학부 졸업(실내디자인학 전공)"
+      ],
+      "career": [
+        "(전)제8대 충주시의회행정복지위원장",
+        "(현)더불어민주당 충주지역위원회 자치분권위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 사직로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100154692/hakruk/20260220143240976_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100154692/gyungruk/20260514112529770_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155037",
+      "name": "이종갑",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19580827",
+      "gender": "남",
+      "age": 67,
+      "job": "충주측량설계공사 대표",
+      "edu": [
+        "건국대학교 사회과학대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)충주시의회 의장",
+        "(현)국민의힘 충청북도의회 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 금봉대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100155037/hakruk/20260220155621353_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100155037/gyungruk/20260514113054882_8.PDF"
+      ]
+    }
+  ]
+}

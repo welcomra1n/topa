@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고령군다선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100158602",
+      "name": "김광호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4715/Hb100158602/gicho/thumbnail.100158602.JPG?ver=2014727",
+      "birth": "19670410",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 산업대학원 건축공학전공 석사과정 수료"
+      ],
+      "career": [
+        "(전)고령군 면장(개진면·덕곡면)",
+        "(전)고령군청 과장(관광진흥과·건축과)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 6,357만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,358만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158602/byeonguk/20260512152309389_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158602/byeonguk/20260512152309498_5.PDF"
+      ],
+      "addr": "경상북도 고령군 쌍림면 개실1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158602/hakruk/20260322151626682_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158602/gyungruk/20260512164051060_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158986",
+      "name": "이철호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4715/Hb100158986/gicho/thumbnail.100158986.JPG?ver=2015517",
+      "birth": "19600614",
+      "gender": "남",
+      "age": 65,
+      "job": "고령군의회의장",
+      "edu": [
+        "거창대성고등학교 졸업"
+      ],
+      "career": [
+        "(전) 쌍림농협 이사",
+        "(현) 고령군의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,397만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,229만원",
+        "체납": "10만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158986/byeonguk/20260513175042597_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158986/byeonguk/20260513175042711_6.PDF"
+      ],
+      "addr": "경상북도 고령군 쌍림면 귀원1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158986/hakruk/20260322135503335_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158986/gyungruk/20260513175043067_10.PDF"
+      ]
+    }
+  ]
+}

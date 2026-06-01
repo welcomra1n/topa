@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "경산시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163592",
+      "name": "윤중호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100163592/gicho/thumbnail.100163592.JPG?ver=2103371",
+      "birth": "19611115",
+      "gender": "남",
+      "age": 64,
+      "job": "하양양지태양광발전소 대표",
+      "edu": [
+        "경북대학교 농업개발대학원 농업환경공학전공(농학석사) 졸업"
+      ],
+      "career": [
+        "(현)하양양지태양광발전소 대표",
+        "(전)제4대 경산시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "33억 7,176만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,425만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163592/junkwa/20260507142741522_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163592/byeonguk/20260515201058768_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163592/byeonguk/20260515201058847_2.PDF"
+      ],
+      "addr": "경상북도 경산시 하양읍 하양양지길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163592/hakruk/20260507142741634_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163592/gyungruk/20260514141626165_2.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157499",
+      "name": "우영봉",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100157499/gicho/thumbnail.100157499.JPG?ver=2007461",
+      "birth": "19620720",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "영남대학교 농축산대학 축산경영학과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 경북도당 부위원장",
+        "(현)국민의힘 경산시 당원협의회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 577만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,200만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100157499/byeonguk/20260511202010074_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100157499/byeonguk/20260511202010184_5.PDF"
+      ],
+      "addr": "경상북도 경산시 압량읍 용암길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100157499/hakruk/20260424184624834_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100157499/gyungruk/20260511202010624_9.PDF"
+      ]
+    }
+  ]
+}

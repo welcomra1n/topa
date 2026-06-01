@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "동구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165140",
+      "name": "백소영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100165140/gicho/thumbnail.100165140.JPEG?ver=2125826",
+      "birth": "19821007",
+      "gender": "여",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "대구사이버대학교 사회복지상담학과 재학"
+      ],
+      "career": [
+        "(현)더불어민주당 동구군위군을 지역위원회 부위원장",
+        "(현)더불어민주당 동구군위군을 지역위원회 상무위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,850만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "221만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 동구 반야월북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100165140/hakruk/20260514201428647_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100165140/gyungruk/20260514201428669_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165367",
+      "name": "민영혜",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100165367/gicho/thumbnail.100165367.JPG?ver=2125833",
+      "birth": "19800519",
+      "gender": "여",
+      "age": 46,
+      "job": "문화기획자",
+      "edu": [
+        "경북대학교 자연과학대학 지질학과 졸업(이학사)"
+      ],
+      "career": [
+        "(현)국민의힘 대구시당 부위원장",
+        "(현)국민의힘 동구군위군갑 차세대여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 4,132만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,334만원",
+        "체납": "15만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100165367/junkwa/20260515144335568_5.PDF"
+      ],
+      "addr": "대구광역시 동구 신성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100165367/hakruk/20260515144335652_6.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100165367/gyungruk/20260515144335706_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165380",
+      "name": "권현구",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100165380/gicho/thumbnail.100165380.JPG?ver=2125837",
+      "birth": "19910914",
+      "gender": "남",
+      "age": 34,
+      "job": "인카금융",
+      "edu": [
+        "대구공업대학교 토목조경과 재학중"
+      ],
+      "career": [
+        "(전)국민의힘 대구시당 홍보위원회 부위원장",
+        "(현)국민의힘 대구동구군위군을 청년위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,632만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "775만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100165380/byeonguk/20260515144422079_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100165380/byeonguk/20260515144422129_2.PDF"
+      ],
+      "addr": "대구광역시 동구 화랑로108길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100165380/hakruk/20260515144422501_6.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100165380/gyungruk/20260515144422593_7.PDF"
+      ]
+    }
+  ]
+}

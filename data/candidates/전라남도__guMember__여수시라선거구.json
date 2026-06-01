@@ -1,0 +1,159 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "여수시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160945",
+      "name": "구민호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100160945/gicho/thumbnail.100160945.JPG?ver=2109497",
+      "birth": "19761220",
+      "gender": "남",
+      "age": 49,
+      "job": "여수시의회의원",
+      "edu": [
+        "전남대학교 정책대학원 일반행정전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)여수대학교 총학생회장",
+        "(현)여수시의회 해양도시건설 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4,565만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,240만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160945/junkwa/20260327161935820_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160945/byeonguk/20260514234204274_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160945/byeonguk/20260514234204398_5.PDF"
+      ],
+      "addr": "전라남도 여수시 양지1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160945/hakruk/20260327161935893_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160945/gyungruk/20260514235137279_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156091",
+      "name": "김채경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100156091/gicho/thumbnail.100156091.JPG?ver=1999850",
+      "birth": "19680909",
+      "gender": "여",
+      "age": 57,
+      "job": "여수시의회의원",
+      "edu": [
+        "삼척여자고등학교 졸업"
+      ],
+      "career": [
+        "(현)여수시의회의원",
+        "(현)2026 여수세계섬박람회 협력강화 특별위원회위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 1,359만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,634만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 여수시 쌍봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156091/hakruk/20260512175145655_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156091/gyungruk/20260515000510734_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156304",
+      "name": "서수형",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100156304/gicho/thumbnail.100156304.JPG?ver=2000569",
+      "birth": "19770206",
+      "gender": "여",
+      "age": 49,
+      "job": "방과후 강사",
+      "edu": [
+        "여수대학교(현 전남대학교) 일반대학원 무역학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)진보당 여수시지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "505만원",
+        "체납": "229만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 여수시 대학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156304/hakruk/20260225181456568_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156304/gyungruk/20260515150057698_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100157582",
+      "name": "송하진",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100157582/gicho/thumbnail.100157582.JPG?ver=2007849",
+      "birth": "19620905",
+      "gender": "남",
+      "age": 63,
+      "job": "여수시의회의원",
+      "edu": [
+        "순천대학교(현 국립순천대학교) 법정학부 행정학전공 졸업"
+      ],
+      "career": [
+        "(현)여수시의회의원",
+        "(전)미평동 자율방범대장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "14억 5,992만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,155만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157582/junkwa/20260309154745554_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157582/byeonguk/20260514235441293_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157582/byeonguk/20260514235441402_7.PDF"
+      ],
+      "addr": "전라남도 여수시 양지1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157582/hakruk/20260309154745821_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157582/gyungruk/20260514235441852_11.PDF"
+      ]
+    }
+  ]
+}

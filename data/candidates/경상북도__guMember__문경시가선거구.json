@@ -1,0 +1,206 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "문경시가선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100155592",
+      "name": "김남희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4711/Hb100155592/gicho/thumbnail.100155592.JPG?ver=2043456",
+      "birth": "19740315",
+      "gender": "여",
+      "age": 52,
+      "job": "(주)백산헤리티지 대표",
+      "edu": [
+        "고려대학교 대학원 고고미술사학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)국민의힘 중앙위원회 문화관광분과 부위원장",
+        "(현)문경시 미래인재기르기 지역협력단 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 6,379만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,918만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 문경시 문경읍 새재로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100155592/hakruk/20260410181312783_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100155592/gyungruk/20260514162107601_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155997",
+      "name": "황재용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4711/Hb100155997/gicho/thumbnail.100155997.JPG?ver=1999286",
+      "birth": "19670813",
+      "gender": "남",
+      "age": 58,
+      "job": "문경시의회의원",
+      "edu": [
+        "대구보건전문대학(현 대구보건대학교) 안경광학과 졸업"
+      ],
+      "career": [
+        "(전)제9대 문경시의회 전반기 의장",
+        "(현)문경시의회 국민의힘 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 5,834만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,095만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100155997/byeonguk/20260514133102858_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100155997/byeonguk/20260514133102930_6.PDF"
+      ],
+      "addr": "경상북도 문경시 문경읍 철광길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100155997/hakruk/20260514164809199_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100155997/gyungruk/20260514133103314_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156951",
+      "name": "채남식",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4711/Hb100156951/gicho/thumbnail.100156951.JPG?ver=2003845",
+      "birth": "19610310",
+      "gender": "남",
+      "age": 65,
+      "job": "자영업",
+      "edu": [
+        "건국대학교 경영전문대학원 석사과정 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)문경읍 지역사회보장협의체위원",
+        "(전)국제라이온스문경클럽 45대 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "14억 6,087만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,497만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100156951/junkwa/20260511203707611_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100156951/byeonguk/20260514175901163_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100156951/byeonguk/20260514175901219_5.PDF"
+      ],
+      "addr": "경상북도 문경시 가은읍 원민지길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100156951/hakruk/20260511203707653_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100156951/gyungruk/20260514175901585_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100155370",
+      "name": "김원식",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4711/Hb100155370/gicho/thumbnail.100155370.JPG?ver=1994134",
+      "birth": "19660803",
+      "gender": "남",
+      "age": 59,
+      "job": "문경미래발전연구소 대표",
+      "edu": [
+        "연세대학교 행정대학원 국제관계·안보전공 석사과정 수료"
+      ],
+      "career": [
+        "(전)문경시소상공인연합회 부회장",
+        "(전)국회의원(보건사회부장관) 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 4,356만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "331만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100155370/junkwa/20260508185341304_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100155370/byeonguk/20260514180432477_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100155370/byeonguk/20260514180432570_5.PDF"
+      ],
+      "addr": "경상북도 문경시 마성면 상내2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100155370/hakruk/20260508185341338_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100155370/gyungruk/20260514180432932_9.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100157969",
+      "name": "김경환",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4711/Hb100157969/gicho/thumbnail.100157969.JPG?ver=2010607",
+      "birth": "19700429",
+      "gender": "남",
+      "age": 56,
+      "job": "문경시의회의원",
+      "edu": [
+        "동양대학교 경영관광학부 졸업"
+      ],
+      "career": [
+        "(현)제이할인마트 운영",
+        "(현)문경시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,992만원",
+        "체납": "558만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100157969/junkwa/20260508185128716_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100157969/byeonguk/20260514171041435_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100157969/byeonguk/20260514171041482_7.PDF"
+      ],
+      "addr": "경상북도 문경시 가은읍 대야로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100157969/hakruk/20260508185128821_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100157969/gyungruk/20260514171041917_11.PDF"
+      ]
+    }
+  ]
+}

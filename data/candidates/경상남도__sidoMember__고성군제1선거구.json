@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "고성군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162583",
+      "name": "박예진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100162583/gicho/thumbnail.100162583.JPG?ver=2113634",
+      "birth": "19801110",
+      "gender": "여",
+      "age": 45,
+      "job": "자영업",
+      "edu": [
+        "경상대학교 사범대학 음악교육과 졸업(현 경상국립대학교)"
+      ],
+      "career": [
+        "(전)고성군교육발전위원회 이사",
+        "(전)고성군꿈키움바우처추진위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,733만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,063만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 고성군 고성읍 동외로168번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162583/hakruk/20260421093812243_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162583/gyungruk/20260512095448534_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154569",
+      "name": "임왕건",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100154569/gicho/thumbnail.100154569.JPG?ver=1991800",
+      "birth": "19650128",
+      "gender": "남",
+      "age": 61,
+      "job": "농업",
+      "edu": [
+        "창원대학교 대학원 행정학과 졸업(행정학박사)"
+      ],
+      "career": [
+        "(전)창원대학교 사회과학대학 행정학과 겸임교수",
+        "(전)고성문화관광재단 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 3,289만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,205만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100154569/byeonguk/20260512171945072_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100154569/byeonguk/20260512171945187_10.PDF"
+      ],
+      "addr": "경상남도 고성군 고성읍 공룡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100154569/hakruk/20260220140449437_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100154569/gyungruk/20260512171945594_14.PDF"
+      ]
+    }
+  ]
+}

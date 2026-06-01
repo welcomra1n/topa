@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "남구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161100",
+      "name": "황주경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100161100/gicho/thumbnail.100161100.JPG?ver=2029958",
+      "birth": "19691007",
+      "gender": "남",
+      "age": 56,
+      "job": "법무법인 정우 사무국장",
+      "edu": [
+        "울산대학교 산업대학원 환경공학전공학과 졸업"
+      ],
+      "career": [
+        "(전)울산광역시 연설비서관",
+        "(현)법무법인 정우 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "28억 9,301만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,872만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161100/byeonguk/20260512103115720_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161100/byeonguk/20260512103115796_5.PDF"
+      ],
+      "addr": "울산광역시 남구 팔등로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161100/hakruk/20260330154813644_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161100/gyungruk/20260512103116077_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162588",
+      "name": "김남이",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100162588/gicho/thumbnail.100162588.JPEG?ver=2061066",
+      "birth": "19600804",
+      "gender": "여",
+      "age": 65,
+      "job": "자영업",
+      "edu": [
+        "동국대학교 사회과학대학원 행정학 석사"
+      ],
+      "career": [
+        "(현)울산광역시남구장학재단 이사",
+        "(전)바르게살기운동울산남구협의회 여성회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "68억 7,737만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3억 117만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 남구 삼산중로131번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162588/hakruk/20260420112624094_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162588/gyungruk/20260513105911088_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100162933",
+      "name": "김장호",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100162933/gicho/thumbnail.100162933.JPG?ver=2087966",
+      "birth": "19790429",
+      "gender": "남",
+      "age": 47,
+      "job": "울산광역시남구의회의원",
+      "edu": [
+        "경주대학교 정보통신공학과 졸업(현, 신경주대학교)"
+      ],
+      "career": [
+        "(현)울산광역시남구의회의원",
+        "(현)강남중학교 학교운영위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 693만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 68만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162933/junkwa/20260424180315808_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162933/byeonguk/20260513110743712_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162933/byeonguk/20260513110743811_7.PDF"
+      ],
+      "addr": "울산광역시 남구 돋질로339번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162933/hakruk/20260424171424946_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162933/gyungruk/20260513110744223_11.PDF"
+      ]
+    }
+  ]
+}

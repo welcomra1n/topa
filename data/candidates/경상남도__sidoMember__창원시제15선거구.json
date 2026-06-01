@@ -1,0 +1,91 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제15선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155559",
+      "name": "조광호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4825/Hb100155559/gicho/thumbnail.100155559.JPG?ver=1996503",
+      "birth": "19710225",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "경남대학교 행정대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)진해신문 발행인",
+        "(전)21대 대선 더불어민주당 이재명 대통령후보 진해구 선거연락소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3,633만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "364만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100155559/junkwa/20260223143149762_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100155559/byeonguk/20260515142911495_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100155559/byeonguk/20260515142911585_4.PDF"
+      ],
+      "addr": "경상남도 창원시 진해구 충장로439번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100155559/hakruk/20260223143150057_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100155559/gyungruk/20260515142911874_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161417",
+      "name": "김순택",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4825/Hb100161417/gicho/thumbnail.100161417.JPG?ver=2033262",
+      "birth": "19630205",
+      "gender": "남",
+      "age": 63,
+      "job": "경상남도의회 의원",
+      "edu": [
+        "연세대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현) 경상남도의회 의원",
+        "(전) 한국자원봉사센터협회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "9,890만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,019만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100161417/junkwa/20260401170856150_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100161417/byeonguk/20260514194111410_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100161417/byeonguk/20260514194111509_5.PDF"
+      ],
+      "addr": "경상남도 창원시 진해구 냉천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100161417/hakruk/20260401170856255_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100161417/gyungruk/20260514194111909_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100161417/gyungruk/20260514194112009_10.PDF"
+      ]
+    }
+  ]
+}

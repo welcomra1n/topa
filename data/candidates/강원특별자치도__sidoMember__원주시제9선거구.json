@@ -1,0 +1,110 @@
+{
+  "electionType": "시·도의원",
+  "district": "원주시제9선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163169",
+      "name": "전찬성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100163169/gicho/thumbnail.100163169.JPG?ver=2097995",
+      "birth": "19840112",
+      "gender": "남",
+      "age": 42,
+      "job": "강원특별자치도의회 도의원",
+      "edu": [
+        "상지대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)강원도의회 더불어민주당 원내대표",
+        "(전)국회 5급 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "1억 3,220만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "265만원",
+        "체납": "11만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 혁신로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100163169/hakruk/20260429153300157_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100163169/gyungruk/20260514221322090_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161371",
+      "name": "류제용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100161371/gicho/thumbnail.100161371.JPG?ver=2032928",
+      "birth": "19600625",
+      "gender": "남",
+      "age": 65,
+      "job": "찾아가는 류제용행정사 대표",
+      "edu": [
+        "상지대학교 평화안보·상담심리대학원 상담심리학과 졸업(문학석사)"
+      ],
+      "career": [
+        "(전)학사장교3기 임관(예비역 중령)",
+        "(전)영서고 취업지원관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 4,610만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,625만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 반곡길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100161371/hakruk/20260424092441642_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100161371/gyungruk/20260514221411901_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163692",
+      "name": "장이수",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100163692/gicho/thumbnail.100163692.JPG?ver=2104838",
+      "birth": "19620815",
+      "gender": "남",
+      "age": 63,
+      "job": "목사",
+      "edu": [
+        "한국침례신학대학교 대학원 신학과 졸업(신학석사)"
+      ],
+      "career": [
+        "(현)믿음소망사랑교회 담임목사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,661만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "21만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 양지로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100163692/hakruk/20260508174846547_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100163692/gyungruk/20260515111504049_8.PDF"
+      ]
+    }
+  ]
+}

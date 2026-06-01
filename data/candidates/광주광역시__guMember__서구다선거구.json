@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162877",
+      "name": "김인성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100162877/gicho/thumbnail.100162877.JPG?ver=2076634",
+      "birth": "19661118",
+      "gender": "남",
+      "age": 59,
+      "job": "회사원",
+      "edu": [
+        "초당대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 서구을 운영위원회 운영위원",
+        "(전) 서구 자율방범연합대 대장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "15억 2,289만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 5,414만원",
+        "체납": "76만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100162877/junkwa/20260424133203648_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100162877/byeonguk/20260512171008884_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100162877/byeonguk/20260512171008982_6.PDF"
+      ],
+      "addr": "광주광역시 서구 풍암1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100162877/hakruk/20260424133203700_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100162877/gyungruk/20260512171009332_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157609",
+      "name": "백종한",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100157609/gicho/thumbnail.100157609.JPG?ver=2008095",
+      "birth": "19590719",
+      "gender": "남",
+      "age": 66,
+      "job": "서구의회의원",
+      "edu": [
+        "목포대학교 일반대학원 법학과 전공 졸업(법학박사)"
+      ],
+      "career": [
+        "(전)조선대학교 법학과 초빙객원교수",
+        "(전)대통령소속 자치분권위원회 정책자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 4,983만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,663만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100157609/byeonguk/20260512171321953_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100157609/byeonguk/20260512171322045_6.PDF"
+      ],
+      "addr": "광주광역시 서구 풍암순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100157609/hakruk/20260309163930133_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100157609/gyungruk/20260512171322303_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163358",
+      "name": "최정애",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100163358/gicho/thumbnail.100163358.JPEG?ver=2100304",
+      "birth": "19711115",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "조선대학교 대학원 사회복지학과 박사과정 재학"
+      ],
+      "career": [
+        "(현)더불어민주당 광주광역시당 여성위원회 부위원장",
+        "(현)더불어민주당 광주광역시당 서구(을) 화정4동 동협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 1,787만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "149만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 서구 월드컵4강로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163358/hakruk/20260504144842852_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163358/gyungruk/20260512171610191_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163903",
+      "name": "이동춘",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100163903/gicho/thumbnail.100163903.JPG?ver=2110665",
+      "birth": "19630416",
+      "gender": "남",
+      "age": 63,
+      "job": "무직",
+      "edu": [
+        "광운대학교 환경대학원 석사학위과정 수료(재난안전관리 전공)"
+      ],
+      "career": [
+        "(전) 서구의회 의원",
+        "(전) 민주당 서구(을)지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "251만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163903/junkwa/20260511160056880_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163903/byeonguk/20260512171905978_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163903/byeonguk/20260512171906066_4.PDF"
+      ],
+      "addr": "광주광역시 서구 월드컵4강로68번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163903/hakruk/20260511160056982_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163903/gyungruk/20260512171906422_8.PDF"
+      ]
+    }
+  ]
+}

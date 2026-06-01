@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "천안시제9선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154743",
+      "name": "지정근",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4418/Hb100154743/gicho/thumbnail.100154743.JPG?ver=1991658",
+      "birth": "19670209",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "단국대학교 정책경영대학원 경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)제11대 충청남도의회의원",
+        "(전)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 9,327만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,906만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154743/byeonguk/20260515113537021_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154743/byeonguk/20260515113537131_6.PDF"
+      ],
+      "addr": "충청남도 천안시 동남구 광덕면 개천골길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154743/hakruk/20260226145044891_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154743/gyungruk/20260515113537530_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160689",
+      "name": "박정수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4418/Hb100160689/gicho/thumbnail.100160689.JPG?ver=2026762",
+      "birth": "19760114",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 대학원 동양철학과 졸업 (문학석사)"
+      ],
+      "career": [
+        "(전)제20대 대통령직인수위원회 자문위원",
+        "(현)충청남도의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 2,973만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "778만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100160689/byeonguk/20260514192958333_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100160689/byeonguk/20260514192958438_6.PDF"
+      ],
+      "addr": "충청남도 천안시 동남구 광덕면 자무실길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100160689/hakruk/20260326113611435_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100160689/gyungruk/20260514192958803_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "태안군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156023",
+      "name": "강종국",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4406/Hb100156023/gicho/thumbnail.100156023.JPG?ver=1998981",
+      "birth": "19530427",
+      "gender": "남",
+      "age": 73,
+      "job": "농업",
+      "edu": [
+        "가톨릭대학교 사회과학부 사회복지학 4학년 제적(05.3.2.~17.9.29.)"
+      ],
+      "career": [
+        "(전) 안면읍 이장단 협의회장",
+        "(현) 격렬비열도 사랑운동본부 상무위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "16억 7,321만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "212만원",
+        "체납": "86만원",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100156023/junkwa/20260225170525885_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100156023/byeonguk/20260514134846967_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100156023/byeonguk/20260514134847028_5.PDF"
+      ],
+      "addr": "충청남도 태안군 안면읍 삼봉길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100156023/hakruk/20260225170526055_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100156023/gyungruk/20260514134847301_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157269",
+      "name": "정광섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4406/Hb100157269/gicho/thumbnail.100157269.JPG?ver=2005893",
+      "birth": "19591020",
+      "gender": "남",
+      "age": 66,
+      "job": "충청남도의회의원",
+      "edu": [
+        "충남도립청양대학(현 충남도립대학교) 자치행정과(야) 졸업"
+      ],
+      "career": [
+        "(현) 충청남도의회의원",
+        "(전) 태안군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 8,719만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "7,010만원",
+        "체납": "928만원",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100157269/junkwa/20260305162722037_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100157269/byeonguk/20260514141953954_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100157269/byeonguk/20260514141954049_7.PDF"
+      ],
+      "addr": "충청남도 태안군 안면읍 응지마을길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100157269/hakruk/20260305162722217_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100157269/gyungruk/20260514141954402_11.PDF"
+      ]
+    }
+  ]
+}

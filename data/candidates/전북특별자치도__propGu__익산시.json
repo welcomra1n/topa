@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "익산시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165790",
+      "name": "한명란",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19610516",
+      "gender": "여",
+      "age": 65,
+      "job": "아이캔몬테소리유치원 영양사",
+      "edu": [
+        "기전여자전문대학 식품영양과 졸업"
+      ],
+      "career": [
+        "(전)익산시 보건소장",
+        "(현)더불어민주당 전북특별자치도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 하나로9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100165790/hakruk/20260515170757720_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100165790/gyungruk/20260515170534639_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165795",
+      "name": "이중연",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19930505",
+      "gender": "남",
+      "age": 33,
+      "job": "레시피몬스터 대표",
+      "edu": [
+        "원광대학교 경영대학 경영학부 졸업"
+      ],
+      "career": [
+        "(전)익산시청 주무관",
+        "(현)더불어민주당 전북도당 청년위원회 사무부장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 선화로6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100165795/hakruk/20260515171058100_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100165795/gyungruk/20260515171058208_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165091",
+      "name": "이진숙",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19680610",
+      "gender": "여",
+      "age": 57,
+      "job": "자영업",
+      "edu": [
+        "원광대학교 한국문화학과 동양문화학 박사과정 수료"
+      ],
+      "career": [
+        "(전)여성유권자연맹 익산지회장",
+        "(전)국민의힘 익산시갑 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 인북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100165091/hakruk/20260515150025280_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100165091/gyungruk/20260515150025381_12.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100165091/gyungruk/20260515150025470_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165182",
+      "name": "강이나",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "20020422",
+      "gender": "여",
+      "age": 24,
+      "job": "정당인",
+      "edu": [
+        "한양사이버대학교 상담심리학전공 문학사 졸업"
+      ],
+      "career": [
+        "(현)익산시지역위원회 청년조직국장",
+        "(현)전북도당 청년진로대책특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 평동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100165182/hakruk/20260515150255770_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100165182/gyungruk/20260515150255810_10.PDF"
+      ]
+    }
+  ]
+}

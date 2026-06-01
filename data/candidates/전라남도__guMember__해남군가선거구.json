@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "해남군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160359",
+      "name": "민찬혁",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100160359/gicho/thumbnail.100160359.JPEG?ver=2023091",
+      "birth": "19741005",
+      "gender": "남",
+      "age": 51,
+      "job": "민건축사사무소 대표",
+      "edu": [
+        "전남대학교 산업대학원 건축공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 해남군협의회 위원",
+        "(현)해남군의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "34억 8,058만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,118만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100160359/byeonguk/20260514133943470_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100160359/byeonguk/20260514133943530_8.PDF"
+      ],
+      "addr": "전라남도 해남군 해남읍 해리4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100160359/hakruk/20260324151407950_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100160359/gyungruk/20260514133943881_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161383",
+      "name": "민경매",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100161383/gicho/thumbnail.100161383.JPG?ver=2033403",
+      "birth": "19561204",
+      "gender": "여",
+      "age": 69,
+      "job": "해남군의회의원",
+      "edu": [
+        "중앙대학교 대학원 의회학과 졸업(의회학석사)"
+      ],
+      "career": [
+        "(현)해남군의회의원(행정자치위원장)",
+        "(전)제8대 해남군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "41억 52만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,983만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 해남군 해남읍 해리9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161383/hakruk/20260401153540344_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161383/gyungruk/20260514114033845_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159666",
+      "name": "이기우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100159666/gicho/thumbnail.100159666.JPG?ver=2018322",
+      "birth": "19710723",
+      "gender": "남",
+      "age": 54,
+      "job": "해남군의회의원",
+      "edu": [
+        "초당대학교 창업경영학과 졸업"
+      ],
+      "career": [
+        "(현)해남군의회의원",
+        "(현)주 해남한국판넬대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 3,516만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,175만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159666/byeonguk/20260514140517086_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159666/byeonguk/20260514140517186_5.PDF"
+      ],
+      "addr": "전라남도 해남군 해남읍 영빈로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159666/hakruk/20260322135824535_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159666/gyungruk/20260514140517485_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160186",
+      "name": "이정확",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100160186/gicho/thumbnail.100160186.JPG?ver=2021440",
+      "birth": "19681119",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "조선대학교 인문과학대학 철학과 졸업"
+      ],
+      "career": [
+        "(전) 6대, 8대 해남군의회의원",
+        "(현) 해남중고 총동문회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 3,846만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "889만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100160186/junkwa/20260323171327832_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100160186/byeonguk/20260514134318471_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100160186/byeonguk/20260514134318562_5.PDF"
+      ],
+      "addr": "전라남도 해남군 해남읍 명문길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100160186/hakruk/20260323171327867_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100160186/gyungruk/20260514134318955_9.PDF"
+      ]
+    }
+  ]
+}

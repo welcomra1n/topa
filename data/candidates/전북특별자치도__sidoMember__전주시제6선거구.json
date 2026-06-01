@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "전주시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156103",
+      "name": "김희수",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19600307",
+      "gender": "남",
+      "age": 66,
+      "job": "전북특별자치도의회 의원",
+      "edu": [
+        "전주대학교 부동산학 전공 졸업"
+      ],
+      "career": [
+        "(현)제12대 전북특별자치도의회 부의장",
+        "(현)전주대학교총동문회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 세내로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100156103/hakruk/20260225112731663_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100156103/gyungruk/20260514164440815_11.PDF"
+      ]
+    }
+  ]
+}

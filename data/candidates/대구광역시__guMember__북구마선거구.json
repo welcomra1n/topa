@@ -1,0 +1,165 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "북구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157988",
+      "name": "채장식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100157988/gicho/thumbnail.100157988.JPG?ver=2010548",
+      "birth": "19621103",
+      "gender": "남",
+      "age": 63,
+      "job": "북구의회의원",
+      "edu": [
+        "영남대학교 경영행정대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)북구의회의원",
+        "(현)더불어민주당 대구시당 자치분권 위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "3억 8,351만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,956만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100157988/junkwa/20260312132950418_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100157988/byeonguk/20260514141247470_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100157988/byeonguk/20260514141247499_2.PDF"
+      ],
+      "addr": "대구광역시 북구 칠곡중앙대로53길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100157988/hakruk/20260312132950566_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100157988/gyungruk/20260514141247783_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158650",
+      "name": "윤승혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100158650/gicho/thumbnail.100158650.JPG?ver=2014005",
+      "birth": "19920305",
+      "gender": "남",
+      "age": 34,
+      "job": "영일카서비스 대표",
+      "edu": [
+        "대구미래대학교 호텔관광웨딩과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 대구북구을위원회 미래세대위원장",
+        "(전)국민의힘 대구시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,164만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,040만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158650/byeonguk/20260514163848482_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158650/byeonguk/20260514163848576_5.PDF"
+      ],
+      "addr": "대구광역시 북구 매천로25길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158650/hakruk/20260317175415573_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158650/gyungruk/20260514163848805_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158859",
+      "name": "오택근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100158859/gicho/thumbnail.100158859.JPG?ver=2015067",
+      "birth": "19740311",
+      "gender": "남",
+      "age": 52,
+      "job": "화성태권도장 관장",
+      "edu": [
+        "계명문화대학 생활체육과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 대구북구을 약자와의동행위원회 위원장",
+        "(현)대구시 북구태권도협회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,961만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,250만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158859/byeonguk/20260514144638538_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158859/byeonguk/20260514144638568_5.PDF"
+      ],
+      "addr": "대구광역시 북구 동암로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158859/hakruk/20260319113524634_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158859/gyungruk/20260514144638891_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161302",
+      "name": "김종길",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100161302/gicho/thumbnail.100161302.JPG?ver=2031831",
+      "birth": "19780625",
+      "gender": "남",
+      "age": 47,
+      "job": "자영업",
+      "edu": [
+        "경북기계공업고등학교 졸업"
+      ],
+      "career": [
+        "(현)공단컴퓨터대표",
+        "(현)천년나무1단지 동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,090만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100161302/byeonguk/20260514140516202_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100161302/byeonguk/20260514140516291_4.PDF"
+      ],
+      "addr": "대구광역시 북구 한강로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100161302/hakruk/20260331174822682_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100161302/gyungruk/20260514140516577_8.PDF"
+      ]
+    }
+  ]
+}

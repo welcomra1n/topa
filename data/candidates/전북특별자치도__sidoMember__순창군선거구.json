@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "순창군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155188",
+      "name": "장승필",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19790729",
+      "gender": "남",
+      "age": 46,
+      "job": "농업회사법인(주)명인본가 팀장",
+      "edu": [
+        "전북대학교 경영대학원 경영학석사(마케팅)"
+      ],
+      "career": [
+        "(전)사단법인 한국청년회의소 68대 중앙회장",
+        "(현)더불어민주당 전북특별자치도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 순창군 순창읍 교성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100155188/hakruk/20260513135151373_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100155188/gyungruk/20260513135151483_14.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165631",
+      "name": "강윤경",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19701224",
+      "gender": "여",
+      "age": 55,
+      "job": "자영업",
+      "edu": [
+        "전북과학대학교 경영세무회계과 졸업"
+      ],
+      "career": [
+        "(현)돈자루 대표",
+        "(현)행복빌리지 대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 순창군 구림면 밤재로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100165631/hakruk/20260515152510581_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100165631/gyungruk/20260515152510659_11.PDF"
+      ]
+    }
+  ]
+}

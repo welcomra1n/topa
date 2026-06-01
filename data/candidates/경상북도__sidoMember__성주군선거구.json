@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "성주군선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100161815",
+      "name": "도희재",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4716/Hb100161815/gicho/thumbnail.100161815.JPG?ver=2037719",
+      "birth": "19701021",
+      "gender": "남",
+      "age": 55,
+      "job": "성주군의회의원",
+      "edu": [
+        "경일대학교 경찰행정학부(행정학전공)졸업"
+      ],
+      "career": [
+        "(현)성주군의회 의장",
+        "(전)성주라이온스클럽 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "6억 4,966만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "217만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161815/junkwa/20260406172133097_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161815/byeonguk/20260514140723585_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161815/byeonguk/20260514140723677_7.PDF"
+      ],
+      "addr": "경상북도 성주군 성주읍 성주순환로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161815/hakruk/20260406172133148_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161815/gyungruk/20260514140724043_11.PDF"
+      ]
+    }
+  ]
+}

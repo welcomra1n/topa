@@ -1,0 +1,197 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "상주시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156252",
+      "name": "신영대",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100156252/gicho/thumbnail.100156252.JPG?ver=2000327",
+      "birth": "19730206",
+      "gender": "남",
+      "age": 53,
+      "job": "자영업",
+      "edu": [
+        "상주고등학교 졸업"
+      ],
+      "career": [
+        "(전)SK SPEEDMATE 상주점 대표",
+        "(전)오븐에 꾸운 닭 상주점 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,980만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,195만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100156252/byeonguk/20260514141935353_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100156252/byeonguk/20260514141935390_4.PDF"
+      ],
+      "addr": "경상북도 상주시 성동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100156252/hakruk/20260225165656519_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100156252/gyungruk/20260514141935810_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158829",
+      "name": "진태종",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100158829/gicho/thumbnail.100158829.JPG?ver=2015933",
+      "birth": "19671103",
+      "gender": "남",
+      "age": 58,
+      "job": "상주시의회의원",
+      "edu": [
+        "대구대학교  행정학과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 경북도당 대외협력위원장",
+        "(현)제9대 상주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,573만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "34만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100158829/byeonguk/20260514142749603_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100158829/byeonguk/20260514142749702_5.PDF"
+      ],
+      "addr": "경상북도 상주시 경상대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100158829/hakruk/20260320114723041_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100158829/gyungruk/20260514142750120_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154513",
+      "name": "신순화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100154513/gicho/thumbnail.100154513.JPG?ver=1991706",
+      "birth": "19670215",
+      "gender": "여",
+      "age": 59,
+      "job": "상주시의회 의원",
+      "edu": [
+        "상주대학교 인문사회과학대학 아동복지학과 졸업"
+      ],
+      "career": [
+        "(전)에덴영아전담어린이집 대표",
+        "(현)상주시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 4,877만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,149만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 상주시 경상대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154513/hakruk/20260220144125786_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154513/gyungruk/20260515101749695_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154728",
+      "name": "남성구",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100154728/gicho/thumbnail.100154728.JPG?ver=1994038",
+      "birth": "19771129",
+      "gender": "남",
+      "age": 48,
+      "job": "자영업",
+      "edu": [
+        "상주대학교 산업대학원 식품공학전공 졸업 (공학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 상주.문경 당협위원회 동성동협의회장",
+        "(현)상주시 정책자문위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,433만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,481만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154728/byeonguk/20260514082921670_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154728/byeonguk/20260514082921779_6.PDF"
+      ],
+      "addr": "경상북도 상주시 성동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154728/hakruk/20260220143448964_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154728/gyungruk/20260514082922157_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155821",
+      "name": "민경삼",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100155821/gicho/thumbnail.100155821.JPG?ver=1997785",
+      "birth": "19691002",
+      "gender": "남",
+      "age": 56,
+      "job": "문해교육 사회적협동조합 이사장",
+      "edu": [
+        "동국대학교 대학원 법학과 졸업(법학석사)"
+      ],
+      "career": [
+        "(현)문해교육 사회적협동조합 이사장",
+        "(현)이원의료기 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 9,359만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,180만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100155821/byeonguk/20260514165012788_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100155821/byeonguk/20260514165012878_5.PDF"
+      ],
+      "addr": "경상북도 상주시 상산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100155821/hakruk/20260223200033725_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100155821/gyungruk/20260514165013278_9.PDF"
+      ]
+    }
+  ]
+}

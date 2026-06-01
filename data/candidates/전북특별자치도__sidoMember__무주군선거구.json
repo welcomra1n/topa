@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "무주군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154456",
+      "name": "유송열",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19620719",
+      "gender": "남",
+      "age": 63,
+      "job": "무직",
+      "edu": [
+        "한국방송통신대학교 농학과 졸업"
+      ],
+      "career": [
+        "(전)제7대 전반기, 제8대 후반기 무주군의회 의장",
+        "(전)무주반딧불축제 제전위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 무주군 무주읍 당산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100154456/hakruk/20260220150422849_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100154456/gyungruk/20260514185703489_9.PDF"
+      ]
+    }
+  ]
+}

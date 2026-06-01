@@ -1,0 +1,230 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "당진시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160150",
+      "name": "박명우",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19900222",
+      "gender": "남",
+      "age": 36,
+      "job": "당진시의회의원",
+      "edu": [
+        "용인대학교 일반대학원 체육학과 졸업(체육학박사)"
+      ],
+      "career": [
+        "(전)용인대학교 일반대학원 체육학과 객원교수",
+        "(현)당진시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 당진중앙2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100160150/hakruk/20260323163821702_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100160150/gyungruk/20260514213409672_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161134",
+      "name": "한상화",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19610720",
+      "gender": "여",
+      "age": 64,
+      "job": "당진시의회의원",
+      "edu": [
+        "국립공주대학교 정책융합전문대학원 포용사회정책전공(정책학석사)"
+      ],
+      "career": [
+        "(전)당진시의회 총무위원장",
+        "(현)당진시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 계성3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161134/hakruk/20260330171722293_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161134/gyungruk/20260514214620658_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160980",
+      "name": "김선호",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19640715",
+      "gender": "남",
+      "age": 61,
+      "job": "당진시의회의원",
+      "edu": [
+        "한양대학교 경기지도학과 졸업"
+      ],
+      "career": [
+        "(전)고대면 진관1리 이장",
+        "(현)당진시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 고대면 진관로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100160980/hakruk/20260327173726978_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100160980/gyungruk/20260514205920059_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156309",
+      "name": "김용균",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19620105",
+      "gender": "남",
+      "age": 64,
+      "job": "공인중개사",
+      "edu": [
+        "인천전문대학 건축과 졸업(현 인천대학교)"
+      ],
+      "career": [
+        "(전)바르게살기운동 당진시 협의회장",
+        "(현)당진시 파크골프 협회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 석문면 석문방조제로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100156309/hakruk/20260226093406149_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100156309/gyungruk/20260514221404033_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161560",
+      "name": "김명회",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19670427",
+      "gender": "여",
+      "age": 59,
+      "job": "당진시의회의원",
+      "edu": [
+        "한서대학교 일반대학원 노인복지학과 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)당진시의회의원",
+        "(현)당진시의회 국민의힘 교섭단체 대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 북문길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161560/hakruk/20260514220459803_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161560/gyungruk/20260514220459902_10.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100154915",
+      "name": "고재윤",
+      "party": "개혁신당",
+      "photo": "",
+      "birth": "20061130",
+      "gender": "남",
+      "age": 19,
+      "job": "정당인",
+      "edu": [
+        "한서대학교 항공전자공학과 휴학"
+      ],
+      "career": [
+        "(현)개혁신당 충남도당 대변인",
+        "(현)자원봉사단체 청춘 대표(단장)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 수청1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100154915/hakruk/20260220151400883_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100154915/gyungruk/20260514215048028_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156704",
+      "name": "김진숙",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19740726",
+      "gender": "여",
+      "age": 51,
+      "job": "정치인",
+      "edu": [
+        "한신대학교 철학과 졸업"
+      ],
+      "career": [
+        "(전)스마트축산복합단지반대시민대책위 공동대표",
+        "(현)진보당 당진시위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 북문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100156704/hakruk/20260227173035383_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100156704/gyungruk/20260514212552631_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100162176",
+      "name": "심의수",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19630616",
+      "gender": "남",
+      "age": 62,
+      "job": "당진시의회의원",
+      "edu": [
+        "세한대학교 인문사회계열 사회복지상담학과 3학년 재학중"
+      ],
+      "career": [
+        "(전)당진시청 근무",
+        "(현)제4대 당진시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 원당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100162176/hakruk/20260410165323774_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100162176/gyungruk/20260514220926884_10.PDF"
+      ]
+    }
+  ]
+}

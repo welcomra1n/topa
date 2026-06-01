@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "고령군선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100161819",
+      "name": "노성환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4715/Hb100161819/gicho/thumbnail.100161819.JPG?ver=2037750",
+      "birth": "19730408",
+      "gender": "남",
+      "age": 53,
+      "job": "경상북도의회 의원",
+      "edu": [
+        "한국방송통신대학교 농학과 졸업"
+      ],
+      "career": [
+        "(현)경상북도의회 의원(농수산위원회)",
+        "(현)국민의힘 경북도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 1,623만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "368만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100161819/junkwa/20260407134051716_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100161819/byeonguk/20260512152827439_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100161819/byeonguk/20260512152827549_6.PDF"
+      ],
+      "addr": "경상북도 고령군 대가야읍 쾌빈3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100161819/hakruk/20260407134051823_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100161819/gyungruk/20260512152827989_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161003",
+      "name": "이주한",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100161003/gicho/thumbnail.100161003.JPG?ver=2029476",
+      "birth": "19820815",
+      "gender": "남",
+      "age": 43,
+      "job": "서구의회의원",
+      "edu": [
+        "대구교육대학교 교육대학원졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)8대 서구의회 부의장",
+        "(현)9대 서구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,562만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "16만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100161003/byeonguk/20260514174140489_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100161003/byeonguk/20260514174140580_4.PDF"
+      ],
+      "addr": "대구광역시 서구 서대구로34길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100161003/hakruk/20260330105626704_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100161003/gyungruk/20260514174140838_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162598",
+      "name": "이동운",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100162598/gicho/thumbnail.100162598.JPG?ver=2061183",
+      "birth": "19730226",
+      "gender": "남",
+      "age": 53,
+      "job": "삼보씨앤이 대표",
+      "edu": [
+        "계명대학교 대학원 졸업(환경학박사)"
+      ],
+      "career": [
+        "(전) 새마을문고중앙회 대구서구 회장",
+        "(현) 대구광역시 서구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 1,244만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,146만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162598/junkwa/20260420134241836_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162598/byeonguk/20260514174717707_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162598/byeonguk/20260514174717758_7.PDF"
+      ],
+      "addr": "대구광역시 서구 평리로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162598/hakruk/20260420134859236_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162598/gyungruk/20260514174718089_11.PDF"
+      ]
+    }
+  ]
+}

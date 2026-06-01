@@ -1,0 +1,170 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "함안군나선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100160450",
+      "name": "조만제",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4812/Hb100160450/gicho/thumbnail.100160450.JPG?ver=2025396",
+      "birth": "19670903",
+      "gender": "남",
+      "age": 58,
+      "job": "함안군의회의원",
+      "edu": [
+        "진주산업대학교(현 경상국립대학교) 생명과학대학 작물생명과학과 졸업"
+      ],
+      "career": [
+        "(전)경상남도 4-H연합회회장",
+        "(현)제9대 함안군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 1,851만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "300만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160450/junkwa/20260324174752359_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160450/byeonguk/20260511195605917_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160450/byeonguk/20260511195606020_2.PDF"
+      ],
+      "addr": "경상남도 함안군 법수면 대송3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160450/hakruk/20260324174752416_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160450/gyungruk/20260511195606657_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160588",
+      "name": "문석주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4812/Hb100160588/gicho/thumbnail.100160588.JPG?ver=2025779",
+      "birth": "19680425",
+      "gender": "남",
+      "age": 58,
+      "job": "함안군의회의원",
+      "edu": [
+        "군북고등학교 졸업"
+      ],
+      "career": [
+        "(전)군북면 새마을협의회 회장",
+        "(현)함안군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "12억 8,275만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4,607만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160588/junkwa/20260325155136968_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160588/byeonguk/20260512183043717_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160588/byeonguk/20260512183043808_5.PDF"
+      ],
+      "addr": "경상남도 함안군 군북면 중암3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160588/hakruk/20260325155137026_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160588/gyungruk/20260512183044139_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160142",
+      "name": "윤광수",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4812/Hb100160142/gicho/thumbnail.100160142.JPG?ver=2021131",
+      "birth": "19680626",
+      "gender": "남",
+      "age": 57,
+      "job": "농업",
+      "edu": [
+        "경남대학교 독어독문학과 졸업"
+      ],
+      "career": [
+        "(전)함안군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "832만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160142/junkwa/20260323164258293_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160142/byeonguk/20260513180110834_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160142/byeonguk/20260513180110936_5.PDF"
+      ],
+      "addr": "경상남도 함안군 법수면 법수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160142/hakruk/20260323164258402_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160142/gyungruk/20260513180111326_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100160072",
+      "name": "정유돈",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4812/Hb100160072/gicho/thumbnail.100160072.JPG?ver=2021006",
+      "birth": "19710505",
+      "gender": "남",
+      "age": 55,
+      "job": "상업",
+      "edu": [
+        "마산대학 식품영양전공 졸업"
+      ],
+      "career": [
+        "(현)함안군 민주평화통일 자문위원",
+        "(현)함안군 의용소방대 남성 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,193만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "277만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160072/byeonguk/20260514162758689_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160072/byeonguk/20260514162758806_2.PDF"
+      ],
+      "addr": "경상남도 함안군 군북면 중암7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160072/hakruk/20260424170434691_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160072/gyungruk/20260514162914532_1.PDF"
+      ]
+    }
+  ]
+}

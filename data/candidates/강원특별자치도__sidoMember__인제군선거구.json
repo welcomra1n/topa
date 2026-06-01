@@ -1,0 +1,111 @@
+{
+  "electionType": "시·도의원",
+  "district": "인제군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155470",
+      "name": "김영희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5211/Hb100155470/gicho/thumbnail.100155470.JPG?ver=2014320",
+      "birth": "19631225",
+      "gender": "여",
+      "age": 62,
+      "job": "컴퓨터AI전문강사",
+      "edu": [
+        "경동대학교 졸업(복지경영학 전공)"
+      ],
+      "career": [
+        "(전)(사)강원특별자치도자영업 소상공인연합회인제군지부장",
+        "(현)더불어민주당강원특별자치도당부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,826만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "236만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 인제군 북면 원통로211번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5211/Hb100155470/hakruk/20260223135656615_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5211/Hb100155470/gyungruk/20260515110529301_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156276",
+      "name": "김영진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5211/Hb100156276/gicho/thumbnail.100156276.JPEG?ver=2002427",
+      "birth": "19791121",
+      "gender": "남",
+      "age": 46,
+      "job": "건설업",
+      "edu": [
+        "고려대학교 정책대학원 도시및지방행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)인제청년회의소 회장",
+        "(현)인제군농구협회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "46억 2,341만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 1,020만원",
+        "체납": "18만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 인제군 북면 원통로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5211/Hb100156276/hakruk/20260227153250612_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5211/Hb100156276/gyungruk/20260515110545917_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163413",
+      "name": "남평우",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5211/Hb100163413/gicho/thumbnail.100163413.JPG?ver=2100623",
+      "birth": "19560319",
+      "gender": "남",
+      "age": 70,
+      "job": "농업",
+      "edu": [
+        "강원대학교 일반대학원 농업자원경제학과졸업(경제학 석사)"
+      ],
+      "career": [
+        "(전)제9대 강원도의회의원",
+        "(전)인제군번영회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 8,529만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,481만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 인제군 인제읍 인제로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5211/Hb100163413/hakruk/20260504162428929_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5211/Hb100163413/gyungruk/20260515110605283_1.PDF"
+      ]
+    }
+  ]
+}

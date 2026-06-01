@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "대덕구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164341",
+      "name": "정미선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100164341/gicho/thumbnail.100164341.JPG?ver=2111723",
+      "birth": "19780304",
+      "gender": "여",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "대전대학교 이과대학 기초과학부 수학전공 졸업(이학사)"
+      ],
+      "career": [
+        "(현)더불어민주당 전국여성위원회 부위원장",
+        "(전)(사)대전광역시 대덕구새마을회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,019만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,118만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 대덕구 동춘당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100164341/hakruk/20260514151454271_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100164341/gyungruk/20260513204746976_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164347",
+      "name": "김현순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100164347/gicho/thumbnail.100164347.JPG?ver=2111758",
+      "birth": "19780326",
+      "gender": "여",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "대덕대학 산업디자인과 졸업(산업예술전문학사)"
+      ],
+      "career": [
+        "(전)티에이디자인 대표",
+        "(전)디자인장이 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,206만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 대덕구 석봉로44번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100164347/hakruk/20260513205303555_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100164347/gyungruk/20260513205303613_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164754",
+      "name": "도예린",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100164754/gicho/thumbnail.100164754.JPG?ver=2115936",
+      "birth": "19961212",
+      "gender": "여",
+      "age": 29,
+      "job": "진로 취업 AI 이미지 메이킹 프리랜서 강사",
+      "edu": [
+        "배재대학교 졸업(중국학 전공)"
+      ],
+      "career": [
+        "(현)진로취업 AI 이미지메이킹 프리랜서 강사",
+        "(전)국민의힘 대덕구당협 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "421만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 대덕구 비래동로7번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100164754/hakruk/20260514165123751_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100164754/gyungruk/20260514165123828_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김천시라선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100160015",
+      "name": "최완열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100160015/gicho/thumbnail.100160015.JPG?ver=2120036",
+      "birth": "19720921",
+      "gender": "남",
+      "age": 53,
+      "job": "무직",
+      "edu": [
+        "성의종합고등학교 졸업"
+      ],
+      "career": [
+        "(현) 김천시지좌동 체육회부회장",
+        "(현) 김천시지좌동 자유총연맹부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5,885만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "352만원",
+        "체납": "12만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100160015/junkwa/20260323142442410_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100160015/byeonguk/20260511140852676_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100160015/byeonguk/20260511140852781_4.PDF"
+      ],
+      "addr": "경상북도 김천시 무실7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100160015/hakruk/20260324105108020_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100160015/gyungruk/20260511140853182_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161706",
+      "name": "박대하",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100161706/gicho/thumbnail.100161706.JPG?ver=2120076",
+      "birth": "19590203",
+      "gender": "남",
+      "age": 67,
+      "job": "김천시의회의원",
+      "edu": [
+        "상주농업전문대학 축산과 졸업(현 경북대학교 상주 캠퍼스)"
+      ],
+      "career": [
+        "(전) 김천시청 공무원",
+        "(현) 김천시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 1,831만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 4,572만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161706/byeonguk/20260511152407569_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161706/byeonguk/20260511152407664_6.PDF"
+      ],
+      "addr": "경상북도 김천시 아랫장터1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161706/hakruk/20260406124922156_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161706/gyungruk/20260511152408047_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161700",
+      "name": "배형태",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100161700/gicho/thumbnail.100161700.JPG?ver=2120111",
+      "birth": "19721026",
+      "gender": "남",
+      "age": 53,
+      "job": "김천시의회의원",
+      "edu": [
+        "상주산업대학교 이공대학 토목공학과 졸업(현, 경북대학교 상주캠퍼스)"
+      ],
+      "career": [
+        "(현)김천시의회 행정복지위원장",
+        "(전)김천청년회의소 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 2,481만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "871만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161700/byeonguk/20260511133052661_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161700/byeonguk/20260511133052741_7.PDF"
+      ],
+      "addr": "경상북도 김천시 영남대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161700/hakruk/20260417143250325_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161700/gyungruk/20260511133053153_11.PDF"
+      ]
+    }
+  ]
+}

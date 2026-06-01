@@ -1,0 +1,125 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154318",
+      "name": "승장권",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100154318/gicho/thumbnail.100154318.JPG?ver=1991625",
+      "birth": "19620912",
+      "gender": "남",
+      "age": 63,
+      "job": "양봉업",
+      "edu": [
+        "창원대학교 경영대학원 졸업(창업학석사)"
+      ],
+      "career": [
+        "(전)창원시소상공인연합회 회장",
+        "(현)화신사이버대학교 특임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 2,715만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "508만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154318/junkwa/20260220155044505_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154318/byeonguk/20260513133411237_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154318/byeonguk/20260513133411299_2.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 봉곡로97번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154318/hakruk/20260220155044733_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154318/gyungruk/20260513133503353_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157800",
+      "name": "박해영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100157800/gicho/thumbnail.100157800.JPG?ver=2009189",
+      "birth": "19580530",
+      "gender": "남",
+      "age": 68,
+      "job": "경상남도의회의원",
+      "edu": [
+        "경남대학교 대학원 정치외교학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)경상남도의회의원",
+        "(전)경상남도의회 건설소방위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 1,239만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,120만원",
+        "체납": "1,315만원",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100157800/junkwa/20260310165745907_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100157800/byeonguk/20260513113710865_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100157800/byeonguk/20260513113710980_6.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 도계로8번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100157800/hakruk/20260310165746027_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100157800/gyungruk/20260513113711405_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154323",
+      "name": "박은영",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100154323/gicho/thumbnail.100154323.JPG?ver=1992301",
+      "birth": "19740806",
+      "gender": "여",
+      "age": 51,
+      "job": "치료사",
+      "edu": [
+        "창원대학교 대학원 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(전)창원교육지원청 마산특수교육지원센터 치료사",
+        "(현)정혜경국회의원 정책특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,527만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "143만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 의창구 사림로45번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154323/hakruk/20260220142735309_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154323/gyungruk/20260513150622599_1.PDF"
+      ]
+    }
+  ]
+}

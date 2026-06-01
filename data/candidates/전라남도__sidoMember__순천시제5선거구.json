@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "순천시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160891",
+      "name": "김진남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100160891/gicho/thumbnail.100160891.JPG?ver=2028791",
+      "birth": "19810308",
+      "gender": "남",
+      "age": 45,
+      "job": "전라남도의회의원",
+      "edu": [
+        "여수대학교 경영학과 졸업(현, 전남대학교)"
+      ],
+      "career": [
+        "(현)전라남도의회의원",
+        "(전)국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 273만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 2,415만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100160891/byeonguk/20260513232301315_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100160891/byeonguk/20260513232301424_6.PDF"
+      ],
+      "addr": "전라남도 순천시 봉화산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100160891/hakruk/20260327144522412_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100160891/gyungruk/20260513232301844_10.PDF"
+      ]
+    }
+  ]
+}

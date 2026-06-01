@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "청송군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160119",
+      "name": "권광기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4720/Hb100160119/gicho/thumbnail.100160119.JPG?ver=2020819",
+      "birth": "19790729",
+      "gender": "남",
+      "age": 46,
+      "job": "농업",
+      "edu": [
+        "진보공업고등학교 졸업"
+      ],
+      "career": [
+        "(전)청송농협 이사",
+        "(현)(사)한국농업경영인 청송군연합회 정책부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "2억 2,067만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,257만원",
+        "체납": "2,655만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100160119/junkwa/20260323161036358_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100160119/byeonguk/20260515103140997_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100160119/byeonguk/20260515103141109_5.PDF"
+      ],
+      "addr": "경상북도 청송군 진보면 광덕세장길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100160119/hakruk/20260323161036410_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100160119/gyungruk/20260515103141406_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160530",
+      "name": "박신영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4720/Hb100160530/gicho/thumbnail.100160530.JPG?ver=2025409",
+      "birth": "19610207",
+      "gender": "여",
+      "age": 65,
+      "job": "청송군의회 의원",
+      "edu": [
+        "경북과학대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(현)청송군의회 의원",
+        "(현)한국자유총연맹 청송군지부 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 6,982만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,860만원",
+        "체납": "18만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 청송군 청송읍 망미정1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100160530/hakruk/20260325132438594_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100160530/gyungruk/20260515103355405_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160900",
+      "name": "심상휴",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4720/Hb100160900/gicho/thumbnail.100160900.JPG?ver=2028438",
+      "birth": "19570707",
+      "gender": "남",
+      "age": 68,
+      "job": "청송군의회의원",
+      "edu": [
+        "청구고등학교 졸업"
+      ],
+      "career": [
+        "(현)청송군의회의원",
+        "(전)한국외식업청송군지부 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 9,882만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "780만원",
+        "체납": "145만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100160900/junkwa/20260327145403110_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100160900/byeonguk/20260515104047326_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100160900/byeonguk/20260515104047416_4.PDF"
+      ],
+      "addr": "경상북도 청송군 청송읍 휴양단지길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100160900/hakruk/20260327145403175_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100160900/gyungruk/20260515104047697_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159067",
+      "name": "황진수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4720/Hb100159067/gicho/thumbnail.100159067.JPG?ver=2017550",
+      "birth": "19770123",
+      "gender": "남",
+      "age": 49,
+      "job": "청송군의회 의원",
+      "edu": [
+        "계명대학교 법학부 졸업 (법학전공)"
+      ],
+      "career": [
+        "(현)청송군의회 의원",
+        "(전)청송시니어클럽 사업단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,134만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "359만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100159067/byeonguk/20260515104302686_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100159067/byeonguk/20260515104302736_6.PDF"
+      ],
+      "addr": "경상북도 청송군 진보면 본마을2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100159067/hakruk/20260322133553309_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100159067/gyungruk/20260515104303156_10.PDF"
+      ]
+    }
+  ]
+}

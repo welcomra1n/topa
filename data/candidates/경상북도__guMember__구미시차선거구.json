@@ -1,0 +1,123 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구미시차선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156909",
+      "name": "유승헌",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100156909/gicho/thumbnail.100156909.JPG?ver=2003699",
+      "birth": "19851014",
+      "gender": "남",
+      "age": 40,
+      "job": "회사원",
+      "edu": [
+        "한남대학교 중국경제통상학과 졸업 "
+      ],
+      "career": [
+        "(현)더불어민주당 경상북도당 대변인 ",
+        "(현)민주평화통일자문회의 구미시협의회 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,204만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "962만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100156909/byeonguk/20260514154404168_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100156909/byeonguk/20260514154404280_2.PDF"
+      ],
+      "addr": "경상북도 구미시 산동읍 신당3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100156909/hakruk/20260515123532995_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100156909/gyungruk/20260514153103326_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158300",
+      "name": "김현경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100158300/gicho/thumbnail.100158300.JPG?ver=2015009",
+      "birth": "19760510",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "국립금오공과대학교 대학원 경영학과 대학원 박사과정 3학기 재학중"
+      ],
+      "career": [
+        "(전)국회의원 강명구의원 보좌관(4급상당)",
+        "(전)대구과학대학교 겸임조교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "536만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158300/byeonguk/20260514151957528_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158300/byeonguk/20260514151957577_2.PDF"
+      ],
+      "addr": "경상북도 구미시 옥계남로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158300/hakruk/20260316111836230_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158300/gyungruk/20260514151209048_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161218",
+      "name": "정지원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100161218/gicho/thumbnail.100161218.JPG?ver=2031031",
+      "birth": "19900505",
+      "gender": "남",
+      "age": 36,
+      "job": "구미시의회의원",
+      "edu": [
+        "경북대학교 스마트농생명식품융합대학원 스마트농업시스템공학전공 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)금오공과대학교 총학생회장",
+        "(현)구미시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,613만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "98만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161218/byeonguk/20260514150313771_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161218/byeonguk/20260514150313870_5.PDF"
+      ],
+      "addr": "경상북도 구미시 산호대로33길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161218/hakruk/20260331135107744_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161218/gyungruk/20260514150845099_4.PDF"
+      ]
+    }
+  ]
+}

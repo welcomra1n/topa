@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구미시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157355",
+      "name": "김지식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100157355/gicho/thumbnail.100157355.JPG?ver=2006589",
+      "birth": "19690104",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 이공대학 사회체육학과 졸업 "
+      ],
+      "career": [
+        "(전)금오중학교 총동창회장 ",
+        "(전)제10대 경상북도의회의원 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 4,826만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,815만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157355/byeonguk/20260514174243136_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157355/byeonguk/20260514174243248_2.PDF"
+      ],
+      "addr": "경상북도 구미시 임은길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157355/hakruk/20260306132701566_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157355/gyungruk/20260514174347791_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161646",
+      "name": "김춘남",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100161646/gicho/thumbnail.100161646.JPG?ver=2035907",
+      "birth": "19631029",
+      "gender": "여",
+      "age": 62,
+      "job": "구미시의회의원",
+      "edu": [
+        "경운대학교 보건바이오학과 졸업 "
+      ],
+      "career": [
+        "(전)구미시기획행정위원장",
+        "(전)구미시의회의원(제6대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 8,156만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,355만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161646/junkwa/20260403164601437_1.PDF"
+      ],
+      "addr": "경상북도 구미시 박정희로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161646/hakruk/20260403164601546_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161646/gyungruk/20260514165025273_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161533",
+      "name": "허민근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100161533/gicho/thumbnail.100161533.JPG?ver=2034778",
+      "birth": "19870629",
+      "gender": "남",
+      "age": 38,
+      "job": "구미시의회의원",
+      "edu": [
+        "김천대학교 호텔경영전공 졸업 "
+      ],
+      "career": [
+        "(현)제9대 구미시의회의원",
+        "(현)제9대 구미시의회 후반기 윤리특별위원회 위원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "17억 4,663만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 284만원",
+        "체납": "940만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161533/junkwa/20260402174347247_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161533/byeonguk/20260514174750025_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161533/byeonguk/20260514174750122_5.PDF"
+      ],
+      "addr": "경상북도 구미시 구미대로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161533/hakruk/20260402174347293_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161533/gyungruk/20260514174850468_4.PDF"
+      ]
+    }
+  ]
+}

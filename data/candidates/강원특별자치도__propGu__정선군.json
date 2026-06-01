@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "정선군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164103",
+      "name": "김미숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5207/Hb100164103/gicho/thumbnail.100164103.JPG?ver=2112266",
+      "birth": "19660403",
+      "gender": "여",
+      "age": 60,
+      "job": "자영업",
+      "edu": [
+        "세경대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)정선군여성단체협의회장",
+        "(현)더불어민주당강원특별자치도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,482만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,913만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 정선군 신동읍 예미5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5207/Hb100164103/hakruk/20260514163630107_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5207/Hb100164103/gyungruk/20260514163645786_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164100",
+      "name": "정희정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5207/Hb100164100/gicho/thumbnail.100164100.JPG?ver=2112237",
+      "birth": "19761201",
+      "gender": "여",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 체육대학원 졸업(체육학석사)"
+      ],
+      "career": [
+        "(현)정선군체조협회 회장",
+        "(전)한국골프대학교 골프재활과 초빙교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,297만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,751만원",
+        "체납": "1,096만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 정선군 정선읍 녹송3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5207/Hb100164100/hakruk/20260514163951076_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5207/Hb100164100/gyungruk/20260514184645061_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "수성구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162904",
+      "name": "정애향",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100162904/gicho/thumbnail.100162904.JPG?ver=2165073",
+      "birth": "19590421",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "영남대학교 행정대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)제7대 수성구의회의원",
+        "(현)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,234만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,561만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 수성구 신매로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162904/hakruk/20260516140007668_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162904/gyungruk/20260515112935544_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163280",
+      "name": "김태우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100163280/gicho/thumbnail.100163280.JPG?ver=2165072",
+      "birth": "19850216",
+      "gender": "남",
+      "age": 41,
+      "job": "대구광역시의회의원",
+      "edu": [
+        "경북대학교 정책정보대학원 정치리더십전공 졸업(정치학석사)"
+      ],
+      "career": [
+        "(현)제9대 대구광역시의회의원",
+        "(전)제8대 수성구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 5,830만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "427만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163280/junkwa/20260430170602029_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163280/byeonguk/20260515113512926_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163280/byeonguk/20260515113512985_7.PDF"
+      ],
+      "addr": "대구광역시 수성구 파동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163280/hakruk/20260516140121934_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163280/gyungruk/20260515113513292_11.PDF"
+      ]
+    }
+  ]
+}

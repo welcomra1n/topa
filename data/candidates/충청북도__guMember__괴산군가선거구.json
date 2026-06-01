@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "괴산군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159199",
+      "name": "최경섭",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19710101",
+      "gender": "남",
+      "age": 55,
+      "job": "괴산군의회의원",
+      "edu": [
+        "중원대학교 생활체육학과 4학년 휴학중"
+      ],
+      "career": [
+        "(전)괴산라이온스클럽 회장",
+        "(현)괴산군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 괴산읍 새동네길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159199/hakruk/20260322142712461_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159199/gyungruk/20260514200822594_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159198",
+      "name": "이덕용",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19691117",
+      "gender": "남",
+      "age": 56,
+      "job": "농업인",
+      "edu": [
+        "서원대학교 경영학부 졸업(경영학사)"
+      ],
+      "career": [
+        "(전)제8대 괴산군의회의원",
+        "(현)소수면농민회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 소수면 소수로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159198/hakruk/20260322132313978_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159198/gyungruk/20260514200610515_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159206",
+      "name": "이형배",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19780104",
+      "gender": "남",
+      "age": 48,
+      "job": "농업",
+      "edu": [
+        "충주대학교(현 국립한국교통대학교) 전자통신공학과 졸업"
+      ],
+      "career": [
+        "(전)괴산군 이장협의회 사무국장",
+        "(현)칠성면 농촌중심지활성화사업 추진위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 칠성면 도정로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159206/hakruk/20260322131008520_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159206/gyungruk/20260514201107045_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160674",
+      "name": "김영희",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19740901",
+      "gender": "남",
+      "age": 51,
+      "job": "괴산군의회의원",
+      "edu": [
+        "중원대학교 스포츠과학과 4학년 재학중"
+      ],
+      "career": [
+        "(전)제44대 괴산군청년회의소(JCI) 회장",
+        "(현)제9대 괴산군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 괴산읍 읍내로13길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100160674/hakruk/20260326104939298_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100160674/gyungruk/20260514201001105_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160012",
+      "name": "최관선",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19790108",
+      "gender": "남",
+      "age": 47,
+      "job": "자영업",
+      "edu": [
+        "구미전자공업고등학교 제적(1994.3.~1994.11.)"
+      ],
+      "career": [
+        "(전)괴산읍 주민자치위원 7기",
+        "(현)성심자원 대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 괴산읍 읍내로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100160012/hakruk/20260323142059679_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100160012/gyungruk/20260514201215824_9.PDF"
+      ]
+    }
+  ]
+}

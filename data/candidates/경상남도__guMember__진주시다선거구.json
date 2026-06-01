@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "진주시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157282",
+      "name": "이영훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100157282/gicho/thumbnail.100157282.JPG?ver=2006076",
+      "birth": "19820530",
+      "gender": "남",
+      "age": 44,
+      "job": "경상국립대학교병원 사원",
+      "edu": [
+        "진주산업대학교(현 경상국립대학교) 컴퓨터공학과 졸업"
+      ],
+      "career": [
+        "(전)경상국립대학교병원노동조합 사무장",
+        "(현)더불어민주당 진주시갑 홍보소통부위원장  "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 7,011만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "255만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157282/byeonguk/20260515094809827_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157282/byeonguk/20260515094809896_5.PDF"
+      ],
+      "addr": "경상남도 진주시 석갑로89번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157282/hakruk/20260305171711011_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157282/gyungruk/20260515094810272_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162233",
+      "name": "이규섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100162233/gicho/thumbnail.100162233.JPG?ver=2045320",
+      "birth": "19690725",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "진주산업대학교 기계설계공학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전국기초의원협의회 민주정부수립위원장",
+        "(현)진주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100162233/byeonguk/20260514225952430_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100162233/byeonguk/20260514225952544_4.PDF"
+      ],
+      "addr": "경상남도 진주시 신평공원길47번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100162233/hakruk/20260413130854041_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100162233/gyungruk/20260514225952848_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155980",
+      "name": "최미선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100155980/gicho/thumbnail.100155980.JPG?ver=2112648",
+      "birth": "19671229",
+      "gender": "여",
+      "age": 58,
+      "job": "진양노인통합지원센터장",
+      "edu": [
+        "경남대학교 대학원 정치외교학과 졸업(정치학박사)"
+      ],
+      "career": [
+        "(현)사회복지법인 진양복지재단 대표이사",
+        "(현)제22기 민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,401만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,537만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 진주시 신평공원길57번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100155980/hakruk/20260224175956912_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100155980/gyungruk/20260515094642839_15.PDF"
+      ]
+    }
+  ]
+}

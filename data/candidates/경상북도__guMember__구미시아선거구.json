@@ -1,0 +1,147 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구미시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162338",
+      "name": "신용하",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162338/gicho/thumbnail.100162338.JPG?ver=2048882",
+      "birth": "19720420",
+      "gender": "남",
+      "age": 54,
+      "job": "구미시의회의원",
+      "edu": [
+        "고려대학교 졸업(경제학사)"
+      ],
+      "career": [
+        "(전)구미시장 비서실장",
+        "(현)구미시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,817만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "535만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162338/byeonguk/20260514162905340_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162338/byeonguk/20260514162905457_2.PDF"
+      ],
+      "addr": "경상북도 구미시 산동읍 산호대로41길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162338/hakruk/20260414115557250_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162338/gyungruk/20260514162925083_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157909",
+      "name": "이탕모",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100157909/gicho/thumbnail.100157909.JPG?ver=2010018",
+      "birth": "19660325",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "영남공업전문대학 기계과 졸업"
+      ],
+      "career": [
+        "(전)구미시청 공무원(35년 근무)",
+        "(현)국민의힘 경북도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,578만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,320만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157909/byeonguk/20260514163512147_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157909/byeonguk/20260514163512251_2.PDF"
+      ],
+      "addr": "경상북도 구미시 해평면 해평시장4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157909/hakruk/20260311160125409_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157909/gyungruk/20260514163552978_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154613",
+      "name": "신용주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100154613/gicho/thumbnail.100154613.JPG?ver=2105061",
+      "birth": "19680113",
+      "gender": "남",
+      "age": 58,
+      "job": "농업인",
+      "edu": [
+        "해평종합고등학교 졸업"
+      ],
+      "career": [
+        "(전)해평면 주민자치위원회 위원장",
+        "(현)해평농협 비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 1,832만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "560만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100154613/junkwa/20260220120155895_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100154613/byeonguk/20260514163200052_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100154613/byeonguk/20260514163200122_2.PDF"
+      ],
+      "addr": "경상북도 구미시 해평면 도문2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100154613/hakruk/20260220120156068_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100154613/gyungruk/20260514163247154_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163849",
+      "name": "최광재",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19680627",
+      "gender": "남",
+      "age": 57,
+      "job": "농업인",
+      "edu": [
+        "부산공업대학교(현 국립부경대학교)산업공학과 졸업 "
+      ],
+      "career": [
+        "(전)산동고등학교 유치위원장",
+        "(현)산동읍 단체장협의회장 "
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

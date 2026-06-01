@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "청주시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156541",
+      "name": "오창근",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19700902",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "청주대학교 한문교육과 졸업"
+      ],
+      "career": [
+        "(전) 국회의원이광희 보좌관",
+        "(전) 충청북도교육청 민간협력 비서관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 서원구 청남로2005번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100156541/hakruk/20260303154411902_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100156541/gyungruk/20260512203334331_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158923",
+      "name": "안성현",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19610520",
+      "gender": "남",
+      "age": 65,
+      "job": "청주시의회의원",
+      "edu": [
+        "충북대학교 법무대학원 졸업(법학석사)"
+      ],
+      "career": [
+        "(현) 제3대 청주시의회 도시건설위원장",
+        "(전) 제2대 청주시의회 경제환경위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 서원구 원흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100158923/hakruk/20260319161939481_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100158923/gyungruk/20260512204837900_9.PDF"
+      ]
+    }
+  ]
+}

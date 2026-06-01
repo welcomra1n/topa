@@ -1,0 +1,86 @@
+{
+  "electionType": "시·도의원",
+  "district": "나주시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155727",
+      "name": "양순봉",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100155727/gicho/thumbnail.100155727.JPG?ver=1997234",
+      "birth": "19631220",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "조선대학교 교육대학원 교육학석사(유아교육)"
+      ],
+      "career": [
+        "(현)더불어민주당전남도당여성위원장",
+        "(전)나주시여성단체협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "38억 8,686만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 7,699만원",
+        "체납": "59만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155727/junkwa/20260515103847782_4.PDF"
+      ],
+      "addr": "전라남도 나주시 중야1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155727/hakruk/20260515103847885_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155727/gyungruk/20260515103847962_6.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100163140",
+      "name": "최승현",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100163140/gicho/thumbnail.100163140.JPG?ver=2097662",
+      "birth": "19670209",
+      "gender": "남",
+      "age": 59,
+      "job": "농업회사법인 나주애인(주) 대표",
+      "edu": [
+        "전남대학교 농생명산업대학원 푸드테크학과 재학"
+      ],
+      "career": [
+        "(현)조국혁신당 전남도당 사회적경제특위 위원장",
+        "(현)나주시 사회적경제기업 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 2,819만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "345만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163140/junkwa/20260429170739079_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163140/byeonguk/20260514202229829_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163140/byeonguk/20260514202229930_5.PDF"
+      ],
+      "addr": "전라남도 나주시 중야1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163140/hakruk/20260429170739183_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163140/gyungruk/20260514202230260_9.PDF"
+      ]
+    }
+  ]
+}

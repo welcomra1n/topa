@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "광양시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158904",
+      "name": "임형석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4607/Hb100158904/gicho/thumbnail.100158904.JPG?ver=2015211",
+      "birth": "19780307",
+      "gender": "남",
+      "age": 48,
+      "job": "전라남도의회의원",
+      "edu": [
+        "국립목포대학교 일반대학원 5학기 재학 중(석사과정)"
+      ],
+      "career": [
+        "(현)전라남도의회의원",
+        "(전)광양청년회의소 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,124만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,547만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100158904/byeonguk/20260514170943422_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100158904/byeonguk/20260514170943531_7.PDF"
+      ],
+      "addr": "전라남도 광양시 광양읍 용강6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100158904/hakruk/20260319142222149_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100158904/gyungruk/20260514170943891_11.PDF"
+      ]
+    }
+  ]
+}

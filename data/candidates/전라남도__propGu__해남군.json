@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "해남군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164361",
+      "name": "김미경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100164361/gicho/thumbnail.100164361.JPG?ver=2126911",
+      "birth": "19600424",
+      "gender": "여",
+      "age": 66,
+      "job": "농업인",
+      "edu": [
+        "목포대학교 경영행정대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전) 해남군 보건소장",
+        "(전) 해남군 황산면장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 3,758만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "430만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100164361/junkwa/20260515135245635_7.PDF"
+      ],
+      "addr": "전라남도 해남군 해남읍 영빈로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100164361/hakruk/20260515135245739_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100164361/gyungruk/20260515135245849_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164364",
+      "name": "김연수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100164364/gicho/thumbnail.100164364.JPG?ver=2126913",
+      "birth": "19560901",
+      "gender": "남",
+      "age": 69,
+      "job": "농업인",
+      "edu": [
+        "목포상업고등학교 졸업"
+      ],
+      "career": [
+        "(전) 사단법인 해남문화원 부원장",
+        "(전) 해남군 새마을회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 4,582만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "514만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100164364/byeonguk/20260515135503924_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100164364/byeonguk/20260515135504026_6.PDF"
+      ],
+      "addr": "전라남도 해남군 산이면 예덕길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100164364/hakruk/20260515135504260_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100164364/gyungruk/20260515135504366_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164314",
+      "name": "김종숙",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100164314/gicho/thumbnail.100164314.JPG?ver=2118117",
+      "birth": "19700207",
+      "gender": "여",
+      "age": 56,
+      "job": "평생교육사",
+      "edu": [
+        "목포대학교 일반대학원 가정학과 박사과정수료"
+      ],
+      "career": [
+        "(전) 해남군의회의원 7~8대",
+        "(현) 미래행복평생교육원 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,107만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,059만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 해남군 해남읍 안동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100164314/hakruk/20260514133813061_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100164314/gyungruk/20260514133813135_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100164314/gyungruk/20260514133813226_11.PDF"
+      ]
+    }
+  ]
+}

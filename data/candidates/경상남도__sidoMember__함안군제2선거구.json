@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "함안군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160555",
+      "name": "윤상철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4812/Hb100160555/gicho/thumbnail.100160555.JPG?ver=2025838",
+      "birth": "19540501",
+      "gender": "남",
+      "age": 72,
+      "job": "농업인",
+      "edu": [
+        "경상대학교 대학원 응용생명과학부 졸업(농학석사)"
+      ],
+      "career": [
+        "(전)제3대, 제4대 함안군의회 의원",
+        "(전)함안군 농촌지도자연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7억 362만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,516만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160555/junkwa/20260511182422828_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160555/byeonguk/20260515162338408_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160555/byeonguk/20260515162338521_6.PDF"
+      ],
+      "addr": "경상남도 함안군 칠북면 령서길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160555/hakruk/20260511182422938_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160555/gyungruk/20260515162338831_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157187",
+      "name": "김수봉",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4812/Hb100157187/gicho/thumbnail.100157187.JPG?ver=2006579",
+      "birth": "19610318",
+      "gender": "남",
+      "age": 65,
+      "job": "새롬재가노인복지센터 대표",
+      "edu": [
+        "마산대학(현 국립창원대학교) 경영학과 졸업"
+      ],
+      "career": [
+        "(전)고등학교 교사(명덕고, 경남로봇고)",
+        "(현)국민의힘 경남도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 7,035만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,496만원",
+        "체납": "85만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100157187/byeonguk/20260514164627995_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100157187/byeonguk/20260514164628076_5.PDF"
+      ],
+      "addr": "경상남도 함안군 칠원읍 예곡1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100157187/hakruk/20260306134322534_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100157187/gyungruk/20260514164628297_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "순천시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154604",
+      "name": "주우성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100154604/gicho/thumbnail.100154604.JPEG?ver=2130191",
+      "birth": "19891218",
+      "gender": "남",
+      "age": 36,
+      "job": "정당인",
+      "edu": [
+        "순천제일대학교 관광경영과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 순천·광양·곡성·구례(갑) 청년위원장",
+        "(전)21대 소병철 국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9,634만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "173만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154604/junkwa/20260220204731295_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154604/byeonguk/20260514175937811_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154604/byeonguk/20260514175937901_4.PDF"
+      ],
+      "addr": "전라남도 순천시 서면 청소길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154604/hakruk/20260220204731460_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154604/gyungruk/20260514175938102_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155400",
+      "name": "정영근",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100155400/gicho/thumbnail.100155400.JPG?ver=1994514",
+      "birth": "19681115",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "순천대학교 대학원 법학과 수료(현 국립순천대학교)"
+      ],
+      "career": [
+        "(현)더불어민주당 순천시광양시곡성군구례군(갑)지역위 농어민위원장",
+        "(전)순천시체육회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 4,295만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "69만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155400/byeonguk/20260514141126075_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155400/byeonguk/20260514141126153_7.PDF"
+      ],
+      "addr": "전라남도 순천시 서면 선평신흥길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155400/hakruk/20260224144626248_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155400/gyungruk/20260514141126493_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100162495",
+      "name": "남정옥",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100162495/gicho/thumbnail.100162495.JPG?ver=2055126",
+      "birth": "19640623",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "순천공업전문대학 경영과 졸업(현 순천제일대학교)"
+      ],
+      "career": [
+        "(전)제6대, 8대 순천시의회의원",
+        "(현)제일식물원대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 7,797만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,754만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162495/junkwa/20260416163804012_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162495/byeonguk/20260514180319005_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162495/byeonguk/20260514180319096_5.PDF"
+      ],
+      "addr": "전라남도 순천시 서면 화정1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162495/hakruk/20260416163804117_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162495/gyungruk/20260514180319495_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163574",
+      "name": "정영균",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100163574/gicho/thumbnail.100163574.JPG?ver=2103290",
+      "birth": "19710216",
+      "gender": "남",
+      "age": 55,
+      "job": "전라남도의회의원",
+      "edu": [
+        "순천대학교 행정학과 2학년 제적(1999.03.02.~2003.10.20. 현 국립순천대학교)"
+      ],
+      "career": [
+        "(현) 제12대 전라남도의회의원",
+        "(현) 동산초등학교 제28기 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,781만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "240만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100163574/byeonguk/20260514184531976_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100163574/byeonguk/20260514184532024_6.PDF"
+      ],
+      "addr": "전라남도 순천시 매산등길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100163574/hakruk/20260507112012222_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100163574/gyungruk/20260514184532415_10.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100162884",
+      "name": "정철균",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100162884/gicho/thumbnail.100162884.JPG?ver=2078037",
+      "birth": "19561208",
+      "gender": "남",
+      "age": 69,
+      "job": "(주)유명세이프티 대표",
+      "edu": [
+        "순천제일대학 경영세무과 졸업(현순천제일대학교)"
+      ],
+      "career": [
+        "(전)제7대 순천시의회의원",
+        "(현)순천매산학교 총동창회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 7,056만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "567만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162884/byeonguk/20260514172145636_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162884/byeonguk/20260514172145711_5.PDF"
+      ],
+      "addr": "전라남도 순천시 서면 구만회룡길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162884/hakruk/20260424142336493_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162884/gyungruk/20260514172146095_9.PDF"
+      ]
+    }
+  ]
+}

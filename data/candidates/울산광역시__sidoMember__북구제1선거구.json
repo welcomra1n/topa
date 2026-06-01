@@ -1,0 +1,109 @@
+{
+  "electionType": "시·도의원",
+  "district": "북구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156867",
+      "name": "손근호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100156867/gicho/thumbnail.100156867.JPG?ver=2003649",
+      "birth": "19801011",
+      "gender": "남",
+      "age": 45,
+      "job": "울산광역시의회의원",
+      "edu": [
+        "동아대학교 기계공학과 졸업 "
+      ],
+      "career": [
+        "(전)울산시의회 교육위원장",
+        "(현)더불어민주당 울산시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 9,818만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,214만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100156867/byeonguk/20260514132640094_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100156867/byeonguk/20260514132640140_5.PDF"
+      ],
+      "addr": "울산광역시 북구 박상진3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100156867/hakruk/20260303171247925_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100156867/gyungruk/20260514150058391_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100156867/gyungruk/20260514150058501_2.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160850",
+      "name": "김상태",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100160850/gicho/thumbnail.100160850.JPG?ver=2028551",
+      "birth": "19760511",
+      "gender": "남",
+      "age": 50,
+      "job": "울산광역시 북구의회의원",
+      "edu": [
+        "동국대학교 경영대학원 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)울산광역시 북구의회 의장",
+        "(현)(사)한국주유소협회 울산광역시회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "18억 8,288만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 7,805만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100160850/junkwa/20260327154957282_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100160850/byeonguk/20260514132422481_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100160850/byeonguk/20260514132422570_2.PDF"
+      ],
+      "addr": "울산광역시 북구 동대13길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100160850/hakruk/20260327154957384_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100160850/gyungruk/20260514132422862_6.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161404",
+      "name": "김한",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19770725",
+      "gender": "남",
+      "age": 48,
+      "job": "회사원",
+      "edu": [
+        "울산과학대학 컴퓨터정보학부 졸업"
+      ],
+      "career": [
+        "(전)금속노조 현대자동차지부 교육위원회 대표",
+        "(현)현대자동차 의장5부 근무"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

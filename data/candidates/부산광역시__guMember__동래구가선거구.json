@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동래구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158916",
+      "name": "정상환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100158916/gicho/thumbnail.100158916.JPEG?ver=2015224",
+      "birth": "19690617",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "동의대학교 산업공학과 졸업"
+      ],
+      "career": [
+        "(전) 동래구청장 비서",
+        "(현) 민주평화통일자문회의 동래구협의회 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,010만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "52만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100158916/junkwa/20260319145019598_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100158916/byeonguk/20260513161450004_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100158916/byeonguk/20260513161450083_5.PDF"
+      ],
+      "addr": "부산광역시 동래구 반송로339번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100158916/hakruk/20260319145019702_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100158916/gyungruk/20260513161450344_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160902",
+      "name": "오영진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100160902/gicho/thumbnail.100160902.JPG?ver=2028435",
+      "birth": "19801224",
+      "gender": "남",
+      "age": 45,
+      "job": "동래구의회의원",
+      "edu": [
+        "서남대학교 병원행정학과 졸업(주간)"
+      ],
+      "career": [
+        "(현) 동래구의회 의원",
+        "(현) 국민의힘 부산시당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8,255만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "583만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160902/junkwa/20260327151119986_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160902/byeonguk/20260513161556403_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160902/byeonguk/20260513161556504_5.PDF"
+      ],
+      "addr": "부산광역시 동래구 안남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160902/hakruk/20260327151120019_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160902/gyungruk/20260513161556902_9.PDF"
+      ]
+    }
+  ]
+}

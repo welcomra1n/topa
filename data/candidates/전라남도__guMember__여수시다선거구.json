@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "여수시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157998",
+      "name": "강현태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100157998/gicho/thumbnail.100157998.JPG?ver=2010592",
+      "birth": "19651009",
+      "gender": "남",
+      "age": 60,
+      "job": "여수시의회의원",
+      "edu": [
+        "순천대학교(현 국립순천대학교) 교육대학원 교육학과 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)여수시의회의원",
+        "(전)여수시의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 9,383만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,315만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157998/junkwa/20260312115426159_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157998/byeonguk/20260515163634770_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157998/byeonguk/20260515163634882_7.PDF"
+      ],
+      "addr": "전라남도 여수시 고소5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157998/hakruk/20260312115426460_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157998/gyungruk/20260515163635272_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157980",
+      "name": "진명숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100157980/gicho/thumbnail.100157980.JPG?ver=2010484",
+      "birth": "19591130",
+      "gender": "여",
+      "age": 66,
+      "job": "여수시의회의원",
+      "edu": [
+        "한영대학(현 한영대학교) 정보사회복지전공 졸업"
+      ],
+      "career": [
+        "(현)여수시의회의원",
+        "(전)여수시의회 예산결산특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 4,987만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,575만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 여수시 충무로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157980/hakruk/20260312111302122_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157980/gyungruk/20260515145927217_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100157178",
+      "name": "이상우",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100157178/gicho/thumbnail.100157178.JPG?ver=2005419",
+      "birth": "19691115",
+      "gender": "남",
+      "age": 56,
+      "job": "기업인",
+      "edu": [
+        "명지대학교 공과대학 기계공학과 졸업"
+      ],
+      "career": [
+        "(전)여수시의회의원(3선)",
+        "(전)여수MBC 라디오전망대 언더독 패널"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "50억 2,994만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,428만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157178/junkwa/20260305114720970_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157178/byeonguk/20260514211059670_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157178/byeonguk/20260514211059784_6.PDF"
+      ],
+      "addr": "전라남도 여수시 박람회길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157178/hakruk/20260305114721137_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157178/gyungruk/20260514211100163_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157272",
+      "name": "김양효",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100157272/gicho/thumbnail.100157272.JPG?ver=2006015",
+      "birth": "19670919",
+      "gender": "남",
+      "age": 58,
+      "job": "유한회사 빵굽는사람들 대표이사",
+      "edu": [
+        "전남대학교 수산해양산업관광레저융합학과 4학년제적(21.3~23.5)"
+      ],
+      "career": [
+        "(전)여수시의회 제5대,6대의원",
+        "(전)재단법인 석천장학회이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,067만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "959만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157272/byeonguk/20260515000132763_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157272/byeonguk/20260515000132871_4.PDF"
+      ],
+      "addr": "전라남도 여수시 덕충6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157272/hakruk/20260506183031755_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157272/gyungruk/20260515000133201_7.PDF"
+      ]
+    }
+  ]
+}

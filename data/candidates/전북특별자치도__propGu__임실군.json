@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "임실군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164817",
+      "name": "박선옥",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19661113",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "한일장신대학교 심리치료대학원 졸업(문학석사)"
+      ],
+      "career": [
+        "(전)새마을운동임실군지회 임실군새마을부녀회장",
+        "(현)더불어민주당 남원장수임실순창지역위원회임실군여성부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 임실군 임실읍 봉황10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100164817/hakruk/20260515131904374_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100164817/gyungruk/20260515131904445_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164816",
+      "name": "황보람",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19860312",
+      "gender": "여",
+      "age": 40,
+      "job": "(유)재갈재갈창작공방대표",
+      "edu": [
+        "경기대학교 디자인공예학부 졸업"
+      ],
+      "career": [
+        "(전)임실치즈마을아낌없이주는나무작은도서관관장",
+        "(현)임실학부모회협의회회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 임실군 임실읍 치즈마을2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100164816/hakruk/20260514213124873_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100164816/gyungruk/20260514213124966_11.PDF"
+      ]
+    }
+  ]
+}

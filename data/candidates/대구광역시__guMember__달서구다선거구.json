@@ -1,0 +1,157 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "달서구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158922",
+      "name": "유선경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100158922/gicho/thumbnail.100158922.JPG?ver=2015244",
+      "birth": "19961001",
+      "gender": "여",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "계명대학교 언론영상학(전공), 정치외교학(복수전공) 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 달서구갑지역위원회 청년위원장",
+        "(전)더불어민주당 대구시당 대학생위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,475만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "281만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 선원로23남길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158922/hakruk/20260510163510012_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158922/gyungruk/20260511193551182_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157505",
+      "name": "정재성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100157505/gicho/thumbnail.100157505.JPG?ver=2104322",
+      "birth": "19810604",
+      "gender": "여",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 교육대학원 교육학석사(연극영화교육) 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 달서구갑 당원협의회 운영위원",
+        "(현)국민의힘 달서구갑 당원협의회 차세대여성 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 9,130만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,872만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 호산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100157505/hakruk/20260510163145228_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100157505/gyungruk/20260513152049023_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158032",
+      "name": "도하석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100158032/gicho/thumbnail.100158032.JPG?ver=2010732",
+      "birth": "19640902",
+      "gender": "남",
+      "age": 61,
+      "job": "달서구의회의원",
+      "edu": [
+        "동국대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(현)달서구의회 운영위원장",
+        "(현)달서구 아동친화도시추진위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 3,002만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,316만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158032/junkwa/20260509104624392_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158032/byeonguk/20260512140300281_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158032/byeonguk/20260512140300373_4.PDF"
+      ],
+      "addr": "대구광역시 달서구 장산남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158032/hakruk/20260509104624492_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158032/gyungruk/20260512140300767_8.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100155574",
+      "name": "박종길",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100155574/gicho/thumbnail.100155574.JPG?ver=1996540",
+      "birth": "19591225",
+      "gender": "남",
+      "age": 66,
+      "job": "달서구의회의원",
+      "edu": [
+        "동아대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(현)전국지방의회 지속가능발전 의정협의회 초대 공동회장",
+        "(전)달서구의회 복지문화위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,899만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "158만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100155574/byeonguk/20260512171529229_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100155574/byeonguk/20260512171529312_5.PDF"
+      ],
+      "addr": "대구광역시 달서구 호산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100155574/hakruk/20260510164135485_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100155574/gyungruk/20260512171529544_8.PDF"
+      ]
+    }
+  ]
+}

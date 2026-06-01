@@ -1,0 +1,131 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "해남군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159240",
+      "name": "노중희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100159240/gicho/thumbnail.100159240.JPG?ver=2018157",
+      "birth": "19680915",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "성화대학 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)송지면 체육회장",
+        "(전)더불어 민주당 해남완도진도 지역위원회 송지면 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 7,823만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "184만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159240/junkwa/20260322114123514_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159240/byeonguk/20260514112426466_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159240/byeonguk/20260514112426569_5.PDF"
+      ],
+      "addr": "전라남도 해남군 송지면 산정4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159240/hakruk/20260322114123619_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159240/gyungruk/20260514112426956_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159924",
+      "name": "박상정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100159924/gicho/thumbnail.100159924.JPG?ver=2020046",
+      "birth": "19641125",
+      "gender": "남",
+      "age": 61,
+      "job": "농업",
+      "edu": [
+        "전남대학교 지리학과 졸업"
+      ],
+      "career": [
+        "(현)해남군의회 의원",
+        "(현)송지고등학교 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "10억 6,770만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,606만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159924/junkwa/20260323112456179_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159924/byeonguk/20260514131713383_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159924/byeonguk/20260514131713461_5.PDF"
+      ],
+      "addr": "전라남도 해남군 현산면 분토길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159924/hakruk/20260323112456255_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159924/gyungruk/20260514131713802_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161615",
+      "name": "이순태",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100161615/gicho/thumbnail.100161615.JPG?ver=2035712",
+      "birth": "19580206",
+      "gender": "남",
+      "age": 68,
+      "job": "땅끝해풍유통 대표",
+      "edu": [
+        "북평종합고등학교(현 해남고등학교) 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 북평면협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,340만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161615/junkwa/20260508172419961_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161615/byeonguk/20260514133236361_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161615/byeonguk/20260514133236411_5.PDF"
+      ],
+      "addr": "전라남도 해남군 북평면 천태산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161615/hakruk/20260508172420061_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161615/gyungruk/20260514133236581_8.PDF"
+      ]
+    }
+  ]
+}

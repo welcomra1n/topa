@@ -1,0 +1,236 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부안군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159681",
+      "name": "이강세",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5317/Hb100159681/gicho/thumbnail.100159681.JPG?ver=2017683",
+      "birth": "19680626",
+      "gender": "남",
+      "age": 57,
+      "job": "부안군의회의원",
+      "edu": [
+        "전주대학교 물류유통과정 졸업"
+      ],
+      "career": [
+        "(전)제8대 부안군의회의원",
+        "(현)제9대 부안군의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 8,385만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "348만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159681/junkwa/20260322142410512_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159681/byeonguk/20260515094114397_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159681/byeonguk/20260515094114447_6.PDF"
+      ],
+      "addr": "전북특별자치도 부안군 부안읍 번영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159681/hakruk/20260322142410566_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159681/gyungruk/20260514163312523_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159860",
+      "name": "장은아",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5317/Hb100159860/gicho/thumbnail.100159860.JPG?ver=2019031",
+      "birth": "19690902",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 행정대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)부안군의회 부의장",
+        "(전)더불어민주당 부안·김제 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,798만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,601만원",
+        "체납": "15만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 부안군 부안읍 번영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159860/hakruk/20260322174952050_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159860/gyungruk/20260515105853778_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159860/gyungruk/20260515105853892_2.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159716",
+      "name": "김두례",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5317/Hb100159716/gicho/thumbnail.100159716.JPG?ver=2017847",
+      "birth": "19590720",
+      "gender": "여",
+      "age": 66,
+      "job": "부안군의회의원",
+      "edu": [
+        "전주대학교 법정학부 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 전북특별자치도당 부대변인",
+        "(현)부안군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "27억 5,387만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,925만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 부안군 부안읍 쟁갈길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159716/hakruk/20260322144829128_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159716/gyungruk/20260514162644388_1.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100159568",
+      "name": "진창임",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5317/Hb100159568/gicho/thumbnail.100159568.JPEG?ver=2017185",
+      "birth": "19671020",
+      "gender": "여",
+      "age": 58,
+      "job": "(유)낭주고속관광 대표",
+      "edu": [
+        "전주대학교 한문교육과 졸업"
+      ],
+      "career": [
+        "(현)부안해경정책자문회의 부회장",
+        "(현)청춘시대웰케어주간보호센터 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 9,495만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "258만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 부안군 부안읍 낭주길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159568/hakruk/20260322114143905_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159568/gyungruk/20260515105952415_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159568/gyungruk/20260515105952491_2.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160937",
+      "name": "김성찬",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5317/Hb100160937/gicho/thumbnail.100160937.JPG?ver=2028647",
+      "birth": "19780604",
+      "gender": "남",
+      "age": 48,
+      "job": "자영업",
+      "edu": [
+        "전주대학교 전자매체공학부 졸업"
+      ],
+      "career": [
+        "(전)전주대학교 산학협력 커플링 강사",
+        "(현)백산고등학교 운영위 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 929만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "85만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100160937/byeonguk/20260515095417726_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100160937/byeonguk/20260515095417825_4.PDF"
+      ],
+      "addr": "전북특별자치도 부안군 부안읍 석정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100160937/hakruk/20260327155515001_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100160937/gyungruk/20260514170225037_5.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100157913",
+      "name": "양종천",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5317/Hb100157913/gicho/thumbnail.100157913.JPG?ver=2010354",
+      "birth": "19640511",
+      "gender": "남",
+      "age": 62,
+      "job": "신세계 화원대표",
+      "edu": [
+        "전북과학대학교 디지털경영세무회계과 2학년 재학중"
+      ],
+      "career": [
+        "(현)부안읍연곡리 석동마을이장",
+        "(현)신세계화원 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 8,557만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "511만원",
+        "체납": "25만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100157913/junkwa/20260322140510741_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100157913/byeonguk/20260515095934077_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100157913/byeonguk/20260515095934186_6.PDF"
+      ],
+      "addr": "전북특별자치도 부안군 부안읍 석동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100157913/hakruk/20260322140510859_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100157913/gyungruk/20260514171034779_6.PDF"
+      ]
+    }
+  ]
+}

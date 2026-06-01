@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "원주시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157306",
+      "name": "정재선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100157306/gicho/thumbnail.100157306.JPG?ver=2006237",
+      "birth": "19691213",
+      "gender": "남",
+      "age": 56,
+      "job": "별정우체국장",
+      "edu": [
+        "상지대학교 글로벌경영학과 졸업"
+      ],
+      "career": [
+        "(현)강원지정우체국장",
+        "(현)민주평화통일자문회의 원주시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "9억 5,672만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,587만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 지정면 간현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100157306/hakruk/20260514215134506_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100157306/gyungruk/20260514215134603_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161988",
+      "name": "박길선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100161988/gicho/thumbnail.100161988.JPG?ver=2039729",
+      "birth": "19610420",
+      "gender": "남",
+      "age": 65,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "연세대학교 정경대학원 법학전공 졸업(석사과정)"
+      ],
+      "career": [
+        "(현)제11대 강원특별자치도의회의원",
+        "(전)제9대 강원특별자치도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 6,554만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "762만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 문막읍 건등로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100161988/hakruk/20260408154044643_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100161988/gyungruk/20260514215302342_9.PDF"
+      ]
+    }
+  ]
+}

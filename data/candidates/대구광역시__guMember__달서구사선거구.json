@@ -1,0 +1,150 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "달서구사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158786",
+      "name": "김민주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100158786/gicho/thumbnail.100158786.JPG?ver=2014662",
+      "birth": "19960313",
+      "gender": "여",
+      "age": 30,
+      "job": "개인사업자",
+      "edu": [
+        "계명대학교 체육학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 대구시당 달서구병 청년위원장",
+        "(전)더불어민주당 대구시당 윤리심판원 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,500만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "899만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 구마로36길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158786/hakruk/20260318170716449_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158786/gyungruk/20260513211001316_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156044",
+      "name": "권선희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100156044/gicho/thumbnail.100156044.JPG?ver=1999182",
+      "birth": "19740410",
+      "gender": "여",
+      "age": 52,
+      "job": "프리랜서 방송작가",
+      "edu": [
+        "부산외국어대학교 국어국문학과 졸업(문학사)"
+      ],
+      "career": [
+        "(현)한국자유총연맹 달서구지회 감삼동 부회장",
+        "(전)kbs대구방송총국 방송작가"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 3,209만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "453만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 달구벌대로332길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100156044/hakruk/20260224165628996_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100156044/gyungruk/20260512105629854_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154837",
+      "name": "손범구",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100154837/gicho/thumbnail.100154837.JPG?ver=1992005",
+      "birth": "19700221",
+      "gender": "남",
+      "age": 56,
+      "job": "달서구의회 의원",
+      "edu": [
+        "대구과학대학 부동산과졸업(현 대구과학대학교)"
+      ],
+      "career": [
+        "(현)달서구의회 의원",
+        "(전)달서구의회 윤리위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 6,161만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,244만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100154837/byeonguk/20260512105956512_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100154837/byeonguk/20260512105956613_8.PDF"
+      ],
+      "addr": "대구광역시 달서구 야외음악당로9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100154837/hakruk/20260220173753864_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100154837/gyungruk/20260512105957004_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163498",
+      "name": "박선희",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163498/gicho/thumbnail.100163498.JPG?ver=2101942",
+      "birth": "19660920",
+      "gender": "여",
+      "age": 59,
+      "job": "시인",
+      "edu": [
+        "명지대학교 대학원 문예창작학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)경주 불국사승가대학 강사",
+        "(현)감삼동 대우월드마크웨스트엔드 동대표(이사)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,578만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,222만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 와룡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163498/hakruk/20260506131508042_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163498/gyungruk/20260513144920208_8.PDF"
+      ]
+    }
+  ]
+}

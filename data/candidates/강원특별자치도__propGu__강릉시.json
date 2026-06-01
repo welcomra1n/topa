@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "강릉시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164272",
+      "name": "권은숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100164272/gicho/thumbnail.100164272.JPEG?ver=2114488",
+      "birth": "19740523",
+      "gender": "여",
+      "age": 52,
+      "job": "책자람 대표",
+      "edu": [
+        "서울사이버대학교 디자인대학 문예창작학과 3학년 재학중"
+      ],
+      "career": [
+        "(전)제21대 대통령선거 강릉시 선거대책위원회 조직본부장",
+        "(현)더불어민주당 강릉시지역위원회경청단단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "436만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 강릉대로419번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100164272/hakruk/20260513193303494_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100164272/gyungruk/20260513193303599_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164273",
+      "name": "정준민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100164273/gicho/thumbnail.100164273.JPG?ver=2114489",
+      "birth": "19600613",
+      "gender": "여",
+      "age": 65,
+      "job": "자영업",
+      "edu": [
+        "성신여자대학교 대학원 국어국문학과 박사과정 4학기 제적(1998.3-1999.8)"
+      ],
+      "career": [
+        "(현)더불어민주당 강릉시지역위원회 여성위원장",
+        "(현)더불어민주당 강원도당여성위원회수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 3,197만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,080만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 운정길11번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100164273/hakruk/20260513194732953_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100164273/gyungruk/20260513194733055_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164792",
+      "name": "김미심",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100164792/gicho/thumbnail.100164792.JPG?ver=2116328",
+      "birth": "19660214",
+      "gender": "여",
+      "age": 60,
+      "job": "자영업",
+      "edu": [
+        "가톨릭관동대학교 교육대학원 교육학석사(유아교육전공) 졸업"
+      ],
+      "career": [
+        "(현)사회복지법인 파랑새 어린이집대표",
+        "(전)강릉시 어린이집연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,405만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 7,383만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 과학단지로21번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100164792/hakruk/20260514132723030_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100164792/gyungruk/20260514132723130_13.PDF"
+      ]
+    }
+  ]
+}

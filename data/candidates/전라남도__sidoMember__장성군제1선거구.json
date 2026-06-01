@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "장성군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156530",
+      "name": "김수권",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4609/Hb100156530/gicho/thumbnail.100156530.JPG?ver=2001963",
+      "birth": "19700308",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "동신대학교 전기공학과 졸업"
+      ],
+      "career": [
+        "(전)장성군새마을회 회장",
+        "(전)더불어민주당 전남도당 자치분권위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2,571만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "208만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100156530/junkwa/20260227103222763_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100156530/byeonguk/20260515152054964_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100156530/byeonguk/20260515152055063_4.PDF"
+      ],
+      "addr": "전라남도 장성군 북일면 신흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100156530/hakruk/20260227110443732_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100156530/gyungruk/20260515152055333_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163309",
+      "name": "정철",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4609/Hb100163309/gicho/thumbnail.100163309.JPG?ver=2099387",
+      "birth": "19730430",
+      "gender": "남",
+      "age": 53,
+      "job": "전라남도의회의원",
+      "edu": [
+        "용인대학교 경영대학원 경영학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)제12대 전라남도의회의원",
+        "(전)전라남도 학교운영위원장협의회 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 270만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 1,829만원",
+        "체납": "42만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100163309/junkwa/20260430180518657_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100163309/byeonguk/20260514170645509_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100163309/byeonguk/20260514170645563_2.PDF"
+      ],
+      "addr": "전라남도 장성군 장성읍 단풍로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100163309/hakruk/20260430180518759_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100163309/gyungruk/20260514170645903_6.PDF"
+      ]
+    }
+  ]
+}

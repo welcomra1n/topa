@@ -1,0 +1,86 @@
+{
+  "electionType": "시·도의원",
+  "district": "북구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162088",
+      "name": "이명복",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100162088/gicho/thumbnail.100162088.JPEG?ver=2041371",
+      "birth": "19571227",
+      "gender": "여",
+      "age": 68,
+      "job": "자영업",
+      "edu": [
+        "원광디지털대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 사회복지특별위원회 부위원장",
+        "(현)더불어민주당 대구시당 상무위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 407만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "125만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162088/junkwa/20260409171346118_1.PDF"
+      ],
+      "addr": "대구광역시 중구 동덕로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162088/hakruk/20260409171346181_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162088/gyungruk/20260513140920638_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162121",
+      "name": "류종우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100162121/gicho/thumbnail.100162121.JPEG?ver=2120167",
+      "birth": "19780511",
+      "gender": "남",
+      "age": 48,
+      "job": "대구광역시의회의원",
+      "edu": [
+        "경북대학교 대학원 졸업 (이학박사)"
+      ],
+      "career": [
+        "(현)대구광역시의회의원",
+        "(전)대구광역시 별정직 6급 공무원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "39억 7,566만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,816만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162121/junkwa/20260410113742016_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162121/byeonguk/20260513144413078_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162121/byeonguk/20260513144413175_6.PDF"
+      ],
+      "addr": "대구광역시 북구 중앙대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162121/hakruk/20260410113742114_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162121/gyungruk/20260513144413538_10.PDF"
+      ]
+    }
+  ]
+}

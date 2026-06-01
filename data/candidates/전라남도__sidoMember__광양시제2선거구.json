@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "광양시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160078",
+      "name": "강정일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4607/Hb100160078/gicho/thumbnail.100160078.JPG?ver=2020651",
+      "birth": "19631003",
+      "gender": "남",
+      "age": 62,
+      "job": "전라남도의회 의원",
+      "edu": [
+        "조선대학교 기계공학과 졸업"
+      ],
+      "career": [
+        "(현)광양만권경제자유구역청 조합회의 의장",
+        "(전)광양시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 16만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,198만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100160078/byeonguk/20260514172007042_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100160078/byeonguk/20260514172007152_5.PDF"
+      ],
+      "addr": "전라남도 광양시 정수2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100160078/hakruk/20260323153723095_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100160078/gyungruk/20260514172007533_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162704",
+      "name": "이형선",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4607/Hb100162704/gicho/thumbnail.100162704.JPG?ver=2066163",
+      "birth": "19610720",
+      "gender": "여",
+      "age": 64,
+      "job": "회사원(대표이사)",
+      "edu": [
+        "한려대학교 사회복지대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)제8대 광양시의회의원",
+        "(전)전라남도 새마을부녀회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "20억 8,197만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5억 1,488만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100162704/junkwa/20260421155659575_1.PDF"
+      ],
+      "addr": "전라남도 광양시 봉강면 돌고개길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100162704/hakruk/20260421155659633_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100162704/gyungruk/20260515155542175_11.PDF"
+      ]
+    }
+  ]
+}

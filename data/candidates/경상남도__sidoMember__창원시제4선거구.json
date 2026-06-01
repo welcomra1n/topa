@@ -1,0 +1,86 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153899",
+      "name": "김경영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100153899/gicho/thumbnail.100153899.JPG?ver=1990735",
+      "birth": "19631020",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "창원대학(현 국립창원대학교)영어영문학과 졸업"
+      ],
+      "career": [
+        "(전)경상남도의회의원",
+        "(현)허성무 국회의원 정책특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,151만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,167만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100153899/junkwa/20260220081812930_1.PDF"
+      ],
+      "addr": "경상남도 창원시 성산구 반송로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100153899/hakruk/20260220081813178_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100153899/gyungruk/20260514174454693_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157330",
+      "name": "박준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100157330/gicho/thumbnail.100157330.JPG?ver=2112757",
+      "birth": "19710115",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "경상국립대학교 대학원 글로벌무역통상학과 졸업(경영학 박사)"
+      ],
+      "career": [
+        "(현)경상남도의회의원 ( 제10대, 제12대)",
+        "(전)국립창원대학교 행정학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "68억 3,488만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 23만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157330/junkwa/20260306111533366_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157330/byeonguk/20260514173727018_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157330/byeonguk/20260514173727118_6.PDF"
+      ],
+      "addr": "경상남도 창원시 성산구 원이대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157330/hakruk/20260515094737322_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157330/gyungruk/20260514210921499_1.PDF"
+      ]
+    }
+  ]
+}

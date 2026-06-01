@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "보성군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159115",
+      "name": "임용민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4613/Hb100159115/gicho/thumbnail.100159115.JPG?ver=2015979",
+      "birth": "19770219",
+      "gender": "남",
+      "age": 49,
+      "job": "보성군의회의원",
+      "edu": [
+        "광주대학교 보건복지대학 사회복지학부 졸업(사회복지학)"
+      ],
+      "career": [
+        "(전)제9대 보성군의회 전반기 의장",
+        "(전)한국 4-H 중앙연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 6,855만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "717만원",
+        "체납": "16만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100159115/junkwa/20260320130613453_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100159115/byeonguk/20260513165238102_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100159115/byeonguk/20260513165238202_6.PDF"
+      ],
+      "addr": "전라남도 보성군 득량면 득량동막길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100159115/hakruk/20260320130613567_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100159115/gyungruk/20260513165238604_10.PDF"
+      ]
+    }
+  ]
+}

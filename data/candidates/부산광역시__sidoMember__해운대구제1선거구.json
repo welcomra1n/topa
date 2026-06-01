@@ -1,0 +1,126 @@
+{
+  "electionType": "시·도의원",
+  "district": "해운대구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162258",
+      "name": "김삼수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100162258/gicho/thumbnail.100162258.JPG?ver=2045556",
+      "birth": "19790311",
+      "gender": "남",
+      "age": 47,
+      "job": "케이엠테크솔루션 대표",
+      "edu": [
+        "영산대학교 대학원 졸업(부동산학박사)"
+      ],
+      "career": [
+        "(전)부산광역시의회 의원",
+        "(전)해운대구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 8,145만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "599만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162258/junkwa/20260413143457688_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162258/byeonguk/20260513172145149_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162258/byeonguk/20260513172145231_5.PDF"
+      ],
+      "addr": "부산광역시 해운대구 재반로125번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162258/hakruk/20260413143457756_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162258/gyungruk/20260513172145501_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162469",
+      "name": "박준영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100162469/gicho/thumbnail.100162469.JPEG?ver=2054126",
+      "birth": "19800614",
+      "gender": "남",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 경영대학원 경영학석사 (국제경영전공)"
+      ],
+      "career": [
+        "(전)국민의힘 부산시당 청년위원회 수석부위원장",
+        "(현)주진우 국회의원 기획실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,034만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "474만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162469/byeonguk/20260513175423128_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162469/byeonguk/20260513175423209_5.PDF"
+      ],
+      "addr": "부산광역시 해운대구 달맞이길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162469/hakruk/20260416134258419_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162469/gyungruk/20260513175423533_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160707",
+      "name": "신정철",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100160707/gicho/thumbnail.100160707.JPG?ver=2026849",
+      "birth": "19470420",
+      "gender": "남",
+      "age": 79,
+      "job": "부산광역시의회의원",
+      "edu": [
+        "동아대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)부산해운대고등학교(자립형사립고) 초빙교장",
+        "(현)제9대 부산광역시의회 복지환경위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 8,144만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,397만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160707/byeonguk/20260513183820965_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160707/byeonguk/20260513183821073_5.PDF"
+      ],
+      "addr": "부산광역시 해운대구 해운대해변로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160707/hakruk/20260506093404262_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160707/gyungruk/20260513183821484_9.PDF"
+      ]
+    }
+  ]
+}

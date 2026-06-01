@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "포항시라선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100160851",
+      "name": "오호영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100160851/gicho/thumbnail.100160851.JPG?ver=2118435",
+      "birth": "19750616",
+      "gender": "여",
+      "age": 50,
+      "job": "법무사",
+      "edu": [
+        "동국대학교 법학 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 경북도당 포항북당협 법률특보",
+        "(전)포항은하수 로타리클럽 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 5,045만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 4,836만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 포항시 북구 서동로105번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100160851/hakruk/20260327114927946_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100160851/gyungruk/20260515092552711_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155732",
+      "name": "정종식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100155732/gicho/thumbnail.100155732.JPG?ver=1997413",
+      "birth": "19641014",
+      "gender": "남",
+      "age": 61,
+      "job": "갤러리상생 대표",
+      "edu": [
+        "홍익대학교 문화예술경영대학원 문화예술경영 석사과정 재학중"
+      ],
+      "career": [
+        "(전)제8대 포항시의회의원",
+        "(현)죽도동개발자문위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 643만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,676만원",
+        "체납": "166만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100155732/byeonguk/20260512193757510_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100155732/byeonguk/20260512193757629_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 중흥로267번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100155732/hakruk/20260311174505531_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100155732/gyungruk/20260512193758083_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158607",
+      "name": "안병국",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100158607/gicho/thumbnail.100158607.JPG?ver=2118309",
+      "birth": "19660403",
+      "gender": "남",
+      "age": 60,
+      "job": "포항시의회 의원(9대)",
+      "edu": [
+        "한동대학교 일반대학원 첨단융합학과 졸업(공학박사)"
+      ],
+      "career": [
+        "(전)포항시의회 의원(7,8대)",
+        "(현)한동대학교 환동해경제연구소 연구위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 2,846만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,304만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158607/junkwa/20260317161645741_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158607/byeonguk/20260513204216607_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158607/byeonguk/20260513204216709_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 중흥로226번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158607/hakruk/20260317161645862_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158607/gyungruk/20260513204217130_9.PDF"
+      ]
+    }
+  ]
+}

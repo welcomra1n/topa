@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "제천시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165738",
+      "name": "허찬영",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19860513",
+      "gender": "여",
+      "age": 40,
+      "job": "중원대학교 외래교수",
+      "edu": [
+        "한림대학교 사회복지대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 사회적경제위원회 부위원장",
+        "(전)더불어민주당 충북도당대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 청풍호로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100165738/hakruk/20260515172317575_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100165738/gyungruk/20260515172123441_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165740",
+      "name": "김지윤",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19731217",
+      "gender": "여",
+      "age": 52,
+      "job": "마음나눔심리상담센터 대표",
+      "edu": [
+        "세명대학교 경영행정복지대학원 졸업(상담심리학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 충북도당 제천시단양군지역위원회 여성위원장",
+        "(현)제천참여연대 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 용두천로34길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100165740/hakruk/20260515172553430_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100165740/gyungruk/20260515172553530_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164801",
+      "name": "이경자",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19680610",
+      "gender": "여",
+      "age": 57,
+      "job": "자영업",
+      "edu": [
+        "세명대학교 경영행정복지대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현) 제천시어린이교통공원 대표",
+        "(현) 제천시안전문화교육센터 대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 신백로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100164801/hakruk/20260515120237879_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100164801/gyungruk/20260515120238078_13.PDF"
+      ]
+    }
+  ]
+}

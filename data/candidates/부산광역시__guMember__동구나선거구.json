@@ -1,0 +1,207 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161937",
+      "name": "김희재",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2603/Hb100161937/gicho/thumbnail.100161937.JPG?ver=2039137",
+      "birth": "19960114",
+      "gender": "남",
+      "age": 30,
+      "job": "동구의회 의원",
+      "edu": [
+        "영산대학교 웰니스보건대학 드론공간정보공학과 졸업"
+      ],
+      "career": [
+        "(현)부산동구의회 사회도시위원장",
+        "(전)더불어민주당 서구동구지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 8,870만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,715만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100161937/byeonguk/20260514195223391_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100161937/byeonguk/20260514195223491_5.PDF"
+      ],
+      "addr": "부산광역시 동구 범일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100161937/hakruk/20260407172244405_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100161937/gyungruk/20260514195223867_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158669",
+      "name": "윤정섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2603/Hb100158669/gicho/thumbnail.100158669.JPG?ver=2123986",
+      "birth": "19840708",
+      "gender": "남",
+      "age": 41,
+      "job": "방송인",
+      "edu": [
+        "동서대학교 임권택영화예술대학 뮤지컬과 졸업"
+      ],
+      "career": [
+        "(전)부산광역시 교육청 (5급) 언론정책비서관",
+        "(전)국민의힘 부산시당 디지털정당위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,054만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "170만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100158669/byeonguk/20260514195444968_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100158669/byeonguk/20260514195445016_4.PDF"
+      ],
+      "addr": "부산광역시 동구 자성로116번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100158669/hakruk/20260318112614227_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100158669/gyungruk/20260514195445331_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162199",
+      "name": "허근형",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2603/Hb100162199/gicho/thumbnail.100162199.JPG?ver=2043381",
+      "birth": "19880503",
+      "gender": "남",
+      "age": 38,
+      "job": "동구의회 구의원",
+      "edu": [
+        "부산대학교 경제통상대학원(공공정책학)석사 졸업"
+      ],
+      "career": [
+        "(현)9대 동구의회 운영총무위원장",
+        "(현)국민의힘 중앙위원회 청년분과 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,257만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "101만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100162199/byeonguk/20260514195656091_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100162199/byeonguk/20260514195656133_5.PDF"
+      ],
+      "addr": "부산광역시 동구 범일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100162199/hakruk/20260410175121605_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100162199/gyungruk/20260514195656443_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156185",
+      "name": "고창식",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2603/Hb100156185/gicho/thumbnail.100156185.JPG?ver=2000144",
+      "birth": "19670325",
+      "gender": "남",
+      "age": 59,
+      "job": "한국철도공사 재직중",
+      "edu": [
+        "부산대학교 상과대학 경제학과 졸업"
+      ],
+      "career": [
+        "(전) 전국철도노동조합 부산지방본부장",
+        "(현) 진보당 서구동구위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "6건",
+        "재산": "5억 5,869만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,453만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100156185/junkwa/20260225152655973_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100156185/byeonguk/20260513165541748_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100156185/byeonguk/20260513165541858_4.PDF"
+      ],
+      "addr": "부산광역시 동구 범일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100156185/hakruk/20260225152656144_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100156185/gyungruk/20260513165542196_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100157011",
+      "name": "김태용",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2603/Hb100157011/gicho/thumbnail.100157011.JPG?ver=2123962",
+      "birth": "19650201",
+      "gender": "남",
+      "age": 61,
+      "job": "k-설계 119 사무소 대표",
+      "edu": [
+        "부산수산대학교 박용기계공학과졸업"
+      ],
+      "career": [
+        "(현)k-설계 119 사무소 대표",
+        "(현)부산고등학교 총동창회 해우회 회장 (해양,수산 발전포럼)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 3,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "571만원",
+        "체납": "13만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100157011/junkwa/20260304114249363_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100157011/byeonguk/20260514185556549_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100157011/byeonguk/20260514185556636_4.PDF"
+      ],
+      "addr": "부산광역시 동구 범곡북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100157011/hakruk/20260304114249554_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100157011/gyungruk/20260514185556997_8.PDF"
+      ]
+    }
+  ]
+}

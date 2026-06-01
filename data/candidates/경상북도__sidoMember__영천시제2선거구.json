@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "영천시제2선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100158151",
+      "name": "윤승오",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4709/Hb100158151/gicho/thumbnail.100158151.JPG?ver=2011584",
+      "birth": "19620405",
+      "gender": "남",
+      "age": 64,
+      "job": "경상북도의회 의원",
+      "edu": [
+        "대구대학교 글로컬라이프대학 휴먼케어창의학부(자산관리·6차산업학전공) 졸업"
+      ],
+      "career": [
+        "(현)경상북도의회 의원",
+        "(전)경상북도의회 전반기 교육위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 4,933만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 262만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100158151/junkwa/20260313150342973_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100158151/byeonguk/20260513220449221_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100158151/byeonguk/20260513220449329_5.PDF"
+      ],
+      "addr": "경상북도 영천시 우로들길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100158151/hakruk/20260313150343258_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100158151/gyungruk/20260514213108394_1.PDF"
+      ]
+    }
+  ]
+}

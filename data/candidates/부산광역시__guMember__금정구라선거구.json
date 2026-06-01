@@ -1,0 +1,150 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "금정구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156824",
+      "name": "박영숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2612/Hb100156824/gicho/thumbnail.100156824.JPEG?ver=2003369",
+      "birth": "19660622",
+      "gender": "여",
+      "age": 59,
+      "job": "자영업자",
+      "edu": [
+        "부산대학교 법과대학 법학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 부산시당 홍보소통위원회 부위원장",
+        "(현)남산동 금샘로 배우미협동조합 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "967만원",
+        "체납": "87만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 금정구 두실로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100156824/hakruk/20260303143123580_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100156824/gyungruk/20260515134921011_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159272",
+      "name": "원명숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2612/Hb100159272/gicho/thumbnail.100159272.JPG?ver=2016324",
+      "birth": "19760301",
+      "gender": "여",
+      "age": 50,
+      "job": "금정구의회의원",
+      "edu": [
+        "부산대학교 대학원 정치외교학과 졸업 (정치학 석사)"
+      ],
+      "career": [
+        "(현)금정구의원(재선)",
+        "(전)노무현정부 과거사정리위원회 조사단"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 7,224만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "346만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 금정구 금샘로420번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100159272/hakruk/20260320161029916_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100159272/gyungruk/20260514191006074_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163101",
+      "name": "김경태",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2612/Hb100163101/gicho/thumbnail.100163101.JPG?ver=2096271",
+      "birth": "19780131",
+      "gender": "남",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 행정대학원 행정학석사"
+      ],
+      "career": [
+        "(전)금정구청년연합회 회장",
+        "(전)동래교육지원청 학교운영위원장협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,874만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "118만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100163101/byeonguk/20260514194015952_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100163101/byeonguk/20260514194016024_5.PDF"
+      ],
+      "addr": "부산광역시 금정구 금샘로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100163101/hakruk/20260428151526467_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100163101/gyungruk/20260515135603449_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160299",
+      "name": "김태연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2612/Hb100160299/gicho/thumbnail.100160299.JPG?ver=2022401",
+      "birth": "19810826",
+      "gender": "여",
+      "age": 44,
+      "job": "금정구의회의원",
+      "edu": [
+        "부산대학교 대학원 사회복지학과 박사과정 수료(사회복지학전공)"
+      ],
+      "career": [
+        "(전)8대 금정구 의회의원",
+        "(현)9대 금정구 의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 9,466만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,938만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 금정구 금강로565번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100160299/hakruk/20260324133955753_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100160299/gyungruk/20260515143307613_10.PDF"
+      ]
+    }
+  ]
+}

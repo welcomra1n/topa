@@ -1,0 +1,85 @@
+{
+  "electionType": "시·도의원",
+  "district": "거창군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160548",
+      "name": "김태경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4819/Hb100160548/gicho/thumbnail.100160548.JPG?ver=2026104",
+      "birth": "19670113",
+      "gender": "여",
+      "age": 59,
+      "job": "농업인",
+      "edu": [
+        "대구대학교 사범대학 특수교육과(교육학사)졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 거창군의원(비례)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 6,746만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "69만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100160548/junkwa/20260325171745133_1.PDF"
+      ],
+      "addr": "경상남도 거창군 고제면 원기길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100160548/hakruk/20260325171745173_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100160548/gyungruk/20260512100203608_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162071",
+      "name": "박주언",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4819/Hb100162071/gicho/thumbnail.100162071.JPG?ver=2041084",
+      "birth": "19670604",
+      "gender": "남",
+      "age": 59,
+      "job": "경상남도의원",
+      "edu": [
+        "경남대학교 행정대학원 행정학과 졸업"
+      ],
+      "career": [
+        "(현)제12대 경상남도의회 문화복지위원회 위원장",
+        "(현)경상남도교육청 작은학교 지원심의위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 991만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "60만원",
+        "체납": "168만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100162071/junkwa/20260409154947281_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100162071/byeonguk/20260511201948483_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100162071/byeonguk/20260511201948604_2.PDF"
+      ],
+      "addr": "경상남도 거창군 거창읍 죽전2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100162071/hakruk/20260409154947436_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100162071/gyungruk/20260511201949036_6.PDF"
+      ]
+    }
+  ]
+}

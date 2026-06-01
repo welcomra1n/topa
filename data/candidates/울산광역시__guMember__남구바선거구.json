@@ -1,0 +1,163 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156202",
+      "name": "김현정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100156202/gicho/thumbnail.100156202.JPG?ver=2000189",
+      "birth": "19771017",
+      "gender": "여",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 산업대학원 건축,도시학전공(공학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 울산광역시당 대변인",
+        "(전)제7대 울산광역시 남구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 9,692만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,465만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 남구 수암로190번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100156202/hakruk/20260225161131162_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100156202/gyungruk/20260513104530217_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161623",
+      "name": "이상기",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100161623/gicho/thumbnail.100161623.JPG?ver=2099547",
+      "birth": "19700126",
+      "gender": "남",
+      "age": 56,
+      "job": "남구의회의원",
+      "edu": [
+        "울산대학교 정책대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)경주이씨 울산광역시 청장년회 부회장",
+        "(현)해병대전우회 남구지회 외무부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 1,425만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,093만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161623/junkwa/20260403153900281_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161623/byeonguk/20260513130904699_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161623/byeonguk/20260513130904798_7.PDF"
+      ],
+      "addr": "울산광역시 남구 꽃대나리로46번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161623/hakruk/20260403153900366_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161623/gyungruk/20260513130905189_11.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163063",
+      "name": "김근우",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100163063/gicho/thumbnail.100163063.JPG?ver=2087931",
+      "birth": "19810320",
+      "gender": "남",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "서라벌대학 뷰티코디네이션학부 졸업(현, 신경주대학교)"
+      ],
+      "career": [
+        "(현)울산 강남라이온스 회장",
+        "(현)울산 청담로타리클럽회원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 31만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "206만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100163063/junkwa/20260427183750387_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100163063/byeonguk/20260512113520724_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100163063/byeonguk/20260512113520811_5.PDF"
+      ],
+      "addr": "울산광역시 남구 산업로613번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100163063/hakruk/20260427183750490_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100163063/gyungruk/20260512113521149_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154838",
+      "name": "국일선",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100154838/gicho/thumbnail.100154838.JPG?ver=1993268",
+      "birth": "19681203",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "이화여자대학교 자연과학대학 생물학과 졸업"
+      ],
+      "career": [
+        "(전)제5대 울산남구의회의원",
+        "(현)진보당 울산 남구 지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "1억 82만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "218만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100154838/junkwa/20260220172738698_1.PDF"
+      ],
+      "addr": "울산광역시 남구 대암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100154838/hakruk/20260220172738815_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100154838/gyungruk/20260512113628311_9.PDF"
+      ]
+    }
+  ]
+}

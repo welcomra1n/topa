@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제10선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162521",
+      "name": "김강",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100162521/gicho/thumbnail.100162521.JPG?ver=2056947",
+      "birth": "19831209",
+      "gender": "남",
+      "age": 42,
+      "job": "자영업자",
+      "edu": [
+        "창원대학교 사회복지대학원 수료(사회복지정책 전공)"
+      ],
+      "career": [
+        "(전) 더불어민주당 경남도당 홍보소통위원장",
+        "(전) 더불어민주당 마산합포구 지역위원회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,019만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,932만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162521/byeonguk/20260515110904710_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162521/byeonguk/20260515110904810_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 문화남1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162521/hakruk/20260417140812847_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162521/gyungruk/20260515110905038_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162219",
+      "name": "정쌍학",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100162219/gicho/thumbnail.100162219.JPG?ver=2116320",
+      "birth": "19610302",
+      "gender": "남",
+      "age": 65,
+      "job": "경상남도의회의원",
+      "edu": [
+        "경남대학교 행정대학원 행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)경남도의원 국민의힘 원내대표",
+        "(현)제12대 경상남도의회 건설소방위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 355만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,706만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162219/byeonguk/20260514200652917_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162219/byeonguk/20260514200653018_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 월영동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162219/hakruk/20260413110512994_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162219/gyungruk/20260514200653443_9.PDF"
+      ]
+    }
+  ]
+}

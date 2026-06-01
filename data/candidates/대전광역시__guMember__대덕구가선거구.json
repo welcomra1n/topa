@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "대덕구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154984",
+      "name": "이삼남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100154984/gicho/thumbnail.100154984.JPG?ver=2116379",
+      "birth": "19690530",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "한남대학교 사회문화·행정복지대학원 문예창작학과 졸업(문학석사)"
+      ],
+      "career": [
+        "(전)대덕구의회 8대의원",
+        "(전)더불어민주당 대전시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "29억 6,986만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,053만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 대덕구 아리랑로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100154984/hakruk/20260220160157097_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100154984/gyungruk/20260514135917007_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162362",
+      "name": "조대웅",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100162362/gicho/thumbnail.100162362.JPG?ver=2049541",
+      "birth": "19870520",
+      "gender": "남",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 행정전문대학원 석사과정 정책학과 휴학"
+      ],
+      "career": [
+        "(현)대덕구의회 의원(부의장)",
+        "(전)국민의힘 9대 대덕구의회 전반기 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3,736만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "65만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100162362/junkwa/20260414154653986_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100162362/byeonguk/20260513202217238_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100162362/byeonguk/20260513202217324_4.PDF"
+      ],
+      "addr": "대전광역시 대덕구 중리동로3번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100162362/hakruk/20260414154654080_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100162362/gyungruk/20260513202217524_7.PDF"
+      ]
+    }
+  ]
+}

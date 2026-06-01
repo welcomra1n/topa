@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "천안시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161953",
+      "name": "정병인",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4417/Hb100161953/gicho/thumbnail.100161953.JPEG?ver=2039463",
+      "birth": "19720624",
+      "gender": "남",
+      "age": 53,
+      "job": "충청남도의회의원",
+      "edu": [
+        "충남대학교 대학원 정치외교학과 수료(박사과정)"
+      ],
+      "career": [
+        "(현)충청남도의회의원",
+        "(전)제8대 천안시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,566만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,494만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161953/byeonguk/20260514201758195_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161953/byeonguk/20260514201758287_5.PDF"
+      ],
+      "addr": "충청남도 천안시 서북구 한들3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161953/hakruk/20260408105506575_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161953/gyungruk/20260514201758655_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163397",
+      "name": "강문식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4417/Hb100163397/gicho/thumbnail.100163397.JPG?ver=2100486",
+      "birth": "19561003",
+      "gender": "남",
+      "age": 69,
+      "job": "정당인",
+      "edu": [
+        "호서대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)전국기독교 시민단체 협의회 공동대표",
+        "(현)국민의힘 충남도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 3,774만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,203만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100163397/junkwa/20260515162020460_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100163397/byeonguk/20260515162020060_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100163397/byeonguk/20260515162020181_5.PDF"
+      ],
+      "addr": "충청남도 아산시 배방읍 연화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100163397/hakruk/20260515162020510_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100163397/gyungruk/20260515162020590_10.PDF"
+      ]
+    }
+  ]
+}

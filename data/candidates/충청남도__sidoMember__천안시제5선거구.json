@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "천안시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163622",
+      "name": "김재호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4417/Hb100163622/gicho/thumbnail.100163622.JPG?ver=2103654",
+      "birth": "19840418",
+      "gender": "남",
+      "age": 42,
+      "job": "㈜에프디엑스안전관리인증교육원 대표",
+      "edu": [
+        "공주대학교 식품과학부 졸업(식품공학전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 충남도당 대변인",
+        "(현)더불어민주당 천안(을)지역위원회 사회적경제 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,966만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "551만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100163622/byeonguk/20260514185910788_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100163622/byeonguk/20260514185910908_5.PDF"
+      ],
+      "addr": "충청남도 천안시 서북구 성성6로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100163622/hakruk/20260507170300686_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100163622/gyungruk/20260514185911258_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159289",
+      "name": "유성재",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4417/Hb100159289/gicho/thumbnail.100159289.JPG?ver=2118243",
+      "birth": "19601015",
+      "gender": "남",
+      "age": 65,
+      "job": "충청남도의회의원",
+      "edu": [
+        "한국교원대학교 대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)충청남도의회의원",
+        "(전)천안중앙고등학교 교사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 2,194만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,765만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100159289/byeonguk/20260515141125322_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100159289/byeonguk/20260515141125422_6.PDF"
+      ],
+      "addr": "충청남도 천안시 서북구 입장면 반월길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100159289/hakruk/20260320162133301_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100159289/gyungruk/20260515141125882_10.PDF"
+      ]
+    }
+  ]
+}

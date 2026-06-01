@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "창원시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156481",
+      "name": "지상록",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100156481/gicho/thumbnail.100156481.JPG?ver=2001540",
+      "birth": "19890908",
+      "gender": "남",
+      "age": 36,
+      "job": "정당인",
+      "edu": [
+        "국립창원대학교 행정대학원 재학중"
+      ],
+      "career": [
+        "(전)창원시의회의원",
+        "(현)더불어민주당 당대표 특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,562만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "287만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156481/byeonguk/20260515163424767_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156481/byeonguk/20260515163424873_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 현동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156481/hakruk/20260515163425203_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156481/gyungruk/20260515163425263_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156400",
+      "name": "전태완",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100156400/gicho/thumbnail.100156400.JPG?ver=2001134",
+      "birth": "19670624",
+      "gender": "남",
+      "age": 58,
+      "job": "진북우체국 국장",
+      "edu": [
+        "경남대학교 정보통신공학부 컴퓨터공학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 마산합포구 당원협의회 해양·농수산 위원장",
+        "(전)창원특례시 자원봉사단체협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "20억 5,882만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,683만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156400/junkwa/20260226152923930_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156400/byeonguk/20260514195211210_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156400/byeonguk/20260514195211309_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 진동면 진북산업로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156400/hakruk/20260226152924084_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156400/gyungruk/20260514195211720_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163216",
+      "name": "이천수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100163216/gicho/thumbnail.100163216.JPG?ver=2098573",
+      "birth": "19620225",
+      "gender": "남",
+      "age": 64,
+      "job": "창원시의회의원",
+      "edu": [
+        "진주산업대학교 원예학과 졸업(현.경상국립대학교)"
+      ],
+      "career": [
+        "(현)창원시의회의원",
+        "(전)창원시의회 건설해양농림위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,997만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "437만원",
+        "체납": "59만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100163216/byeonguk/20260514203632260_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100163216/byeonguk/20260514203632289_6.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 구산면 마전길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100163216/hakruk/20260430114718404_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100163216/gyungruk/20260514203632680_10.PDF"
+      ]
+    }
+  ]
+}

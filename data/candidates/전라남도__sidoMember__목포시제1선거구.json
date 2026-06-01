@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "목포시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154887",
+      "name": "최선국",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100154887/gicho/thumbnail.100154887.JPEG?ver=1992121",
+      "birth": "19730914",
+      "gender": "남",
+      "age": 52,
+      "job": "전남도의회의원",
+      "edu": [
+        "성균관대학교 철학과 졸업"
+      ],
+      "career": [
+        "(전)제11대 전라남도의회의원",
+        "(현)제12대 전라남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,404만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "540만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154887/byeonguk/20260515111444647_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154887/byeonguk/20260515111444746_5.PDF"
+      ],
+      "addr": "전라남도 목포시 소영길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154887/hakruk/20260220144419479_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154887/gyungruk/20260515111445036_8.PDF"
+      ]
+    }
+  ]
+}

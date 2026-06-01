@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "동구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153890",
+      "name": "최대성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100153890/gicho/thumbnail.100153890.JPG?ver=1990782",
+      "birth": "19781018",
+      "gender": "남",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "단국대학교 정책경영대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 장철민국회의원 특별보좌관",
+        "(현)더불어민주당 대전시당 동구지역위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 5,419만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "966만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100153890/byeonguk/20260515104223179_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100153890/byeonguk/20260515104223256_5.PDF"
+      ],
+      "addr": "대전광역시 동구 계족로140번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100153890/hakruk/20260220161937741_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100153890/gyungruk/20260515104223546_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160136",
+      "name": "박철용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100160136/gicho/thumbnail.100160136.JPG?ver=2020937",
+      "birth": "19810708",
+      "gender": "남",
+      "age": 44,
+      "job": "대전동구의회의원",
+      "edu": [
+        "충남대학교 행정대학원 행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)제9대 동구의회 의원 (운영위원장)",
+        "(전)국민의힘 대전광역시당 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 5,039만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,239만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100160136/junkwa/20260323162226174_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100160136/byeonguk/20260515154403605_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100160136/byeonguk/20260515154403697_5.PDF"
+      ],
+      "addr": "대전광역시 동구 계족로140번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100160136/hakruk/20260323162226270_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100160136/gyungruk/20260515154403873_8.PDF"
+      ]
+    }
+  ]
+}

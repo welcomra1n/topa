@@ -1,0 +1,210 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "경주시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158653",
+      "name": "김용관",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100158653/gicho/thumbnail.100158653.JPG?ver=2014170",
+      "birth": "19690712",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "경북실업전문대학 사진영상과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 경주시지역위원회 사무국장",
+        "(현)민주평화통일자문회의 경주시 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,594만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "177만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158653/byeonguk/20260514212150757_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158653/byeonguk/20260514212150870_4.PDF"
+      ],
+      "addr": "경상북도 경주시 국당동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158653/hakruk/20260504203555405_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158653/gyungruk/20260514212151246_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155223",
+      "name": "김영우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100155223/gicho/thumbnail.100155223.JPG?ver=2001112",
+      "birth": "19710505",
+      "gender": "남",
+      "age": 55,
+      "job": "달보드레 수육전문점 대표",
+      "edu": [
+        "영진사이버대학 경영학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 경주시 당원협의회 농업정책특보",
+        "(현)국민의힘 경주시 당원협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "15억 2,296만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,003만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155223/junkwa/20260504203647182_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155223/byeonguk/20260514212032787_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155223/byeonguk/20260514212032869_5.PDF"
+      ],
+      "addr": "경상북도 경주시 외동읍 신계하신안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155223/hakruk/20260504211349029_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155223/gyungruk/20260514212033255_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156386",
+      "name": "박용준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100156386/gicho/thumbnail.100156386.JPG?ver=2001191",
+      "birth": "19700503",
+      "gender": "남",
+      "age": 56,
+      "job": "영유아보육시설대표",
+      "edu": [
+        "한국외국어대학교 경영대학원 경영학석사 졸업"
+      ],
+      "career": [
+        "(현) 불국동주민자치위원장",
+        "(현) 불국사농업협동조합 비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,077만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "570만원",
+        "체납": "10만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100156386/byeonguk/20260514212423763_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100156386/byeonguk/20260514212423860_4.PDF"
+      ],
+      "addr": "경상북도 경주시 윗시래1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100156386/hakruk/20260504160942111_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100156386/gyungruk/20260514212424268_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157369",
+      "name": "최소동",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100157369/gicho/thumbnail.100157369.JPG?ver=2006742",
+      "birth": "19640320",
+      "gender": "남",
+      "age": 62,
+      "job": "㈜대원종합관리 대표이사",
+      "edu": [
+        "태화종합고등학교졸업"
+      ],
+      "career": [
+        "(현)대한노인회 경주시지회자문위원",
+        "(현)경주외동라이온스클럽회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "3억 369만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,609만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100157369/junkwa/20260504203927416_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100157369/byeonguk/20260514212537432_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100157369/byeonguk/20260514212537527_4.PDF"
+      ],
+      "addr": "경상북도 경주시 외동읍 제내사일길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100157369/hakruk/20260504203927524_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100157369/gyungruk/20260514212537816_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100162509",
+      "name": "김호식",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100162509/gicho/thumbnail.100162509.JPG?ver=2055129",
+      "birth": "19850504",
+      "gender": "남",
+      "age": 41,
+      "job": "벤처기업가",
+      "edu": [
+        "한국기술교육대학교 기계정보공학부 3학년 제적(2004.3.~2009.3.)"
+      ],
+      "career": [
+        "(현) 에이디디자인 대표",
+        "(현) ㈜더블아이 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,943만원",
+        "체납": "2,819만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100162509/junkwa/20260504161052100_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100162509/byeonguk/20260514212313909_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100162509/byeonguk/20260514212314038_4.PDF"
+      ],
+      "addr": "경상북도 경주시 마동큰마을2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100162509/hakruk/20260504161052212_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100162509/gyungruk/20260514212314493_8.PDF"
+      ]
+    }
+  ]
+}

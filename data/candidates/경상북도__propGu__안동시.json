@@ -1,0 +1,121 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "안동시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164266",
+      "name": "권해숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100164266/gicho/thumbnail.100164266.JPG?ver=2119988",
+      "birth": "19720921",
+      "gender": "여",
+      "age": 53,
+      "job": "레노마골프 안동옥동점 대표",
+      "edu": [
+        "국립경국대학교 행정경영대학원 경영학석사"
+      ],
+      "career": [
+        "(현)더불어민주당 경북도당 소상공인위원장",
+        "(현)민주평통 경북협의회 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,159만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,357만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 안동시 옥동4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100164266/hakruk/20260514124246118_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100164266/gyungruk/20260514124246218_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164264",
+      "name": "김미경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100164264/gicho/thumbnail.100164264.JPG?ver=2131008",
+      "birth": "19660503",
+      "gender": "여",
+      "age": 60,
+      "job": "와이에스(YS)컴퍼니 대표",
+      "edu": [
+        "경운대학교 경찰학과 4학년 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 경북도당 여성위원회 부위원장",
+        "(전)영남예술아카데미 총동창회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 3,038만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "280만원",
+        "체납": "119만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100164264/junkwa/20260514124734738_9.PDF"
+      ],
+      "addr": "경상북도 안동시 제비원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100164264/hakruk/20260514124734820_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100164264/gyungruk/20260514124734899_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164268",
+      "name": "김홍기",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100164268/gicho/thumbnail.100164268.JPG?ver=2119996",
+      "birth": "19760303",
+      "gender": "남",
+      "age": 50,
+      "job": "행정보조원",
+      "edu": [
+        "한양대학교 공과대학 재료공학부 졸업"
+      ],
+      "career": [
+        "(전)삼성전자 반도체총괄 LCD사업부 선임연구원",
+        "(전)삼성디스플레이 OLED사업부 연구개발직 책임연구원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 1,705만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "33만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100164268/junkwa/20260514125242719_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100164268/byeonguk/20260514125242318_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100164268/byeonguk/20260514125242418_4.PDF"
+      ],
+      "addr": "경상북도 안동시 영남길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100164268/hakruk/20260514125242800_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100164268/gyungruk/20260514125242909_9.PDF"
+      ]
+    }
+  ]
+}

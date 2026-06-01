@@ -31,9 +31,12 @@ body {
   border-bottom: 2px solid var(--line);
 }
 .topbar-row {
-  display: flex; align-items: center; gap: var(--gap);
+  display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: var(--gap);
   padding: 14px 16px;
 }
+.topbar-row .back-btn { justify-self: start; }
+.topbar-row h1 { justify-self: center; cursor: pointer; }
+.topbar-row h1:hover { opacity: 0.7; }
 .topbar-extra:empty { display: none; }
 .topbar h1 { font-size: 18px; font-weight: 700; }
 .title-pop { animation: titlePop 0.35s cubic-bezier(.4,1.2,.5,1); }

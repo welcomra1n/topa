@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김천시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157134",
+      "name": "박희현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100157134/gicho/thumbnail.100157134.JPG?ver=2005025",
+      "birth": "19811113",
+      "gender": "남",
+      "age": 44,
+      "job": "(주)행복공간 대표이사",
+      "edu": [
+        "김천과학대학(현 경북보건대학교) 컴퓨터정보계열 졸업"
+      ],
+      "career": [
+        "(현)김천시 종합자원봉사센터 이사",
+        "(현)더불어민주당 경북도당 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,162만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "254만원",
+        "체납": "37만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157134/byeonguk/20260512114032259_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157134/byeonguk/20260512114032302_4.PDF"
+      ],
+      "addr": "경상북도 김천시 해오름1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157134/hakruk/20260417164225777_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157134/gyungruk/20260512114032403_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154565",
+      "name": "노하룡",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100154565/gicho/thumbnail.100154565.JPG?ver=1991219",
+      "birth": "19690118",
+      "gender": "남",
+      "age": 57,
+      "job": "예술인",
+      "edu": [
+        "청주대학교 대학원 연극영화학과 졸업(문학석사)"
+      ],
+      "career": [
+        "(전)김천국제가족연극제 추진위원장",
+        "(현)한국연출가협회 부이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "2억 1,125만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "751만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100154565/junkwa/20260220161405171_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100154565/byeonguk/20260511134751652_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100154565/byeonguk/20260511134751731_4.PDF"
+      ],
+      "addr": "경상북도 김천시 혁신5로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100154565/hakruk/20260220161405324_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100154565/gyungruk/20260511134752065_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161466",
+      "name": "박근혜",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100161466/gicho/thumbnail.100161466.JPG?ver=2034173",
+      "birth": "19720810",
+      "gender": "여",
+      "age": 53,
+      "job": "김천시의회의원",
+      "edu": [
+        "경북대학교 행정대학원 정책.도시전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)김천소년교도소 교정위원",
+        "(현)9대김천시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,132만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,416만원",
+        "체납": "39만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 김천시 용전3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161466/hakruk/20260402132536475_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161466/gyungruk/20260511135956940_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157302",
+      "name": "장재호",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100157302/gicho/thumbnail.100157302.JPG?ver=2120037",
+      "birth": "19740309",
+      "gender": "남",
+      "age": 52,
+      "job": "자영업",
+      "edu": [
+        "경북과학대학교 사회체육과 졸업"
+      ],
+      "career": [
+        "(전) 김천시 축구협회장",
+        "(현) 김천시 사랑의열매 나눔봉사 단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "10건",
+        "재산": "8,914만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,224만원",
+        "체납": "2,368만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157302/junkwa/20260324104841138_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157302/byeonguk/20260511102308685_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157302/byeonguk/20260511102308787_4.PDF"
+      ],
+      "addr": "경상북도 김천시 용전3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157302/hakruk/20260324104841177_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157302/gyungruk/20260511102309243_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "여수시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160896",
+      "name": "강문성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100160896/gicho/thumbnail.100160896.JPG?ver=2028477",
+      "birth": "19650924",
+      "gender": "남",
+      "age": 60,
+      "job": "전라남도의회의원",
+      "edu": [
+        "경희대학교 행정대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)전라남도의회의원",
+        "(현)전라남도의회 기획행정위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "32억 7,552만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,763만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160896/byeonguk/20260514222359182_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160896/byeonguk/20260514222359308_6.PDF"
+      ],
+      "addr": "전라남도 여수시 양지6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160896/hakruk/20260327150817063_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160896/gyungruk/20260514222359724_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100162280",
+      "name": "김점유",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100162280/gicho/thumbnail.100162280.JPG?ver=2046011",
+      "birth": "19630115",
+      "gender": "남",
+      "age": 63,
+      "job": "건설일용노동자(플랜트 건설 비계공)",
+      "edu": [
+        "서울대학교 자연과학대학 천문학과 졸업"
+      ],
+      "career": [
+        "(전)대통령 소속 국가균형발전위원회 자문위원",
+        "(전)여수시 교육발전위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "3,275만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "264만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162280/junkwa/20260413161526735_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162280/byeonguk/20260514224004984_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162280/byeonguk/20260514224005095_4.PDF"
+      ],
+      "addr": "전라남도 여수시 소미1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162280/hakruk/20260413161526826_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162280/gyungruk/20260514224005496_8.PDF"
+      ]
+    }
+  ]
+}

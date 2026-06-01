@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "동래구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157914",
+      "name": "류숙현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100157914/gicho/thumbnail.100157914.JPG?ver=2110406",
+      "birth": "19650215",
+      "gender": "남",
+      "age": 61,
+      "job": "변호사 조휘열 법률사무소 사무장",
+      "edu": [
+        "부산대학교 행정대학원 행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전) 동래구의회 7대 8대 의원",
+        "(전) 대한변호사 사무직원협회 협회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 3,527만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,269만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100157914/byeonguk/20260513155253642_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100157914/byeonguk/20260513155253697_5.PDF"
+      ],
+      "addr": "부산광역시 동래구 쇠미로119번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100157914/hakruk/20260311162331753_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100157914/gyungruk/20260513155253977_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162084",
+      "name": "송우현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100162084/gicho/thumbnail.100162084.JPG?ver=2041310",
+      "birth": "19810728",
+      "gender": "남",
+      "age": 44,
+      "job": "부산광역시의회의원",
+      "edu": [
+        "고려대학교 정책대학원 글로벌정치학과 4학기 재학(석사과정)"
+      ],
+      "career": [
+        "(전) 국회의원 선임비서관",
+        "(현) 부산광역시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,653만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,965만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100162084/byeonguk/20260513155534733_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100162084/byeonguk/20260513155534827_5.PDF"
+      ],
+      "addr": "부산광역시 동래구 중앙대로1473번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100162084/hakruk/20260409165251833_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100162084/gyungruk/20260513155535077_8.PDF"
+      ]
+    }
+  ]
+}

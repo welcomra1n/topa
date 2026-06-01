@@ -1,0 +1,156 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "북구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156070",
+      "name": "김혜은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100156070/gicho/thumbnail.100156070.JPG?ver=1999323",
+      "birth": "19760402",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "조선대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)광주사회복지사협회 권익증진위원회 위원장",
+        "(현)더불어민주당 광주북구을 지역위원회 사회복지위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,751만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,813만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100156070/junkwa/20260430175356613_1.PDF"
+      ],
+      "addr": "광주광역시 북구 북문대로187번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100156070/hakruk/20260430175356713_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100156070/gyungruk/20260515094429192_5.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155763",
+      "name": "배미선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100155763/gicho/thumbnail.100155763.JPG?ver=2118867",
+      "birth": "19660905",
+      "gender": "여",
+      "age": 59,
+      "job": "마을활동가",
+      "edu": [
+        "전남대학교 화학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 북구을 여성부위원장",
+        "(전)운암1동 주민자치회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 1,478만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,016만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 대자로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155763/hakruk/20260430175438305_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155763/gyungruk/20260515094538330_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156311",
+      "name": "황예원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100156311/gicho/thumbnail.100156311.JPG?ver=2112189",
+      "birth": "19770105",
+      "gender": "여",
+      "age": 49,
+      "job": "북구의회의원",
+      "edu": [
+        "남부대학교 일반대학원 간호학과 수료(박사과정)"
+      ],
+      "career": [
+        "(현)북구의회의원",
+        "(현)더불어민주당 중앙당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,009만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "842만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 운암산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100156311/hakruk/20260430175511418_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100156311/gyungruk/20260512184346950_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161632",
+      "name": "노한종",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100161632/gicho/thumbnail.100161632.JPG?ver=2035771",
+      "birth": "19601009",
+      "gender": "남",
+      "age": 65,
+      "job": "회사원",
+      "edu": [
+        "조선대학교 일반대학원 토목공학과 졸업(공학박사)"
+      ],
+      "career": [
+        "(전)광주광역시 남구청 안전도시국장",
+        "(현)광주광역시 도시계획위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "14억 5,171만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,490만원",
+        "체납": "37만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161632/junkwa/20260430175554247_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161632/byeonguk/20260515094706951_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161632/byeonguk/20260515094707042_5.PDF"
+      ],
+      "addr": "광주광역시 북구 비엔날레로4번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161632/hakruk/20260430175554378_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100161632/gyungruk/20260515094707137_6.PDF"
+      ]
+    }
+  ]
+}

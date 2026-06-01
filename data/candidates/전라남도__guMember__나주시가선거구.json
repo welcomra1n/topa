@@ -1,0 +1,203 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "나주시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161724",
+      "name": "최문환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100161724/gicho/thumbnail.100161724.JPG?ver=2037046",
+      "birth": "19641115",
+      "gender": "남",
+      "age": 61,
+      "job": "나주시의회의원",
+      "edu": [
+        "금성종합고등학교 졸업(현 금성고등학교)"
+      ],
+      "career": [
+        "(현)나주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 3,993만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "455만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100161724/junkwa/20260406141957748_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100161724/byeonguk/20260515141424401_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100161724/byeonguk/20260515141424508_2.PDF"
+      ],
+      "addr": "전라남도 나주시 금천면 당가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100161724/hakruk/20260406142019292_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100161724/gyungruk/20260515141425007_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160153",
+      "name": "김해원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100160153/gicho/thumbnail.100160153.JPG?ver=2021049",
+      "birth": "19641004",
+      "gender": "남",
+      "age": 61,
+      "job": "나주시의회의원",
+      "edu": [
+        "조선대학교 경상대학 경영학과 졸업"
+      ],
+      "career": [
+        "(현)나주시의회의원",
+        "(현)나주시의회 농업건설위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 7,076만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "342만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100160153/byeonguk/20260515141307514_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100160153/byeonguk/20260515141307638_2.PDF"
+      ],
+      "addr": "전라남도 나주시 남평읍 지석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100160153/hakruk/20260323164342686_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100160153/gyungruk/20260515141308198_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161026",
+      "name": "김관용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100161026/gicho/thumbnail.100161026.JPG?ver=2029612",
+      "birth": "19640701",
+      "gender": "남",
+      "age": 61,
+      "job": "나주시의회의원",
+      "edu": [
+        "동신대학교 사회개발대학원 관광학과(관광학석사)"
+      ],
+      "career": [
+        "(현)나주시의회의원",
+        "(현)나주시의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 1,968만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2억 5,640만원",
+        "체납": "29만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100161026/byeonguk/20260515141053726_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100161026/byeonguk/20260515141053827_2.PDF"
+      ],
+      "addr": "전라남도 나주시 건재로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100161026/hakruk/20260330130716980_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100161026/gyungruk/20260515134955072_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157057",
+      "name": "이경천",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100157057/gicho/thumbnail.100157057.JPG?ver=2004572",
+      "birth": "19670721",
+      "gender": "남",
+      "age": 58,
+      "job": "법무사",
+      "edu": [
+        "목포대학교 자연과학대학 체육학과 졸업"
+      ],
+      "career": [
+        "(전)전국공무원 노동조합 법원본부장",
+        "(현)광주지방법원 나주시법원 조정위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 3,839만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,727만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157057/byeonguk/20260515141518801_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157057/byeonguk/20260515141518907_2.PDF"
+      ],
+      "addr": "전라남도 나주시 산포면 세남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157057/hakruk/20260304153801497_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157057/gyungruk/20260515141519529_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100161714",
+      "name": "한형철",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100161714/gicho/thumbnail.100161714.JPG?ver=2036918",
+      "birth": "19701129",
+      "gender": "남",
+      "age": 55,
+      "job": "나주시의회의원",
+      "edu": [
+        "광주보건전문대학 식품가공과 졸업(현,광주보건대학교)"
+      ],
+      "career": [
+        "(현)나주시의회의원",
+        "(전)나주뉴스 편집국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,414만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "118만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100161714/byeonguk/20260515142315286_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100161714/byeonguk/20260515142315360_2.PDF"
+      ],
+      "addr": "전라남도 나주시 남평읍 남평2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100161714/hakruk/20260406142241383_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100161714/gyungruk/20260515142315780_6.PDF"
+      ]
+    }
+  ]
+}

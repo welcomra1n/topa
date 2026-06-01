@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "달서구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163376",
+      "name": "이신자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163376/gicho/thumbnail.100163376.JPG?ver=2100516",
+      "birth": "19680222",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "계명대학교 대학원 행정학석사 졸업"
+      ],
+      "career": [
+        "(현)노무현재단 대구경북 지역위원회 공동대표",
+        "(전)달서구의회 제8대 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 4,726만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 8,804만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 장산1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163376/hakruk/20260504144929707_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163376/gyungruk/20260512194534640_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156484",
+      "name": "정달호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100156484/gicho/thumbnail.100156484.JPG?ver=2001459",
+      "birth": "19650612",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "서울사이버대학교 심리상담학부 군경상담학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 대구광역시당 부위원장",
+        "(현)국민의힘 달서구갑 복지위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,567만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,197만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100156484/byeonguk/20260511180807748_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100156484/byeonguk/20260511180807841_4.PDF"
+      ],
+      "addr": "대구광역시 달서구 용산서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100156484/hakruk/20260226170804975_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100156484/gyungruk/20260511180808142_7.PDF"
+      ]
+    }
+  ]
+}

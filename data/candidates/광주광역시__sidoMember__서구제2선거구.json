@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160569",
+      "name": "오미섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100160569/gicho/thumbnail.100160569.JPG?ver=2025703",
+      "birth": "19690429",
+      "gender": "여",
+      "age": 57,
+      "job": "광주광역시 서구의원",
+      "edu": [
+        "호남대학교 대학원 사회복지학과 졸업(사회복지학 박사)"
+      ],
+      "career": [
+        "(현) 광주광역시 서구의회 기후위기대응 특별위원장",
+        "(전) 대통령직속 민주평통 광주광역시 서구협의회 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "45억 9,169만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 6,800만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 서구 상무대로911번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100160569/hakruk/20260325144821843_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100160569/gyungruk/20260512163825513_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158819",
+      "name": "김태진",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100158819/gicho/thumbnail.100158819.JPG?ver=2016768",
+      "birth": "19710318",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "조선대학교 무역학과 졸업"
+      ],
+      "career": [
+        "(현) 서구의회의원(7.8.9대)",
+        "(현) 진보당 광주시당 서구갑지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,276만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "395만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100158819/byeonguk/20260512164051924_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100158819/byeonguk/20260512164052014_5.PDF"
+      ],
+      "addr": "광주광역시 서구 하남대로680번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100158819/hakruk/20260319092606440_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100158819/gyungruk/20260512164052382_9.PDF"
+      ]
+    }
+  ]
+}

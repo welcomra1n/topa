@@ -1,0 +1,291 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "무안군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161749",
+      "name": "이호성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4621/Hb100161749/gicho/thumbnail.100161749.JPG?ver=2037234",
+      "birth": "19720104",
+      "gender": "남",
+      "age": 54,
+      "job": "무안군의회의원",
+      "edu": [
+        "목포대학교 경영행정대학원 경영학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전)무안군종합사회복지관장",
+        "(현)제9대 무안군의회의장(후반기)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 4,389만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "723만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100161749/byeonguk/20260513210129504_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100161749/byeonguk/20260513210129555_6.PDF"
+      ],
+      "addr": "전라남도 무안군 해제면 고읍길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100161749/hakruk/20260406151249315_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100161749/gyungruk/20260513210129905_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159570",
+      "name": "김대현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4621/Hb100159570/gicho/thumbnail.100159570.JPG?ver=2017403",
+      "birth": "19750311",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "국립목포대학교 경영행정대학원 지역발전정책학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전)8대무안군의회의장(후반기)",
+        "(현)더불어민주당 재난재해대책 특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "3억 6,052만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,261만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159570/junkwa/20260322161317953_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159570/byeonguk/20260513210543826_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159570/byeonguk/20260513210543925_5.PDF"
+      ],
+      "addr": "전라남도 무안군 무안읍 하마로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159570/hakruk/20260322161318001_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159570/gyungruk/20260513210544275_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161339",
+      "name": "임현수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4621/Hb100161339/gicho/thumbnail.100161339.JPG?ver=2032734",
+      "birth": "19660101",
+      "gender": "남",
+      "age": 60,
+      "job": "무안군의회의원",
+      "edu": [
+        "전남대학교 법과대학 공법학과 졸업"
+      ],
+      "career": [
+        "(현)무안군의회의원",
+        "(현)무안군 해병전우회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 9,186만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "690만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100161339/junkwa/20260401114738027_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100161339/byeonguk/20260513210842862_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100161339/byeonguk/20260513210842962_6.PDF"
+      ],
+      "addr": "전라남도 무안군 무안읍 성남2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100161339/hakruk/20260401114738160_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100161339/gyungruk/20260513210843307_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159155",
+      "name": "이창래",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4621/Hb100159155/gicho/thumbnail.100159155.JPG?ver=2017514",
+      "birth": "19630119",
+      "gender": "남",
+      "age": 63,
+      "job": "자영업",
+      "edu": [
+        "조선대학교 경영학부 졸업"
+      ],
+      "career": [
+        "(현)지연농자재 할인마트 대표",
+        "(현)무안군 운남면 번영회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "8억 7,830만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,099만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159155/junkwa/20260322140816031_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159155/byeonguk/20260513205732357_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159155/byeonguk/20260513205732462_6.PDF"
+      ],
+      "addr": "전라남도 무안군 일로읍 오룡번영2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159155/hakruk/20260322140816073_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159155/gyungruk/20260515100309896_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159537",
+      "name": "김원중",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4621/Hb100159537/gicho/thumbnail.100159537.JPG?ver=2017525",
+      "birth": "19690920",
+      "gender": "남",
+      "age": 56,
+      "job": "무안군의회의원",
+      "edu": [
+        "국립목포대학교 일반대학원 경제학과 박사과정 재학중"
+      ],
+      "career": [
+        "(현)제9대 무안군의회의원",
+        "(현)무안도서관 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,974만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,635만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159537/byeonguk/20260515192318522_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159537/byeonguk/20260515192318571_2.PDF"
+      ],
+      "addr": "전라남도 무안군 해제면 봉대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159537/hakruk/20260322140849367_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100159537/gyungruk/20260514171419900_10.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100160968",
+      "name": "양영복",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4621/Hb100160968/gicho/thumbnail.100160968.JPG?ver=2030027",
+      "birth": "19571220",
+      "gender": "남",
+      "age": 68,
+      "job": "사회복지사 ",
+      "edu": [
+        "초당대학교 사회복지학과 졸업 "
+      ],
+      "career": [
+        "(전)제3대, 제5대 무안군의회의원",
+        "(전)제9대, 제10대 전라남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 2,441만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "507만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100160968/junkwa/20260327174737864_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100160968/byeonguk/20260514092845748_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100160968/byeonguk/20260514092845851_4.PDF"
+      ],
+      "addr": "전라남도 무안군 현경면 현해로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100160968/hakruk/20260327174737900_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100160968/gyungruk/20260515191126582_3.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100162771",
+      "name": "박창석",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4621/Hb100162771/gicho/thumbnail.100162771.JPG?ver=2069868",
+      "birth": "19691210",
+      "gender": "남",
+      "age": 56,
+      "job": "청정수산 대표",
+      "edu": [
+        "한영대학 법률행정전공 졸업"
+      ],
+      "career": [
+        "(전)일로개발청년회 회장",
+        "(현)일로제일교회 시무장로"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,501만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "250만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100162771/byeonguk/20260514092432853_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100162771/byeonguk/20260514092432937_7.PDF"
+      ],
+      "addr": "전라남도 무안군 일로읍 일로복룡길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100162771/hakruk/20260422164657948_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100162771/gyungruk/20260514092433280_11.PDF"
+      ]
+    }
+  ]
+}

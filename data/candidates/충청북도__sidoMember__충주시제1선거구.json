@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "충주시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156774",
+      "name": "강진권",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19730904",
+      "gender": "남",
+      "age": 52,
+      "job": "모두투어 충주이마트·롯데마트점 대표",
+      "edu": [
+        "중부대학교 지역개발학과 3학년 제적 (1992.03.~1997.10.)"
+      ],
+      "career": [
+        "(전)대한적십자사 응급처치강사회 충주회장",
+        "(현)중앙경찰학교 응급처치 강사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 대소원면 대소원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100156774/hakruk/20260303154141117_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100156774/gyungruk/20260514094824166_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157387",
+      "name": "조성태",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19870705",
+      "gender": "남",
+      "age": 38,
+      "job": "충청북도의회의원",
+      "edu": [
+        "국립한국교통대학교대학원 녹색바이오공학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)제1대 충청광역연합의회 국민의힘 원내대표",
+        "(전)제12대 충청북도의회 2기 예산결산특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 중앙탑면 원앙4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100157387/hakruk/20260514101813342_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100157387/gyungruk/20260514101813433_10.PDF"
+      ]
+    }
+  ]
+}

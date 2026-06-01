@@ -1,0 +1,74 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "장성군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165842",
+      "name": "이지연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4609/Hb100165842/gicho/thumbnail.100165842.JPG?ver=2128993",
+      "birth": "19701020",
+      "gender": "여",
+      "age": 55,
+      "job": "자영업",
+      "edu": [
+        "동신전문대학 응용미술과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 담양함평영광장성지역위원회 여성국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 9,833만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,205만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 장성군 장성읍 역전로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100165842/hakruk/20260515175810439_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100165842/gyungruk/20260515175810528_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165843",
+      "name": "신화순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4609/Hb100165843/gicho/thumbnail.100165843.JPG?ver=2128996",
+      "birth": "19640824",
+      "gender": "여",
+      "age": 61,
+      "job": "사회복지사",
+      "edu": [
+        "남부대학교 일반대학원 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 3,532만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,180만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 장성군 장성읍 오동촌길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100165843/hakruk/20260515175745412_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100165843/gyungruk/20260515175745501_12.PDF"
+      ]
+    }
+  ]
+}

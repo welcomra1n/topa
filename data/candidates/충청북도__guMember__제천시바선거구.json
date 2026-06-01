@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "제천시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160843",
+      "name": "이정현",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19860418",
+      "gender": "여",
+      "age": 40,
+      "job": "제천시의회의원",
+      "edu": [
+        "세명대학교 법정경찰학부 법학사 졸업"
+      ],
+      "career": [
+        "(현) 제천시의회의원(제8, 9대)",
+        "(전) 더불어민주당 제천단양지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 신백로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100160843/hakruk/20260504195512596_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100160843/gyungruk/20260514185349725_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160315",
+      "name": "김정문",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19581015",
+      "gender": "남",
+      "age": 67,
+      "job": "자영업",
+      "edu": [
+        "글로벌사이버대학교 졸업 (마케팅전공 경영학사)"
+      ],
+      "career": [
+        "(현) 내토전통시장 상인회장",
+        "(전) 제천제일고등학교(제천농업고등학교졸업) 총동문회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 내토로57길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100160315/hakruk/20260504160439470_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100160315/gyungruk/20260514181632279_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163507",
+      "name": "김대호",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19740331",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 정경대학원 정치학전공 석사과정 제3학기재학중"
+      ],
+      "career": [
+        "(전) 제천시 정책보좌관",
+        "(전) 국민의힘 충북도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 용두천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100163507/hakruk/20260506143457551_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100163507/gyungruk/20260514173814085_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100162140",
+      "name": "김달성",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19721214",
+      "gender": "남",
+      "age": 53,
+      "job": "자영업",
+      "edu": [
+        "대구대학교 경제학과 졸업"
+      ],
+      "career": [
+        "(전) 대구대학교 총학생회장",
+        "(전) 제천참여연대 상임대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 의림대로40길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100162140/hakruk/20260504145705603_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100162140/gyungruk/20260514171959380_9.PDF"
+      ]
+    }
+  ]
+}

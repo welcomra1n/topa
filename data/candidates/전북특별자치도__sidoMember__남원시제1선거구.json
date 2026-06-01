@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "남원시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160317",
+      "name": "윤지홍",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19601007",
+      "gender": "남",
+      "age": 65,
+      "job": "남원시의회의원",
+      "edu": [
+        "원광대학교 공과대학 전자공학과 졸업(공학사)"
+      ],
+      "career": [
+        "(현)남원시 제6,7,8,9대 시의원",
+        "(전)남원시 전반기 8대 시의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 남원시 운봉읍 고남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100160317/hakruk/20260324141452453_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100160317/gyungruk/20260513135149401_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100162265",
+      "name": "김대규",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19680325",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 대학원 졸업(법학박사)"
+      ],
+      "career": [
+        "(전)서남대학교 경찰행정학과 교수",
+        "(전)대통령 직속 국가균형발전위원회 정책.기획평가 전문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 남원시 오들1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100162265/hakruk/20260413151534641_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100162265/gyungruk/20260515140300749_12.PDF"
+      ]
+    }
+  ]
+}

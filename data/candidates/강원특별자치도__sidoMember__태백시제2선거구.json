@@ -1,0 +1,75 @@
+{
+  "electionType": "시·도의원",
+  "district": "태백시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154467",
+      "name": "위청준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5206/Hb100154467/gicho/thumbnail.100154467.JPG?ver=1991021",
+      "birth": "19630727",
+      "gender": "남",
+      "age": 62,
+      "job": "무직",
+      "edu": [
+        "가톨릭관동대학교 대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)KBS강릉방송국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,050만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "7,577만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 태백시 고원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5206/Hb100154467/hakruk/20260220131210695_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5206/Hb100154467/gyungruk/20260514120101101_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161193",
+      "name": "문관현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5206/Hb100161193/gicho/thumbnail.100161193.JPG?ver=2165282",
+      "birth": "19811116",
+      "gender": "남",
+      "age": 44,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "연세대학교 정경·창업대학원 경영학전공 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)강원특별자치도의회 기획행정위원장",
+        "(전)태백청년회의소 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "62억 8,207만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 3,011만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 태백시 번영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5206/Hb100161193/hakruk/20260331133750186_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5206/Hb100161193/gyungruk/20260514133525095_1.PDF"
+      ]
+    }
+  ]
+}

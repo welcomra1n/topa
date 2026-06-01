@@ -1,0 +1,246 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163034",
+      "name": "도영태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100163034/gicho/thumbnail.100163034.JPG?ver=2085856",
+      "birth": "19721109",
+      "gender": "남",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "한남대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 동구지역위원회 상무위원(자양동 당원협의회장)",
+        "(현)더불어민주당 대전시당 노동위원회 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,062만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "619만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100163034/byeonguk/20260515112315677_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100163034/byeonguk/20260515112315705_2.PDF"
+      ],
+      "addr": "대전광역시 동구 성동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100163034/hakruk/20260427164836074_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100163034/gyungruk/20260515112302175_3.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161517",
+      "name": "정용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100161517/gicho/thumbnail.100161517.JPG?ver=2034655",
+      "birth": "19850606",
+      "gender": "남",
+      "age": 40,
+      "job": "동구의회의원",
+      "edu": [
+        "고려대학교 대학원 사회복지학과 (사회정책전공 박사과정 수료)"
+      ],
+      "career": [
+        "(현)동구의회의원",
+        "(전)장철민 국회의원실 선임비서관(5급상당)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,587만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "628만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161517/byeonguk/20260515105810284_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161517/byeonguk/20260515105810371_2.PDF"
+      ],
+      "addr": "대전광역시 동구 동부로10번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161517/hakruk/20260402165640389_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161517/gyungruk/20260515105842432_3.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154159",
+      "name": "박욱범",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100154159/gicho/thumbnail.100154159.JPG?ver=1990565",
+      "birth": "19710712",
+      "gender": "남",
+      "age": 54,
+      "job": "임대업",
+      "edu": [
+        "대전대학교 경영행정·사회복지대학원 경영학과졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)대전 동구체육회 사무국장",
+        "(전)대전 동구청 정무비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 9,127만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,301만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154159/junkwa/20260226144912644_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154159/byeonguk/20260515110014050_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154159/byeonguk/20260515110014114_2.PDF"
+      ],
+      "addr": "대전광역시 동구 안샘로14번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154159/hakruk/20260226144912875_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154159/gyungruk/20260515110037882_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156931",
+      "name": "전찬규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100156931/gicho/thumbnail.100156931.JPG?ver=2003818",
+      "birth": "19840527",
+      "gender": "남",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "배재대학교 관광·이벤트경영학과 졸업"
+      ],
+      "career": [
+        "(전)이장우 대전시장 정무비서",
+        "(현)국민의힘 대전시당 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5,400만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "159만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100156931/junkwa/20260303171430399_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100156931/byeonguk/20260515110111794_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100156931/byeonguk/20260515110111885_4.PDF"
+      ],
+      "addr": "대전광역시 동구 대전로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100156931/hakruk/20260303171430510_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100156931/gyungruk/20260515110710542_1.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100158710",
+      "name": "박기익",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100158710/gicho/thumbnail.100158710.JPG?ver=2014366",
+      "birth": "19650215",
+      "gender": "남",
+      "age": 61,
+      "job": "모든전기제어 대표",
+      "edu": [
+        "대전산업대학교 산업대학원 제어계측공학과 졸업(공학석사, 현 국립한밭대학교)"
+      ],
+      "career": [
+        "(전)제19대 총선 대전 중구 통합진보당 예비후보",
+        "(전)노무현재단 대전세종충남지역위원회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,643만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,006만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100158710/byeonguk/20260514190709099_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100158710/byeonguk/20260514190709197_5.PDF"
+      ],
+      "addr": "대전광역시 동구 비룡로14번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100158710/hakruk/20260318142605208_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100158710/gyungruk/20260514190709486_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100155541",
+      "name": "하용준",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100155541/gicho/thumbnail.100155541.JPG?ver=1996228",
+      "birth": "19970301",
+      "gender": "남",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "오산정보고등학교 졸업"
+      ],
+      "career": [
+        "(현)개혁신당 대전시당 민생경제특별위원장",
+        "(현)개혁신당 대전동구 지역발전특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "300만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100155541/byeonguk/20260515110815201_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100155541/byeonguk/20260515110815285_2.PDF"
+      ],
+      "addr": "대전광역시 동구 송촌남로11번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100155541/hakruk/20260223134336977_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100155541/gyungruk/20260515110908022_1.PDF"
+      ]
+    }
+  ]
+}

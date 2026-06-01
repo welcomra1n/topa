@@ -1,0 +1,330 @@
+{
+  "electionType": "시·도의원 비례",
+  "scope": "sido",
+  "party": true,
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165153",
+      "name": "민향기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3000/Hb100165153/gicho/thumbnail.100165153.JPG?ver=2122356",
+      "birth": "19600710",
+      "gender": "여",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "독일 카쎌대학교 독어독문학과 박사 졸업(철학박사)(1994.4.~2000.2.)"
+      ],
+      "career": [
+        "(현)유성구갑지역위원회 교육연수위원장",
+        "(전)노무현재단 대전세종충남지역위원회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 5,272만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,606만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100165153/junkwa/20260515134832965_9.PDF"
+      ],
+      "addr": "대전광역시 유성구 어은로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100165153/hakruk/20260515134833046_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100165153/gyungruk/20260515134833142_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164523",
+      "name": "장형순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3000/Hb100164523/gicho/thumbnail.100164523.JPEG?ver=2122375",
+      "birth": "19521222",
+      "gender": "남",
+      "age": 73,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 행정대학원 졸업(경제학석사)"
+      ],
+      "career": [
+        "(현)한국노총 대전세종충남항운노동조합 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 4,938만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,262만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164523/byeonguk/20260515142056359_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164523/byeonguk/20260515142056466_5.PDF"
+      ],
+      "addr": "대전광역시 유성구 도안동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164523/hakruk/20260515142056813_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164523/gyungruk/20260515142056901_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164532",
+      "name": "조효경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3000/Hb100164532/gicho/thumbnail.100164532.JPG?ver=2122377",
+      "birth": "19750604",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 대학원 박사과정 수료(정치학 전공)"
+      ],
+      "career": [
+        "(현)대전광역시당 홍보소통위원회 수석부위원장",
+        "(전)대전공동체운동연합 상임대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,623만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "250만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 계룡로320번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164532/hakruk/20260515142745814_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164532/gyungruk/20260515142745904_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164489",
+      "name": "조재철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3000/Hb100164489/gicho/thumbnail.100164489.JPG?ver=2122380",
+      "birth": "19590728",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 행정대학원 졸업(정책학석사)"
+      ],
+      "career": [
+        "(전) 중구의회 의원",
+        "(현) 전문직여성한국연맹 대전클럽회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,625만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,248만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 중구 계백로1566번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164489/hakruk/20260515143730742_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164489/gyungruk/20260515143730832_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164494",
+      "name": "오재웅",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3000/Hb100164494/gicho/thumbnail.100164494.JPG?ver=2122382",
+      "birth": "19830801",
+      "gender": "남",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 행정대학원 졸업(경제학석사)"
+      ],
+      "career": [
+        "(전) 행정안전부장관 정책보좌관",
+        "(전) 공공기관 상임이사 경영본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 5,444만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,004만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164494/byeonguk/20260515144903267_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164494/byeonguk/20260515144903284_4.PDF"
+      ],
+      "addr": "대전광역시 중구 선화로22번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164494/hakruk/20260515144903582_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164494/gyungruk/20260515144903684_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164499",
+      "name": "문수연",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3000/Hb100164499/gicho/thumbnail.100164499.JPG?ver=2122435",
+      "birth": "19910510",
+      "gender": "여",
+      "age": 35,
+      "job": "변호사",
+      "edu": [
+        "원광대학교 법학전문대학원 졸업(법학전문석사)"
+      ],
+      "career": [
+        "(현) 조국혁신당 대전광역시 유성구지역위원장",
+        "(전) 대법원 국선변호인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 5,615만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 600만원",
+        "체납": "45만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 유성구 엑스포로123번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164499/hakruk/20260515150459641_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164499/gyungruk/20260515150459709_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165285",
+      "name": "김현주",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3000/Hb100165285/gicho/thumbnail.100165285.JPG?ver=2122450",
+      "birth": "19780701",
+      "gender": "여",
+      "age": 47,
+      "job": "국민은행콜센터상담사",
+      "edu": [
+        "대전대학교 서예디자인학과 4학년 중퇴"
+      ],
+      "career": [
+        "(현) 민주노총전국공공운수사회서비스노조 든든한콜센터지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,556만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "190만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 관저동로90번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100165285/hakruk/20260515151750282_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100165285/gyungruk/20260515151750373_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164152",
+      "name": "민지우",
+      "party": "기본소득당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3000/Hb100164152/gicho/thumbnail.100164152.JPG?ver=2150609",
+      "birth": "20010815",
+      "gender": "여",
+      "age": 24,
+      "job": "대학생",
+      "edu": [
+        "서울시립대학교 경영학부 재학중"
+      ],
+      "career": [
+        "(현) 기본소득당 용혜인 당대표 대학생정책특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,859만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "31만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 복수서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164152/hakruk/20260515153012937_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164152/gyungruk/20260515153013031_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164520",
+      "name": "정은희",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3000/Hb100164520/gicho/thumbnail.100164520.JPG?ver=2122457",
+      "birth": "19730211",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "우송공업대학 유아교육과 졸업"
+      ],
+      "career": [
+        "(현) 정의당 대전시당 사무처장",
+        "(전) 월평공원 대규모아파트 건설저지주민대책위 집행위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,190만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "99만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 갈마중로7번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164520/hakruk/20260515155031107_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3000/Hb100164520/gyungruk/20260515155031206_9.PDF"
+      ]
+    }
+  ]
+}

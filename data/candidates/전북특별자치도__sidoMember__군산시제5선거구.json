@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "군산시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163145",
+      "name": "김우민",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19671109",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 사회과학대학 행정학과 졸업"
+      ],
+      "career": [
+        "(현)군산시의회 의장",
+        "(현)군산교육청 환경정화 위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 미제길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100163145/hakruk/20260429144515909_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100163145/gyungruk/20260514211528371_9.PDF"
+      ]
+    }
+  ]
+}

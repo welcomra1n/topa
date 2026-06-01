@@ -1,0 +1,75 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "신안군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165406",
+      "name": "최성자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4624/Hb100165406/gicho/thumbnail.100165406.JPG?ver=2128549",
+      "birth": "19660927",
+      "gender": "여",
+      "age": 59,
+      "job": "천사문화교육원 대표",
+      "edu": [
+        "전남대학교 수산해양산업관광 레저융합학과 재학(3년)"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 상임위원",
+        "(현)더불어민주당 전남도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 26만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "142만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 신안군 도초면 서남문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100165406/hakruk/20260514184847631_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100165406/gyungruk/20260514184847711_3.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165421",
+      "name": "최미선",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4624/Hb100165421/gicho/thumbnail.100165421.JPG?ver=2128550",
+      "birth": "19730607",
+      "gender": "여",
+      "age": 52,
+      "job": "농·어업",
+      "edu": [
+        "지명종합고등학교 졸업"
+      ],
+      "career": [
+        "(현)염업조합 천일염 포장팀 작업반장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,184만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "13만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 신안군 지도읍 해제지도로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100165421/hakruk/20260514184411661_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100165421/gyungruk/20260514184411741_3.PDF"
+      ]
+    }
+  ]
+}

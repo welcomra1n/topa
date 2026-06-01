@@ -1,0 +1,121 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구미시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163682",
+      "name": "이정임",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100163682/gicho/thumbnail.100163682.JPG?ver=2104766",
+      "birth": "19581123",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "경운대학교 아동사회복지학부 아동복지학전공 졸업 "
+      ],
+      "career": [
+        "(전)구미시의회의원(4대.5대)",
+        "(전)구미시청 공무원 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 9,720만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "114만원",
+        "체납": "382만원",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100163682/junkwa/20260508170830604_1.PDF"
+      ],
+      "addr": "경상북도 구미시 선산읍 선산중앙로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100163682/hakruk/20260508170830644_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100163682/gyungruk/20260515173207956_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162736",
+      "name": "장미경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162736/gicho/thumbnail.100162736.JPG?ver=2068963",
+      "birth": "19680422",
+      "gender": "여",
+      "age": 58,
+      "job": "구미시의회의원 ",
+      "edu": [
+        "금오공과대학교 산업대학원토목,환경 및 건축공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)구미시불교신도연합회회장 ",
+        "(현)구미시의회 기획행정위원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,996만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,001만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 구미시 선산읍 선산향교길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162736/hakruk/20260422120300055_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162736/gyungruk/20260514134410310_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164823",
+      "name": "양진오",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100164823/gicho/thumbnail.100164823.JPG?ver=2114721",
+      "birth": "19660117",
+      "gender": "남",
+      "age": 60,
+      "job": "구미시의회의원",
+      "edu": [
+        "경운대학교 사회복지대학원 사회복지학과 졸업(문학석사)"
+      ],
+      "career": [
+        "(전)경상북도 학교운영위원장 연합회장",
+        "(현)구미시의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "21억 5,200만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,712만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100164823/junkwa/20260514145231458_6.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100164823/byeonguk/20260514145230938_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100164823/byeonguk/20260514145231044_2.PDF"
+      ],
+      "addr": "경상북도 구미시 선산읍 단계동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100164823/hakruk/20260514145231564_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100164823/gyungruk/20260514145231686_8.PDF"
+      ]
+    }
+  ]
+}

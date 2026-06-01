@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "단양군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162571",
+      "name": "정상례",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19560616",
+      "gender": "여",
+      "age": 69,
+      "job": "단계 서예문인화연구소 대표",
+      "edu": [
+        "한국방송통신대학교 교육과 졸업(교육학사)"
+      ],
+      "career": [
+        "(전) 제6대 단양군의회의원",
+        "(현) 청주지방법원 제천지원 단양군법원 민사조정위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 단양군 단양읍 상진11길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100162571/hakruk/20260420101614269_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100162571/gyungruk/20260513205648039_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159084",
+      "name": "조성룡",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19560101",
+      "gender": "남",
+      "age": 70,
+      "job": "단양군의회의원",
+      "edu": [
+        "동양대학교 정보대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전) 제9대 단양군의회 전반기 의장",
+        "(현) 단양군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 단양군 단성면 충혼길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100159084/hakruk/20260326152442771_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100159084/gyungruk/20260513205910076_9.PDF"
+      ]
+    }
+  ]
+}

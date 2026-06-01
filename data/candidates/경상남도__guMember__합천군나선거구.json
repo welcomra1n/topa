@@ -1,0 +1,252 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "합천군나선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100160031",
+      "name": "권병윤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100160031/gicho/thumbnail.100160031.JPG?ver=2020417",
+      "birth": "19640222",
+      "gender": "남",
+      "age": 62,
+      "job": "농업",
+      "edu": [
+        "야로고등학교 졸업"
+      ],
+      "career": [
+        "(현) 합천군 귀농인협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "43만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100160031/junkwa/20260323144541268_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100160031/byeonguk/20260514131749249_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100160031/byeonguk/20260514131749329_5.PDF"
+      ],
+      "addr": "경상남도 합천군 가야면 대전2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100160031/hakruk/20260323163453445_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100160031/gyungruk/20260514131749668_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161492",
+      "name": "신명기",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100161492/gicho/thumbnail.100161492.JPG?ver=2034449",
+      "birth": "19580625",
+      "gender": "남",
+      "age": 67,
+      "job": "합천군의회의원",
+      "edu": [
+        "진주산업대학교(현 경상국립대학교) 토목공학과 졸업"
+      ],
+      "career": [
+        "(전) 합천뉴스 대표",
+        "(현) 합천군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "9억 9,671만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,329만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100161492/junkwa/20260402154413249_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100161492/byeonguk/20260514141630823_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100161492/byeonguk/20260514141630921_8.PDF"
+      ],
+      "addr": "경상남도 합천군 가야면 매안3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100161492/hakruk/20260402154413361_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100161492/gyungruk/20260514141631314_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159816",
+      "name": "하만용",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100159816/gicho/thumbnail.100159816.JPG?ver=2018478",
+      "birth": "19540825",
+      "gender": "남",
+      "age": 71,
+      "job": "농업",
+      "edu": [
+        "해인중학교 졸업"
+      ],
+      "career": [
+        "(전) 합천군 의료보험조합 운영위원",
+        "(전) 합천군의회 의원선거 출마 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 7,143만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "711만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100159816/junkwa/20260504180706364_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100159816/byeonguk/20260513104922582_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100159816/byeonguk/20260513104922698_5.PDF"
+      ],
+      "addr": "경상남도 합천군 가야면 황산3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100159816/hakruk/20260504181037846_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100159816/gyungruk/20260513104923086_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100160500",
+      "name": "김태구",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100160500/gicho/thumbnail.100160500.JPG?ver=2025175",
+      "birth": "19520123",
+      "gender": "남",
+      "age": 74,
+      "job": "농업",
+      "edu": [
+        "야로중학교 2학년 제적(1966.03.~1967.08.)"
+      ],
+      "career": [
+        "(전) 국민의힘 경남도당 부위원장",
+        "(현) 성균관 합천향교 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,676만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,073만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100160500/byeonguk/20260514164223104_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100160500/byeonguk/20260514164223203_4.PDF"
+      ],
+      "addr": "경상남도 합천군 야로면 금평1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100160500/hakruk/20260506132738677_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100160500/gyungruk/20260514164223537_8.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100158551",
+      "name": "한동기",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100158551/gicho/thumbnail.100158551.JPG?ver=2014188",
+      "birth": "19710711",
+      "gender": "남",
+      "age": 54,
+      "job": "무직",
+      "edu": [
+        "계명대학교 대학원 관광경영학과 졸업(경영학박사)"
+      ],
+      "career": [
+        "(현) 대한관광경영학회 이사",
+        "(현) 영남장애인협회 중앙회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "7억 1,761만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "265만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100158551/junkwa/20260504171924046_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100158551/byeonguk/20260515105438598_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100158551/byeonguk/20260515105438717_5.PDF"
+      ],
+      "addr": "경상남도 합천군 가야면 사촌2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100158551/hakruk/20260504173953457_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100158551/gyungruk/20260515105439154_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100158551/gyungruk/20260515105439244_10.PDF"
+      ]
+    },
+    {
+      "num": 8,
+      "cnddtId": "100158959",
+      "name": "조삼술",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100158959/gicho/thumbnail.100158959.JPG?ver=2053632",
+      "birth": "19511010",
+      "gender": "남",
+      "age": 74,
+      "job": "합천군의회의원",
+      "edu": [
+        "숭산초등학교 졸업"
+      ],
+      "career": [
+        "(현) 합천군의회의원(제9대)",
+        "(현) 가야부광장학회 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,949만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,020만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100158959/byeonguk/20260514180410059_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100158959/byeonguk/20260514180410170_5.PDF"
+      ],
+      "addr": "경상남도 합천군 가야면 매안1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100158959/hakruk/20260323130954193_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100158959/gyungruk/20260514180410570_9.PDF"
+      ]
+    }
+  ]
+}

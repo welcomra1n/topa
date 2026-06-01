@@ -1,0 +1,111 @@
+{
+  "electionType": "시·도의원",
+  "district": "춘천시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154064",
+      "name": "김양욱",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100154064/gicho/thumbnail.100154064.JPG?ver=1990542",
+      "birth": "19870911",
+      "gender": "남",
+      "age": 38,
+      "job": "더불어민주당 강원특별자치도당 청년위원장",
+      "edu": [
+        "강원대학교 일반대학원 철학과 졸업(철학박사)"
+      ],
+      "career": [
+        "(전)제10대 춘천시의원",
+        "(현)대통령직속 민주평화통일자문회의 상임위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 848만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "654만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 후석로455번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100154064/hakruk/20260223142621300_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100154064/gyungruk/20260513170224450_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100153928",
+      "name": "박기영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100153928/gicho/thumbnail.100153928.JPG?ver=1990569",
+      "birth": "19691220",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 경영대학원 관광경영전공 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)제11대 강원특별자치도의회의원(전반기 안전건설위원장)",
+        "(전)춘천시의회 8대·9대의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 8,736만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,314만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 후석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100153928/hakruk/20260220112218507_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100153928/gyungruk/20260513170519276_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162155",
+      "name": "장미화",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100162155/gicho/thumbnail.100162155.JPG?ver=2043111",
+      "birth": "19620123",
+      "gender": "여",
+      "age": 64,
+      "job": "회사원",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(전)춘천시시의원",
+        "(현)한민족통일여성협의회 춘천시 지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 334만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 1,341만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 서부대성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100162155/hakruk/20260410154836678_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100162155/gyungruk/20260513171136546_10.PDF"
+      ]
+    }
+  ]
+}

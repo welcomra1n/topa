@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "화천군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159897",
+      "name": "조재규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5216/Hb100159897/gicho/thumbnail.100159897.JPG?ver=2019779",
+      "birth": "19900628",
+      "gender": "남",
+      "age": 35,
+      "job": "화천군의회의원",
+      "edu": [
+        "미국 보스턴대학교 신학 석사(2018.8 ~ 2021.5)"
+      ],
+      "career": [
+        "(현)화천군의회의원",
+        "(현)더불어민주당 강원특별자치도당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 1,367만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "845만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 화천군 하남면 춘화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100159897/hakruk/20260323105808823_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100159897/gyungruk/20260513205015653_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154608",
+      "name": "박대현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5216/Hb100154608/gicho/thumbnail.100154608.JPEG?ver=2113415",
+      "birth": "19960418",
+      "gender": "남",
+      "age": 30,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "중앙대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)강원특별자치도의회의원",
+        "(현)국민의힘 중앙당 청년부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,897만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "53만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 화천군 사내면 문화마을2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100154608/hakruk/20260220134850031_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100154608/gyungruk/20260511205520514_8.PDF"
+      ]
+    }
+  ]
+}

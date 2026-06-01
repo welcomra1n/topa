@@ -1,0 +1,114 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "통영시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165257",
+      "name": "최윤희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100165257/gicho/thumbnail.100165257.JPG?ver=2118816",
+      "birth": "19760924",
+      "gender": "여",
+      "age": 49,
+      "job": "전기안전관리사",
+      "edu": [
+        "원광대학교 대학원 건축공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 통영시 여성부위원장",
+        "(현)민주평화통일자문회의통영시 여성분과위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 3,004만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,712만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 통영시 미수해안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100165257/hakruk/20260514172606244_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100165257/gyungruk/20260514172606344_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165302",
+      "name": "김경희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100165302/gicho/thumbnail.100165302.JPG?ver=2119088",
+      "birth": "19690219",
+      "gender": "여",
+      "age": 57,
+      "job": "회사원",
+      "edu": [
+        "양산대학(현,동원과학기술대학교)서비스산업경영과 졸업"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 자문위원",
+        "(현)통영진로교육지원센터팀장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 1,823만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100165302/junkwa/20260514173921944_8.PDF"
+      ],
+      "addr": "경상남도 통영시 광도면 죽림안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100165302/hakruk/20260514173922005_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100165302/gyungruk/20260514173922043_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165159",
+      "name": "박근량",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100165159/gicho/thumbnail.100165159.JPG?ver=2118462",
+      "birth": "19750516",
+      "gender": "여",
+      "age": 51,
+      "job": "기업인",
+      "edu": [
+        "동의대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(현)경남체육회 이사",
+        "(현)통영 장애인 체육회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1049억 2,895만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "241억 7,588만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 통영시 광도면 죽림5로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100165159/hakruk/20260514171153434_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100165159/gyungruk/20260514171153543_13.PDF"
+      ]
+    }
+  ]
+}

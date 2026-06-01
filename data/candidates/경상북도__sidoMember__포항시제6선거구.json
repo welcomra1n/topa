@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "포항시제6선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100162708",
+      "name": "서재원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100162708/gicho/thumbnail.100162708.JPG?ver=2066385",
+      "birth": "19590207",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "포항1대학 국제통상행정과 졸업"
+      ],
+      "career": [
+        "(전)포항시의회 8대 의장",
+        "(전)포항시청 정무특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "4억 5,144만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "174만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162708/junkwa/20260421172509648_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162708/byeonguk/20260514132336103_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162708/byeonguk/20260514132336212_5.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 구룡포읍 병포길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162708/hakruk/20260421172509734_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162708/gyungruk/20260514132336491_8.PDF"
+      ]
+    }
+  ]
+}

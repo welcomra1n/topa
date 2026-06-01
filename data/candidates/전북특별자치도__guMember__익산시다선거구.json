@@ -1,0 +1,120 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "익산시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158311",
+      "name": "강경숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100158311/gicho/thumbnail.100158311.JPG?ver=2012353",
+      "birth": "19581028",
+      "gender": "여",
+      "age": 67,
+      "job": "익산시의회 부의장",
+      "edu": [
+        "전북대학교 행정대학원 행정학과 석사과정 졸업"
+      ],
+      "career": [
+        "(현)익산시의회 부의장",
+        "(전)녹색어머니연합회 1,2대 회장 역임"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 7,784만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,236만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 인북로56길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158311/hakruk/20260316113329608_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158311/gyungruk/20260515114501516_12.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158311/gyungruk/20260515114501626_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158279",
+      "name": "박종대",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100158279/gicho/thumbnail.100158279.JPG?ver=2012228",
+      "birth": "19580504",
+      "gender": "남",
+      "age": 68,
+      "job": "익산시의회의원",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)제9대 익산시의회의원",
+        "(전)더불어민주당 전북도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,420만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "538만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158279/byeonguk/20260514214545775_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158279/byeonguk/20260514214545885_5.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 인북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158279/hakruk/20260316094550463_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158279/gyungruk/20260514214546244_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158279/gyungruk/20260514214546344_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100154888",
+      "name": "박중희",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100154888/gicho/thumbnail.100154888.JPG?ver=2125088",
+      "birth": "19850612",
+      "gender": "여",
+      "age": 40,
+      "job": "원광대학교 초빙교수",
+      "edu": [
+        "한국기술교육대학교 테크노인력개발전문대학원 인력개발학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)원광대학교 미래인재개발처 초빙교수",
+        "(전)국립군산대학교 취업지원과 전문상담연구원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 510만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "920만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154888/junkwa/20260220144734517_1.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 익산대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154888/hakruk/20260220144734627_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154888/gyungruk/20260515114754906_8.PDF"
+      ]
+    }
+  ]
+}

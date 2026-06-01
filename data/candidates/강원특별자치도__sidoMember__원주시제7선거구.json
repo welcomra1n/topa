@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "원주시제7선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155045",
+      "name": "조성호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100155045/gicho/thumbnail.100155045.JPG?ver=2165721",
+      "birth": "19770216",
+      "gender": "남",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 정경대학원 행정학전공 석사과정 졸업"
+      ],
+      "career": [
+        "(전)강원도의회의원",
+        "(현)원주시 사회복지협의회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,852만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,387만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 서원대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155045/hakruk/20260422175954065_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155045/gyungruk/20260514221018412_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162907",
+      "name": "장민열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100162907/gicho/thumbnail.100162907.JPG?ver=2076644",
+      "birth": "19731205",
+      "gender": "남",
+      "age": 52,
+      "job": "(주)성안이엔씨 이사",
+      "edu": [
+        "상지대학교 사회융합대학원 경영학과 석사과정 재학"
+      ],
+      "career": [
+        "(전)국민의힘 원주시 직능위원장",
+        "(전)제20대 대통령선거 국민의힘 선거대책본부 언론특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "2억 7,557만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "124만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 남원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100162907/hakruk/20260424154153096_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100162907/gyungruk/20260514221125578_7.PDF"
+      ]
+    }
+  ]
+}

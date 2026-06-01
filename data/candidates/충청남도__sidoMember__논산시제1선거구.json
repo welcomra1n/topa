@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "논산시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155227",
+      "name": "기호엽",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4409/Hb100155227/gicho/thumbnail.100155227.JPG?ver=1993529",
+      "birth": "19581029",
+      "gender": "남",
+      "age": 67,
+      "job": "중부대학교 초빙교수",
+      "edu": [
+        "공주대학교 일반대학원 졸업(교육학박사)"
+      ],
+      "career": [
+        "(전)강경상업고등학교 교장",
+        "(현)중부대학교 초빙교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 478만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,242만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100155227/byeonguk/20260513102654772_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100155227/byeonguk/20260513102654872_11.PDF"
+      ],
+      "addr": "충청남도 논산시 연무읍 동안로1113번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100155227/hakruk/20260513102655172_14.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100155227/gyungruk/20260513102655273_15.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161945",
+      "name": "윤기형",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4409/Hb100161945/gicho/thumbnail.100161945.JPG?ver=2039333",
+      "birth": "19620130",
+      "gender": "남",
+      "age": 64,
+      "job": "충청남도의회의원",
+      "edu": [
+        "건양대학교대학원 경영학과 졸업(경영학박사)"
+      ],
+      "career": [
+        "(현)충청남도의회의원",
+        "(현)2027논산세계딸기산업엑스포지원 특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 6,612만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,773만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100161945/byeonguk/20260513134553830_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100161945/byeonguk/20260513134553909_6.PDF"
+      ],
+      "addr": "충청남도 논산시 연무읍 안심로61번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100161945/hakruk/20260408100617348_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100161945/gyungruk/20260513134554218_9.PDF"
+      ]
+    }
+  ]
+}

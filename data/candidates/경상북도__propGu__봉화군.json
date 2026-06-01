@@ -1,0 +1,78 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "봉화군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164698",
+      "name": "김영희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4723/Hb100164698/gicho/thumbnail.100164698.JPG?ver=2113622",
+      "birth": "19620120",
+      "gender": "여",
+      "age": 64,
+      "job": "축산업",
+      "edu": [
+        "경북전문대학교 사회복지학과 1학년 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 경북도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "14억 8,741만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,456만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100164698/junkwa/20260514110440190_10.PDF"
+      ],
+      "addr": "경상북도 봉화군 상운면 상반송길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100164698/hakruk/20260514110440269_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100164698/gyungruk/20260514110440369_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164699",
+      "name": "류정단",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4723/Hb100164699/gicho/thumbnail.100164699.JPG?ver=2113799",
+      "birth": "19660428",
+      "gender": "여",
+      "age": 60,
+      "job": "포토스튜디오 대표",
+      "edu": [
+        "안동대학교 일반대학원 미술학과 수료"
+      ],
+      "career": [
+        "(현)봉화예총 회장",
+        "(현)국민의힘 영주영양봉화당원협의회 봉화군 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,635만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "125만원",
+        "체납": "14만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 봉화군 봉화읍 봉화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100164699/hakruk/20260514110715423_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100164699/gyungruk/20260514110715490_10.PDF"
+      ]
+    }
+  ]
+}

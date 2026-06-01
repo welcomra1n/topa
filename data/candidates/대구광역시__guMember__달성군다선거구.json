@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "달성군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159797",
+      "name": "양은숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2708/Hb100159797/gicho/thumbnail.100159797.JPG?ver=2018483",
+      "birth": "19690307",
+      "gender": "여",
+      "age": 57,
+      "job": "달성군의회의원",
+      "edu": [
+        "원광대학교 신문방송학과 박사과정 휴학중"
+      ],
+      "career": [
+        "(현) 달성군 의원",
+        "(현) 더불어민주당 전략기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 5,583만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,520만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100159797/junkwa/20260322175339528_1.PDF"
+      ],
+      "addr": "대구광역시 달성군 유가읍 테크노순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100159797/hakruk/20260515163800517_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100159797/gyungruk/20260514193404726_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161842",
+      "name": "곽동환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2708/Hb100161842/gicho/thumbnail.100161842.JPG?ver=2038098",
+      "birth": "19621128",
+      "gender": "남",
+      "age": 63,
+      "job": "달성군의회의원",
+      "edu": [
+        "대구대학교 휴먼케어창의학부 1학년 제적(2021.3~2024.10)"
+      ],
+      "career": [
+        "(현)달성군의회 경제건설위원장",
+        "(전)국민의힘 대구광역시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "44억 6,332만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "12억 8,208만원",
+        "체납": "12만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100161842/byeonguk/20260514192548536_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100161842/byeonguk/20260514192548636_6.PDF"
+      ],
+      "addr": "대구광역시 달성군 유가읍 휴양림2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100161842/hakruk/20260407111227014_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100161842/gyungruk/20260514192548884_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163042",
+      "name": "이상봉",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2708/Hb100163042/gicho/thumbnail.100163042.JPG?ver=2086427",
+      "birth": "19650322",
+      "gender": "남",
+      "age": 61,
+      "job": "(주)럭키타올 대표이사",
+      "edu": [
+        "대경대학교 호텔크루즈서비스학과 졸업"
+      ],
+      "career": [
+        "(현)현풍타올 대표",
+        "(현)현풍읍 번영회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "28억 2,706만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,737만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100163042/byeonguk/20260514193147965_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100163042/byeonguk/20260514193148069_6.PDF"
+      ],
+      "addr": "대구광역시 달성군 현풍읍 현풍중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100163042/hakruk/20260427172918812_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100163042/gyungruk/20260514193148445_10.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100159829",
+      "name": "우성원",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2708/Hb100159829/gicho/thumbnail.100159829.JPG?ver=2018652",
+      "birth": "19910522",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 석사과정 제3학기 재학"
+      ],
+      "career": [
+        "(현) 개혁신당 달성 당협위원장",
+        "(전) 달성군4-H연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "638만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100159829/byeonguk/20260514194029782_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100159829/byeonguk/20260514194029815_5.PDF"
+      ],
+      "addr": "대구광역시 달성군 유가읍 테크노대로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100159829/hakruk/20260322175501398_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100159829/gyungruk/20260515181123397_1.PDF"
+      ]
+    }
+  ]
+}

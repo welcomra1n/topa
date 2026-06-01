@@ -1,0 +1,107 @@
+{
+  "electionType": "시·도의원",
+  "district": "북구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161595",
+      "name": "임채오",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19750804",
+      "gender": "남",
+      "age": 50,
+      "job": "울산광역시 북구의회 의원",
+      "edu": [
+        "한국방송통신대학교 대학원 졸업 (문학석사) [실용영어전공]"
+      ],
+      "career": [
+        "(전)제7대 울산광역시 북구의회 후반기 의장",
+        "(전)더불어민주당 중앙위원회 중앙위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161002",
+      "name": "백현조",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100161002/gicho/thumbnail.100161002.JPG?ver=2029585",
+      "birth": "19640826",
+      "gender": "남",
+      "age": 61,
+      "job": "울산광역시의회의원",
+      "edu": [
+        "울산대학교 정책대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)제6대, 제7대 울산광역시북구의회의원",
+        "(현)제8대 울산광역시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 8,369만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,852만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100161002/junkwa/20260330125447462_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100161002/byeonguk/20260514133902719_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100161002/byeonguk/20260514133902832_5.PDF"
+      ],
+      "addr": "울산광역시 북구 명촌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100161002/hakruk/20260330125447562_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100161002/gyungruk/20260514133903078_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156280",
+      "name": "강진희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100156280/gicho/thumbnail.100156280.JPG?ver=2001438",
+      "birth": "19700512",
+      "gender": "여",
+      "age": 56,
+      "job": "정치인",
+      "edu": [
+        "경상대학교 사범대학 교육학과 졸업"
+      ],
+      "career": [
+        "(전) 제5,6,8대 울산북구의회의원",
+        "(현) 염포초 학교운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,291만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,407만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100156280/junkwa/20260227132427124_1.PDF"
+      ],
+      "addr": "울산광역시 북구 새장터6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100156280/hakruk/20260227132427290_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100156280/gyungruk/20260514134144568_8.PDF"
+      ]
+    }
+  ]
+}

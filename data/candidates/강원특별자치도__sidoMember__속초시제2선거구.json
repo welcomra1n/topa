@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "속초시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159904",
+      "name": "신선익",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100159904/gicho/thumbnail.100159904.JPG?ver=2020601",
+      "birth": "19620304",
+      "gender": "남",
+      "age": 64,
+      "job": "속초시의회의원",
+      "edu": [
+        "동광농업고등학교 졸업(현 동광산업과학고등학교)"
+      ],
+      "career": [
+        "(현) 속초시의회 제7,8,9대(3선의원)",
+        "(현) 법무사 신선익사무소 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,599만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,693만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 영랑호반길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100159904/hakruk/20260427174733966_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100159904/gyungruk/20260514183151327_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157878",
+      "name": "강정호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100157878/gicho/thumbnail.100157878.JPEG?ver=2010115",
+      "birth": "19730327",
+      "gender": "남",
+      "age": 53,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "동우전문대학 세무회계과 졸업"
+      ],
+      "career": [
+        "(현) 강원특별자치도의회의원",
+        "(전) 속초시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,772만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "150만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 번영로129번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100157878/hakruk/20260423162148365_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100157878/gyungruk/20260514183304096_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "신안군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159960",
+      "name": "김문수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4624/Hb100159960/gicho/thumbnail.100159960.JPG?ver=2022305",
+      "birth": "19580403",
+      "gender": "남",
+      "age": 68,
+      "job": "정당인",
+      "edu": [
+        "목포과학대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)제11대 전라남도 도의원",
+        "(현)제12대 전라남도의회 농수산위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 4,867만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "829만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159960/junkwa/20260323132819725_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159960/byeonguk/20260514164019406_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159960/byeonguk/20260514164019495_2.PDF"
+      ],
+      "addr": "전라남도 신안군 증도면 증도중앙길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159960/hakruk/20260323132819821_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159960/gyungruk/20260514164344459_1.PDF"
+      ]
+    }
+  ]
+}

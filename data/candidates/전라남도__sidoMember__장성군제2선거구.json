@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "장성군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156938",
+      "name": "정기성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4609/Hb100156938/gicho/thumbnail.100156938.JPG?ver=2003932",
+      "birth": "19771220",
+      "gender": "남",
+      "age": 48,
+      "job": "(주)일신농자재산업 대표",
+      "edu": [
+        "목포대학교 건축조경토목공학부 토목공학전공 졸업"
+      ],
+      "career": [
+        "(현)일신농자재산업 대표",
+        "(전)목포대학교 총학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 456만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "829만원",
+        "체납": "214만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100156938/junkwa/20260303175703252_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100156938/byeonguk/20260514165633558_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100156938/byeonguk/20260514165633634_2.PDF"
+      ],
+      "addr": "전라남도 장성군 황룡면 뱃나드리로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100156938/hakruk/20260303191857560_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100156938/gyungruk/20260514165731093_1.PDF"
+      ]
+    }
+  ]
+}

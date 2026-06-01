@@ -1,0 +1,112 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "합천군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165684",
+      "name": "권영주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100165684/gicho/thumbnail.100165684.JPG?ver=2127508",
+      "birth": "19720408",
+      "gender": "여",
+      "age": 54,
+      "job": "자영업",
+      "edu": [
+        "경남도립거창대학 졸업"
+      ],
+      "career": [
+        "(전) 더불어민주당 산청함양거창합천지역 사무국장",
+        "(현) 제 22기민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 7,750만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,363만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 합천군 합천읍 충효로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100165684/hakruk/20260515153513762_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100165684/gyungruk/20260515152931198_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100165684/gyungruk/20260515152931307_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165527",
+      "name": "박미란",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100165527/gicho/thumbnail.100165527.JPG?ver=2124704",
+      "birth": "19640213",
+      "gender": "여",
+      "age": 62,
+      "job": "우주토건(주)대표",
+      "edu": [
+        "한국방송통신대학교 졸업"
+      ],
+      "career": [
+        "(현) 민주평화통일자문회의 합천군협의회 부회장",
+        "(전) 합천군여성단체협의회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,410만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "662만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 합천군 가야면 가야시장로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100165527/hakruk/20260515132807251_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100165527/gyungruk/20260515115550941_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165534",
+      "name": "정순옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100165534/gicho/thumbnail.100165534.JPG?ver=2124746",
+      "birth": "19660414",
+      "gender": "여",
+      "age": 60,
+      "job": "옥천스포렉스 대표",
+      "edu": [
+        "합천여자종합고등학교 졸업"
+      ],
+      "career": [
+        "(현) 합천군인재육성재단이사",
+        "(현) 합천군체육회 부회장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 1,052만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,073만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 합천군 합천읍 동서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100165534/hakruk/20260515132847776_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100165534/gyungruk/20260515115700841_9.PDF"
+      ]
+    }
+  ]
+}

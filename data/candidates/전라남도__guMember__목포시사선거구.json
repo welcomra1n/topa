@@ -1,0 +1,235 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "목포시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154581",
+      "name": "이정상",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100154581/gicho/thumbnail.100154581.JPG?ver=1991493",
+      "birth": "19761005",
+      "gender": "남",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "한국항공대학교 전자및항공전자공학 3학년 제적(2002.03.04.~2003.04.07.)"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 소상공인위원회 부위원장",
+        "(전)지방정책연구원 사무처장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 4,918만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "791만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154581/byeonguk/20260515134647940_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154581/byeonguk/20260515134648051_6.PDF"
+      ],
+      "addr": "전라남도 목포시 남악2로22번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154581/hakruk/20260220114600971_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154581/gyungruk/20260515134648370_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156155",
+      "name": "김은숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100156155/gicho/thumbnail.100156155.JPEG?ver=1999997",
+      "birth": "19670920",
+      "gender": "여",
+      "age": 58,
+      "job": "가온지역아동센터 센터장",
+      "edu": [
+        "전남대학교 정책대학원 일반행정전공 행정학석사"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 여성위원회 부위원장",
+        "(현)목포지역아동센터연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,968만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "483만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 목포시 당가두로13번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156155/hakruk/20260225140617640_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156155/gyungruk/20260515133923078_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158002",
+      "name": "최지선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100158002/gicho/thumbnail.100158002.JPG?ver=2010596",
+      "birth": "19830530",
+      "gender": "여",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "목포대학교 일반대학원 석사과정 고고인류학과 수료"
+      ],
+      "career": [
+        "(현) 목포시의회의원 (의회운영위원회 부위원장)",
+        "(현) 더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,012만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "188만원",
+        "체납": "191만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 목포시 남악1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100158002/hakruk/20260312131201885_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100158002/gyungruk/20260515134940704_7.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100157944",
+      "name": "박영근",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100157944/gicho/thumbnail.100157944.JPG?ver=2120673",
+      "birth": "19680329",
+      "gender": "남",
+      "age": 58,
+      "job": "(유)빈집연구소 대표",
+      "edu": [
+        "세한대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)조국혁신당 전남도당 문화예술특별위원장",
+        "(현)조국혁신당 목포시 조직강화위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "1억 6,408만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "576만원",
+        "체납": "408만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100157944/junkwa/20260311172725592_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100157944/byeonguk/20260515135438610_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100157944/byeonguk/20260515135438700_5.PDF"
+      ],
+      "addr": "전라남도 목포시 비파로51번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100157944/hakruk/20260311172725665_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100157944/gyungruk/20260515135439051_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155273",
+      "name": "백동규",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100155273/gicho/thumbnail.100155273.JPG?ver=1993607",
+      "birth": "19730206",
+      "gender": "남",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "목포대학교 공과대학 식품공학과 졸업"
+      ],
+      "career": [
+        "(현)목포시의회 의원",
+        "(현)목포 미항초등학교운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,571만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "113만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100155273/byeonguk/20260515135702104_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100155273/byeonguk/20260515135702191_5.PDF"
+      ],
+      "addr": "전라남도 목포시 평화로107번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100155273/hakruk/20260226172428876_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100155273/gyungruk/20260515135702436_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100156878",
+      "name": "박용준",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100156878/gicho/thumbnail.100156878.JPG?ver=2105145",
+      "birth": "19801110",
+      "gender": "남",
+      "age": 45,
+      "job": "목포시의회의원",
+      "edu": [
+        "서울대학교 사범대학 체육교육과 졸업"
+      ],
+      "career": [
+        "(현) 제12대 목포시의회의원",
+        "(현) 공법단체 5.18 민주유공자유족회 목포지회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 66만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "936만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156878/byeonguk/20260515135959461_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156878/byeonguk/20260515135959564_4.PDF"
+      ],
+      "addr": "전라남도 목포시 하당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156878/hakruk/20260303154356235_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156878/gyungruk/20260515135959861_7.PDF"
+      ]
+    }
+  ]
+}

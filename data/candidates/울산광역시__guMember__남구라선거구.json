@@ -1,0 +1,160 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162537",
+      "name": "박인서",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100162537/gicho/thumbnail.100162537.JPG?ver=2057185",
+      "birth": "19650301",
+      "gender": "여",
+      "age": 61,
+      "job": "남구의회의원",
+      "edu": [
+        "울산대학교 정책대학원 공공정책 행정학석사"
+      ],
+      "career": [
+        "(전)남구의회 부의장",
+        "(현)더불어민주당 울산광역시당 석유화학산업 위기 대응 특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,134만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,132만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 남구 돋질로401번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162537/hakruk/20260417145911393_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162537/gyungruk/20260513103220657_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161255",
+      "name": "권순용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100161255/gicho/thumbnail.100161255.JPG?ver=2031470",
+      "birth": "19780905",
+      "gender": "남",
+      "age": 47,
+      "job": "울산광역시의회의원",
+      "edu": [
+        "울산대학교 탄소중립기술융합대학원 석사과정 재학 중"
+      ],
+      "career": [
+        "(현)제8대 울산광역시의회의원 교육위원회 부위원장",
+        "(전)2007년 울산대학교 총학생회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 3,289만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "171만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161255/junkwa/20260331154718932_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161255/byeonguk/20260512110815593_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161255/byeonguk/20260512110815691_5.PDF"
+      ],
+      "addr": "울산광역시 남구 돋질로401번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161255/hakruk/20260331154719031_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161255/gyungruk/20260512110816029_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161256",
+      "name": "정훈희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100161256/gicho/thumbnail.100161256.JPEG?ver=2031458",
+      "birth": "19990604",
+      "gender": "남",
+      "age": 27,
+      "job": "개인카페 매니저",
+      "edu": [
+        "울산상업고등학교 졸업"
+      ],
+      "career": [
+        "(전)현대자동차 울산공장 근무",
+        "(전)고교 축구선수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,092만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "945만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161256/byeonguk/20260512111234103_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161256/byeonguk/20260512111234191_4.PDF"
+      ],
+      "addr": "울산광역시 남구 돋질로346번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161256/hakruk/20260331155340710_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161256/gyungruk/20260512111234459_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154830",
+      "name": "강미라",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100154830/gicho/thumbnail.100154830.JPEG?ver=1994458",
+      "birth": "19780924",
+      "gender": "여",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 사회과학대학 법학과 졸업"
+      ],
+      "career": [
+        "(전)진보당 남구 돌봄반상회 집행위원장",
+        "(현)울산여성회 남구운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 9,700만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "286만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100154830/junkwa/20260220155347376_1.PDF"
+      ],
+      "addr": "울산광역시 남구 돋질로401번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100154830/hakruk/20260220155347483_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100154830/gyungruk/20260512111329669_8.PDF"
+      ]
+    }
+  ]
+}

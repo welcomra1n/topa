@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "칠곡군제1선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100162234",
+      "name": "정한석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100162234/gicho/thumbnail.100162234.JPG?ver=2045283",
+      "birth": "19680321",
+      "gender": "남",
+      "age": 58,
+      "job": "경상북도의회의원",
+      "edu": [
+        "대구사이버대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현)경상북도의회의원",
+        "(현)국민의힘 경북도당부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 9,951만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,897만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162234/byeonguk/20260513195410155_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162234/byeonguk/20260513195410265_6.PDF"
+      ],
+      "addr": "경상북도 칠곡군 왜관읍 2번도로길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162234/hakruk/20260413132028436_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162234/gyungruk/20260513195410705_10.PDF"
+      ]
+    }
+  ]
+}

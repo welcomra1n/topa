@@ -1,0 +1,193 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "하동군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159940",
+      "name": "오영숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100159940/gicho/thumbnail.100159940.JPG?ver=2020212",
+      "birth": "19630203",
+      "gender": "여",
+      "age": 63,
+      "job": "요양보호사",
+      "edu": [
+        "행정전문학사(사회복지전공)"
+      ],
+      "career": [
+        "(전)민주노총 전국돌봄서비스 노동조합 경남지부 서부지회장",
+        "(현)한사랑요양원 요양보호사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,623만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "661만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 하동군 진교면 월운길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159940/hakruk/20260323115116227_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159940/gyungruk/20260514111519033_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163524",
+      "name": "하정미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100163524/gicho/thumbnail.100163524.JPG?ver=2102566",
+      "birth": "19641213",
+      "gender": "여",
+      "age": 61,
+      "job": "병원동행매니저",
+      "edu": [
+        "순천제일대학 졸업"
+      ],
+      "career": [
+        "(현)진교면 새마을부녀회장",
+        "(현)하동금오농협 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 6,068만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "828만원",
+        "체납": "135만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 하동군 진교면 민다리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163524/hakruk/20260506155957480_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163524/gyungruk/20260514110448443_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163363",
+      "name": "서민호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100163363/gicho/thumbnail.100163363.JPG?ver=2100684",
+      "birth": "19610520",
+      "gender": "남",
+      "age": 65,
+      "job": "농업",
+      "edu": [
+        "순천제일대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(현) 농촌지도자하동군연합회 사무국장",
+        "(전) 국민의힘 금성면 당원협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,325만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,377만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163363/byeonguk/20260515101351211_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163363/byeonguk/20260515101351309_4.PDF"
+      ],
+      "addr": "경상남도 하동군 금성면 신도길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163363/hakruk/20260504142522595_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163363/gyungruk/20260515101351599_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163175",
+      "name": "손병찬",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100163175/gicho/thumbnail.100163175.JPG?ver=2127933",
+      "birth": "19680710",
+      "gender": "남",
+      "age": 57,
+      "job": "행정사",
+      "edu": [
+        "서울벤처대학원대학교 사회복지상담학과 박사과정 3년 중퇴"
+      ],
+      "career": [
+        "(전)군종장교",
+        "(현)대한민국 인구소멸대책기구 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,520만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,268만원",
+        "체납": "440만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163175/byeonguk/20260515153014410_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163175/byeonguk/20260515153014510_4.PDF"
+      ],
+      "addr": "경상남도 하동군 진교면 민다리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163175/hakruk/20260515153014920_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163175/gyungruk/20260515153015032_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163626",
+      "name": "강대선",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100163626/gicho/thumbnail.100163626.JPG?ver=2103752",
+      "birth": "19650817",
+      "gender": "남",
+      "age": 60,
+      "job": "하동군의회 의원",
+      "edu": [
+        "부산남고등학교 졸업"
+      ],
+      "career": [
+        "(전)바르게살기운동 하동군협의회 이사",
+        "(현)제9대 후반기 하동군의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,695만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "505만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163626/byeonguk/20260514103650448_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163626/byeonguk/20260514103650540_5.PDF"
+      ],
+      "addr": "경상남도 하동군 금성면 산업로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163626/hakruk/20260507173452011_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163626/gyungruk/20260514103650820_8.PDF"
+      ]
+    }
+  ]
+}

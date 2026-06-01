@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "공주시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155229",
+      "name": "권흥길",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4402/Hb100155229/gicho/thumbnail.100155229.JPG?ver=1993379",
+      "birth": "19650202",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "공주고등학교 졸업"
+      ],
+      "career": [
+        "(전)국회의원 박수현의원 보좌관",
+        "(현)공주시 상가번영회 대외협력위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5,355만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "396만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100155229/junkwa/20260220200156343_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100155229/byeonguk/20260515160639703_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100155229/byeonguk/20260515160639784_4.PDF"
+      ],
+      "addr": "충청남도 공주시 우체국길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100155229/hakruk/20260220200156501_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100155229/gyungruk/20260515160640114_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160513",
+      "name": "박기영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4402/Hb100160513/gicho/thumbnail.100160513.JPG?ver=2025329",
+      "birth": "19570607",
+      "gender": "남",
+      "age": 68,
+      "job": "충청남도의회의원",
+      "edu": [
+        "공주대학교 경영행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)제8대 공주시의회 후반기 부의장",
+        "(현)충청남도의회 행정문화위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "30억 296만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4억 7,101만원",
+        "체납": "28만원",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100160513/junkwa/20260325114712876_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100160513/byeonguk/20260514163805702_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100160513/byeonguk/20260514163805803_9.PDF"
+      ],
+      "addr": "충청남도 공주시 웅진로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100160513/hakruk/20260325114712999_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100160513/gyungruk/20260514163806213_13.PDF"
+      ]
+    }
+  ]
+}

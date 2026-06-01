@@ -1,0 +1,44 @@
+{
+  "electionType": "시·도의원",
+  "district": "여수시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159203",
+      "name": "이석주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100159203/gicho/thumbnail.100159203.JPG?ver=2016149",
+      "birth": "19850225",
+      "gender": "남",
+      "age": 41,
+      "job": "여수시의회의원",
+      "edu": [
+        "전남대학교 산학협력대학원 융합창업학과 졸업(창업학석사)"
+      ],
+      "career": [
+        "(현)제8대 여수시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,698만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 57만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100159203/byeonguk/20260514224559386_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100159203/byeonguk/20260514224559493_9.PDF"
+      ],
+      "addr": "전라남도 여수시 예울마루로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100159203/hakruk/20260320143831312_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100159203/gyungruk/20260514231228761_1.PDF"
+      ]
+    }
+  ]
+}

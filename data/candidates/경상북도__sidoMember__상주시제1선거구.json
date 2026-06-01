@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "상주시제1선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100154956",
+      "name": "송병길",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100154956/gicho/thumbnail.100154956.JPG?ver=1994290",
+      "birth": "19550602",
+      "gender": "남",
+      "age": 71,
+      "job": "법무사",
+      "edu": [
+        "경북대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)대구지방법원사법보좌관(법원부이사관)",
+        "(현)상주문화원 부원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 7,190만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "617만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154956/byeonguk/20260514141741032_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154956/byeonguk/20260514141741123_5.PDF"
+      ],
+      "addr": "경상북도 상주시 동수4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154956/hakruk/20260220164544916_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154956/gyungruk/20260514141741490_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156794",
+      "name": "이정원",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100156794/gicho/thumbnail.100156794.JPG?ver=2127713",
+      "birth": "19860628",
+      "gender": "여",
+      "age": 39,
+      "job": "쉼표영농조합법인 대표",
+      "edu": [
+        "한양대학교 대학원 대중문화·시나리오학과 박사 졸업(문학박사)"
+      ],
+      "career": [
+        "(현)쉼표영농조합법인 대표",
+        "(현)마음치유연구소 소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 945만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "151만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 상주시 만산4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100156794/hakruk/20260504180044153_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100156794/gyungruk/20260515133539947_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100154684",
+      "name": "김태영",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100154684/gicho/thumbnail.100154684.JPG?ver=1991708",
+      "birth": "19660406",
+      "gender": "남",
+      "age": 60,
+      "job": "주)반석건설엔지니어링 대표이사",
+      "edu": [
+        "영남대학교 산업기술대학원 건설공학과 건설계획전공 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)경상북도체육회 이사",
+        "(전)상주시축구협회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 1,808만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,466만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154684/junkwa/20260507220457215_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154684/byeonguk/20260514141319330_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154684/byeonguk/20260514141319432_5.PDF"
+      ],
+      "addr": "경상북도 상주시 중동면 죽암2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154684/hakruk/20260507220457326_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100154684/gyungruk/20260514141319821_9.PDF"
+      ]
+    }
+  ]
+}

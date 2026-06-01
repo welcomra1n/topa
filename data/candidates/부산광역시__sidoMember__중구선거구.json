@@ -1,0 +1,129 @@
+{
+  "electionType": "시·도의원",
+  "district": "중구선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162393",
+      "name": "김시형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2601/Hb100162393/gicho/thumbnail.100162393.JPEG?ver=2124080",
+      "birth": "19680620",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 대학원 경영학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)중구의회 부의장",
+        "(현)더불어민주당 당대표 특별보좌역"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 4,993만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "588만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100162393/junkwa/20260415113547773_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100162393/byeonguk/20260514164132765_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100162393/byeonguk/20260514164132865_4.PDF"
+      ],
+      "addr": "부산광역시 중구 중구로75번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100162393/hakruk/20260415113547873_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100162393/gyungruk/20260514164133184_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161064",
+      "name": "강주택",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2601/Hb100161064/gicho/thumbnail.100161064.JPG?ver=2029742",
+      "birth": "19660515",
+      "gender": "남",
+      "age": 60,
+      "job": "부산광역시의원",
+      "edu": [
+        "동아대학교 대학원 정치학과 졸업(정치학박사)"
+      ],
+      "career": [
+        "(현)제9대 부산광역시의회 의원",
+        "(현)동아대학교 대학원 정치학과 원우회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 4,698만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "14억 317만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100161064/byeonguk/20260514163908214_11.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100161064/byeonguk/20260514163908295_12.PDF"
+      ],
+      "addr": "부산광역시 중구 충장대로9번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100161064/hakruk/20260330150913256_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100161064/gyungruk/20260514163908644_16.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163508",
+      "name": "오경석",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2601/Hb100163508/gicho/thumbnail.100163508.JPG?ver=2102488",
+      "birth": "19650412",
+      "gender": "남",
+      "age": 61,
+      "job": "중구영도구공공정책연구소 소장",
+      "edu": [
+        "부산대학교 경제통상대학원 졸업(글로벌정책학 석사)"
+      ],
+      "career": [
+        "(현)1016부마항쟁연구소 자문위원",
+        "(전)개혁신당 부산광역시당위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "13억 4,663만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "365만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100163508/junkwa/20260506144038870_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100163508/byeonguk/20260514125936510_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100163508/byeonguk/20260514125936538_4.PDF"
+      ],
+      "addr": "부산광역시 중구 망양로319번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100163508/hakruk/20260506144038911_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100163508/gyungruk/20260514125936908_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "북구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154409",
+      "name": "박원진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100154409/gicho/thumbnail.100154409.JPEG?ver=1992908",
+      "birth": "19860903",
+      "gender": "여",
+      "age": 39,
+      "job": "정당인(더불어민주당 부산시당 부대변인)",
+      "edu": [
+        "인제대학교 가족소비자학사"
+      ],
+      "career": [
+        "(전) 구포청년센터 감동 센터장",
+        "(현) 노후계획도시 정비 선도지구 14구역(수정강변타운) 추진위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 580만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,325만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 북구 학사로17번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100154409/hakruk/20260220165916598_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100154409/gyungruk/20260514120041909_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163562",
+      "name": "이주연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100163562/gicho/thumbnail.100163562.JPEG?ver=2102707",
+      "birth": "19970617",
+      "gender": "여",
+      "age": 28,
+      "job": "회사원",
+      "edu": [
+        "경성대학교 기계메카트로닉스공학부 졸업"
+      ],
+      "career": [
+        "(전)경성대학교 총학생회 간부",
+        "(전)경성대학교 기계메카트로닉스공학부 부과대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 7,305만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,509만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 북구 화명신도시로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100163562/hakruk/20260506182728586_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100163562/gyungruk/20260514131657452_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163252",
+      "name": "조복남",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100163252/gicho/thumbnail.100163252.JPG?ver=2098947",
+      "birth": "19790421",
+      "gender": "여",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "신라대학교 사회복지대학원 사회복지학과 석사과정 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 북구(을) 당원협의회 복지정책위원장",
+        "(전)하늘샘교회 유치부 부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,855만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "225만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 북구 금곡대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100163252/hakruk/20260430154357557_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100163252/gyungruk/20260516174606473_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162551",
+      "name": "박기훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100162551/gicho/thumbnail.100162551.JPG?ver=2057396",
+      "birth": "19740507",
+      "gender": "남",
+      "age": 52,
+      "job": "주식회사 포넥 이사",
+      "edu": [
+        "동아대학교 대학원 나노공학과 졸업 (공학석사)"
+      ],
+      "career": [
+        "(전)화명롯데캐슬카이저 입주자대표회의 감사",
+        "(전)화정초등학교 학부모회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 8,060만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "587만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100162551/byeonguk/20260514171411261_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100162551/byeonguk/20260514171411371_5.PDF"
+      ],
+      "addr": "부산광역시 북구 금곡대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100162551/hakruk/20260417165952174_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100162551/gyungruk/20260514171411709_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165739",
+      "name": "백순택",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100165739/gicho/thumbnail.100165739.JPG?ver=2127631",
+      "birth": "19590608",
+      "gender": "남",
+      "age": 66,
+      "job": "화명넷공인중개사사무소 대표",
+      "edu": [
+        "울산대학교 전자계산학과 졸업"
+      ],
+      "career": [
+        "(전)부산전문대학(현 부산과학기술대학교) 겸임교수",
+        "(현)포도원 파크골프선교회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 6,120만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,771만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100165739/junkwa/20260515163102218_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100165739/byeonguk/20260515160021183_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100165739/byeonguk/20260515160021259_4.PDF"
+      ],
+      "addr": "부산광역시 북구 만덕1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100165739/hakruk/20260515163102318_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100165739/gyungruk/20260515160021648_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100157244",
+      "name": "정기수",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100157244/gicho/thumbnail.100157244.JPG?ver=2005725",
+      "birth": "19560530",
+      "gender": "남",
+      "age": 70,
+      "job": "부산시 북구 의회 의장",
+      "edu": [
+        "동의대학교 국가안전정책대학원 정책학석사"
+      ],
+      "career": [
+        "(현) 제 9대 북구의회 의장",
+        "(전) 북구 자유총연맹 동분회장협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 8,248만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,343만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100157244/byeonguk/20260514172540178_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100157244/byeonguk/20260514172540213_6.PDF"
+      ],
+      "addr": "부산광역시 북구 화명신도시로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100157244/hakruk/20260305161207993_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100157244/gyungruk/20260514172540602_10.PDF"
+      ]
+    }
+  ]
+}

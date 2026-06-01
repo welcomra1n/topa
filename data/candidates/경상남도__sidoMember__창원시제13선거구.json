@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제13선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154296",
+      "name": "박태준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4824/Hb100154296/gicho/thumbnail.100154296.JPG?ver=2114344",
+      "birth": "19711230",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "창신전문대학 세무회계학과 졸업"
+      ],
+      "career": [
+        "(전)SC제일은행 창원 지점장",
+        "(현)더불어민주당 마산회원구 소상공인 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 653만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,077만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154296/byeonguk/20260514133619497_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154296/byeonguk/20260514133619557_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산회원구 양덕로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154296/hakruk/20260220174217419_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154296/gyungruk/20260514162615686_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159005",
+      "name": "박승엽",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4824/Hb100159005/gicho/thumbnail.100159005.JPG?ver=2015548",
+      "birth": "19840512",
+      "gender": "남",
+      "age": 42,
+      "job": "제4대 창원시의원",
+      "edu": [
+        "베이징대학교 경영학 석사 졸업(2015.09 ~ 2018.01)"
+      ],
+      "career": [
+        "(현)제4대 창원시의원",
+        "(현)국민의힘 전국청년지방의원협의회 경상남도 기초의원 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 4,261만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "793만원",
+        "체납": "77만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100159005/byeonguk/20260514170311747_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100159005/byeonguk/20260514170311837_6.PDF"
+      ],
+      "addr": "경상남도 창원시 마산회원구 양덕서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100159005/hakruk/20260319180459952_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100159005/gyungruk/20260514170312228_11.PDF"
+      ]
+    }
+  ]
+}

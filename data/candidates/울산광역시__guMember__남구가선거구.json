@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156156",
+      "name": "강지윤",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100156156/gicho/thumbnail.100156156.JPEG?ver=2000102",
+      "birth": "19890622",
+      "gender": "여",
+      "age": 36,
+      "job": "정당인",
+      "edu": [
+        "울산과학대학 공간디자인학부 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 울산시당 여성위원회 사무국장",
+        "(전)더불어민주당 남구갑지역위원회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 5,473만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "108만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100156156/junkwa/20260225154703585_1.PDF"
+      ],
+      "addr": "울산광역시 남구 봉월로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100156156/hakruk/20260225154703696_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100156156/gyungruk/20260513092522674_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160928",
+      "name": "안정원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100160928/gicho/thumbnail.100160928.JPG?ver=2028696",
+      "birth": "19820713",
+      "gender": "남",
+      "age": 43,
+      "job": "자영업",
+      "edu": [
+        "명지대학교 체육학부 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 울산시당 청년위원장",
+        "(전)울산청년회의소 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 369만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,552만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100160928/byeonguk/20260513093805985_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100160928/byeonguk/20260513093806067_6.PDF"
+      ],
+      "addr": "울산광역시 남구 거마로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100160928/hakruk/20260327154114460_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100160928/gyungruk/20260513093806405_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161612",
+      "name": "김언지",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100161612/gicho/thumbnail.100161612.JPG?ver=2035749",
+      "birth": "19850219",
+      "gender": "여",
+      "age": 41,
+      "job": "프리랜서 방송인(리포터)",
+      "edu": [
+        "마산여자고등학교 졸업"
+      ],
+      "career": [
+        "(전)신정5동체육회 부회장",
+        "(전)울산광역시체육회 생활체육위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,274만원",
+        "체납": "1,027만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 남구 팔등로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161612/hakruk/20260403152304043_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161612/gyungruk/20260513093256694_8.PDF"
+      ]
+    }
+  ]
+}

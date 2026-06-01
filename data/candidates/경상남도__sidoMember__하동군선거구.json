@@ -1,0 +1,126 @@
+{
+  "electionType": "시·도의원",
+  "district": "하동군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159956",
+      "name": "정영섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100159956/gicho/thumbnail.100159956.JPG?ver=2020223",
+      "birth": "19591224",
+      "gender": "남",
+      "age": 66,
+      "job": "하동군의회의원",
+      "edu": [
+        "경상국립대학교 대학원 문화콘텐츠학과 졸업(문학석사)"
+      ],
+      "career": [
+        "(현)하동군의회 부의장",
+        "(현)더불어민주당 중앙당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 976만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "102만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159956/junkwa/20260323131343198_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159956/byeonguk/20260514094554029_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159956/byeonguk/20260514094554126_5.PDF"
+      ],
+      "addr": "경상남도 하동군 화개면 원탑1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159956/hakruk/20260323131343317_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159956/gyungruk/20260514094554597_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160688",
+      "name": "김구연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100160688/gicho/thumbnail.100160688.JPG?ver=2027420",
+      "birth": "19870114",
+      "gender": "남",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "경상대학교 지역환경기반공학과 졸업"
+      ],
+      "career": [
+        "(현)경상남도의회 의원",
+        "(현)국민의힘 경남도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 4,051만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,611만원",
+        "체납": "778만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100160688/byeonguk/20260514103038515_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100160688/byeonguk/20260514103038610_7.PDF"
+      ],
+      "addr": "경상남도 하동군 하동읍 군청로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100160688/hakruk/20260326111243467_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100160688/gyungruk/20260514103039005_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163556",
+      "name": "박희성",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100163556/gicho/thumbnail.100163556.JPG?ver=2102630",
+      "birth": "19690106",
+      "gender": "남",
+      "age": 57,
+      "job": "하동군의원",
+      "edu": [
+        "경남과학기술대학교 산업복지대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)전국 기독 청장년 연합회장",
+        "(전)9대 하동군의회 윤리특별 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1,638만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "164만원",
+        "체납": "14만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163556/byeonguk/20260514175154307_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163556/byeonguk/20260514175154397_5.PDF"
+      ],
+      "addr": "경상남도 하동군 진교면 구고속도로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163556/hakruk/20260506174128581_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100163556/gyungruk/20260514175154738_9.PDF"
+      ]
+    }
+  ]
+}

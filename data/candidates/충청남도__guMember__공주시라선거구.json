@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "공주시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155505",
+      "name": "김권한",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19690521",
+      "gender": "남",
+      "age": 57,
+      "job": "공주시의회의원",
+      "edu": [
+        "한남대학교 철학과 졸업"
+      ],
+      "career": [
+        "(현)공주시의회의원",
+        "(현)더불어민주당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 성산4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100155505/hakruk/20260223171229724_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100155505/gyungruk/20260514162253593_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155008",
+      "name": "이상표",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19650201",
+      "gender": "남",
+      "age": 61,
+      "job": "공주시의회의원",
+      "edu": [
+        "국립공주대학교 국가사회안전대학원 석사과정(4학기) 재학중(사회복지학 전공)"
+      ],
+      "career": [
+        "(전)더불어민주당 중앙당 정책위원회 부의장",
+        "(현)공주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 중동골길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100155008/hakruk/20260220201132901_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100155008/gyungruk/20260514165719662_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157211",
+      "name": "이용성",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19890208",
+      "gender": "남",
+      "age": 37,
+      "job": "공주시의회의원",
+      "edu": [
+        "공주영명고등학교 졸업"
+      ],
+      "career": [
+        "(현)공주시의회 9대 의회 후반기 부의장",
+        "(현)공주시시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 우금티로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100157211/hakruk/20260305164704780_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100157211/gyungruk/20260514175043722_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156582",
+      "name": "권경운",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19661130",
+      "gender": "여",
+      "age": 59,
+      "job": "공주시의회의원",
+      "edu": [
+        "청주대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)공주시의회의원",
+        "(현)공주시의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 우금티로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100156582/hakruk/20260227141300330_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100156582/gyungruk/20260514180447186_9.PDF"
+      ]
+    }
+  ]
+}

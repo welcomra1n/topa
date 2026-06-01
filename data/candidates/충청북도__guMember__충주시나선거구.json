@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "충주시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156516",
+      "name": "이두원",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19920316",
+      "gender": "남",
+      "age": 34,
+      "job": "충주시의회의원",
+      "edu": [
+        "국립한경대학교 식물생명환경과학과 졸업"
+      ],
+      "career": [
+        "(현)충주시의회의원",
+        "(현)충주시의회 복지환경위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 대소원면 첨단산업2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100156516/hakruk/20260303133316159_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100156516/gyungruk/20260512201340027_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157906",
+      "name": "최지원",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19620726",
+      "gender": "남",
+      "age": 63,
+      "job": "충주시의회의원",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)제9대 충주시의회의원",
+        "(전)국민의힘 충주시지역협의회 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 수안보면 동진이2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100157906/hakruk/20260513095935202_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100157906/gyungruk/20260512193458677_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165008",
+      "name": "박배균",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19680113",
+      "gender": "남",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "목원대학교 물리학과 졸업"
+      ],
+      "career": [
+        "(전)충주시 주덕읍 이장협의회 사무국장",
+        "(전)충주시 주덕읍 신양1리 이장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 주덕읍 장터뒷길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100165008/hakruk/20260514171645583_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100165008/gyungruk/20260514171645690_9.PDF"
+      ]
+    }
+  ]
+}

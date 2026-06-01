@@ -1,0 +1,203 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "창원시파선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154299",
+      "name": "박영주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4824/Hb100154299/gicho/thumbnail.100154299.JPG?ver=1990683",
+      "birth": "19800207",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "국립창원대학교 행정대학원 고용노동학석사"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)민주평화통일자문회의 상임위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 7,708만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,767만원",
+        "체납": "76만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 마산회원구 봉양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154299/hakruk/20260220174346206_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154299/gyungruk/20260514164006959_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156504",
+      "name": "문순규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4824/Hb100156504/gicho/thumbnail.100156504.JPG?ver=2001627",
+      "birth": "19721224",
+      "gender": "남",
+      "age": 53,
+      "job": "창원특례시의원",
+      "edu": [
+        "경상대학교 공과대학 화학공학과 졸업"
+      ],
+      "career": [
+        "(현)창원특례시의원",
+        "(전)창원특례시의회 부의장(제4대 전반기)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 6,174만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "293만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100156504/junkwa/20260227170241514_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100156504/byeonguk/20260513194433010_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100156504/byeonguk/20260513194433105_6.PDF"
+      ],
+      "addr": "경상남도 창원시 마산회원구 양덕서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100156504/hakruk/20260227170241701_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100156504/gyungruk/20260514163934818_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154301",
+      "name": "박찬열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4824/Hb100154301/gicho/thumbnail.100154301.JPG?ver=1990728",
+      "birth": "19670303",
+      "gender": "남",
+      "age": 59,
+      "job": "자영업",
+      "edu": [
+        "경북산업대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)창신중·고등학교 총동문회 사무총장(창신고 졸업)",
+        "(현)국민의힘 마산회원구 당원협의회 합성2동 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,401만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,233만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154301/byeonguk/20260513195933605_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154301/byeonguk/20260513195933705_6.PDF"
+      ],
+      "addr": "경상남도 창원시 마산회원구 구암남21길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154301/hakruk/20260220174759678_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154301/gyungruk/20260514163743152_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154302",
+      "name": "김정한",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4824/Hb100154302/gicho/thumbnail.100154302.JPG?ver=1990684",
+      "birth": "19810627",
+      "gender": "남",
+      "age": 44,
+      "job": "LG베스트샵 창원양덕점 대표",
+      "edu": [
+        "경남대학교 대학원 경영학 박사"
+      ],
+      "career": [
+        "(전)창원시 주민자치협의회 회장",
+        "(현)경남대학교 미래라이프대학 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 3,177만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,381만원",
+        "체납": "37만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154302/junkwa/20260220174550520_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154302/byeonguk/20260513193542700_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154302/byeonguk/20260513193542802_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산회원구 양덕동2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154302/hakruk/20260220174550680_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154302/gyungruk/20260514163854073_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164659",
+      "name": "최원석",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4824/Hb100164659/gicho/thumbnail.100164659.JPG?ver=2114381",
+      "birth": "19741220",
+      "gender": "남",
+      "age": 51,
+      "job": "교육공무직",
+      "edu": [
+        "창원기능대학 환경화학과 졸업"
+      ],
+      "career": [
+        "(현)진보당 정혜경국회의원 주민보좌관",
+        "(전)제일 숯불갈비 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,745만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "514만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100164659/byeonguk/20260514140710113_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100164659/byeonguk/20260514140710214_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산회원구 합성북16길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100164659/hakruk/20260514140710842_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100164659/gyungruk/20260514164047741_1.PDF"
+      ]
+    }
+  ]
+}

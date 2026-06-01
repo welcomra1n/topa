@@ -1,0 +1,190 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156659",
+      "name": "안은미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2601/Hb100156659/gicho/thumbnail.100156659.JPG?ver=2106629",
+      "birth": "19760127",
+      "gender": "여",
+      "age": 50,
+      "job": "(주)자이언트스타익스프레스 부장",
+      "edu": [
+        "동주대학 무역사무자동화과 졸업"
+      ],
+      "career": [
+        "(전)제8회 지선 더불어민주당 중구의원 비례대표 후보",
+        "(현)민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 70만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,021만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 중구 동광길93번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100156659/hakruk/20260227164537991_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100156659/gyungruk/20260514100032841_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100156659/gyungruk/20260514100032942_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162167",
+      "name": "강인규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2601/Hb100162167/gicho/thumbnail.100162167.JPG?ver=2043022",
+      "birth": "19600613",
+      "gender": "남",
+      "age": 65,
+      "job": "중구의회의원",
+      "edu": [
+        "한국방송통신대학교 행정학과졸업"
+      ],
+      "career": [
+        "(전)중구의회의장",
+        "(현)더불어민주당 당대표 특보단(특별보좌역)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,254만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,864만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100162167/byeonguk/20260514112340755_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100162167/byeonguk/20260514112340854_6.PDF"
+      ],
+      "addr": "부산광역시 중구 법수길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100162167/hakruk/20260410160447520_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100162167/gyungruk/20260514112341235_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162554",
+      "name": "한지원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2601/Hb100162554/gicho/thumbnail.100162554.JPG?ver=2057326",
+      "birth": "19790306",
+      "gender": "여",
+      "age": 47,
+      "job": "부산 중구의회 의원",
+      "edu": [
+        "동아대학교 대학원 정치학과 박사과정 휴학중"
+      ],
+      "career": [
+        "(현)부산 중구의회 후반기 운영자치위원장",
+        "(현)최샘내과의원 행정부원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 2,635만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4억 6,335만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 중구 백산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100162554/hakruk/20260417163830461_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100162554/gyungruk/20260513175121278_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161931",
+      "name": "이인구",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2601/Hb100161931/gicho/thumbnail.100161931.JPG?ver=2125993",
+      "birth": "19570703",
+      "gender": "남",
+      "age": 68,
+      "job": "구의원",
+      "edu": [
+        "경남공업전문대학(현 경남정보대학교) 졸업"
+      ],
+      "career": [
+        "(전)중구새마을지회장",
+        "(현)중구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "142억 9,975만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7억 7,577만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100161931/byeonguk/20260514164819014_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100161931/byeonguk/20260514164819073_7.PDF"
+      ],
+      "addr": "부산광역시 중구 흑교로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100161931/hakruk/20260407171048080_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100161931/gyungruk/20260514164819434_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162044",
+      "name": "강주희",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2601/Hb100162044/gicho/thumbnail.100162044.JPG?ver=2040840",
+      "birth": "19680829",
+      "gender": "여",
+      "age": 57,
+      "job": "구의원",
+      "edu": [
+        "백석대학교 상담대학원 졸업(상담학 석사)"
+      ],
+      "career": [
+        "(전)제9대 부산광역시 중구의회 전반기 운영자치위원장",
+        "(현)제9대 부산광역시 중구의회 후반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 196만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "38만원",
+        "체납": "248만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 중구 보수대로144번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100162044/hakruk/20260504174109715_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100162044/gyungruk/20260515120147448_7.PDF"
+      ]
+    }
+  ]
+}

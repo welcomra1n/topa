@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "해운대구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157171",
+      "name": "공기순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100157171/gicho/thumbnail.100157171.JPG?ver=2005361",
+      "birth": "19640717",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 행정대학원 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 해운대구(을) 여성위원장",
+        "(현)민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,038만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,047만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 해운대구 재반로256번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100157171/hakruk/20260312151454551_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100157171/gyungruk/20260513174230513_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161177",
+      "name": "장성철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100161177/gicho/thumbnail.100161177.JPG?ver=2030630",
+      "birth": "19570420",
+      "gender": "남",
+      "age": 69,
+      "job": "해운대구의회의원(의장)",
+      "edu": [
+        "영산대학교 법률학과 졸업"
+      ],
+      "career": [
+        "(전)반여2·3동 발전협의회 초대회장",
+        "(현)해운대구의회 제9대후반기의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 4,581만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,821만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100161177/byeonguk/20260514104930088_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100161177/byeonguk/20260514104930167_5.PDF"
+      ],
+      "addr": "부산광역시 해운대구 재반로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100161177/hakruk/20260331102806545_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100161177/gyungruk/20260514104930552_9.PDF"
+      ]
+    }
+  ]
+}

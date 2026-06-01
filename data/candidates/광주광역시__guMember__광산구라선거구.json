@@ -1,0 +1,129 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "광산구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163224",
+      "name": "윤영일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2905/Hb100163224/gicho/thumbnail.100163224.JPG?ver=2098617",
+      "birth": "19780107",
+      "gender": "남",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 농업생명과학대학 산림자원조경학부 임학전공 졸업"
+      ],
+      "career": [
+        "(현)광주광역시 광산구의회 의원",
+        "(전)국회의원 민형배 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 5,863만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "197만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100163224/junkwa/20260430125257401_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100163224/byeonguk/20260514134742047_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100163224/byeonguk/20260514134742136_5.PDF"
+      ],
+      "addr": "광주광역시 광산구 신창로35번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100163224/hakruk/20260430125257501_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100163224/gyungruk/20260514134742495_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162293",
+      "name": "이우형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2905/Hb100162293/gicho/thumbnail.100162293.JPG?ver=2046258",
+      "birth": "19700503",
+      "gender": "남",
+      "age": 56,
+      "job": "광산구의회의원",
+      "edu": [
+        "호남대학교 대학원 경영학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)제9대 후반기 광주광역시 광산구의회 부의장",
+        "(전)제21대 대통령선거 광산구을 공동선대본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "17억 2,990만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,568만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100162293/junkwa/20260413163143789_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100162293/byeonguk/20260513171148743_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100162293/byeonguk/20260513171148775_2.PDF"
+      ],
+      "addr": "광주광역시 광산구 신가매결길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100162293/hakruk/20260413163143886_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100162293/gyungruk/20260513171149157_6.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154987",
+      "name": "김명숙",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2905/Hb100154987/gicho/thumbnail.100154987.JPG?ver=1992452",
+      "birth": "19740822",
+      "gender": "여",
+      "age": 51,
+      "job": "광산구의원",
+      "edu": [
+        "조선대학교 인문과학대학 국어국문학과 졸업"
+      ],
+      "career": [
+        "(전)수문초등학교 운영위원장",
+        "(현)제9대 광산구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 1,011만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "40만원",
+        "체납": "49만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100154987/junkwa/20260220152109106_1.PDF"
+      ],
+      "addr": "광주광역시 광산구 왕버들로252번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100154987/hakruk/20260220152109312_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100154987/gyungruk/20260514112908017_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100154987/gyungruk/20260514112908108_10.PDF"
+      ]
+    }
+  ]
+}

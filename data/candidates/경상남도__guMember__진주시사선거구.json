@@ -1,0 +1,129 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "진주시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155278",
+      "name": "박재홍",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100155278/gicho/thumbnail.100155278.JPG?ver=1993651",
+      "birth": "19921230",
+      "gender": "남",
+      "age": 33,
+      "job": "농업회사법인 네오팜 주식회사 선임연구원",
+      "edu": [
+        "경상국립대학교 대학원 박사과정 산업경영학과 수료"
+      ],
+      "career": [
+        "(전)추미애 국회의원실 청년인턴",
+        "(현)더불어민주당 진주시을 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,345만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100155278/byeonguk/20260514001433254_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100155278/byeonguk/20260514001433367_5.PDF"
+      ],
+      "addr": "경상남도 진주시 솔밭로131번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100155278/hakruk/20260220174749830_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100155278/gyungruk/20260514001433780_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157654",
+      "name": "이태진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100157654/gicho/thumbnail.100157654.JPG?ver=2008175",
+      "birth": "19820104",
+      "gender": "남",
+      "age": 44,
+      "job": "자영업",
+      "edu": [
+        "진주국제대학교 가정복지과 졸업(전문학사)"
+      ],
+      "career": [
+        "(전)진주청년회의소 회장",
+        "(현)국민의힘 진주시을 청년위원회 위원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "6억 7,217만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,582만원",
+        "체납": "91만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157654/junkwa/20260309173048263_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157654/byeonguk/20260514001553805_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157654/byeonguk/20260514001553912_5.PDF"
+      ],
+      "addr": "경상남도 진주시 초장로14번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157654/hakruk/20260309173048496_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157654/gyungruk/20260514001554355_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160590",
+      "name": "전병웅",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100160590/gicho/thumbnail.100160590.JPG?ver=2118664",
+      "birth": "19690314",
+      "gender": "남",
+      "age": 57,
+      "job": "자영업",
+      "edu": [
+        "진주상업고등학교(현 경남정보고등학교) 졸업 "
+      ],
+      "career": [
+        "(전)진주시새마을 협의회 부회장",
+        "(현)진주시 읍면동지역사회보장협의체 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "10억 14만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,159만원",
+        "체납": "12만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100160590/junkwa/20260325162547100_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100160590/byeonguk/20260514001658735_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100160590/byeonguk/20260514001658838_5.PDF"
+      ],
+      "addr": "경상남도 진주시 선학산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100160590/hakruk/20260325162547216_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100160590/gyungruk/20260516163558898_1.PDF"
+      ]
+    }
+  ]
+}

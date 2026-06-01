@@ -1,0 +1,234 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "울진군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159690",
+      "name": "김복자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4724/Hb100159690/gicho/thumbnail.100159690.JPG?ver=2017757",
+      "birth": "19690820",
+      "gender": "여",
+      "age": 56,
+      "job": "농업인",
+      "edu": [
+        "영남사이버대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 농어민위원회 부위원장",
+        "(현)농어촌기본소득 울진본부 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,549만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "70만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 울진군 온정면 백암온천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100159690/hakruk/20260322143220317_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100159690/gyungruk/20260515103337227_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159485",
+      "name": "김복남",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4724/Hb100159485/gicho/thumbnail.100159485.JPG?ver=2017000",
+      "birth": "19740112",
+      "gender": "여",
+      "age": 52,
+      "job": "울진군의회의원",
+      "edu": [
+        "국제문화대학원대학교 영재사회교육전공 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)김복남직업전문학교장",
+        "(전)바르게살기운동협의회 울진군협의회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,197만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,982만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 울진군 매화면 매화매실1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100159485/hakruk/20260322112956358_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100159485/gyungruk/20260515104335914_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161914",
+      "name": "황현철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4724/Hb100161914/gicho/thumbnail.100161914.JPG?ver=2038931",
+      "birth": "19820914",
+      "gender": "남",
+      "age": 43,
+      "job": "울진군의회의원",
+      "edu": [
+        "경북대학교 사회정책대학원 정치리더십전공 석사과정 1학기 재학중"
+      ],
+      "career": [
+        "(현)울진군의회의원",
+        "(현)울진군의료원 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "16억 1,540만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,370만원",
+        "체납": "1,018만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100161914/junkwa/20260407171004217_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100161914/byeonguk/20260515130316739_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100161914/byeonguk/20260515130316849_6.PDF"
+      ],
+      "addr": "경상북도 울진군 후포면 삼율2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100161914/hakruk/20260407165438709_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100161914/gyungruk/20260515130317248_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159388",
+      "name": "정안일",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4724/Hb100159388/gicho/thumbnail.100159388.JPG?ver=2016731",
+      "birth": "19710417",
+      "gender": "남",
+      "age": 55,
+      "job": "자영업",
+      "edu": [
+        "경희사이버대학교 외식농수산경영학과 졸업"
+      ],
+      "career": [
+        "(전)울진군청년연합회 회장",
+        "(현)울진시니어클럽 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 73만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,515만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100159388/byeonguk/20260515105023909_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100159388/byeonguk/20260515105023974_5.PDF"
+      ],
+      "addr": "경상북도 울진군 평해읍 박실길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100159388/hakruk/20260320182008441_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100159388/gyungruk/20260515105024258_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100160905",
+      "name": "안순자",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4724/Hb100160905/gicho/thumbnail.100160905.JPG?ver=2035485",
+      "birth": "19560808",
+      "gender": "여",
+      "age": 69,
+      "job": "울진군의회의원",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(전)제6,7대 울진군의회의원",
+        "(전)울진군새마을부녀회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 610만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "968만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 울진군 온정면 백암온천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100160905/hakruk/20260403172507452_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100160905/gyungruk/20260515104730928_9.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100163275",
+      "name": "김정희",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4724/Hb100163275/gicho/thumbnail.100163275.JPG?ver=2102092",
+      "birth": "19650413",
+      "gender": "남",
+      "age": 61,
+      "job": "울진군의회의원",
+      "edu": [
+        "위덕대학교 일반대학원 졸업(체육학석사)"
+      ],
+      "career": [
+        "(전)후포JCI회장",
+        "(현)제9대 후반기 울진군의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "10건",
+        "재산": "1억 7,483만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "959만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100163275/junkwa/20260504145146797_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100163275/byeonguk/20260515161605762_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100163275/byeonguk/20260515161605820_6.PDF"
+      ],
+      "addr": "경상북도 울진군 후포면 후포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100163275/hakruk/20260504145146910_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100163275/gyungruk/20260515161606177_10.PDF"
+      ]
+    }
+  ]
+}

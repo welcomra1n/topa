@@ -1,0 +1,330 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김천시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162643",
+      "name": "임동규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100162643/gicho/thumbnail.100162643.JPG?ver=2125131",
+      "birth": "19720127",
+      "gender": "남",
+      "age": 54,
+      "job": "김천시의회의원",
+      "edu": [
+        "상주산업대학교 산업경제학과 3학년 제적(현 경북대학교 상주캠퍼스)"
+      ],
+      "career": [
+        "(현)김천시의회의원",
+        "(현)해오름농산대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "26만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162643/byeonguk/20260513131151390_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162643/byeonguk/20260513131151473_7.PDF"
+      ],
+      "addr": "경상북도 김천시 용전3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162643/hakruk/20260420170528239_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162643/gyungruk/20260513131151662_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156087",
+      "name": "이순식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100156087/gicho/thumbnail.100156087.JPG?ver=1999697",
+      "birth": "19681115",
+      "gender": "남",
+      "age": 57,
+      "job": "자영업(농소오토카전문정비)",
+      "edu": [
+        "영진전문대학 (현 영진전문대학교) 공장자동화과 졸업"
+      ],
+      "career": [
+        "(전) 새누리당 18대 대통령선거 김천시 농수축산 위원장",
+        "(현) 참여자치 김천 시민연대 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 3,621만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,203만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100156087/byeonguk/20260511153121211_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100156087/byeonguk/20260511153121326_5.PDF"
+      ],
+      "addr": "경상북도 김천시 농소면 연명1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100156087/hakruk/20260225101330678_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100156087/gyungruk/20260511153121768_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161915",
+      "name": "오세길",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100161915/gicho/thumbnail.100161915.JPG?ver=2038932",
+      "birth": "19580615",
+      "gender": "남",
+      "age": 67,
+      "job": "자영업",
+      "edu": [
+        "단국대학교 교육대학원 교육학과 교육행정 중퇴(1981.3.10~1985.3.30)"
+      ],
+      "career": [
+        "(전)제9대 김천시의회 부의장",
+        "(현)한우명가 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "17억 6,726만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,829만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161915/junkwa/20260407161600365_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161915/byeonguk/20260511151950118_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161915/byeonguk/20260511151950240_7.PDF"
+      ],
+      "addr": "경상북도 김천시 감문면 보광길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161915/hakruk/20260407161600486_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161915/gyungruk/20260511151950701_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161751",
+      "name": "윤영수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100161751/gicho/thumbnail.100161751.JPG?ver=2037537",
+      "birth": "19730327",
+      "gender": "남",
+      "age": 53,
+      "job": "김천시의회의원",
+      "edu": [
+        "상주대학교 인문사회과학대학 행정학과 졸업"
+      ],
+      "career": [
+        "(전)아포자율방범대장",
+        "(현)김천시의회 윤리특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 7,680만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,545만원",
+        "체납": "1,340만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161751/junkwa/20260406180644754_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161751/byeonguk/20260511162139171_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161751/byeonguk/20260511162139291_5.PDF"
+      ],
+      "addr": "경상북도 김천시 아포읍 국사4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161751/hakruk/20260406180644817_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161751/gyungruk/20260511162139657_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155081",
+      "name": "이권중",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100155081/gicho/thumbnail.100155081.JPG?ver=2120069",
+      "birth": "19620603",
+      "gender": "남",
+      "age": 64,
+      "job": "농업인",
+      "edu": [
+        "원광대학교 농과대학 원예학과 졸업"
+      ],
+      "career": [
+        "(전)김천시 공무원 근무",
+        "(전)새김천 농협 비 상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 8,745만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,445만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100155081/byeonguk/20260512150911862_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100155081/byeonguk/20260512150911969_6.PDF"
+      ],
+      "addr": "경상북도 김천시 어모면 은림로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100155081/hakruk/20260506175000074_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100155081/gyungruk/20260512150912319_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100162260",
+      "name": "진기상",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100162260/gicho/thumbnail.100162260.JPG?ver=2120078",
+      "birth": "19530323",
+      "gender": "남",
+      "age": 73,
+      "job": "김천시의회의원",
+      "edu": [
+        "영남대학교 행정대학원 자치행정학과 지방자치전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)김천시의회의원",
+        "(전)김천시 자치행정국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 1,344만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 3,528만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162260/byeonguk/20260511144001039_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162260/byeonguk/20260511144001158_5.PDF"
+      ],
+      "addr": "경상북도 김천시 어모면 어모로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162260/hakruk/20260420174738334_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162260/gyungruk/20260511144001609_9.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100154921",
+      "name": "신형철",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100154921/gicho/thumbnail.100154921.JPG?ver=2120109",
+      "birth": "19641002",
+      "gender": "남",
+      "age": 61,
+      "job": "농업",
+      "edu": [
+        "김천중앙고등학교 졸업"
+      ],
+      "career": [
+        "(전)감문농업협동조합장",
+        "(전)김천시 농업 경영인 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 848만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 3,115만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100154921/junkwa/20260417145554215_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100154921/byeonguk/20260511142756060_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100154921/byeonguk/20260511142756175_4.PDF"
+      ],
+      "addr": "경상북도 김천시 감문면 삼성1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100154921/hakruk/20260417145554265_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100154921/gyungruk/20260511142756458_7.PDF"
+      ]
+    },
+    {
+      "num": 8,
+      "cnddtId": "100157555",
+      "name": "조동민",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100157555/gicho/thumbnail.100157555.JPG?ver=2007741",
+      "birth": "19800511",
+      "gender": "남",
+      "age": 46,
+      "job": "자영업",
+      "edu": [
+        "고등학교 졸업학력 검정고시 합격"
+      ],
+      "career": [
+        "(현)아포초등학교 운영위원장",
+        "(전)아포읍 이장협의회 총무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "6억 6,424만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "479만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157555/junkwa/20260420152943364_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157555/byeonguk/20260511144210843_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157555/byeonguk/20260511144210898_5.PDF"
+      ],
+      "addr": "경상북도 김천시 아포읍 한지2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157555/hakruk/20260420152943477_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100157555/gyungruk/20260511144211328_9.PDF"
+      ]
+    }
+  ]
+}

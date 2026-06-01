@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "의성군다선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100161178",
+      "name": "김원석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100161178/gicho/thumbnail.100161178.JPG?ver=2030632",
+      "birth": "19661113",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)경북북부권문화정보센터 센터장",
+        "(현)의성군의회 통합신공항 이전지원특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,886만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "389만원",
+        "체납": "35만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100161178/byeonguk/20260515092912264_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100161178/byeonguk/20260515092912351_4.PDF"
+      ],
+      "addr": "경상북도 의성군 봉양면 도리원2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100161178/hakruk/20260331101712077_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100161178/gyungruk/20260515092912702_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161360",
+      "name": "오호열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100161360/gicho/thumbnail.100161360.JPG?ver=2032776",
+      "birth": "19670405",
+      "gender": "남",
+      "age": 59,
+      "job": "의성군의회의원",
+      "edu": [
+        "안동정보대학 토목과 졸업"
+      ],
+      "career": [
+        "(현) 대구지방검찰청 의성지청 법무부 청소년범죄 예방위원회 부회장",
+        "(현) 안평면 지역사회 보장협의체 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,419만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,149만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100161360/byeonguk/20260515094217889_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100161360/byeonguk/20260515094217963_8.PDF"
+      ],
+      "addr": "경상북도 의성군 안평면 가도길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100161360/hakruk/20260401142100011_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100161360/gyungruk/20260515094218244_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162612",
+      "name": "김동준",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100162612/gicho/thumbnail.100162612.JPG?ver=2061454",
+      "birth": "19610321",
+      "gender": "남",
+      "age": 65,
+      "job": "농업인",
+      "edu": [
+        "영남외국어대학 인테리어건축토목과 졸업"
+      ],
+      "career": [
+        "(전) 8대 의성군의회 부의장",
+        "(전) 의성마늘김동준한우 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 9,066만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 3,541만원",
+        "체납": "1,070만원",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100162612/junkwa/20260420151432571_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100162612/byeonguk/20260515093200371_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100162612/byeonguk/20260515093200478_8.PDF"
+      ],
+      "addr": "경상북도 의성군 봉양면 도리원4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100162612/hakruk/20260420151452441_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100162612/gyungruk/20260515093200842_12.PDF"
+      ]
+    }
+  ]
+}

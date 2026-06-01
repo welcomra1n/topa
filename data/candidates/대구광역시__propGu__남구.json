@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "남구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164746",
+      "name": "김은하",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2704/Hb100164746/gicho/thumbnail.100164746.JPG?ver=2114659",
+      "birth": "19760413",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "계명대학교 대학원 음악학과 졸업(음악학석사)"
+      ],
+      "career": [
+        "(전)찾아가는 문화활동 로얄오페라단 솔리스트 주연 활동",
+        "(현)롯데문화재단SCBRIGHT단원 활동"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 2,000만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,439만원",
+        "체납": "39만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 남구 안지랑로20길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100164746/hakruk/20260515095842313_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100164746/gyungruk/20260515095842373_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164827",
+      "name": "윤정혜",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2704/Hb100164827/gicho/thumbnail.100164827.JPG?ver=2116322",
+      "birth": "19680315",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "대구사이버대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)대한어머니회 대구연합회 사무국장",
+        "(현)대구 남구파크골프협회 사무장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 873만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,246만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 남구 명덕로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100164827/hakruk/20260515095435914_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100164827/gyungruk/20260515095435994_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164833",
+      "name": "심은진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2704/Hb100164833/gicho/thumbnail.100164833.JPG?ver=2115352",
+      "birth": "19650409",
+      "gender": "여",
+      "age": 61,
+      "job": "김영돈피부비뇨기과의원 실장",
+      "edu": [
+        "서울디지털대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)정보통신부 28년 10개월 근무",
+        "(전)대구시 새마을운동 직장.공장 남구협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,358만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,018만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 남구 대명로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100164833/hakruk/20260515095141081_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100164833/gyungruk/20260515095141120_9.PDF"
+      ]
+    }
+  ]
+}

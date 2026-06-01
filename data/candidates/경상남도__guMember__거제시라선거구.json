@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "거제시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155402",
+      "name": "김미영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100155402/gicho/thumbnail.100155402.JPG?ver=1994421",
+      "birth": "19760916",
+      "gender": "여",
+      "age": 49,
+      "job": "심리상담사(프리랜서)",
+      "edu": [
+        "경상국립대학교 교육대학원 석사과정 교육학과 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)경상대학교학생상담센터 객원상담사",
+        "(전)거제시장애인복지관 심리치료사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "269만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,934만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 거제시 아주2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100155402/hakruk/20260220195710039_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100155402/gyungruk/20260513233340413_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157024",
+      "name": "최양희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100157024/gicho/thumbnail.100157024.JPG?ver=2112794",
+      "birth": "19691202",
+      "gender": "여",
+      "age": 56,
+      "job": "거제시의회의원",
+      "edu": [
+        "경남대학교 행정대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)거제시의회 운영위원회 위원장",
+        "(전)노무현재단 경남지역위원회 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 4,341만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,924만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 거제시 거제대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100157024/hakruk/20260304170058815_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100157024/gyungruk/20260513232416064_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158232",
+      "name": "조대용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100158232/gicho/thumbnail.100158232.JPG?ver=2011855",
+      "birth": "19690914",
+      "gender": "남",
+      "age": 56,
+      "job": "거제시의회의원",
+      "edu": [
+        "울산대학교 일반대학원 체육학과 졸업(체육학 박사)"
+      ],
+      "career": [
+        "(현)거제시의회의원",
+        "(현)거제시의회운영위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,200만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "425만원",
+        "체납": "202만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158232/byeonguk/20260514105708712_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158232/byeonguk/20260514105708821_5.PDF"
+      ],
+      "addr": "경상남도 거제시 장평1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158232/hakruk/20260514105709203_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158232/gyungruk/20260514105709312_10.PDF"
+      ]
+    }
+  ]
+}

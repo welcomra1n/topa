@@ -1,0 +1,193 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162604",
+      "name": "정주용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3002/Hb100162604/gicho/thumbnail.100162604.JPEG?ver=2061240",
+      "birth": "19861005",
+      "gender": "남",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 화학공학교육과 졸업"
+      ],
+      "career": [
+        "(전)박용갑 국회의원 비서관",
+        "(전)논산 기민중학교 교사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 4,889만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "495만원",
+        "체납": "12만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100162604/byeonguk/20260514152613327_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100162604/byeonguk/20260514152613426_2.PDF"
+      ],
+      "addr": "대전광역시 중구 서문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100162604/hakruk/20260420140321515_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100162604/gyungruk/20260514153319935_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161631",
+      "name": "유은희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3002/Hb100161631/gicho/thumbnail.100161631.JPG?ver=2035766",
+      "birth": "19720609",
+      "gender": "여",
+      "age": 53,
+      "job": "대전중구의회의원",
+      "edu": [
+        "대전대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)중구의회의원",
+        "(현)더불어민주당 대전시당 여성위원회 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,648만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 중구 대종로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100161631/hakruk/20260403160259307_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100161631/gyungruk/20260514182135082_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162484",
+      "name": "김석환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3002/Hb100162484/gicho/thumbnail.100162484.JPG?ver=2054405",
+      "birth": "19710723",
+      "gender": "남",
+      "age": 54,
+      "job": "대전광역시 중구의회 의원",
+      "edu": [
+        "한국방송통신대학교 경영학과 재학 중"
+      ],
+      "career": [
+        "(현)제9대 대전광역시 중구의회 의원",
+        "(전)이은권국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,627만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "292만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100162484/byeonguk/20260514155302695_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100162484/byeonguk/20260514155302790_2.PDF"
+      ],
+      "addr": "대전광역시 중구 선화서로23번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100162484/hakruk/20260416155009983_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100162484/gyungruk/20260514155641110_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154588",
+      "name": "정명훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3002/Hb100154588/gicho/thumbnail.100154588.JPG?ver=1991245",
+      "birth": "19761116",
+      "gender": "남",
+      "age": 49,
+      "job": "자영업",
+      "edu": [
+        "서울보건전문대학 식품가공과 졸업 (현, 을지대학교)"
+      ],
+      "career": [
+        "(현)대전 문화예술지킴이 사회적협동조합 자문위원",
+        "(전)대전광역시 중구체육회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,345만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,123만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100154588/byeonguk/20260514162213982_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100154588/byeonguk/20260514162214048_2.PDF"
+      ],
+      "addr": "대전광역시 중구 대종로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100154588/hakruk/20260220124925149_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100154588/gyungruk/20260514162402680_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162833",
+      "name": "고영혜",
+      "party": "새미래민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3002/Hb100162833/gicho/thumbnail.100162833.JPG?ver=2073081",
+      "birth": "19550620",
+      "gender": "여",
+      "age": 70,
+      "job": "프리랜서 주민센터 및 초,중교 음악강사",
+      "edu": [
+        "평택대학교 상담대학원 졸업(상담학석사)"
+      ],
+      "career": [
+        "(전)천안시청 공무원",
+        "(현)주민센터 및 초 중교 음악강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "203만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 중구 충무로16번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100162833/hakruk/20260423154053192_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100162833/gyungruk/20260514190134905_1.PDF"
+      ]
+    }
+  ]
+}

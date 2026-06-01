@@ -1,0 +1,129 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "창원시더선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157131",
+      "name": "배명갑",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4825/Hb100157131/gicho/thumbnail.100157131.JPG?ver=2099062",
+      "birth": "19641024",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "한국방송통신대학교 미디어영상학과 졸업"
+      ],
+      "career": [
+        "(전)한국노총 공무원연맹 부위원장",
+        "(현)더불어민주당 경남도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 791만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,160만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100157131/byeonguk/20260514203916780_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100157131/byeonguk/20260514203916885_2.PDF"
+      ],
+      "addr": "경상남도 창원시 진해구 웅천로183번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100157131/hakruk/20260304174722049_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100157131/gyungruk/20260514204000522_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157374",
+      "name": "장병운",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4825/Hb100157374/gicho/thumbnail.100157374.JPEG?ver=2099063",
+      "birth": "19570105",
+      "gender": "남",
+      "age": 69,
+      "job": "개인사업자",
+      "edu": [
+        "동명대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)창원시의회 1대 시의원(후반기 위원장)",
+        "(전)창원시체육회 사업국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "6억 1,903만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 3,964만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100157374/junkwa/20260306145239082_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100157374/byeonguk/20260514202912098_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100157374/byeonguk/20260514202912170_2.PDF"
+      ],
+      "addr": "경상남도 창원시 진해구 용원남로7번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100157374/hakruk/20260306145239246_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100157374/gyungruk/20260514202938400_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165120",
+      "name": "오상문",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4825/Hb100165120/gicho/thumbnail.100165120.JPG?ver=2118208",
+      "birth": "19680615",
+      "gender": "남",
+      "age": 57,
+      "job": "개인사업자",
+      "edu": [
+        "창신대학교 부동산금융학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 경남도당 부위원장",
+        "(전)웅동2동 체육회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "2억 8,700만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "719만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100165120/junkwa/20260514170936183_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100165120/byeonguk/20260514202401319_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100165120/byeonguk/20260514202401395_2.PDF"
+      ],
+      "addr": "경상남도 창원시 진해구 신항4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100165120/hakruk/20260514170936245_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100165120/gyungruk/20260514202600126_1.PDF"
+      ]
+    }
+  ]
+}

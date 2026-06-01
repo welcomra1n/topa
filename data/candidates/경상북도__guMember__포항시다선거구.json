@@ -1,0 +1,165 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "포항시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160795",
+      "name": "전주형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100160795/gicho/thumbnail.100160795.JPG?ver=2027467",
+      "birth": "19650218",
+      "gender": "남",
+      "age": 61,
+      "job": "포항시의원",
+      "edu": [
+        "영남대학교 법과대학 공법학과 졸업"
+      ],
+      "career": [
+        "(현)포항시의회 의원",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,605만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,119만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100160795/byeonguk/20260513181159974_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100160795/byeonguk/20260513181200066_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 양학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100160795/hakruk/20260504173127656_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100160795/gyungruk/20260513181200424_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161980",
+      "name": "김현옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100161980/gicho/thumbnail.100161980.JPG?ver=2039776",
+      "birth": "19820504",
+      "gender": "남",
+      "age": 44,
+      "job": "기업인",
+      "edu": [
+        "계명대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 포항 북당협 청년부장",
+        "(현)(주)기정산업 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 9,804만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,663만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100161980/junkwa/20260515221204914_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100161980/byeonguk/20260511203253834_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100161980/byeonguk/20260511203253951_4.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 양학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100161980/hakruk/20260515221205017_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100161980/gyungruk/20260511203254357_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157997",
+      "name": "김재원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100157997/gicho/thumbnail.100157997.JPG?ver=2010569",
+      "birth": "19840306",
+      "gender": "남",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 기계공학과 졸업"
+      ],
+      "career": [
+        "(전)김정재 국회의원 보좌관",
+        "(전)경북일보 사회부 기자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,115만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,396만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100157997/byeonguk/20260513090531918_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100157997/byeonguk/20260513090531996_4.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 용흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100157997/hakruk/20260312115537673_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100157997/gyungruk/20260513090532346_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162846",
+      "name": "안준수",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100162846/gicho/thumbnail.100162846.JPG?ver=2073299",
+      "birth": "19760505",
+      "gender": "남",
+      "age": 50,
+      "job": "자영업대표",
+      "edu": [
+        "대구대학교 대학원 도시학과 박사과정 재학중"
+      ],
+      "career": [
+        "(전)양학동청년회장",
+        "(현)양학동청소년지도위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 2,262만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,463만원",
+        "체납": "1,436만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162846/byeonguk/20260513203852780_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162846/byeonguk/20260513203852891_8.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 양학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162846/hakruk/20260504173049168_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162846/gyungruk/20260513203853290_12.PDF"
+      ]
+    }
+  ]
+}

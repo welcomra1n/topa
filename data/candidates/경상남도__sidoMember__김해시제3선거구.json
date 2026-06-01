@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "김해시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154807",
+      "name": "김진기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100154807/gicho/thumbnail.100154807.JPG?ver=1991845",
+      "birth": "19611120",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "가야대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)사충신 호국기념사업회 회장",
+        "(전)제11대 경상남도의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "2억 477만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "962만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154807/junkwa/20260220143219986_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154807/byeonguk/20260514140120941_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154807/byeonguk/20260514140121031_6.PDF"
+      ],
+      "addr": "경상남도 김해시 김해대로2481번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154807/hakruk/20260220143220220_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154807/gyungruk/20260514140252696_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157929",
+      "name": "최동원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100157929/gicho/thumbnail.100157929.JPG?ver=2117393",
+      "birth": "19671118",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "인제대학교 경영대학원 경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)제12대 경상남도의회 의원",
+        "(현)경상남도의회 국민의힘 원내대표단 원내수석부대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,989만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,175만원",
+        "체납": "914만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100157929/byeonguk/20260514164026738_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100157929/byeonguk/20260514164026824_6.PDF"
+      ],
+      "addr": "경상남도 김해시 김해대로2529번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100157929/hakruk/20260311170430808_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100157929/gyungruk/20260514164027240_10.PDF"
+      ]
+    }
+  ]
+}

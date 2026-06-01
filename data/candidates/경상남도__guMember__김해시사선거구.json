@@ -1,0 +1,239 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김해시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161818",
+      "name": "허수정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100161818/gicho/thumbnail.100161818.JPG?ver=2037721",
+      "birth": "19820611",
+      "gender": "여",
+      "age": 43,
+      "job": "김해시의회의원",
+      "edu": [
+        "인제대학교 교육대학원 재학(상담심리전공)"
+      ],
+      "career": [
+        "(전)국회의원실 비서",
+        "(전)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 223만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,508만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 김해시 경원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100161818/hakruk/20260406173037939_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100161818/gyungruk/20260515102017264_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158113",
+      "name": "황현재",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100158113/gicho/thumbnail.100158113.JPG?ver=2011161",
+      "birth": "19660803",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "사이버한국외국어대학교 지방행정·의회학부 졸업"
+      ],
+      "career": [
+        "(전)제8대김해시의회의원",
+        "(전)김해시의회운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 5,295만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,539만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158113/byeonguk/20260515133837117_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158113/byeonguk/20260515133837206_5.PDF"
+      ],
+      "addr": "경상남도 김해시 함박로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158113/hakruk/20260312175631001_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158113/gyungruk/20260515133837589_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158268",
+      "name": "김영서",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100158268/gicho/thumbnail.100158268.JPG?ver=2118403",
+      "birth": "19880128",
+      "gender": "남",
+      "age": 38,
+      "job": "김해시의회의원",
+      "edu": [
+        "미국 시라큐스 대학교 화학 전공 학사 수료(2007.8~2013.5)"
+      ],
+      "career": [
+        "(현)김해시의회의원(9대)",
+        "(전)국민의힘 중앙청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 7,563만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "183만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158268/byeonguk/20260515130444242_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158268/byeonguk/20260515130444355_7.PDF"
+      ],
+      "addr": "경상남도 김해시 내외로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158268/hakruk/20260313175845478_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158268/gyungruk/20260515130444684_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158284",
+      "name": "송재석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100158284/gicho/thumbnail.100158284.JPG?ver=2012256",
+      "birth": "19710405",
+      "gender": "남",
+      "age": 55,
+      "job": "시의원",
+      "edu": [
+        "인제대학교 사회복지대학원 사회복지학 석사"
+      ],
+      "career": [
+        "(현)김해시의원(제9대)",
+        "(전)김해시학교운영위원장협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,066만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "345만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158284/byeonguk/20260515132935800_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158284/byeonguk/20260515132935915_7.PDF"
+      ],
+      "addr": "경상남도 김해시 경원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158284/hakruk/20260316095955511_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158284/gyungruk/20260515132936272_11.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100161982",
+      "name": "문현진",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100161982/gicho/thumbnail.100161982.JPG?ver=2039691",
+      "birth": "19861013",
+      "gender": "남",
+      "age": 39,
+      "job": "국민체육진흥공단 경륜선수",
+      "edu": [
+        "김해건설공업고등학교 기계과 졸업"
+      ],
+      "career": [
+        "(현)국제 종교 연합 체육이사",
+        "(현)그린닥터스 경상남도 청년단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "301만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100161982/byeonguk/20260515131921094_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100161982/byeonguk/20260515131921207_4.PDF"
+      ],
+      "addr": "경상남도 김해시 함박로45번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100161982/hakruk/20260408151306766_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100161982/gyungruk/20260515131921439_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154751",
+      "name": "이천기",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100154751/gicho/thumbnail.100154751.JPG?ver=1991733",
+      "birth": "19711207",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "인제대학교 환경학과 졸업"
+      ],
+      "career": [
+        "(현)진보당 김해시위원회 위원장",
+        "(전)경상남도의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "458만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "73만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154751/junkwa/20260220143437145_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154751/byeonguk/20260515131345867_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154751/byeonguk/20260515131345966_4.PDF"
+      ],
+      "addr": "경상남도 김해시 경원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154751/hakruk/20260220143437311_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154751/gyungruk/20260515131346245_7.PDF"
+      ]
+    }
+  ]
+}

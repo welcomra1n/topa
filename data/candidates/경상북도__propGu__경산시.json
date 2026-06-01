@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "경산시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164024",
+      "name": "곽희은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100164024/gicho/thumbnail.100164024.JPG?ver=2111834",
+      "birth": "19851220",
+      "gender": "여",
+      "age": 40,
+      "job": "초등학교 놀이음악 강사",
+      "edu": [
+        "경북대학교 교육학석사(음악교육) 졸업"
+      ],
+      "career": [
+        "(현)민주당 경북도당 홍소위원",
+        "(현)민주당 경산지역위 홍소위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 958만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,182만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 경산시 펜타힐즈2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100164024/hakruk/20260513150858455_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100164024/gyungruk/20260513150858567_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164363",
+      "name": "석옥선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100164363/gicho/thumbnail.100164363.JPEG?ver=2111835",
+      "birth": "19730719",
+      "gender": "여",
+      "age": 52,
+      "job": "자영업",
+      "edu": [
+        "대구효성가톨릭대학교 원예학과 졸업"
+      ],
+      "career": [
+        "(전)경산공설시장상인회 사무국장",
+        "(현)국민의힘 경산시당원협의회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 7,851만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,764만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 경산시 펜타힐즈2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100164363/hakruk/20260513204046406_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100164363/gyungruk/20260513204046515_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164367",
+      "name": "이성덕",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100164367/gicho/thumbnail.100164367.JPG?ver=2111836",
+      "birth": "19771223",
+      "gender": "여",
+      "age": 48,
+      "job": "어린이집 원장",
+      "edu": [
+        "대구한의대학교 대학원 푸드케어약선학과 박사과정 재학중"
+      ],
+      "career": [
+        "(현)경산시어린이집연합회 회장",
+        "(현)대구경북창업성장학회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,830만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,810만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 경산시 진량읍 봉황길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100164367/hakruk/20260513204215955_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100164367/gyungruk/20260513204216064_11.PDF"
+      ]
+    }
+  ]
+}

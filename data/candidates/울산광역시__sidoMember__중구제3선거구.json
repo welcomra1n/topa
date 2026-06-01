@@ -1,0 +1,88 @@
+{
+  "electionType": "시·도의원",
+  "district": "중구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162641",
+      "name": "정재환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100162641/gicho/thumbnail.100162641.JPG?ver=2113869",
+      "birth": "19840520",
+      "gender": "남",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 정책대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)울산광역시 중구의회 복지건설위원장",
+        "(전)더불어민주당 울산광역시당 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "381만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100162641/junkwa/20260420165032132_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100162641/byeonguk/20260512174755695_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100162641/byeonguk/20260512174755755_6.PDF"
+      ],
+      "addr": "울산광역시 중구 다운7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100162641/hakruk/20260420165032226_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100162641/gyungruk/20260512174756054_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100162641/gyungruk/20260512174756146_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160573",
+      "name": "이성룡",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100160573/gicho/thumbnail.100160573.JPG?ver=2025708",
+      "birth": "19660105",
+      "gender": "남",
+      "age": 60,
+      "job": "울산광역시의회의원",
+      "edu": [
+        "울산대학교 정책대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현) 태화초등학교 운영위원장",
+        "(현) 제8대 울산광역시의회 후반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "34억 5,275만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 3,549만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100160573/byeonguk/20260512144755771_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100160573/byeonguk/20260512144755870_6.PDF"
+      ],
+      "addr": "울산광역시 중구 구루미9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100160573/hakruk/20260325145236373_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100160573/gyungruk/20260512144756278_10.PDF"
+      ]
+    }
+  ]
+}

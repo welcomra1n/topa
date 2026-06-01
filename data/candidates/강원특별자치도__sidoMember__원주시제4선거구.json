@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "원주시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154008",
+      "name": "정지욱",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100154008/gicho/thumbnail.100154008.JPG?ver=1990461",
+      "birth": "19830226",
+      "gender": "남",
+      "age": 43,
+      "job": "변호사",
+      "edu": [
+        "강원대학교 법학전문대학원 법학과 법학석사 졸업"
+      ],
+      "career": [
+        "(현)변호사 정지욱 법률사무소 대표변호사",
+        "(현)더불어민주당 사회적경제위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 7,662만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 718만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 흥업면 세동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100154008/hakruk/20260428164715694_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100154008/gyungruk/20260514220240476_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162333",
+      "name": "김기홍",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100162333/gicho/thumbnail.100162333.JPG?ver=2048761",
+      "birth": "19781208",
+      "gender": "남",
+      "age": 47,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "연세대학교 일반대학원 행정학과 박사과정 졸업(행정학박사)"
+      ],
+      "career": [
+        "(현)강원특별자치도의회 의원",
+        "(현)동아서관남부점 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 79만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 1,303만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 우산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100162333/hakruk/20260424091948888_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100162333/gyungruk/20260514220459093_9.PDF"
+      ]
+    }
+  ]
+}

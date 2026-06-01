@@ -1,0 +1,529 @@
+{
+  "electionType": "시·도의원 비례",
+  "scope": "sido",
+  "party": true,
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165607",
+      "name": "박영림",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100165607/gicho/thumbnail.100165607.JPG?ver=2126678",
+      "birth": "19630405",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "가톨릭대학교 사회복지대학원 장애인복지학과 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 전국장애인위원회 부위원장",
+        "(전)늘해랑보호작업장 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,984만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,515만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 새청말길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165607/hakruk/20260515142831840_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165607/gyungruk/20260515142831932_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165608",
+      "name": "백소련",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100165608/gicho/thumbnail.100165608.JPG?ver=2126679",
+      "birth": "19700722",
+      "gender": "여",
+      "age": 55,
+      "job": "심리미술치료사",
+      "edu": [
+        "강원대학교 정보과학 행정대학원 상담 및 코칭심리전공 석사과정 재학중(제5학기)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(전)10대,11대 강원도학부모회연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 7,502만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,733만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 안마산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165608/hakruk/20260515142932630_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165608/gyungruk/20260515142932711_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165611",
+      "name": "조수현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100165611/gicho/thumbnail.100165611.JPG?ver=2126666",
+      "birth": "19840813",
+      "gender": "여",
+      "age": 41,
+      "job": "지닌컨설팅 이사",
+      "edu": [
+        "연세대학교 대학원 국제관계학과 박사과정 재학중(제1학기)"
+      ],
+      "career": [
+        "(현)더불어민주당강원도당 청년위부위원장",
+        "(전)문화체육관광부\"문화가있는날\"청년예술가"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,779만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "204만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 봉화서부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165611/hakruk/20260515143033761_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165611/gyungruk/20260515143033850_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100165617",
+      "name": "이영순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100165617/gicho/thumbnail.100165617.JPG?ver=2126668",
+      "birth": "19561025",
+      "gender": "여",
+      "age": 69,
+      "job": "속초스포츠(나이키)대표",
+      "edu": [
+        "경동대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당강원특별자치도당 여성위원장",
+        "(전)제8대 속초시의원(전반기 부의장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "33억 7,058만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3억 6,843만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 장재터로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165617/hakruk/20260515143200642_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165617/gyungruk/20260515143200731_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165622",
+      "name": "곽한나",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100165622/gicho/thumbnail.100165622.JPG?ver=2126670",
+      "birth": "19880126",
+      "gender": "여",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "상지대학교 관광학부 졸업(호텔컨벤션학 전공)"
+      ],
+      "career": [
+        "(현)더불어민주당강원기본사회위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "558만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 원문로100번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165622/hakruk/20260515143257012_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165622/gyungruk/20260515143257101_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165561",
+      "name": "윤미경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100165561/gicho/thumbnail.100165561.JPG?ver=2130249",
+      "birth": "19680318",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 수학과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 강원도당 사무처장",
+        "(전)국회사무처 정책연구위원(1급 상당)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 3,043만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 9,703만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 방송길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165561/hakruk/20260515131358457_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165561/gyungruk/20260515131358546_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165562",
+      "name": "서영일",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100165562/gicho/thumbnail.100165562.JPG?ver=2125199",
+      "birth": "19870406",
+      "gender": "남",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 공학대학 신소재 화학공학부 졸업(화학공학 전공)"
+      ],
+      "career": [
+        "(현)국민의힘 강원특별자치도당 청년위원장",
+        "(현)국민의힘 중앙청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 6,542만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "521만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 삼척시 교동로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165562/hakruk/20260515131457977_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165562/gyungruk/20260515131457996_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165563",
+      "name": "이은희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100165563/gicho/thumbnail.100165563.JPG?ver=2125314",
+      "birth": "19650331",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "한양사이버대학교 부동산학전공 졸업"
+      ],
+      "career": [
+        "(전)전국공무원노동조합 국회사무처 지부장",
+        "(전)국회사무처 5급 사무관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,734만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 횡성읍 문화체육로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165563/hakruk/20260515131555047_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165563/gyungruk/20260515131555078_10.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100165566",
+      "name": "이상미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100165566/gicho/thumbnail.100165566.JPG?ver=2125342",
+      "birth": "19770621",
+      "gender": "여",
+      "age": 48,
+      "job": "안경사",
+      "edu": [
+        "영동전문대학 안경광학과 졸업"
+      ],
+      "career": [
+        "(현)강원특별자치도 안경사협회 회장",
+        "(현)민주평화통일자문회의 강릉시협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 7,262만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,173만원",
+        "체납": "15만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 노암길25번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165566/hakruk/20260515131651087_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165566/gyungruk/20260515131651167_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164901",
+      "name": "이영화",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100164901/gicho/thumbnail.100164901.JPG?ver=2115766",
+      "birth": "19711011",
+      "gender": "여",
+      "age": 54,
+      "job": "농업인",
+      "edu": [
+        "강원대학교 교육대학원 역사교육전공졸업(교육학 석사)"
+      ],
+      "career": [
+        "(현)조국혁신당 성평등부위원장",
+        "(전)원주한살림생협 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 6,194만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,018만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 영월군 주천면 비산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100164901/hakruk/20260514152617977_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100164901/gyungruk/20260514152711677_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165503",
+      "name": "임경신",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100165503/gicho/thumbnail.100165503.JPG?ver=2123294",
+      "birth": "19760401",
+      "gender": "여",
+      "age": 50,
+      "job": "노동조합 활동가",
+      "edu": [
+        "강남대학교 노인복지학과 3학년 수료(1995.3.~1998.2.)"
+      ],
+      "career": [
+        "(현)민주노총서비스연맹강원본부 사무국장",
+        "(현)진보당강원특별자치도당 통합돌봄공공성강화 특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3,205만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "177만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 나비허리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165503/hakruk/20260515093807512_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165503/gyungruk/20260515093807603_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165060",
+      "name": "박영애",
+      "party": "기본소득당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100165060/gicho/thumbnail.100165060.JPG?ver=2149197",
+      "birth": "19781203",
+      "gender": "여",
+      "age": 47,
+      "job": "자영업",
+      "edu": [
+        "상지대학교 경제학과 졸업"
+      ],
+      "career": [
+        "(현)기본소득당 강원도당위원장",
+        "(전)평화캠프원주지부 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "270만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "710만원",
+        "체납": "286만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 흥양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165060/hakruk/20260514163155478_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165060/gyungruk/20260514163155570_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165312",
+      "name": "김옥기",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100165312/gicho/thumbnail.100165312.JPG?ver=2119274",
+      "birth": "19630113",
+      "gender": "여",
+      "age": 63,
+      "job": "무직",
+      "edu": [
+        "강원대학교 교육대학원 교육행정 전공 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(현)자유와혁신 강원특별자치도당 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 936만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,088만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 선수촌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165312/hakruk/20260514190113260_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165312/gyungruk/20260514190113340_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165315",
+      "name": "정국용",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100165315/gicho/thumbnail.100165315.JPG?ver=2119271",
+      "birth": "19830228",
+      "gender": "남",
+      "age": 43,
+      "job": "학습지 교사",
+      "edu": [
+        "총신대학교 교회음악과 졸업(작곡 전공)"
+      ],
+      "career": [
+        "(현)자유와혁신강원특별자치도당 기록국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 727만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "435만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 산양큰길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165315/hakruk/20260514190216271_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100165315/gyungruk/20260514190216360_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164680",
+      "name": "심원남",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5200/Hb100164680/gicho/thumbnail.100164680.JPG?ver=2114773",
+      "birth": "19880919",
+      "gender": "여",
+      "age": 37,
+      "job": "교육복지사",
+      "edu": [
+        "경동대학교 사회복지경영학부 졸업"
+      ],
+      "career": [
+        "(현)민주노총 속초지역지부장",
+        "(현)교육복지사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,985만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,005만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 조양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100164680/hakruk/20260514130949817_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5200/Hb100164680/gyungruk/20260514130949837_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안동시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162562",
+      "name": "김순중",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100162562/gicho/thumbnail.100162562.JPG?ver=2057683",
+      "birth": "19620202",
+      "gender": "남",
+      "age": 64,
+      "job": "안동시의회 의원",
+      "edu": [
+        "안동대학교 한국문화산업전문대학원(석사과정) 수료"
+      ],
+      "career": [
+        "(현)안동시의회 의원",
+        "(전)경북신도청지역주민연합 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,704만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "77만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162562/byeonguk/20260515213758857_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162562/byeonguk/20260515213758967_5.PDF"
+      ],
+      "addr": "경상북도 안동시 풍천면 섬마길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162562/hakruk/20260515112722619_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162562/gyungruk/20260515213759226_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154647",
+      "name": "김철현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100154647/gicho/thumbnail.100154647.JPG?ver=1991404",
+      "birth": "19640113",
+      "gender": "남",
+      "age": 62,
+      "job": "법무사",
+      "edu": [
+        "안동대학교 사학과 졸업"
+      ],
+      "career": [
+        "(전)대구지방법원 안동지원 근무",
+        "(현)김철현 법무사사무소 운영"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 888만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4억 2,621만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100154647/byeonguk/20260514135932677_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100154647/byeonguk/20260514135932757_7.PDF"
+      ],
+      "addr": "경상북도 안동시 풍산읍 수동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100154647/hakruk/20260514135933166_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100154647/gyungruk/20260514135933257_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156126",
+      "name": "강석주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100156126/gicho/thumbnail.100156126.JPEG?ver=2123027",
+      "birth": "19590313",
+      "gender": "남",
+      "age": 67,
+      "job": "삼득산업(주) 이사",
+      "edu": [
+        "건국대학교 농축대학원 산림환경학과 산림환경관리전공 석사과정졸업"
+      ],
+      "career": [
+        "(전)서안동농협 이사",
+        "(현)경북 핸드볼협회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "7건",
+        "재산": "20억 4,264만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,396만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100156126/junkwa/20260514194734254_11.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100156126/byeonguk/20260514194733718_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100156126/byeonguk/20260514194733839_7.PDF"
+      ],
+      "addr": "경상북도 안동시 풍천면 효부골길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100156126/hakruk/20260514194734387_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100156126/gyungruk/20260514194734499_13.PDF"
+      ]
+    }
+  ]
+}

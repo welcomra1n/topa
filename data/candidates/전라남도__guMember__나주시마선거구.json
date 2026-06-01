@@ -1,0 +1,324 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "나주시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155209",
+      "name": "박소준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100155209/gicho/thumbnail.100155209.JPG?ver=1993272",
+      "birth": "19850228",
+      "gender": "남",
+      "age": 41,
+      "job": "나주시의회의원",
+      "edu": [
+        "목포대학교 교육대학원 교육학석사(체육교육)"
+      ],
+      "career": [
+        "(현)나주시의회의원",
+        "(전)한국농어촌공사 직원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,321만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "174만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155209/byeonguk/20260515140021217_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155209/byeonguk/20260515140021316_5.PDF"
+      ],
+      "addr": "전라남도 나주시 한빛로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155209/hakruk/20260220191225963_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155209/gyungruk/20260515140021696_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155109",
+      "name": "최석순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100155109/gicho/thumbnail.100155109.JPG?ver=1992883",
+      "birth": "19800228",
+      "gender": "남",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "동신대학교 사회문화대학 관광경영학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 나주·화순지역위원회 청년위원회 부위원장",
+        "(현) 더불어민주당 전남도당 사회경제부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 250만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,653만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155109/byeonguk/20260515140727772_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155109/byeonguk/20260515140727849_5.PDF"
+      ],
+      "addr": "전라남도 나주시 월정1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155109/hakruk/20260220191411185_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155109/gyungruk/20260515140728197_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155853",
+      "name": "채성군",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100155853/gicho/thumbnail.100155853.JPG?ver=1998339",
+      "birth": "19641006",
+      "gender": "남",
+      "age": 61,
+      "job": "사회적협동조합 빛누리 이사",
+      "edu": [
+        "한국방송통신대학교 대학원 석사학위과정 행정학석사(행정학 전공)"
+      ],
+      "career": [
+        "(현)나주시 주민참여예산위원회 위원장",
+        "(전)제2기 빛가람동 주민자치회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,867만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,876만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155853/byeonguk/20260515140343087_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155853/byeonguk/20260515140343188_6.PDF"
+      ],
+      "addr": "전라남도 나주시 우정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155853/hakruk/20260224174935040_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155853/gyungruk/20260515140343570_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157081",
+      "name": "황우선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100157081/gicho/thumbnail.100157081.JPG?ver=2005024",
+      "birth": "19840726",
+      "gender": "남",
+      "age": 41,
+      "job": "방재기사",
+      "edu": [
+        "송원대학 철도운수경영과 2학년 졸업(현 송원대학교)"
+      ],
+      "career": [
+        "(현)빛가람 이지더원 아파트 입주자대표회의 회장",
+        "(전)빛가람동 주민자치회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,895만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "413만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157081/byeonguk/20260515141012472_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157081/byeonguk/20260515141012567_5.PDF"
+      ],
+      "addr": "전라남도 나주시 호수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157081/hakruk/20260304173900181_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157081/gyungruk/20260515141012831_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100157112",
+      "name": "김철민",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100157112/gicho/thumbnail.100157112.JPG?ver=2005020",
+      "birth": "19711111",
+      "gender": "남",
+      "age": 54,
+      "job": "나주시의회의원",
+      "edu": [
+        "전남대학교 경영대학원 경영학과 수료(마케팅전공)"
+      ],
+      "career": [
+        "(현)나주시의회 에너지관광위원장",
+        "(전)조국혁신당 나주화순지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,236만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,189만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157112/byeonguk/20260515141241139_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157112/byeonguk/20260515141241228_5.PDF"
+      ],
+      "addr": "전라남도 나주시 그린로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157112/hakruk/20260304174118134_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157112/gyungruk/20260515141241487_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163908",
+      "name": "성인",
+      "party": "기본소득당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100163908/gicho/thumbnail.100163908.JPG?ver=2106971",
+      "birth": "19721220",
+      "gender": "남",
+      "age": 53,
+      "job": "빛가람 로젠택배",
+      "edu": [
+        "동신전문대학 전자과(현 동강대학교) 2학년 제적(1990.03.06.-1993.01.15.)"
+      ],
+      "career": [
+        "(전)빛가람중학교 운영위원장",
+        "(현)빛가람동 중흥3차 임차인대표자협의회 감사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 7,640만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "96만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163908/junkwa/20260511164904788_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163908/byeonguk/20260515141534732_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163908/byeonguk/20260515141534836_5.PDF"
+      ],
+      "addr": "전라남도 나주시 한빛로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163908/hakruk/20260511161951853_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163908/gyungruk/20260515141535229_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100157174",
+      "name": "박장열",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100157174/gicho/thumbnail.100157174.JPG?ver=2005429",
+      "birth": "19730730",
+      "gender": "남",
+      "age": 52,
+      "job": "공인중개사",
+      "edu": [
+        "한국방송통신대학교 법학과 1학년제적(2010.03.01. ~ 2010.04.16.)"
+      ],
+      "career": [
+        "(전)라온초등학교 운영위원회 부위원장",
+        "(현)바른공인중개사 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,855만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157174/byeonguk/20260515141438557_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157174/byeonguk/20260515141438646_4.PDF"
+      ],
+      "addr": "전라남도 나주시 월정3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157174/hakruk/20260515141438997_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157174/gyungruk/20260515141439085_9.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100160658",
+      "name": "서충기",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100160658/gicho/thumbnail.100160658.JPG?ver=2120372",
+      "birth": "19680116",
+      "gender": "남",
+      "age": 58,
+      "job": "회사원",
+      "edu": [
+        "인하대학교 대학원 정보통신공학과 정보통신공학(공학박사)"
+      ],
+      "career": [
+        "(전)국가공공기관노동이사협의회 1대 사무총장",
+        "(현)한전KDN 전력ICT연구원 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4,089만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,299만원",
+        "체납": "12만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100160658/junkwa/20260325174319082_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100160658/byeonguk/20260515141124657_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100160658/byeonguk/20260515141124770_5.PDF"
+      ],
+      "addr": "전라남도 나주시 남고문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100160658/hakruk/20260325174319188_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100160658/gyungruk/20260515141125038_8.PDF"
+      ]
+    }
+  ]
+}

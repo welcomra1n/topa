@@ -1,0 +1,363 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "기장군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160422",
+      "name": "김대준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100160422/gicho/thumbnail.100160422.JPG?ver=2023716",
+      "birth": "19760301",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "부경대학교 신소재공학부 4학년 제적 (1994.3. ~ 2008.5.)"
+      ],
+      "career": [
+        "(전)더불어민주당 부산시당 부대변인",
+        "(전)더불어민주당 기장군지역위 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 6,346만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "336만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160422/junkwa/20260324165558594_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160422/byeonguk/20260514154127920_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160422/byeonguk/20260514154128005_4.PDF"
+      ],
+      "addr": "부산광역시 기장군 정관읍 구연방곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160422/hakruk/20260324165558676_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160422/gyungruk/20260514154128378_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161567",
+      "name": "김원일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100161567/gicho/thumbnail.100161567.JPG?ver=2035550",
+      "birth": "19601205",
+      "gender": "남",
+      "age": 65,
+      "job": "정치인",
+      "edu": [
+        "영산대학교 경영대학원 경영학석사"
+      ],
+      "career": [
+        "(현)기장군의회의원",
+        "(전)더불어민주당 기장군지역위원회위원장(직무대행)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "45억 466만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,917만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161567/junkwa/20260403114216178_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161567/byeonguk/20260514162153988_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161567/byeonguk/20260514162154096_7.PDF"
+      ],
+      "addr": "부산광역시 기장군 정관읍 부명2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161567/hakruk/20260403114216284_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161567/gyungruk/20260514162154458_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161247",
+      "name": "박우식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100161247/gicho/thumbnail.100161247.JPG?ver=2031329",
+      "birth": "19720318",
+      "gender": "남",
+      "age": 54,
+      "job": "부산기장군의회의원",
+      "edu": [
+        "인제대학교 경영대학원 국제통상학과 경영학석사"
+      ],
+      "career": [
+        "(전)부산 기장군의회 전반기 의장",
+        "(현)부산 기장군의회  도시철도 기장선,정관선 유치 특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 5,780만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,399만원",
+        "체납": "68만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161247/byeonguk/20260514164721098_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161247/byeonguk/20260514164721208_6.PDF"
+      ],
+      "addr": "부산광역시 기장군 정관읍 정관2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161247/hakruk/20260331153532445_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161247/gyungruk/20260514164721595_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161291",
+      "name": "구본영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100161291/gicho/thumbnail.100161291.JPG?ver=2031729",
+      "birth": "19730121",
+      "gender": "남",
+      "age": 53,
+      "job": "기장군의회의원",
+      "edu": [
+        "부산외국어대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현)기장군의회 부의장",
+        "(현)기장군의회 원전특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "73만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161291/byeonguk/20260514163139548_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161291/byeonguk/20260514163139598_4.PDF"
+      ],
+      "addr": "부산광역시 기장군 정관읍 정관1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161291/hakruk/20260331172229782_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100161291/gyungruk/20260514163139980_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159686",
+      "name": "송창섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100159686/gicho/thumbnail.100159686.JPG?ver=2017708",
+      "birth": "19730906",
+      "gender": "남",
+      "age": 52,
+      "job": "수경건재 대표",
+      "edu": [
+        "영산대학교 사회복지학과 재학중"
+      ],
+      "career": [
+        "(전)정관읍청년회 23대 회장",
+        "(현)정관읍체육회 상임부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,129만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159686/byeonguk/20260514170740171_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159686/byeonguk/20260514170740270_6.PDF"
+      ],
+      "addr": "부산광역시 기장군 정관읍 정관로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159686/hakruk/20260322141938470_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159686/gyungruk/20260514170740633_10.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100159643",
+      "name": "조연우",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100159643/gicho/thumbnail.100159643.JPG?ver=2017497",
+      "birth": "19960220",
+      "gender": "남",
+      "age": 30,
+      "job": "(주)티제이앤앤에스 대리",
+      "edu": [
+        "개성고등학교 졸업"
+      ],
+      "career": [
+        "미기재"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159643/byeonguk/20260514165626424_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159643/byeonguk/20260514165626505_2.PDF"
+      ],
+      "addr": "부산광역시 기장군 정관읍 달산3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159643/hakruk/20260322134415325_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159643/gyungruk/20260514165626857_6.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159538",
+      "name": "유하영",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100159538/gicho/thumbnail.100159538.JPG?ver=2017129",
+      "birth": "19751225",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(현)진보당 기장군지역위원장",
+        "(현)기장군주민대회 상임조직위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 4,448만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,000원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159538/junkwa/20260322111852530_1.PDF"
+      ],
+      "addr": "부산광역시 기장군 정관읍 정관5로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159538/hakruk/20260322111852640_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159538/gyungruk/20260514170438493_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100160054",
+      "name": "신종희",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100160054/gicho/thumbnail.100160054.JPG?ver=2062657",
+      "birth": "19630328",
+      "gender": "여",
+      "age": 63,
+      "job": "주부",
+      "edu": [
+        "영산대학교 융합전공학부 재학중"
+      ],
+      "career": [
+        "(현)정관신도시아파트부녀연합회회장",
+        "(현)(사)정관주민자치회 선임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 3,327만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,209만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160054/junkwa/20260420174251483_1.PDF"
+      ],
+      "addr": "부산광역시 기장군 정관읍 정관중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160054/hakruk/20260420174251521_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160054/gyungruk/20260514170854874_9.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100159919",
+      "name": "백기선",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100159919/gicho/thumbnail.100159919.JPG?ver=2019896",
+      "birth": "19620505",
+      "gender": "남",
+      "age": 64,
+      "job": "지에스 기초개발 대표",
+      "edu": [
+        "고등학교 졸업학력 검정고시 합격"
+      ],
+      "career": [
+        "(현)지에스 기초개발 대표",
+        "(전)한국 어린이재단 회원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "5억 5,560만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,832만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159919/junkwa/20260323111413356_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159919/byeonguk/20260514171313013_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159919/byeonguk/20260514171313114_4.PDF"
+      ],
+      "addr": "부산광역시 기장군 일광읍 일광로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159919/hakruk/20260323111413389_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159919/gyungruk/20260514171313352_7.PDF"
+      ]
+    }
+  ]
+}

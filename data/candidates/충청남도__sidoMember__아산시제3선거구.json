@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "아산시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154460",
+      "name": "김윤섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4404/Hb100154460/gicho/thumbnail.100154460.JPG?ver=1993013",
+      "birth": "19680523",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 중어중문학과 졸업"
+      ],
+      "career": [
+        "(전) 복기왕 국회의원 보좌관",
+        "(전) 아산시 통상정책협력관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 544만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,530만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100154460/byeonguk/20260514114741094_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100154460/byeonguk/20260514114741134_6.PDF"
+      ],
+      "addr": "충청남도 아산시 용화고길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100154460/hakruk/20260220151855673_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100154460/gyungruk/20260514114741494_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154802",
+      "name": "이의상",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4404/Hb100154802/gicho/thumbnail.100154802.JPG?ver=1993042",
+      "birth": "19630322",
+      "gender": "여",
+      "age": 63,
+      "job": "세무사무실 재직",
+      "edu": [
+        "천안여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(전)제8대 아산시의회의원(건설도시위원장)",
+        "(현)국민의힘 아산(갑)당협 정무특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 5,669만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "171만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100154802/junkwa/20260220152202801_1.PDF"
+      ],
+      "addr": "충청남도 아산시 신정로293번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100154802/hakruk/20260220152202953_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100154802/gyungruk/20260514183330818_7.PDF"
+      ]
+    }
+  ]
+}

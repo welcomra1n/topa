@@ -1,0 +1,207 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영양군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159437",
+      "name": "김남수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100159437/gicho/thumbnail.100159437.JPG?ver=2016825",
+      "birth": "19660728",
+      "gender": "남",
+      "age": 59,
+      "job": "농업",
+      "edu": [
+        "단국대학교 정치외교학과 졸업(정치학사)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)영양산불피해보상 비상대책위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,786만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "140만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159437/byeonguk/20260513215703819_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159437/byeonguk/20260513215703929_5.PDF"
+      ],
+      "addr": "경상북도 영양군 영양읍 영양창수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159437/hakruk/20260322150807703_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159437/gyungruk/20260513215704329_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159436",
+      "name": "구진회",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100159436/gicho/thumbnail.100159436.JPG?ver=2016824",
+      "birth": "19690915",
+      "gender": "남",
+      "age": 56,
+      "job": "대승건설 대표",
+      "edu": [
+        "영양고등학교 2학년 중퇴(1986.03.~1987.11.)"
+      ],
+      "career": [
+        "(현)(사)한국농업경영인 영양군연합회 청기면 회장",
+        "(전)국민의힘 경북도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "423만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "170만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159436/byeonguk/20260513220310919_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159436/byeonguk/20260513220311029_4.PDF"
+      ],
+      "addr": "경상북도 영양군 청기면 산운1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159436/hakruk/20260322150845575_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159436/gyungruk/20260513220311447_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161135",
+      "name": "장수상",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100161135/gicho/thumbnail.100161135.JPG?ver=2030095",
+      "birth": "19621022",
+      "gender": "남",
+      "age": 63,
+      "job": "영양군의회의원",
+      "edu": [
+        "영남공업전문대학 전기과 제적(1983.03.~1984.07.)"
+      ],
+      "career": [
+        "(현)영양군의회의원",
+        "(현)다온농업법인 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 9,996만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,241만원",
+        "체납": "38만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100161135/junkwa/20260330164649629_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100161135/byeonguk/20260513221344230_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100161135/byeonguk/20260513221344339_7.PDF"
+      ],
+      "addr": "경상북도 영양군 석보면 상삼의길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100161135/hakruk/20260330164649669_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100161135/gyungruk/20260513221344648_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162251",
+      "name": "홍점표",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100162251/gicho/thumbnail.100162251.JPG?ver=2055474",
+      "birth": "19700415",
+      "gender": "남",
+      "age": 56,
+      "job": "영양군의회의원",
+      "edu": [
+        "안동정보대학 토목과(야간) 졸업"
+      ],
+      "career": [
+        "(전)입암애향청년회장 9대~10대 회장 역임",
+        "(현)영양군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 2,193만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,378만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100162251/junkwa/20260413151749034_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100162251/byeonguk/20260513221830807_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100162251/byeonguk/20260513221830907_10.PDF"
+      ],
+      "addr": "경상북도 영양군 입암면 주파길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100162251/hakruk/20260413151749108_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100162251/gyungruk/20260513221831308_14.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159555",
+      "name": "이원기",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100159555/gicho/thumbnail.100159555.JPEG?ver=2017150",
+      "birth": "19660327",
+      "gender": "남",
+      "age": 60,
+      "job": "무직",
+      "edu": [
+        "대구고등학교 졸업"
+      ],
+      "career": [
+        "(전)영양군 석보면장",
+        "(전)영양군청 산림녹지과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,216만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,199만원",
+        "체납": "24만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159555/byeonguk/20260514130235370_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159555/byeonguk/20260514130235479_6.PDF"
+      ],
+      "addr": "경상북도 영양군 석보면 원리5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159555/hakruk/20260506191947089_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159555/gyungruk/20260514130235867_10.PDF"
+      ]
+    }
+  ]
+}

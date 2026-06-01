@@ -1,0 +1,110 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "영주시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165297",
+      "name": "김명정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4708/Hb100165297/gicho/thumbnail.100165297.JPG?ver=2118959",
+      "birth": "19761005",
+      "gender": "여",
+      "age": 49,
+      "job": "파로스학원 부원장",
+      "edu": [
+        "국립안동대학교 교육대학원 교육학과 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(현) 더불어민주당영주영양봉화지역위원회다문화위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 5,725만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "420만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 영주시 원당로225번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100165297/hakruk/20260515150408791_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100165297/gyungruk/20260515150408892_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165800",
+      "name": "조현숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4708/Hb100165800/gicho/thumbnail.100165800.JPG?ver=2128281",
+      "birth": "19690401",
+      "gender": "여",
+      "age": 57,
+      "job": "사회복지시설 대표",
+      "edu": [
+        "동양대학교 대학원 사회복지학과 휴학중"
+      ],
+      "career": [
+        "(현) 영주문화관광 재단이사",
+        "(현) 영주축협 사외이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 7,374만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,054만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 영주시 장수면 장수로255번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100165800/hakruk/20260515172222279_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100165800/gyungruk/20260515172222380_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165820",
+      "name": "오자금",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4708/Hb100165820/gicho/thumbnail.100165820.JPG?ver=2128661",
+      "birth": "19641017",
+      "gender": "여",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "부산디지털대학교 사회복지학전공 졸업"
+      ],
+      "career": [
+        "(전) 영주시청 공무원",
+        "(현) 국민의힘 경북도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 2,013만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,527만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 영주시 선비로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100165820/hakruk/20260515170733731_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100165820/gyungruk/20260515170733830_9.PDF"
+      ]
+    }
+  ]
+}

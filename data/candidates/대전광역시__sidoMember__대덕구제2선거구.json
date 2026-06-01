@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "대덕구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154913",
+      "name": "박은희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100154913/gicho/thumbnail.100154913.JPG?ver=1992191",
+      "birth": "19631012",
+      "gender": "여",
+      "age": 62,
+      "job": "회사원",
+      "edu": [
+        "대전대학교 대학원 행정학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)제8대 대덕구의회의원",
+        "(현)더불어민주당 대덕구 지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 6,952만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,419만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 대덕구 대청로424번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100154913/hakruk/20260513163554819_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100154913/gyungruk/20260512161112650_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155211",
+      "name": "박종서",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100155211/gicho/thumbnail.100155211.JPG?ver=1993354",
+      "birth": "19651001",
+      "gender": "남",
+      "age": 60,
+      "job": "목상동주민복지위원회 상무이사",
+      "edu": [
+        "충남대학교 회계학과 졸업"
+      ],
+      "career": [
+        "(전)대덕구의회의장",
+        "(현)신탄진농업협동조합 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "30억 9,445만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,693만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100155211/byeonguk/20260512195358369_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100155211/byeonguk/20260512195358463_5.PDF"
+      ],
+      "addr": "대전광역시 대덕구 대덕대로1486번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100155211/hakruk/20260220173154870_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100155211/gyungruk/20260512195445782_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160288",
+      "name": "송활섭",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100160288/gicho/thumbnail.100160288.JPG?ver=2022347",
+      "birth": "19660713",
+      "gender": "남",
+      "age": 59,
+      "job": "정치인",
+      "edu": [
+        "충남대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)대전광역시의회 의원",
+        "(전)국민의힘 대전시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "6억 1,629만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,564만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100160288/junkwa/20260324131205411_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100160288/byeonguk/20260514143103902_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100160288/byeonguk/20260514143103992_6.PDF"
+      ],
+      "addr": "대전광역시 대덕구 대청로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100160288/hakruk/20260324131205501_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100160288/gyungruk/20260514143104251_9.PDF"
+      ]
+    }
+  ]
+}

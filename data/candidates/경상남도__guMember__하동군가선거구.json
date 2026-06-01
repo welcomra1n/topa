@@ -1,0 +1,159 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "하동군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159169",
+      "name": "김종환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100159169/gicho/thumbnail.100159169.JPG?ver=2113770",
+      "birth": "19700205",
+      "gender": "남",
+      "age": 56,
+      "job": "농업",
+      "edu": [
+        "동아대학교 회계학과 졸업"
+      ],
+      "career": [
+        "(전)제7대 하동군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 3,094만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "90만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159169/junkwa/20260322132435087_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159169/byeonguk/20260514111722198_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159169/byeonguk/20260514111722290_5.PDF"
+      ],
+      "addr": "경상남도 하동군 적량면 안성길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159169/hakruk/20260322132435205_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159169/gyungruk/20260514111722558_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159548",
+      "name": "김태종",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100159548/gicho/thumbnail.100159548.JPG?ver=2017964",
+      "birth": "19740420",
+      "gender": "남",
+      "age": 52,
+      "job": "농업",
+      "edu": [
+        "진주산업대학교 생명과학대학 작물생명과 졸업"
+      ],
+      "career": [
+        "(전)화개면이장협의회장",
+        "(전)한국문화관광해설사중앙협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 2,416만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "207만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159548/junkwa/20260322133504635_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159548/byeonguk/20260514114742895_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159548/byeonguk/20260514114743005_5.PDF"
+      ],
+      "addr": "경상남도 하동군 화개면 정금대비길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159548/hakruk/20260516145053363_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159548/gyungruk/20260514114743254_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161005",
+      "name": "이하옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100161005/gicho/thumbnail.100161005.JPG?ver=2030029",
+      "birth": "19550503",
+      "gender": "여",
+      "age": 71,
+      "job": "하동군의회의원",
+      "edu": [
+        "남창중학교 2학년 제적"
+      ],
+      "career": [
+        "(전)제7대 하동군의회의원",
+        "(현)제8대 하동군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,329만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,727만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 하동군 악양면 입석길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100161005/hakruk/20260330105714256_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100161005/gyungruk/20260514180119634_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159544",
+      "name": "이순경",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100159544/gicho/thumbnail.100159544.JPG?ver=2018014",
+      "birth": "19770123",
+      "gender": "여",
+      "age": 49,
+      "job": "자영업",
+      "edu": [
+        "서울대학교 교육학과 졸업"
+      ],
+      "career": [
+        "(현) 하동참여자치연대 운영위원",
+        "(현) 하동주민신문 오하동 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,599만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,119만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 하동군 악양면 정동상신길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159544/hakruk/20260322114439325_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100159544/gyungruk/20260514130555503_8.PDF"
+      ]
+    }
+  ]
+}

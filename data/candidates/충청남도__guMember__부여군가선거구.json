@@ -1,0 +1,230 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부여군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158119",
+      "name": "서장원",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19660522",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "공주대학교대학원 유통마케팅학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)부여군청 자치행정과장",
+        "(전)부여군청 농업정책과장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 부여읍 신기정로94번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100158119/hakruk/20260322103144374_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100158119/gyungruk/20260514182031658_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161571",
+      "name": "노승호",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19800529",
+      "gender": "남",
+      "age": 46,
+      "job": "부여군의회의원",
+      "edu": [
+        "한국농수산대학교 식량작물학과 졸업"
+      ],
+      "career": [
+        "(현)부여군의회의원",
+        "(전)더불어민주당 충남도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 규암면 흥수로487번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100161571/hakruk/20260403141028478_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100161571/gyungruk/20260514181528819_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158235",
+      "name": "유두종",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630922",
+      "gender": "남",
+      "age": 62,
+      "job": "약사",
+      "edu": [
+        "중앙대학교 약학대학 약학과 졸업"
+      ],
+      "career": [
+        "(전)부여 유약국 대표",
+        "(전)부소라이온스클럽 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 부여읍 성왕로328번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100158235/hakruk/20260322113742881_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100158235/gyungruk/20260514111502575_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161019",
+      "name": "김경철",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19760301",
+      "gender": "남",
+      "age": 50,
+      "job": "회사원",
+      "edu": [
+        "부여고등학교 졸업"
+      ],
+      "career": [
+        "(전)태양산림대표",
+        "(현)더불어민주당 공주부여청앙 지역위원회 부여군 청년연합회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 부여읍 서동로99번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100161019/hakruk/20260330114026217_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100161019/gyungruk/20260514171041698_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159611",
+      "name": "서정호",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19640509",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "대전실업전문대학(현 우송정보대학) 졸업"
+      ],
+      "career": [
+        "(전)부여군해병전우회 회장",
+        "(현)부여군의회 총무위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 규암면 자온로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159611/hakruk/20260322131700273_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159611/gyungruk/20260514202122777_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159838",
+      "name": "박순화",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19610722",
+      "gender": "여",
+      "age": 64,
+      "job": "부여군의회의원",
+      "edu": [
+        "홍산농업고등학교(현 한국식품마이스터고등학교) 졸업"
+      ],
+      "career": [
+        "(전)17대 부여군여성단체협의회장",
+        "(현)부여군의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 규암면 수북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159838/hakruk/20260322170647037_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159838/gyungruk/20260514112719384_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159785",
+      "name": "장소미",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19720215",
+      "gender": "여",
+      "age": 54,
+      "job": "부여군의회의원",
+      "edu": [
+        "건양사이버대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)부여군의회 의원",
+        "(현)민주평화통일자문회의 부여군헙의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 규암면 흥수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159785/hakruk/20260322163206309_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159785/gyungruk/20260514182206978_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160021",
+      "name": "윤택영",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19640331",
+      "gender": "남",
+      "age": 62,
+      "job": "대학원생",
+      "edu": [
+        "건양대학교 일반대학원 박사과정 휴학중"
+      ],
+      "career": [
+        "(전)부여군의회의원",
+        "(현)오석산정신요양원운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 부여읍 왕중로157번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100160021/hakruk/20260323143454845_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100160021/gyungruk/20260514182328706_7.PDF"
+      ]
+    }
+  ]
+}

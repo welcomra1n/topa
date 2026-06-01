@@ -1,0 +1,245 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "여수시차선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156196",
+      "name": "김채원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100156196/gicho/thumbnail.100156196.JPG?ver=2000370",
+      "birth": "19800105",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "순천청암대학(현 청암대학교) 정보통신과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 국회의원 인턴",
+        "(현)민주평화통일자문회의 청년자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,184만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,398만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 여수시 웅천남8로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156196/hakruk/20260512183044661_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156196/gyungruk/20260515003142211_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156701",
+      "name": "최정필",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100156701/gicho/thumbnail.100156701.JPG?ver=2002689",
+      "birth": "19791110",
+      "gender": "남",
+      "age": 46,
+      "job": "여수시의회의원",
+      "edu": [
+        "여수대학교(현 전남대학교) 생명·화학공학부 생명공학전공 졸업"
+      ],
+      "career": [
+        "(현)여수시의회 환경복지위원장",
+        "(전)더불어민주당 여수을 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,768만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "191만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156701/byeonguk/20260515003403631_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156701/byeonguk/20260515003403742_5.PDF"
+      ],
+      "addr": "전라남도 여수시 웅천중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156701/hakruk/20260512183550246_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156701/gyungruk/20260515003404180_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156913",
+      "name": "이선효",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100156913/gicho/thumbnail.100156913.JPG?ver=2003711",
+      "birth": "19600626",
+      "gender": "남",
+      "age": 65,
+      "job": "여수시의회의원",
+      "edu": [
+        "우석대학교 일반대학원 체육학과 졸업(이학박사)"
+      ],
+      "career": [
+        "(현)여수시의회의원",
+        "(전)한영대학 레저스포츠과 겸임조교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 1,202만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 5,409만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156913/byeonguk/20260515003300051_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156913/byeonguk/20260515003300162_6.PDF"
+      ],
+      "addr": "전라남도 여수시 웅천4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156913/hakruk/20260512183214741_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156913/gyungruk/20260515003300601_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156497",
+      "name": "강성필",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100156497/gicho/thumbnail.100156497.JPG?ver=2001496",
+      "birth": "19671004",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "여수수산전문대학(현 전남대학교) 해양토목과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 여수(을) 관광활성화특별위원장",
+        "(현)더불어민주당 전남도당 홍보소통부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "13억 6,855만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 646만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156497/junkwa/20260512182947228_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156497/byeonguk/20260515003025767_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156497/byeonguk/20260515003025871_5.PDF"
+      ],
+      "addr": "전라남도 여수시 웅천남1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156497/hakruk/20260512182947289_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156497/gyungruk/20260515003026211_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156467",
+      "name": "김희택",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100156467/gicho/thumbnail.100156467.JPG?ver=2001349",
+      "birth": "19620209",
+      "gender": "남",
+      "age": 64,
+      "job": "넬종합환경 대표",
+      "edu": [
+        "여수수산전문대학(현 전남대학교) 통신과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 중앙분과위원회 해양수산분과부위원장",
+        "(전)국민의힘 여수(을) 당협위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "4억 4,880만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4,779만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156467/junkwa/20260512184126256_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156467/byeonguk/20260515150803103_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156467/byeonguk/20260515150803208_5.PDF"
+      ],
+      "addr": "전라남도 여수시 신기북7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156467/hakruk/20260512184126367_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156467/gyungruk/20260515150803435_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156957",
+      "name": "김상일",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100156957/gicho/thumbnail.100156957.JPG?ver=2003902",
+      "birth": "19620929",
+      "gender": "남",
+      "age": 63,
+      "job": "자영업",
+      "edu": [
+        "경남공업전문대학(현 경남정보대학교) 경영과 졸업"
+      ],
+      "career": [
+        "(전)여수시의회의원",
+        "(전)조국혁신당 여수지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 7,404만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,132만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156957/junkwa/20260513092427792_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156957/byeonguk/20260515003524011_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156957/byeonguk/20260515003524122_5.PDF"
+      ],
+      "addr": "전라남도 여수시 웅천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156957/hakruk/20260513092050691_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156957/gyungruk/20260515003524564_9.PDF"
+      ]
+    }
+  ]
+}

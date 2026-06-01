@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "임실군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160475",
+      "name": "박정규",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19640218",
+      "gender": "남",
+      "age": 62,
+      "job": "전북특별자치도의회의원",
+      "edu": [
+        "전주우석대학 경영학과 졸업(현, 우석대학교)"
+      ],
+      "career": [
+        "(전)제6대 임실군의회의원",
+        "(현)제12대 전북특별자치도의회 문화안전소방위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 임실군 강진면 필봉굿길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100160475/hakruk/20260325095122353_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100160475/gyungruk/20260514162858882_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157487",
+      "name": "김철호",
+      "party": "기본소득당",
+      "photo": "",
+      "birth": "19730901",
+      "gender": "남",
+      "age": 52,
+      "job": "강사",
+      "edu": [
+        "서울디지털대학교 부동산학부 졸업(부동산전공)"
+      ],
+      "career": [
+        "(현) 기본소득당 전북특별자치도당 위원장",
+        "(현) 기본소득당 농어촌기본소득특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 임실군 성수면 산성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100157487/hakruk/20260309165648663_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100157487/gyungruk/20260514105633597_7.PDF"
+      ]
+    }
+  ]
+}

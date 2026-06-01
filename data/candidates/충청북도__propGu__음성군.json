@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "음성군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164019",
+      "name": "노진영",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19800311",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "우석대학교 창업컨설팅학과 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 증평,진천,음성군지역위원회 여성위원회 사무국장",
+        "(현)바르게살기운동 음성군협의회 감사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 음성군 맹동면 사예로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100164019/hakruk/20260513182244799_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100164019/gyungruk/20260513181819338_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164048",
+      "name": "유순익",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19610310",
+      "gender": "여",
+      "age": 65,
+      "job": "음성군외국인노동자지원센터장",
+      "edu": [
+        "충북대학교 교육대학원(석사) 졸업"
+      ],
+      "career": [
+        "(전)대소읍 주민자치위원회 위원장",
+        "(현)음성군 외국인 노동자지원 센터장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 음성군 대소읍 소석로96번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100164048/hakruk/20260513183245639_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100164048/gyungruk/20260513183245740_8.PDF"
+      ]
+    }
+  ]
+}

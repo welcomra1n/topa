@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "원주시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155875",
+      "name": "이경민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100155875/gicho/thumbnail.100155875.JPG?ver=1998451",
+      "birth": "19770331",
+      "gender": "남",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "세경대학 건축과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 강원특별자치도당 부위원장",
+        "(현)더불어민주당 강원기본사회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 6,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "125만원",
+        "체납": "47만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 단구로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155875/hakruk/20260507204012512_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155875/gyungruk/20260515104622118_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157489",
+      "name": "박한근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100157489/gicho/thumbnail.100157489.JPG?ver=2007478",
+      "birth": "19570920",
+      "gender": "남",
+      "age": 68,
+      "job": "원주시의회의원",
+      "edu": [
+        "상주농잠전문학교(현 경북대학교)농업경영과 졸업"
+      ],
+      "career": [
+        "(전)단구동 주민자치위원장",
+        "(현)원주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 2,371만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "7,562만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 서원대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100157489/hakruk/20260506211739948_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100157489/gyungruk/20260515104714148_10.PDF"
+      ]
+    }
+  ]
+}

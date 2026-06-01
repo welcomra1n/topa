@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "통영시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153837",
+      "name": "정동영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100153837/gicho/thumbnail.100153837.JPG?ver=1990834",
+      "birth": "19550902",
+      "gender": "남",
+      "age": 70,
+      "job": "자영업",
+      "edu": [
+        "경상대학교 대학원 졸업(행정학 박사)"
+      ],
+      "career": [
+        "(전)제11대 경상남도의회 의원",
+        "(현)죽림초등학교운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,402만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,703만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100153837/byeonguk/20260514135154898_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100153837/byeonguk/20260514135154998_5.PDF"
+      ],
+      "addr": "경상남도 통영시 광도면 죽림대밭길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100153837/hakruk/20260220094417238_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100153837/gyungruk/20260514135155388_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154210",
+      "name": "강성중",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100154210/gicho/thumbnail.100154210.JPG?ver=1990835",
+      "birth": "19610201",
+      "gender": "남",
+      "age": 65,
+      "job": "경상남도의회의원",
+      "edu": [
+        "영남사이버대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)제12대 경상남도의회의원",
+        "(전)한국외식업중앙회 경상남도지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,090만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 8,507만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100154210/byeonguk/20260514133541679_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100154210/byeonguk/20260514133541788_6.PDF"
+      ],
+      "addr": "경상남도 통영시 광도면 죽림4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100154210/hakruk/20260316150639944_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100154210/gyungruk/20260514133542108_10.PDF"
+      ]
+    }
+  ]
+}

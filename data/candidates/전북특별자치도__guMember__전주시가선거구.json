@@ -1,0 +1,165 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "전주시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162142",
+      "name": "최용철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5301/Hb100162142/gicho/thumbnail.100162142.JPG?ver=2042892",
+      "birth": "19750716",
+      "gender": "남",
+      "age": 50,
+      "job": "전주시의회의원",
+      "edu": [
+        "전북대학교 행정대학원 정치학석사(지방자치학)"
+      ],
+      "career": [
+        "(전)전주시 자원봉사센터 운영위원",
+        "(현) 제12대 전주시의회 행정위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 820만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "304만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100162142/junkwa/20260410144504853_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100162142/byeonguk/20260513203525374_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100162142/byeonguk/20260513203525451_5.PDF"
+      ],
+      "addr": "전북특별자치도 전주시 덕진구 석소로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100162142/hakruk/20260410144504966_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100162142/gyungruk/20260513203525892_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161148",
+      "name": "김윤철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5301/Hb100161148/gicho/thumbnail.100161148.JPG?ver=2097599",
+      "birth": "19560809",
+      "gender": "남",
+      "age": 69,
+      "job": "시의원",
+      "edu": [
+        "전북대학교 행정대학원 정치학석사(지방자치학)"
+      ],
+      "career": [
+        "(전) 제10대 전주시의회 도시건설위원장",
+        "(현) 제12대 전주시의회 복지환경위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 6,800만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "942만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100161148/byeonguk/20260511194331885_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100161148/byeonguk/20260511194331995_7.PDF"
+      ],
+      "addr": "전북특별자치도 전주시 완산구 인봉남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100161148/hakruk/20260330171304651_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100161148/gyungruk/20260511194332384_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161708",
+      "name": "김원주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5301/Hb100161708/gicho/thumbnail.100161708.JPG?ver=2036879",
+      "birth": "19680128",
+      "gender": "남",
+      "age": 58,
+      "job": "전주시의원",
+      "edu": [
+        "전북대학교 법무대학원 법학과 석사 졸업"
+      ],
+      "career": [
+        "(현)전주시의회 운영위원장",
+        "(전)노무현재단 전북지역위원회 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,838만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "84만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100161708/byeonguk/20260514165900997_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100161708/byeonguk/20260514165901106_5.PDF"
+      ],
+      "addr": "전북특별자치도 전주시 덕진구 무삼지로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100161708/hakruk/20260514165901549_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100161708/gyungruk/20260514165901650_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100155376",
+      "name": "채민석",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5301/Hb100155376/gicho/thumbnail.100155376.JPG?ver=1994124",
+      "birth": "19960322",
+      "gender": "남",
+      "age": 30,
+      "job": "조국혁신당 전북특별자치도당 대변인",
+      "edu": [
+        "원광대학교 경영학부 졸업"
+      ],
+      "career": [
+        "(현)민생공감사업단 부단장",
+        "(전)UnionMind 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100155376/byeonguk/20260514181907865_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100155376/byeonguk/20260514181907977_4.PDF"
+      ],
+      "addr": "전북특별자치도 전주시 덕진구 안골2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100155376/hakruk/20260220182307517_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100155376/gyungruk/20260515091855678_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "포항시가선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100158138",
+      "name": "김후환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100158138/gicho/thumbnail.100158138.JPG?ver=2011390",
+      "birth": "19640901",
+      "gender": "남",
+      "age": 61,
+      "job": "농업",
+      "edu": [
+        "한동대학교 경영학과 중퇴(2008. 3. ~ 2011. 10.)"
+      ],
+      "career": [
+        "(현)국민의힘 포항북당협 농수산 정책특보",
+        "(전)기계면 이장협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,165만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,603만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158138/byeonguk/20260511202211598_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158138/byeonguk/20260511202211714_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 기계면 학야길129번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158138/hakruk/20260504165302686_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158138/gyungruk/20260511202212110_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158125",
+      "name": "유흥근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100158125/gicho/thumbnail.100158125.JPG?ver=2011305",
+      "birth": "19661114",
+      "gender": "남",
+      "age": 59,
+      "job": "무직",
+      "edu": [
+        "대구대학교 사범대학 생물교육과-심화전공 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 포항 북당협 대외협력특보",
+        "(전)포항시청 농업정책과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,286만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,078만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158125/byeonguk/20260515101549715_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158125/byeonguk/20260515101549834_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 흥해읍 칠포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158125/hakruk/20260313102905794_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158125/gyungruk/20260515101550201_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162759",
+      "name": "백강훈",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100162759/gicho/thumbnail.100162759.JPG?ver=2070102",
+      "birth": "19641008",
+      "gender": "남",
+      "age": 61,
+      "job": "포항시의회의원",
+      "edu": [
+        "명지대학교 이과대학 수학과 졸업"
+      ],
+      "career": [
+        "(현)포항시의회의원",
+        "(전)포항고등학교 총동창회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,525만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,394만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162759/byeonguk/20260513174420977_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162759/byeonguk/20260513174421056_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 흥해읍 중성로52번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162759/hakruk/20260515214741870_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162759/gyungruk/20260513174421437_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163152",
+      "name": "이상범",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100163152/gicho/thumbnail.100163152.JPG?ver=2098204",
+      "birth": "19650920",
+      "gender": "남",
+      "age": 60,
+      "job": "포항시의회의원",
+      "edu": [
+        "동국대학교 사회과학대학원 법학과 졸업(법학석사)"
+      ],
+      "career": [
+        "(현)포항시의회의원",
+        "(전)한국국제협력단 해외봉사단(KOICA) 지역개발(필리핀) 봉사단원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,356만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,459만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163152/byeonguk/20260515152503084_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163152/byeonguk/20260515152503184_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 기계면 성계길35번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163152/hakruk/20260429120108577_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163152/gyungruk/20260515152503555_9.PDF"
+      ]
+    }
+  ]
+}

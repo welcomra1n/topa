@@ -1,0 +1,172 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "군산시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156608",
+      "name": "서동수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100156608/gicho/thumbnail.100156608.JPG?ver=2002300",
+      "birth": "19660513",
+      "gender": "남",
+      "age": 60,
+      "job": "군산시의회의원",
+      "edu": [
+        "군장대학교 청소년교육지도과 졸업"
+      ],
+      "career": [
+        "(현)군산시의회 부의장",
+        "(전)군산시의회 예산.결산 특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8,953만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,307만원",
+        "체납": "1,760만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100156608/junkwa/20260227150733675_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100156608/byeonguk/20260514210208733_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100156608/byeonguk/20260514210208838_6.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 옥도면 선유도3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100156608/hakruk/20260227150733768_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100156608/gyungruk/20260514210209144_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154234",
+      "name": "임동준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100154234/gicho/thumbnail.100154234.JPG?ver=1991959",
+      "birth": "19720526",
+      "gender": "남",
+      "age": 54,
+      "job": "선유도에물들다 대표",
+      "edu": [
+        "원광대학교 대학원 보건행정학과 졸업(보건행정학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 해양수산특별위원회 부위원장",
+        "(현)원광보건대학교 보건의료행정과 겸임조교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 5,029만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,834만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154234/byeonguk/20260514210525278_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154234/byeonguk/20260514210525390_5.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 옥산면 월명로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154234/hakruk/20260220191411791_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154234/gyungruk/20260514210525748_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100158294",
+      "name": "한안길",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100158294/gicho/thumbnail.100158294.JPG?ver=2012308",
+      "birth": "19640727",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "원광대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전)제8대 군산시의회의원",
+        "(현)(유)기주건설 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 4,631만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100158294/junkwa/20260316170539256_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100158294/byeonguk/20260514210756328_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100158294/byeonguk/20260514210756439_4.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 옥서면 선연장원길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100158294/hakruk/20260316170600130_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100158294/gyungruk/20260514210756880_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157009",
+      "name": "김경구",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100157009/gicho/thumbnail.100157009.JPG?ver=2005945",
+      "birth": "19510412",
+      "gender": "남",
+      "age": 75,
+      "job": "군산시의회의원",
+      "edu": [
+        "전북대학교 경영대학원 회계학과(재무회계) 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)군산시의회의원",
+        "(전)호원대학교 경영학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 1,651만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "66만원",
+        "체납": "없음",
+        "입후보": "9회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100157009/junkwa/20260423172252180_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100157009/byeonguk/20260514210933418_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100157009/byeonguk/20260514210933467_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100157009/byeonguk/20260514210933578_7.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 옥산면 구성길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100157009/hakruk/20260423172252239_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100157009/gyungruk/20260514210933861_11.PDF"
+      ]
+    }
+  ]
+}

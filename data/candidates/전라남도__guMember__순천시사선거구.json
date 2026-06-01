@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "순천시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154544",
+      "name": "신화철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100154544/gicho/thumbnail.100154544.JPG?ver=1992392",
+      "birth": "19701215",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "순천대학교 금속공학과 졸업(현,국립순천대학교)"
+      ],
+      "career": [
+        "(전)순천시의회 의원(5대, 6대)",
+        "(현)더불어민주당 전남도당 소상공인위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 8,761만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,296만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154544/junkwa/20260220210513568_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154544/byeonguk/20260514212224633_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154544/byeonguk/20260514212224688_2.PDF"
+      ],
+      "addr": "전라남도 순천시 장선배기길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154544/hakruk/20260220210513744_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154544/gyungruk/20260514173909000_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156199",
+      "name": "이영란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100156199/gicho/thumbnail.100156199.JPG?ver=2000390",
+      "birth": "19580304",
+      "gender": "여",
+      "age": 68,
+      "job": "순천시의회의원",
+      "edu": [
+        "광주대학교 산업대학원 유아교육과 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)제9대 순천시의회의원",
+        "(전)청암대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "31억 6,181만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3억 8,755만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 순천시 상사면 화수목길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100156199/hakruk/20260225153338439_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100156199/gyungruk/20260514183527765_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162808",
+      "name": "강형구",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100162808/gicho/thumbnail.100162808.JPEG?ver=2072792",
+      "birth": "19621113",
+      "gender": "남",
+      "age": 63,
+      "job": "순천시의회의원",
+      "edu": [
+        "순천대학교 대학원 토목공학과 석사 졸업(현 국립순천대학교)"
+      ],
+      "career": [
+        "(현)순천시의회 의장",
+        "(전)전라남도 의과대학 유치지원 특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 2,843만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,088만원",
+        "체납": "28만원",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162808/junkwa/20260423123745612_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162808/byeonguk/20260514173455622_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162808/byeonguk/20260514173455721_6.PDF"
+      ],
+      "addr": "전라남도 순천시 왕궁길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162808/hakruk/20260423123745714_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162808/gyungruk/20260514173456061_10.PDF"
+      ]
+    }
+  ]
+}

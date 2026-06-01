@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "칠곡군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158282",
+      "name": "장현주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100158282/gicho/thumbnail.100158282.JPG?ver=2012257",
+      "birth": "19721029",
+      "gender": "여",
+      "age": 53,
+      "job": "J.B 엔터테인먼트 대표",
+      "edu": [
+        "대구사이버대학교 상담심리학과 4년 중퇴(2012.3~2017.3)"
+      ],
+      "career": [
+        "(현)더불어민주당 경북도당 여성부위원장",
+        "(현)더불어민주당 경북도당 정책위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,306만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,297만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 칠곡군 왜관읍 남부1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100158282/hakruk/20260322104957122_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100158282/gyungruk/20260513191148307_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158281",
+      "name": "권선호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100158281/gicho/thumbnail.100158281.JPG?ver=2014979",
+      "birth": "19610105",
+      "gender": "남",
+      "age": 65,
+      "job": "칠곡군의회 의원",
+      "edu": [
+        "경북과학대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)칠곡군의회 의원",
+        "(전)왜관농협 비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 7,464만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,202만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100158281/byeonguk/20260514113751956_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100158281/byeonguk/20260514113752065_5.PDF"
+      ],
+      "addr": "경상북도 칠곡군 왜관읍 평장3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100158281/hakruk/20260322103517832_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100158281/gyungruk/20260514113752344_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159063",
+      "name": "배성현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100159063/gicho/thumbnail.100159063.JPG?ver=2016094",
+      "birth": "19820523",
+      "gender": "남",
+      "age": 44,
+      "job": "자영업(오이통신 대표)",
+      "edu": [
+        "계명문화대학 경영과 졸업"
+      ],
+      "career": [
+        "(전)왜관청년협의회 회장(2023년)",
+        "(현)한국자유총연맹 칠곡군지회 청년회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 5,303만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "418만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159063/junkwa/20260322151130533_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159063/byeonguk/20260514114101224_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159063/byeonguk/20260514114101324_5.PDF"
+      ],
+      "addr": "경상북도 칠곡군 왜관읍 구상길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159063/hakruk/20260322151130638_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159063/gyungruk/20260514114101695_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159493",
+      "name": "장재환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100159493/gicho/thumbnail.100159493.JPG?ver=2016941",
+      "birth": "19581113",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 행정대학원 정책 도시전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)제7대 칠곡군의회의원(자치행정위원장)",
+        "(전)칠곡군수 후보자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 2,274만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,315만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159493/junkwa/20260322105629583_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159493/byeonguk/20260513191555945_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159493/byeonguk/20260513191556054_5.PDF"
+      ],
+      "addr": "경상북도 칠곡군 왜관읍 구상길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159493/hakruk/20260322105629692_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159493/gyungruk/20260513191556426_9.PDF"
+      ]
+    }
+  ]
+}

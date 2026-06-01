@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제11선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162129",
+      "name": "강정중",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4824/Hb100162129/gicho/thumbnail.100162129.JPG?ver=2114338",
+      "birth": "19641116",
+      "gender": "남",
+      "age": 61,
+      "job": "주식회사 지수대표",
+      "edu": [
+        "창신전문대학 부동산학과 졸업"
+      ],
+      "career": [
+        "(전)창원시 주민자치협의회 회장",
+        "(전)내서읍 단체협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,875만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100162129/junkwa/20260410153116631_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100162129/byeonguk/20260514134728003_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100162129/byeonguk/20260514134728093_6.PDF"
+      ],
+      "addr": "경상남도 창원시 마산회원구 내서읍 삼풍로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100162129/hakruk/20260410153116678_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100162129/gyungruk/20260514162858156_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160692",
+      "name": "진상락",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4824/Hb100160692/gicho/thumbnail.100160692.JPG?ver=2026753",
+      "birth": "19571215",
+      "gender": "남",
+      "age": 68,
+      "job": "경상남도 도의원",
+      "edu": [
+        "마산대학교 한약재개발과 졸업"
+      ],
+      "career": [
+        "(전)창원시 시의원",
+        "(현) 경상남도 도의회 저출산대응 특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 6,224만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,038만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100160692/junkwa/20260326114134972_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100160692/byeonguk/20260514133634553_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100160692/byeonguk/20260514133634653_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산회원구 내서읍 삼풍로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100160692/hakruk/20260326114135080_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100160692/gyungruk/20260514162831093_1.PDF"
+      ]
+    }
+  ]
+}

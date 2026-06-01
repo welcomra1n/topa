@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서산시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155374",
+      "name": "송치윤",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19980302",
+      "gender": "남",
+      "age": 28,
+      "job": "정당인",
+      "edu": [
+        "서일고등학교 졸업"
+      ],
+      "career": [
+        "(전) 더불어민주당 충청남도당 대학생위원장",
+        "(현) 더불어민주당 충청남도당 산업위기 대응 특별위원회 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 대산읍 명지1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100155374/hakruk/20260220181701521_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100155374/gyungruk/20260512193102462_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157838",
+      "name": "안효돈",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630103",
+      "gender": "남",
+      "age": 63,
+      "job": "서산시의회의원",
+      "edu": [
+        "충남대학교 화학과 졸업"
+      ],
+      "career": [
+        "(전) 대산읍발전협의회 회장",
+        "(현) 서산시의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 대산읍 충의로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100157838/hakruk/20260311102846373_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100157838/gyungruk/20260512092112156_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158452",
+      "name": "장갑순",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19610623",
+      "gender": "남",
+      "age": 64,
+      "job": "농업",
+      "edu": [
+        "공주대학교 산업과학대학원 작물과학 전공(농학석사)"
+      ],
+      "career": [
+        "(전) 서산시의회의원(8대)",
+        "(전) (재)서산시 복지재단 이사장(8대)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 대산읍 망일산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100158452/hakruk/20260316163913947_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100158452/gyungruk/20260512092449465_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157731",
+      "name": "한석화",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19650517",
+      "gender": "여",
+      "age": 61,
+      "job": "서산시의회의원",
+      "edu": [
+        "세한대학교 AI융합학부 데이터경영복지전공(2학년 재학중)"
+      ],
+      "career": [
+        "(현) 서산시의회 운영위원장",
+        "(현) 제9대 서산시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 지곡면 충의로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100157731/hakruk/20260310143225898_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100157731/gyungruk/20260512092951907_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155855",
+      "name": "강문수",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19490210",
+      "gender": "남",
+      "age": 77,
+      "job": "서산시의회의원",
+      "edu": [
+        "한서대학교 일반대학원 노인복지학과 졸업(문학박사)"
+      ],
+      "career": [
+        "(전)사회복지법인 활란복지재단 대표이사",
+        "(현) 서산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 지곡면 충의로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100155855/hakruk/20260224104443484_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100155855/gyungruk/20260512093301596_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "홍성군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154384",
+      "name": "문정균",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4413/Hb100154384/gicho/thumbnail.100154384.JPG?ver=2005705",
+      "birth": "19750721",
+      "gender": "남",
+      "age": 50,
+      "job": "사회기관단체인",
+      "edu": [
+        "광운대학교 대학원 건설법무학과 졸업(건설법무학 박사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 정책위원회 부의장",
+        "(현) 내포혁신도시발전특별위원회 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 8,525만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,144만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100154384/byeonguk/20260515191430868_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100154384/byeonguk/20260515191430946_7.PDF"
+      ],
+      "addr": "충청남도 홍성군 홍북읍 신대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100154384/hakruk/20260515191431307_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100154384/gyungruk/20260515191431406_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161434",
+      "name": "이상근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4413/Hb100161434/gicho/thumbnail.100161434.JPG?ver=2035662",
+      "birth": "19610115",
+      "gender": "남",
+      "age": 65,
+      "job": "충청남도의회의원",
+      "edu": [
+        "중앙대학교 연극영화학과 졸업"
+      ],
+      "career": [
+        "(전)홍성군의회의장(7대 전반기)",
+        "(현)충청남도의회 교육위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,892만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "577만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100161434/byeonguk/20260513201435749_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100161434/byeonguk/20260513201435850_5.PDF"
+      ],
+      "addr": "충청남도 홍성군 홍성읍 문화로85번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100161434/hakruk/20260515192136839_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100161434/gyungruk/20260513201436148_8.PDF"
+      ]
+    }
+  ]
+}

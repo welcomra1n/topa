@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160056",
+      "name": "서영태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2607/Hb100160056/gicho/thumbnail.100160056.JPG?ver=2020645",
+      "birth": "19821207",
+      "gender": "남",
+      "age": 43,
+      "job": "직장인",
+      "edu": [
+        "동서대학교 영상매스컴학부 졸업"
+      ],
+      "career": [
+        "(현)사단법인 기본사회 부산본부 공동대표",
+        "(전)더불어민주당 부산남구지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,765만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "249만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100160056/byeonguk/20260513135742993_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100160056/byeonguk/20260513135743064_5.PDF"
+      ],
+      "addr": "부산광역시 남구 분포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100160056/hakruk/20260323153452172_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100160056/gyungruk/20260513135743364_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156680",
+      "name": "윤성록",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2607/Hb100156680/gicho/thumbnail.100156680.JPG?ver=2002605",
+      "birth": "19880309",
+      "gender": "남",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "부경대학교 경영대학원 졸업(경제학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 부산 남구 청년위원회 위원장",
+        "(현)부산 남구체육회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 6,635만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,008만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100156680/byeonguk/20260513110633149_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100156680/byeonguk/20260513110633257_5.PDF"
+      ],
+      "addr": "부산광역시 남구 수영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100156680/hakruk/20260227165337414_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100156680/gyungruk/20260513110633556_8.PDF"
+      ]
+    }
+  ]
+}

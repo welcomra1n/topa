@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김해시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154400",
+      "name": "김태호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100154400/gicho/thumbnail.100154400.JPG?ver=1990940",
+      "birth": "19781123",
+      "gender": "남",
+      "age": 47,
+      "job": "행정사",
+      "edu": [
+        "서울사이버대학교 사회과학대학 법무행정학과 3학년 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 경남도당 자치분권위원회 부위원장",
+        "(현)더불어민주당 김해갑 자치분권위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4,527만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,672만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154400/junkwa/20260220101107609_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154400/byeonguk/20260515115826952_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154400/byeonguk/20260515115826993_4.PDF"
+      ],
+      "addr": "경상남도 김해시 해반천로168번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154400/hakruk/20260303111136275_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154400/gyungruk/20260516103506019_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155405",
+      "name": "박은희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100155405/gicho/thumbnail.100155405.JPG?ver=1994508",
+      "birth": "19630618",
+      "gender": "여",
+      "age": 62,
+      "job": "김해시의회의원",
+      "edu": [
+        "인제대학교 일반대학원 사회복지학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)김해시의회의원(8,9대)",
+        "(전)김해시자원봉사센터사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,288만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "895만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 김해시 해반천로278번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100155405/hakruk/20260220185415910_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100155405/gyungruk/20260516104154106_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157614",
+      "name": "설승표",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100157614/gicho/thumbnail.100157614.JPG?ver=2008038",
+      "birth": "19860915",
+      "gender": "남",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "경운대학교 재난안전학과 재학중"
+      ],
+      "career": [
+        "(현)김해은혜학교 운영위원회 위원장",
+        "(전)김해시 정무비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "512만원",
+        "체납": "550만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100157614/byeonguk/20260515131237184_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100157614/byeonguk/20260515131237274_6.PDF"
+      ],
+      "addr": "경상남도 김해시 삼계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100157614/hakruk/20260309164639632_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100157614/gyungruk/20260516104739160_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162195",
+      "name": "박좌규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100162195/gicho/thumbnail.100162195.JPG?ver=2043336",
+      "birth": "19711219",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "신라대학교 국제관광학과 졸업(관광학사)"
+      ],
+      "career": [
+        "(현)김해시 산림조합 감사",
+        "(전)김해시 재향군인회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 1,856만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,636만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100162195/byeonguk/20260515132014650_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100162195/byeonguk/20260515132014739_7.PDF"
+      ],
+      "addr": "경상남도 김해시 해반천로168번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100162195/hakruk/20260410171929091_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100162195/gyungruk/20260516104231225_1.PDF"
+      ]
+    }
+  ]
+}

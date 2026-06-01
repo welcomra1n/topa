@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "강릉시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153937",
+      "name": "김정래",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100153937/gicho/thumbnail.100153937.JPG?ver=1991442",
+      "birth": "19661130",
+      "gender": "남",
+      "age": 59,
+      "job": "초당유통 대표",
+      "edu": [
+        "강릉대학교 자연과학대학 물리학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 강원특별자치도당 부위원장",
+        "(전)강릉중앙로타리클럽 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "14억 5,325만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,483만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 하평3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100153937/hakruk/20260220132627466_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100153937/gyungruk/20260513202504996_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157533",
+      "name": "최승순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100157533/gicho/thumbnail.100157533.JPG?ver=2007643",
+      "birth": "19670804",
+      "gender": "남",
+      "age": 58,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "강릉대학교 법학과 졸업 (현 강원대학교)"
+      ],
+      "career": [
+        "(현) 강원특별자치도의회 예산결산위원장",
+        "(전) 강원특별자치도 지원 특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 8,952만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,238만원",
+        "체납": "209만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 경강로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100157533/hakruk/20260502145406776_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100157533/gyungruk/20260513201540992_9.PDF"
+      ]
+    }
+  ]
+}

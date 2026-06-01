@@ -1,0 +1,171 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "칠곡군라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160309",
+      "name": "김석기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100160309/gicho/thumbnail.100160309.JPG?ver=2022522",
+      "birth": "19701011",
+      "gender": "남",
+      "age": 55,
+      "job": "(개인사업자)운송업",
+      "edu": [
+        "의성공업고등학교 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 경북도당 교육연수 부위원장",
+        "(현)더불어민주당 경북도당 칠곡군 성주군 고령군 지역노동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 8,790만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "668만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100160309/junkwa/20260325102939557_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100160309/byeonguk/20260513193856166_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100160309/byeonguk/20260513193856266_5.PDF"
+      ],
+      "addr": "경상북도 칠곡군 석적읍 대교길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100160309/hakruk/20260324142549816_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100160309/gyungruk/20260513194153359_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160073",
+      "name": "박정익",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100160073/gicho/thumbnail.100160073.JPEG?ver=2021041",
+      "birth": "19770422",
+      "gender": "남",
+      "age": 49,
+      "job": "자영업",
+      "edu": [
+        "상주대학교(현 경북대학교)이공대학 섬유공학과 졸업"
+      ],
+      "career": [
+        "(현)석적초등학교 운영위원회 부위원장",
+        "(현)칠곡군 석적읍 재향군인회 사무장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "7억 4,367만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "601만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100160073/junkwa/20260323171852427_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100160073/byeonguk/20260513194402324_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100160073/byeonguk/20260513194402416_5.PDF"
+      ],
+      "addr": "경상북도 칠곡군 석적읍 석적로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100160073/hakruk/20260323171852485_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100160073/gyungruk/20260513194533709_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158664",
+      "name": "조동석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100158664/gicho/thumbnail.100158664.JPG?ver=2014204",
+      "birth": "19660913",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 농업개발대학원 농촌개발전공 졸업"
+      ],
+      "career": [
+        "(전)칠곡군농업기술센터소장",
+        "(현)석적농협파크골프클럽회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 1,233만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,754만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100158664/byeonguk/20260513164719919_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100158664/byeonguk/20260513164719999_5.PDF"
+      ],
+      "addr": "경상북도 칠곡군 석적읍 포남5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100158664/hakruk/20260322104226563_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100158664/gyungruk/20260513191321950_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161674",
+      "name": "구정회",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100161674/gicho/thumbnail.100161674.JPG?ver=2036091",
+      "birth": "19740529",
+      "gender": "남",
+      "age": 52,
+      "job": "칠곡군의회의원",
+      "edu": [
+        "행정전문학사(사회복지전공)"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 칠곡군협의회 자문위원",
+        "(현)칠곡군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 3,359만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "54만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100161674/junkwa/20260403180943482_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100161674/byeonguk/20260514165633480_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100161674/byeonguk/20260514165633590_4.PDF"
+      ],
+      "addr": "경상북도 칠곡군 석적읍 유학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100161674/hakruk/20260403180943598_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100161674/gyungruk/20260514165633949_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "단양군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165570",
+      "name": "박소현",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19741220",
+      "gender": "여",
+      "age": 51,
+      "job": "경일대학교 전담교수",
+      "edu": [
+        "프랑스파리8대학교 박사과정수료(조형예술학)(2002.9.~2003.8.)"
+      ],
+      "career": [
+        "(전) 서울중랑구립중랑아트센터(갤러리)관장",
+        "(현) 경일대학교 전담교수(휴직중)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 단양군 가곡면 남한강로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100165570/hakruk/20260515144209101_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100165570/gyungruk/20260515144209191_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164413",
+      "name": "정옥림",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19561116",
+      "gender": "여",
+      "age": 69,
+      "job": "자영업",
+      "edu": [
+        "세명대학교 경영행정복지대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전) 단양군 여성단체협의회 회장",
+        "(전) 단양군 지역사회보장협의체 민간공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 단양군 단양읍 삼봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100164413/hakruk/20260515090727474_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100164413/gyungruk/20260515090727564_11.PDF"
+      ]
+    }
+  ]
+}

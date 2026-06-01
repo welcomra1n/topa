@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "천안시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159229",
+      "name": "이영재",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19700201",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "사회복지전문학사과정 이수중"
+      ],
+      "career": [
+        "(현)더불어민주당 충남도당 교육정책특위 공동위원장",
+        "(전)더불어민주당 천안을 부성2동 당협회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 불당17길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100159229/hakruk/20260320152917381_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100159229/gyungruk/20260515170240728_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161261",
+      "name": "배성민",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19720618",
+      "gender": "남",
+      "age": 53,
+      "job": "천안시의회의원",
+      "edu": [
+        "한국방송통신대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현)제9대 천안시의회의원",
+        "(전)대한민국 국회의원 보좌관 "
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 노태산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161261/hakruk/20260331160747151_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161261/gyungruk/20260515173353669_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161053",
+      "name": "황경수",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19850214",
+      "gender": "남",
+      "age": 41,
+      "job": "회사원(두원공조 기획실·ESG경영팀)",
+      "edu": [
+        "공주대학교 기계자동차공학부 졸업(자동차공학 전공)"
+      ],
+      "career": [
+        "(현)차암초등학교 운영위원장",
+        "(전)국회 연금개혁특별위 공론화위 시민대표단"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 스마일시티1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161053/hakruk/20260330144306674_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161053/gyungruk/20260515105435187_10.PDF"
+      ]
+    }
+  ]
+}

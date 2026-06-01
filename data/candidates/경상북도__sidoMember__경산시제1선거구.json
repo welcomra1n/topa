@@ -1,0 +1,132 @@
+{
+  "electionType": "시·도의원",
+  "district": "경산시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162667",
+      "name": "전봉근",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100162667/gicho/thumbnail.100162667.JPG?ver=2064823",
+      "birth": "19601213",
+      "gender": "남",
+      "age": 65,
+      "job": "경산시의회의원",
+      "edu": [
+        "경일대학교 토목공학과 졸업"
+      ],
+      "career": [
+        "(현)제9대 경산시의회의원",
+        "(현)더불어민주당 경북도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 2,995만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,928만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100162667/junkwa/20260421103636424_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100162667/byeonguk/20260515194516851_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100162667/byeonguk/20260515194516960_2.PDF"
+      ],
+      "addr": "경상북도 경산시 경산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100162667/hakruk/20260421103636465_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100162667/gyungruk/20260512143605441_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162669",
+      "name": "백운성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100162669/gicho/thumbnail.100162669.JPG?ver=2064908",
+      "birth": "19710626",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "대구사이버대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)경산청년회의소 회장",
+        "(현)경산농업협동조합 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 3,236만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "301만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100162669/junkwa/20260421104931692_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100162669/byeonguk/20260511201613594_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100162669/byeonguk/20260511201613704_4.PDF"
+      ],
+      "addr": "경상북도 경산시 남천면 대명길17길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100162669/hakruk/20260421104931805_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100162669/gyungruk/20260511201613943_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163550",
+      "name": "김상호",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100163550/gicho/thumbnail.100163550.JPG?ver=2102519",
+      "birth": "19670701",
+      "gender": "남",
+      "age": 58,
+      "job": "제9대 경산시의회 의원",
+      "edu": [
+        "영남대학교 행정대학원 사회복지학과 사회복지전공 사회복지학석사 졸업"
+      ],
+      "career": [
+        "(현)제9대 경산시의회 의원",
+        "(전)경산청년회의소(JCI) 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "15억 268만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,985만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163550/junkwa/20260506175933059_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163550/byeonguk/20260513192318773_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163550/byeonguk/20260513192318882_7.PDF"
+      ],
+      "addr": "경상북도 경산시 장산로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163550/hakruk/20260506174616964_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163550/gyungruk/20260513192319311_11.PDF"
+      ]
+    }
+  ]
+}

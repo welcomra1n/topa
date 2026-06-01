@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "당진시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159070",
+      "name": "최연숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4416/Hb100159070/gicho/thumbnail.100159070.JPG?ver=2015903",
+      "birth": "19680307",
+      "gender": "여",
+      "age": 58,
+      "job": "당진시의회의원",
+      "edu": [
+        "한서대학교 일반대학원 평생교육학과 졸업(평생교육학 박사)"
+      ],
+      "career": [
+        "(현)제4대 당진시의회 부의장(후반기)",
+        "(현)더불어민주당 당대표 특별보좌"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,665만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,883만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 신평면 중말길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100159070/hakruk/20260320110144425_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100159070/gyungruk/20260514214648891_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158121",
+      "name": "이해선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4416/Hb100158121/gicho/thumbnail.100158121.JPG?ver=2011294",
+      "birth": "19650129",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 경찰행정학과 졸업"
+      ],
+      "career": [
+        "(전)당진시 경제환경국장",
+        "(현)충청남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 4,571만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,001만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100158121/junkwa/20260313101037067_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100158121/byeonguk/20260514214932607_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100158121/byeonguk/20260514214932719_5.PDF"
+      ],
+      "addr": "충청남도 당진시 송악읍 반촌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100158121/hakruk/20260313095017464_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100158121/gyungruk/20260514214933056_8.PDF"
+      ]
+    }
+  ]
+}

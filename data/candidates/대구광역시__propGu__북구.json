@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "북구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165020",
+      "name": "구진경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100165020/gicho/thumbnail.100165020.JPG?ver=2116750",
+      "birth": "19770220",
+      "gender": "여",
+      "age": 49,
+      "job": "자영업",
+      "edu": [
+        "대구가톨릭대학교 경영대학원 창업성장학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)민주평화통일 자문회의 자문위원",
+        "(현)대구가톨릭대학교외래산학협력교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,216만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "411만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 북구 매전로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100165020/hakruk/20260514163134536_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100165020/gyungruk/20260514163134625_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165596",
+      "name": "고정애",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100165596/gicho/thumbnail.100165596.JPG?ver=2125624",
+      "birth": "19770116",
+      "gender": "여",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 사회복지학과 3학년 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 대구시당 부대변인",
+        "(전)민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,459만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 북구 동북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100165596/hakruk/20260515134659844_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100165596/gyungruk/20260515134659934_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165599",
+      "name": "서효림",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100165599/gicho/thumbnail.100165599.JPG?ver=2126037",
+      "birth": "19821104",
+      "gender": "여",
+      "age": 43,
+      "job": "주식회사 해비치 대표이사",
+      "edu": [
+        "경영학사(경영학전공)"
+      ],
+      "career": [
+        "(현)북구을 차세대여성위원회 위원장",
+        "(현)민주평통 북구협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,664만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "786만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 북구 구암서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100165599/hakruk/20260515134803103_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100165599/gyungruk/20260515134803185_11.PDF"
+      ]
+    }
+  ]
+}

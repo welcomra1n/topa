@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "진주시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157788",
+      "name": "전종현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100157788/gicho/thumbnail.100157788.JPG?ver=2009127",
+      "birth": "19920828",
+      "gender": "남",
+      "age": 33,
+      "job": "진주시의원",
+      "edu": [
+        "경상국립대학교 대학원 작물생산과학부 원예학과 졸업(농학박사)"
+      ],
+      "career": [
+        "(전)더불어민주당 진주시갑 대학생위원장 ",
+        "(현)진주시의원 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,366만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157788/byeonguk/20260514225119848_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157788/byeonguk/20260514225119948_5.PDF"
+      ],
+      "addr": "경상남도 진주시 새평거로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157788/hakruk/20260310163254308_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157788/gyungruk/20260514225120368_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158647",
+      "name": "허정림",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100158647/gicho/thumbnail.100158647.JPG?ver=2014004",
+      "birth": "19730520",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "진주간호보건전문대학 임상병리과 졸업(보건전문학사)"
+      ],
+      "career": [
+        "(전)제7대·8대 진주시의회의원",
+        "(전)제8대 진주시의회 기획문화위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "33억 9,652만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,449만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 진주시 진주대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100158647/hakruk/20260317175442104_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100158647/gyungruk/20260514225412480_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161777",
+      "name": "신현국",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100161777/gicho/thumbnail.100161777.JPG?ver=2037548",
+      "birth": "19760410",
+      "gender": "남",
+      "age": 50,
+      "job": "진주시의회의원",
+      "edu": [
+        "경남과학기술대학교(현 경상국립대학교)창업대학원 창업학과 졸업(창업학석사)"
+      ],
+      "career": [
+        "(전)국민의힘 진주시갑 청년위원회 위원장 ",
+        "(현)제9대 진주시의회의원 (도시환경위원회)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 9,207만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,744만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161777/byeonguk/20260514225726869_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161777/byeonguk/20260514225726968_5.PDF"
+      ],
+      "addr": "경상남도 진주시 새평거로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161777/hakruk/20260406160014811_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161777/gyungruk/20260514225727368_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163261",
+      "name": "정미경",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100163261/gicho/thumbnail.100163261.JPG?ver=2099024",
+      "birth": "19681003",
+      "gender": "여",
+      "age": 57,
+      "job": "무직",
+      "edu": [
+        "한국방송통신대학교 교육학과 졸업"
+      ],
+      "career": [
+        "(전)어머니회 회장(한평초교·명석초교)",
+        "(전)주민자치센터 위원회활동(대평면·명석면)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,491만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "85만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 진주시 명석면 광제산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100163261/hakruk/20260430160432012_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100163261/gyungruk/20260515174350125_8.PDF"
+      ]
+    }
+  ]
+}

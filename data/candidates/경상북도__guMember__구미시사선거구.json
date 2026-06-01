@@ -1,0 +1,157 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구미시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158446",
+      "name": "추은희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100158446/gicho/thumbnail.100158446.JPG?ver=2105060",
+      "birth": "19640714",
+      "gender": "여",
+      "age": 61,
+      "job": "구미시의회의원",
+      "edu": [
+        "김천간호전문대학(현 경북보건대학교) 간호과 졸업"
+      ],
+      "career": [
+        "(전)순천향대학교 구미병원 노동조합위원장 ",
+        "(현)구미시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,831만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,133만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 구미시 고아읍 선산대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158446/hakruk/20260317155303467_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158446/gyungruk/20260514150651209_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157349",
+      "name": "김종화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100157349/gicho/thumbnail.100157349.JPG?ver=2006554",
+      "birth": "19811024",
+      "gender": "남",
+      "age": 44,
+      "job": "자영업",
+      "edu": [
+        "계명대학교 관광경영학과 졸업(경영학사)"
+      ],
+      "career": [
+        "(현)국민의힘 구미시을 청년위원장 ",
+        "(현)구미시 고아읍 청년회장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,288만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "370만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157349/byeonguk/20260514155503208_2.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157349/byeonguk/20260514155503317_3.PDF"
+      ],
+      "addr": "경상북도 구미시 고아읍 가들로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157349/hakruk/20260306131517861_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157349/gyungruk/20260514160254355_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161530",
+      "name": "강승수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100161530/gicho/thumbnail.100161530.JPG?ver=2034852",
+      "birth": "19660812",
+      "gender": "남",
+      "age": 59,
+      "job": "구미시의회의원",
+      "edu": [
+        "금오공과대학교 산업대학원 토목, 환경 및 건축공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)구미시의회의원(6대, 7대, 8대)",
+        "(현)구미시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "6억 7,109만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,067만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161530/junkwa/20260402180043935_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161530/byeonguk/20260514151630746_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161530/byeonguk/20260514151630836_6.PDF"
+      ],
+      "addr": "경상북도 구미시 고아읍 들성로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161530/hakruk/20260413175455341_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161530/gyungruk/20260514171924036_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162185",
+      "name": "김순조",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162185/gicho/thumbnail.100162185.JPG?ver=2043289",
+      "birth": "19620225",
+      "gender": "여",
+      "age": 64,
+      "job": "자영업",
+      "edu": [
+        "홍익대학교 대학원 광고홍보학과 박사학위과정 수료 "
+      ],
+      "career": [
+        "(전)국토교통부 정책홍보담당관실 정책홍보담당관",
+        "(전)국토교통부 홍보관리관실 홍보기획팀 팀장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 8,165만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,301만원",
+        "체납": "251만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 구미시 고아읍 원대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162185/hakruk/20260410170513113_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162185/gyungruk/20260515183652271_8.PDF"
+      ]
+    }
+  ]
+}

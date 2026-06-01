@@ -1,0 +1,89 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "완도군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161196",
+      "name": "김세윤",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100161196/gicho/thumbnail.100161196.JPG?ver=2031079",
+      "birth": "19770430",
+      "gender": "남",
+      "age": 49,
+      "job": "축산업",
+      "edu": [
+        "전남대학교 일반대학원 동물공학과 졸업(농학석사)"
+      ],
+      "career": [
+        "(전) 고금면 영부리이장",
+        "(현) 바르게살기운동 완도군청년회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "26억 3,605만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,619만원",
+        "체납": "44만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161196/junkwa/20260331130211891_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161196/byeonguk/20260515105942351_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161196/byeonguk/20260515105942434_2.PDF"
+      ],
+      "addr": "전라남도 완도군 고금면 고금동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161196/hakruk/20260331130211980_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161196/gyungruk/20260515110022591_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160943",
+      "name": "임원희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100160943/gicho/thumbnail.100160943.JPG?ver=2029962",
+      "birth": "19580816",
+      "gender": "남",
+      "age": 67,
+      "job": "수산업인",
+      "edu": [
+        "금일동국민학교(현 금일동초등학교) 졸업"
+      ],
+      "career": [
+        "(전) 더불어민주당 해남완도진도 지역위원회 금일읍 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "7건",
+        "재산": "10억 5,231만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,086만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160943/junkwa/20260330155750466_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160943/byeonguk/20260515101954492_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160943/byeonguk/20260515101954603_2.PDF"
+      ],
+      "addr": "전라남도 완도군 금일읍 궁항길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160943/hakruk/20260330155750572_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160943/gyungruk/20260515102023939_1.PDF"
+      ]
+    }
+  ]
+}

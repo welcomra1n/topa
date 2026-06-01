@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "무안군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165544",
+      "name": "정소혜",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4621/Hb100165544/gicho/thumbnail.100165544.JPG?ver=2124788",
+      "birth": "19920627",
+      "gender": "여",
+      "age": 33,
+      "job": "정당인",
+      "edu": [
+        "목포대학교 산업기술대학원 컴퓨터공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 영암무안신안지역위원회 여성위원회 부위원장",
+        "(현)더불어민주당 정책위원회 부의장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 466만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "801만원",
+        "체납": "61만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 무안군 몽탄면 영산강로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100165544/hakruk/20260515141553858_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100165544/gyungruk/20260515141554005_12.PDF"
+      ]
+    }
+  ]
+}

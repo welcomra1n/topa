@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "예산군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159303",
+      "name": "이정순",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19710208",
+      "gender": "여",
+      "age": 55,
+      "job": "예산군의회의원",
+      "edu": [
+        "한서대학교일반대학원 아동청소년상담심리학과 박사과정 재학중"
+      ],
+      "career": [
+        "(현)예산군의회의원",
+        "(현)더불어민주당중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 삽교읍 두리학교길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159303/hakruk/20260322104826275_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159303/gyungruk/20260513201823972_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162111",
+      "name": "장순관",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19591104",
+      "gender": "남",
+      "age": 66,
+      "job": "예산군의회의원",
+      "edu": [
+        "예산중앙고등학교 (현 충남반도체마이스터고등학교) 졸업"
+      ],
+      "career": [
+        "(전)예산군 자율방범연합회대장",
+        "(현)예산군의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 오가면 역말2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100162111/hakruk/20260410103825662_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100162111/gyungruk/20260514141805349_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161231",
+      "name": "임종용",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19580311",
+      "gender": "남",
+      "age": 68,
+      "job": "예산군의회의원",
+      "edu": [
+        "안치초등학교 졸업"
+      ],
+      "career": [
+        "(전)삽교읍새마을협회 회장",
+        "(현)예산군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 삽교읍 외뜸말길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100161231/hakruk/20260331160802298_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100161231/gyungruk/20260513144300661_9.PDF"
+      ]
+    }
+  ]
+}

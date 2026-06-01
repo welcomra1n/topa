@@ -1,0 +1,227 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "북구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154860",
+      "name": "이진복",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100154860/gicho/thumbnail.100154860.JPG?ver=1992020",
+      "birth": "19770128",
+      "gender": "여",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "계명대학교 미술학부 졸업(서예전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 울산광역시당 대변인",
+        "(전)제7대 울산광역시 북구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,170만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "145만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 북구 통샘10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100154860/hakruk/20260220181136050_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100154860/gyungruk/20260514143014350_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154371",
+      "name": "엄기윤",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100154371/gicho/thumbnail.100154371.JPG?ver=1992493",
+      "birth": "19690417",
+      "gender": "남",
+      "age": 57,
+      "job": "자영업",
+      "edu": [
+        "울산대학교 중어중문학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 울산광역시당 북구지역위원회 교육연수위원장 ",
+        "(전)울산광역시 북구 주민자치협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 4,083만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,531만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100154371/byeonguk/20260514142413950_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100154371/byeonguk/20260514142414030_6.PDF"
+      ],
+      "addr": "울산광역시 북구 판지1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100154371/hakruk/20260220181115153_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100154371/gyungruk/20260514142414395_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156396",
+      "name": "조문경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100156396/gicho/thumbnail.100156396.JPG?ver=2001441",
+      "birth": "19641231",
+      "gender": "여",
+      "age": 61,
+      "job": "울산광역시 북구의회의원",
+      "edu": [
+        "부산여자전문대학(현.부산여자대학교)경영과 졸업"
+      ],
+      "career": [
+        "(현)울산광역시 북구의회 부의장",
+        "(전)울산광역시 여성인력개발센터 센터장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 544만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,646만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 북구 상방로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100156396/hakruk/20260227132541183_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100156396/gyungruk/20260514145710150_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160617",
+      "name": "손옥선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100160617/gicho/thumbnail.100160617.JPG?ver=2026072",
+      "birth": "19700525",
+      "gender": "여",
+      "age": 56,
+      "job": "울산광역시 북구의회의원",
+      "edu": [
+        "한국방송통신대학교 청소년 교육과(현, 청소년교육복지상담학과)졸업"
+      ],
+      "career": [
+        "(현)명촌초등학교 운영위원회 위원장",
+        "(현)사단법인 한국원자력 국민연대 울산본부 북구지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 2,236만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,895만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 북구 양정4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100160617/hakruk/20260325172358038_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100160617/gyungruk/20260514143600961_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100157402",
+      "name": "최기봉",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100157402/gicho/thumbnail.100157402.JPG?ver=2006859",
+      "birth": "19790305",
+      "gender": "남",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 법과대학 졸업(법학전공)"
+      ],
+      "career": [
+        "(현)블루마시티 2차 푸르지오 입주자대표회의 회장",
+        "(현)조국혁신당 울산시당 법률위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 2,713만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "569만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100157402/junkwa/20260306161050884_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100157402/byeonguk/20260514153656745_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100157402/byeonguk/20260514153656861_2.PDF"
+      ],
+      "addr": "울산광역시 북구 강동산하2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100157402/hakruk/20260306161051031_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100157402/gyungruk/20260514153657162_6.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157661",
+      "name": "김지현",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100157661/gicho/thumbnail.100157661.JPG?ver=2008882",
+      "birth": "19761025",
+      "gender": "여",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 사회학과 졸업"
+      ],
+      "career": [
+        "(전)울산광역시 교육청 3,4기 청렴시민감사관",
+        "(현)울산여성회 사무처장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,202만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,351만원",
+        "체납": "39만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 북구 명촌10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100157661/hakruk/20260310154748102_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100157661/gyungruk/20260514154009052_9.PDF"
+      ]
+    }
+  ]
+}

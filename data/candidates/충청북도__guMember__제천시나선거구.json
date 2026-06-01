@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "제천시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155936",
+      "name": "김병권",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19670801",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "관동대학교(현 가톨릭관동대학교) 경영학과 졸업"
+      ],
+      "career": [
+        "(전) 제8대 제천시의회의원",
+        "(전) 더불어민주당 충북도당 윤리심판원 부원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 의림대로38안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100155936/hakruk/20260227180808270_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100155936/gyungruk/20260514174343583_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156717",
+      "name": "정미녀",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19601126",
+      "gender": "여",
+      "age": 65,
+      "job": "제천시민햇빛발전협동조합 이사장",
+      "edu": [
+        "세명대학교 경영행정복지대학원 사회복지학과 석사과정 제5학기재학중"
+      ],
+      "career": [
+        "(전) 더불어민주당 충북 기본사회위원회부위원장",
+        "(현) 민주평화통일자문회의 제천시협의회자문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 내토로59길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100156717/hakruk/20260303131015414_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100156717/gyungruk/20260514185615235_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163509",
+      "name": "이정수",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19700604",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "경희사이버대학교 글로벌경영학과 제1학년 재학중"
+      ],
+      "career": [
+        "(현) 국민의힘 충북도당 정무특보",
+        "(전) 22대 엄태영국회의원 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 용두천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100163509/hakruk/20260506173901122_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100163509/gyungruk/20260514185221854_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158162",
+      "name": "김진환",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19730912",
+      "gender": "남",
+      "age": 52,
+      "job": "제천시의회의원",
+      "edu": [
+        "충현고등학교(현 세명고등학교) 졸업"
+      ],
+      "career": [
+        "(현) 제천시의회의원(산업건설위원장)",
+        "(전) 대한적십자사 제천지구협의회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 청전대로14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100158162/hakruk/20260316175726594_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100158162/gyungruk/20260514181939810_8.PDF"
+      ]
+    }
+  ]
+}

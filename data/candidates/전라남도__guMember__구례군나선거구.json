@@ -1,0 +1,167 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구례군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159036",
+      "name": "문승옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4611/Hb100159036/gicho/thumbnail.100159036.JPEG?ver=2015923",
+      "birth": "19700921",
+      "gender": "여",
+      "age": 55,
+      "job": "구례군의회의원",
+      "edu": [
+        "순천대학교 대학원 박사과정 조리과학과 졸업(이학박사)(현 국립순천대학교)"
+      ],
+      "career": [
+        "(현)구례군의회의원 하반기 부의장",
+        "(전)더불어민주당 전남도당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,054만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "405만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 구례군 마산면 한국통신로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159036/hakruk/20260323170344098_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159036/gyungruk/20260514125043826_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159026",
+      "name": "김수철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4611/Hb100159026/gicho/thumbnail.100159026.JPG?ver=2015948",
+      "birth": "19691230",
+      "gender": "남",
+      "age": 56,
+      "job": "구례군의회의원",
+      "edu": [
+        "한국체육대학교 사회체육대학원졸업(체육학석사)"
+      ],
+      "career": [
+        "(현)구례군의회의원",
+        "(전)구례군체육회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "21억 682만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,955만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159026/junkwa/20260323165645852_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159026/byeonguk/20260514120304865_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159026/byeonguk/20260514120304975_7.PDF"
+      ],
+      "addr": "전라남도 구례군 용방면 신지골목길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159026/hakruk/20260323165645908_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159026/gyungruk/20260514120305344_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160227",
+      "name": "양준식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4611/Hb100160227/gicho/thumbnail.100160227.JPG?ver=2021626",
+      "birth": "19700527",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "광주대학교 사회과학대학 행정학과 졸업"
+      ],
+      "career": [
+        "(현)구례군의회의원",
+        "(전)구례뉴스 편집인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 6,446만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "767만원",
+        "체납": "657만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100160227/junkwa/20260323182038585_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100160227/byeonguk/20260515175359150_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100160227/byeonguk/20260515175359255_2.PDF"
+      ],
+      "addr": "전라남도 구례군 산동면 원촌길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100160227/hakruk/20260323182038697_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100160227/gyungruk/20260515175258512_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160143",
+      "name": "김봉용",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4611/Hb100160143/gicho/thumbnail.100160143.JPG?ver=2021004",
+      "birth": "19670223",
+      "gender": "남",
+      "age": 59,
+      "job": "농업",
+      "edu": [
+        "전남대학교 사회과학대학 신문방송학과 4년제적(1985.02.~1990.05.)"
+      ],
+      "career": [
+        "(전)섬진강수해참사구례군피해자비상대책위 위원장",
+        "(현)서시교대책위 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 6,278만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "220만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100160143/junkwa/20260323163436276_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100160143/byeonguk/20260514143136413_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100160143/byeonguk/20260514143136483_5.PDF"
+      ],
+      "addr": "전라남도 구례군 마산면 장수2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100160143/hakruk/20260323163436379_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100160143/gyungruk/20260514145850461_4.PDF"
+      ]
+    }
+  ]
+}

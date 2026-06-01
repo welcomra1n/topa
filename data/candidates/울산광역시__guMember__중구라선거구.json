@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "중구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155477",
+      "name": "이명녀",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100155477/gicho/thumbnail.100155477.JPG?ver=1997005",
+      "birth": "19691210",
+      "gender": "여",
+      "age": 56,
+      "job": "중구의회 의원",
+      "edu": [
+        "울산대학교 정책대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)제7대 중구의회 의원",
+        "(현)제8대 중구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,017만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,699만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 내황10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100155477/hakruk/20260223111944783_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100155477/gyungruk/20260513094544482_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155840",
+      "name": "최병호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100155840/gicho/thumbnail.100155840.JPG?ver=1999387",
+      "birth": "19741118",
+      "gender": "남",
+      "age": 51,
+      "job": "자영업",
+      "edu": [
+        "계명대학교 스포츠산업대학원 태권도교육학과 체육학석사"
+      ],
+      "career": [
+        "(전)중구마을교육협의회 회장",
+        "(전)사)안전모니터봉사단 울산시연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "374만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100155840/junkwa/20260224095542280_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100155840/byeonguk/20260513095941044_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100155840/byeonguk/20260513095941142_5.PDF"
+      ],
+      "addr": "울산광역시 중구 반구정8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100155840/hakruk/20260224095542374_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100155840/gyungruk/20260513095941522_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100155840/gyungruk/20260513095941625_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154942",
+      "name": "김햇살",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100154942/gicho/thumbnail.100154942.JPG?ver=2149961",
+      "birth": "19931230",
+      "gender": "여",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 경영학부졸업"
+      ],
+      "career": [
+        "(현)국민의힘 울산시당 차세대여성위원장",
+        "(현)중울산청년회의소 지역사회관리 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,013만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 평산2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100154942/hakruk/20260220172639409_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100154942/gyungruk/20260513094841158_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154236",
+      "name": "정현희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100154236/gicho/thumbnail.100154236.JPG?ver=1996122",
+      "birth": "19710315",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 생활과학대학 생활과학부 가정학사(주거환경학)"
+      ],
+      "career": [
+        "(전)5대 중구의회 의원",
+        "(현)진보당 울산시당 중구지역위원회 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 6,283만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,384만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 염포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100154236/hakruk/20260220172517714_4.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100154236/gyungruk/20260513100239991_9.PDF"
+      ]
+    }
+  ]
+}

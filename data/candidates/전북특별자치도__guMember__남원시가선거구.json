@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남원시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156205",
+      "name": "소태수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5308/Hb100156205/gicho/thumbnail.100156205.JPG?ver=2000125",
+      "birth": "19611011",
+      "gender": "남",
+      "age": 64,
+      "job": "남원시의회의원",
+      "edu": [
+        "전남과학대학 지리정보토목과 졸업"
+      ],
+      "career": [
+        "(현)남원시의회의원",
+        "(전)운봉새마을금고 부이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 5,490만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "637만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100156205/byeonguk/20260513153918558_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100156205/byeonguk/20260513153918643_7.PDF"
+      ],
+      "addr": "전북특별자치도 남원시 운봉읍 바래봉길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100156205/hakruk/20260225173817065_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100156205/gyungruk/20260513153918909_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155716",
+      "name": "조용수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5308/Hb100155716/gicho/thumbnail.100155716.JPG?ver=1997261",
+      "birth": "19541119",
+      "gender": "남",
+      "age": 71,
+      "job": "농업",
+      "edu": [
+        "전북대학교 경영대학원 산업경제학과 졸업(경제학석사)"
+      ],
+      "career": [
+        "(전)지리산새마을금고 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,447만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,258만원",
+        "체납": "3억 2,573만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100155716/byeonguk/20260513182206456_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100155716/byeonguk/20260513182206496_6.PDF"
+      ],
+      "addr": "전북특별자치도 남원시 인월면 상우길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100155716/hakruk/20260223164337697_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100155716/gyungruk/20260513182206790_10.PDF"
+      ]
+    }
+  ]
+}

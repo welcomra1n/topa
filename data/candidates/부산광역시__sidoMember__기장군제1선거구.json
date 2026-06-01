@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "기장군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156172",
+      "name": "최정우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100156172/gicho/thumbnail.100156172.JPG?ver=2000044",
+      "birth": "19700428",
+      "gender": "남",
+      "age": 56,
+      "job": "(주)나는산업안전보건교육원 대표",
+      "edu": [
+        "경성대학교 대학원 도시재생학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)사단법인 대한장애인스포츠진흥원 이사장",
+        "(전)부산경제사회적협동조합연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,436만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,279만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100156172/byeonguk/20260514112059621_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100156172/byeonguk/20260514112059721_5.PDF"
+      ],
+      "addr": "부산광역시 기장군 기장읍 차성동로45번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100156172/hakruk/20260225145616349_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100156172/gyungruk/20260514112100022_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159920",
+      "name": "박종철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100159920/gicho/thumbnail.100159920.JPG?ver=2165749",
+      "birth": "19640401",
+      "gender": "남",
+      "age": 62,
+      "job": "정치인",
+      "edu": [
+        "동국대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(현)부산광역시의회의원",
+        "(현)부산광역시의회 인사청문특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,592만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,728만원",
+        "체납": "16만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159920/byeonguk/20260514162327914_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159920/byeonguk/20260514162327986_5.PDF"
+      ],
+      "addr": "부산광역시 기장군 기장읍 차성로344번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159920/hakruk/20260323111440753_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159920/gyungruk/20260514162328344_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,794 @@
+{
+  "electionType": "시·도의원 비례",
+  "scope": "sido",
+  "party": true,
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165479",
+      "name": "박지은",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19820211",
+      "gender": "여",
+      "age": 44,
+      "job": "리드앤톡 영어 도서관 어학원 원장",
+      "edu": [
+        "제주대학교 대학원 경영학과 졸업 (경영학 박사)"
+      ],
+      "career": [
+        "(현)더불어민주당 제주도당교육특별위원회위원장",
+        "(전)더불어민주당 제주도당대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 도령로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165479/hakruk/20260515145354854_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165479/gyungruk/20260515145354934_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165485",
+      "name": "임혜주",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19740726",
+      "gender": "여",
+      "age": 51,
+      "job": "제주 인팜스 협동조합 이사장",
+      "edu": [
+        "제주대학교 경영대학원 관광개발학과 석사과정 재학"
+      ],
+      "career": [
+        "(현)더불어민주당 제주도당여성위원장",
+        "(현)민주평화통일자문회의 제주시협의회 감사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 명림로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165485/hakruk/20260515145447848_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165485/gyungruk/20260515145447946_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165486",
+      "name": "정다운",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19870815",
+      "gender": "여",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 법무대학원 공정거래법학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)더불어민주당 제주도당대변인",
+        "(전)국회의원비서관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 노연로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165486/hakruk/20260515145543027_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165486/gyungruk/20260515145543124_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100165487",
+      "name": "고석준",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19740516",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회부의장",
+        "(현)제주도의회 의정자문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 연화로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165487/hakruk/20260515145638665_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165487/gyungruk/20260515145638727_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165488",
+      "name": "장희순",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19631218",
+      "gender": "여",
+      "age": 62,
+      "job": "자영업",
+      "edu": [
+        "디지털서울문화예술대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 제주도당직능위원장",
+        "(전)제21대대통령선거제주도당 선대위직능본부장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 사송길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165488/hakruk/20260515145730430_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165488/gyungruk/20260515145730522_11.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100165489",
+      "name": "오경남",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19830803",
+      "gender": "남",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "제주대학교 공과대학 건축학부 졸업(건축공학전공)"
+      ],
+      "career": [
+        "(전)제주대학교 총학생회장",
+        "(전)더불어민주당 정책위원회부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 서귀포시 남원읍 신례로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165489/hakruk/20260515145830477_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165489/gyungruk/20260515145830575_11.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100165490",
+      "name": "강영아",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19740717",
+      "gender": "여",
+      "age": 51,
+      "job": "사회복지사",
+      "edu": [
+        "부산디지털대학교 졸업(평생교육학전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 서귀포시지역위원회 여성위원장",
+        "(현)보듬다사회적 협동조합 이사장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 서귀포시 안덕면 감산중로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165490/hakruk/20260515154538077_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165490/gyungruk/20260515154538161_12.PDF"
+      ]
+    },
+    {
+      "num": 8,
+      "cnddtId": "100165491",
+      "name": "임찬기",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19680430",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "인하대학교대학원 금속공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)대통령비서실 선임행정관",
+        "(전)한국가스안전공사 감사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 도남로9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165491/hakruk/20260515145921114_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165491/gyungruk/20260515145921218_10.PDF"
+      ]
+    },
+    {
+      "num": 9,
+      "cnddtId": "100165492",
+      "name": "허보양",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19691202",
+      "gender": "여",
+      "age": 56,
+      "job": "자영업",
+      "edu": [
+        "제주한라대학 관광일어통역과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 제주시갑지역위원회 여성위원장",
+        "(현)더민주혁신회의 제주대외협력위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 평전3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165492/hakruk/20260515154925263_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165492/gyungruk/20260515154925344_10.PDF"
+      ]
+    },
+    {
+      "num": 10,
+      "cnddtId": "100165493",
+      "name": "이현철",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19761021",
+      "gender": "남",
+      "age": 49,
+      "job": "자영업",
+      "edu": [
+        "제주한라대학 생활체육과 졸업"
+      ],
+      "career": [
+        "(현)민주당제주도당 홍보소통위원장",
+        "(전)더불어민주당 제주도당청년위원회 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 우정로11길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165493/hakruk/20260515150016987_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165493/gyungruk/20260515150017077_9.PDF"
+      ]
+    },
+    {
+      "num": 11,
+      "cnddtId": "100165494",
+      "name": "문영희",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630710",
+      "gender": "여",
+      "age": 62,
+      "job": "금융서비스",
+      "edu": [
+        "대정여자고등학교 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당제주도당 을지키는민생실천위원장",
+        "(전)제주에너지공사 비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 화삼로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165494/hakruk/20260515150111384_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165494/gyungruk/20260515150111438_10.PDF"
+      ]
+    },
+    {
+      "num": 12,
+      "cnddtId": "100165495",
+      "name": "강인철",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19670918",
+      "gender": "남",
+      "age": 58,
+      "job": "사회복지사",
+      "edu": [
+        "한성대학교대학원 박사과정 수료(행정학 전공)"
+      ],
+      "career": [
+        "(전)제주특별자치도 복지가족국장",
+        "(전)보건복지부장애인 권익지원과장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 신설로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165495/hakruk/20260515150208009_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165495/gyungruk/20260515150208105_10.PDF"
+      ]
+    },
+    {
+      "num": 13,
+      "cnddtId": "100165496",
+      "name": "오신정",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19711020",
+      "gender": "여",
+      "age": 54,
+      "job": "방송작가",
+      "edu": [
+        "제주대학교대학원 정치외교학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)KBS제주시사토론 교양방송작가",
+        "(전)제주과학고등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 서귀포시 태평로536번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165496/hakruk/20260515150301919_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165496/gyungruk/20260515150301994_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165201",
+      "name": "김효",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19680810",
+      "gender": "여",
+      "age": 57,
+      "job": "제주대학교 GIS센터 연구위원",
+      "edu": [
+        "제주대학교 대학원 관광개발학과 졸업(관광학박사)"
+      ],
+      "career": [
+        "(현)국민의힘 중앙여성위원회 부위원장",
+        "(현)제주대학교 GIS센터 연구위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 과원북4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165201/hakruk/20260514173656799_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165201/gyungruk/20260514173656892_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165201/gyungruk/20260514173656995_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165204",
+      "name": "김태현",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19811105",
+      "gender": "남",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "제주대학교 경영대학원 무역학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)제주청년센터 기획 홍보팀장",
+        "(현)국민의힘 제주시을 당원협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 오현길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165204/hakruk/20260514173854959_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165204/gyungruk/20260514173855061_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165210",
+      "name": "이정한",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19820416",
+      "gender": "여",
+      "age": 44,
+      "job": "자영업",
+      "edu": [
+        "동아대학교 음악학부 제적[관현악(트럼펫)전공](2001.03. ~ 2005.02)"
+      ],
+      "career": [
+        "(전) 제22대 대통령선거 국민의힘 서귀포시 선거연락소 소장",
+        "(현) (주)세렌 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 서귀포시 대포중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165210/hakruk/20260514174050567_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165210/gyungruk/20260514174050630_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100165217",
+      "name": "박왕철",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19770902",
+      "gender": "남",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "제주산업정보대학(현 제주국제대학교)인터넷비즈니스과 졸업"
+      ],
+      "career": [
+        "(전) 제주특별자치도 연합청년회 회장",
+        "(전) 자유한국당 제주특별자치도당 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 임항로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165217/hakruk/20260514174307147_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165217/gyungruk/20260514174307256_14.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165217/gyungruk/20260514174307360_15.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165221",
+      "name": "김경애",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19650602",
+      "gender": "여",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "제주대학교 경영대학원 경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전) 사단법인 참사랑실천학부모회 회장",
+        "(현) 국민의힘 제주특별자치도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 도남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165221/hakruk/20260514174639099_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165221/gyungruk/20260514174639177_12.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100165226",
+      "name": "고경남",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19660826",
+      "gender": "남",
+      "age": 59,
+      "job": "주식회사 준에코 부대표",
+      "edu": [
+        "제주대학교 경영대학원 졸업[경영학석사(인사관리)]"
+      ],
+      "career": [
+        "(전) 제주시읍·면·동 지역사회보장협의체대표 위원장",
+        "(전) (사)한국백혈병 소아암협회 제주지회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 진남로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165226/hakruk/20260514174844528_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165226/gyungruk/20260514174844618_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164869",
+      "name": "김혜지",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19681229",
+      "gender": "여",
+      "age": 57,
+      "job": "노인미술지도사",
+      "edu": [
+        "숙명여자대학교 대학원 졸업(미술학석사)"
+      ],
+      "career": [
+        "(전)제주국제컨벤션센터 홍보실 근무",
+        "(전)제주한라대/제주관광대/경희대/남서울대학교 시간강사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 우정로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100164869/hakruk/20260514162939071_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100164869/gyungruk/20260514162939124_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164871",
+      "name": "강주형",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19831109",
+      "gender": "남",
+      "age": 42,
+      "job": "디자이너",
+      "edu": [
+        "제주대학교 공과대학 산업디자인학과 학사 졸업"
+      ],
+      "career": [
+        "(현)조국혁신당 부대변인",
+        "(전)제주특별자치도교육청 임기제공무원(디자인)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 조천읍 일주동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100164871/hakruk/20260514163117312_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100164871/gyungruk/20260514163117410_12.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100164871/gyungruk/20260514163117480_13.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164894",
+      "name": "김은정",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19750408",
+      "gender": "여",
+      "age": 51,
+      "job": "강사",
+      "edu": [
+        "제주대학교 대학원 졸업(문학박사)"
+      ],
+      "career": [
+        "(현)제주사평새마을작은도서관 회장",
+        "(전)제주특별자치도의회 홍보담당관 주무관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 연사3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100164894/hakruk/20260514163221060_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100164894/gyungruk/20260514163221164_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165516",
+      "name": "방군심",
+      "party": "개혁신당",
+      "photo": "",
+      "birth": "19830715",
+      "gender": "여",
+      "age": 42,
+      "job": "장애인권리운동가",
+      "edu": [
+        "제주한라대학 간호학과 졸업"
+      ],
+      "career": [
+        "(현)장애인거주시설 이용자부모회 제주지부장",
+        "(현)푸른고래센타 이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 한림읍 옹포남2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165516/hakruk/20260515161529551_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165516/gyungruk/20260515161529640_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165518",
+      "name": "박은경",
+      "party": "개혁신당",
+      "photo": "",
+      "birth": "19590427",
+      "gender": "여",
+      "age": 67,
+      "job": "회사원",
+      "edu": [
+        "제주대학교 경영대학원 졸업(관광학석사)"
+      ],
+      "career": [
+        "(전)제11대 제주특별자치도의회 의원",
+        "(전)제주관광대학교 관광경영과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 애월읍 하귀9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165518/hakruk/20260515161627747_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165518/gyungruk/20260515161627846_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165521",
+      "name": "고민정",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19761209",
+      "gender": "여",
+      "age": 49,
+      "job": "사무직",
+      "edu": [
+        "제주대학교 경영학과졸업"
+      ],
+      "career": [
+        "(현) 진보당 제주도당 노동정책위원장",
+        "(현) 학교비정규직노동조합 제주지부 사무처장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 서광로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165521/hakruk/20260515123541222_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165521/gyungruk/20260515123541328_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165532",
+      "name": "임수필",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19680405",
+      "gender": "남",
+      "age": 58,
+      "job": "농업",
+      "edu": [
+        "울산대학교 전자계산학과 졸업"
+      ],
+      "career": [
+        "(전)제7대 울산광역시 북구의회 의원",
+        "(현)진보당 서귀포시지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 서귀포시 남원읍 위미대원하로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165532/hakruk/20260515124049265_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165532/gyungruk/20260515124049365_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164932",
+      "name": "김누리",
+      "party": "기본소득당",
+      "photo": "",
+      "birth": "19860313",
+      "gender": "여",
+      "age": 40,
+      "job": "외국어번역행정사",
+      "edu": [
+        "제주대학교 법학전문대학원 졸업(법학전문석사)"
+      ],
+      "career": [
+        "(현)기본소득당 제주시지역위원장",
+        "(현)기본소득당 아동청소년 기본소득특위 제주본부장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 조천읍 신촌남8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100164932/hakruk/20260514163534855_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100164932/gyungruk/20260514163534922_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165580",
+      "name": "김순애",
+      "party": "녹색당",
+      "photo": "",
+      "birth": "19700615",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "성공회대학교 시민사회복지 대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)제주녹색당운영위원장",
+        "(전)탈핵기후위기제주행동실행위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "제주특별자치도 제주시 조천읍 함덕30길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165580/hakruk/20260515124212483_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4900/Hb100165580/gyungruk/20260515124212583_11.PDF"
+      ]
+    }
+  ]
+}

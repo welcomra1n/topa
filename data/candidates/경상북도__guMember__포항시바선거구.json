@@ -1,0 +1,157 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "포항시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163446",
+      "name": "손태식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100163446/gicho/thumbnail.100163446.JPEG?ver=2101006",
+      "birth": "19650324",
+      "gender": "남",
+      "age": 61,
+      "job": "서비스(금융 및 보험업)",
+      "edu": [
+        "포항대학교 경영서비스 전공 졸업"
+      ],
+      "career": [
+        "(현)대통령직속 민주평화 통일 자문회의 포항시 협의회 부회장",
+        "(현)더불어민주당 중앙당정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 9,991만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,575만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163446/byeonguk/20260515091814277_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163446/byeonguk/20260515091814386_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 양덕로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163446/hakruk/20260504174357913_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163446/gyungruk/20260515091814726_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161147",
+      "name": "안은희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100161147/gicho/thumbnail.100161147.JPG?ver=2030199",
+      "birth": "19661201",
+      "gender": "여",
+      "age": 59,
+      "job": "사다리에듀케이션 대표",
+      "edu": [
+        "위덕대학교 일반대학원 교육학과 졸업(교육학 박사)"
+      ],
+      "career": [
+        "(현)국민의힘 포항북당협 여성부장",
+        "(전)포항시어린이집연합회 통합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,754만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,805만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 포항시 북구 법원로63번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100161147/hakruk/20260330171821457_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100161147/gyungruk/20260513175314226_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158581",
+      "name": "양아영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100158581/gicho/thumbnail.100158581.JPEG?ver=2013719",
+      "birth": "19770429",
+      "gender": "여",
+      "age": 49,
+      "job": "자영업",
+      "edu": [
+        "유원대학교 사회복지학부 사회복지학전공 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 포항 북당협 중앙위원회 위원",
+        "(전)국제로타리3630지구 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 438만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,076만원",
+        "체납": "5,552만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158581/junkwa/20260317150339107_1.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 환호로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158581/hakruk/20260317150339230_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100158581/gyungruk/20260512195753726_8.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100162964",
+      "name": "김성조",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100162964/gicho/thumbnail.100162964.JPG?ver=2085363",
+      "birth": "19530213",
+      "gender": "남",
+      "age": 73,
+      "job": "포항시의회의원",
+      "edu": [
+        "위덕대학교 레저스포츠전공 졸업"
+      ],
+      "career": [
+        "(전)태권도 동부체육관 관장",
+        "(전)포스코 포항제철소 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,861만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,689만원",
+        "체납": "없음",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162964/byeonguk/20260514204353886_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162964/byeonguk/20260514204353993_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 새천년대로1123번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162964/hakruk/20260427110624937_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162964/gyungruk/20260514204354317_8.PDF"
+      ]
+    }
+  ]
+}

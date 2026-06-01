@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "보성군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164886",
+      "name": "서정옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4613/Hb100164886/gicho/thumbnail.100164886.JPG?ver=2121830",
+      "birth": "19610709",
+      "gender": "여",
+      "age": 64,
+      "job": "공인중개사",
+      "edu": [
+        "청암대학교 부동산과(야간) 졸업"
+      ],
+      "career": [
+        "(현)민주당 전남도당 여성위원회 부위원장",
+        "(현)박사 공인중개사 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 4,502만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,546만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 보성군 벌교읍 채동선로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100164886/hakruk/20260514162715140_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100164886/gyungruk/20260514162730184_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165012",
+      "name": "김미숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4613/Hb100165012/gicho/thumbnail.100165012.JPG?ver=2121832",
+      "birth": "19590311",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "연천실업고등학교 졸업"
+      ],
+      "career": [
+        "(전)보성군 여성단체 협의회장",
+        "(전)보성군 벌교읍 대룡마을이장 7년"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 801만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,754만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 보성군 벌교읍 장암길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100165012/hakruk/20260514162953785_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100165012/gyungruk/20260514162953833_3.PDF"
+      ]
+    }
+  ]
+}

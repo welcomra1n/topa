@@ -1,0 +1,79 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "태안군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164744",
+      "name": "이정희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4406/Hb100164744/gicho/thumbnail.100164744.JPG?ver=2114034",
+      "birth": "19670119",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "원광대학교 무용학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 당대표 특별보좌역",
+        "(전) 민주평화통일자문회의 태안군협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 6,651만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,424만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 태안군 태안읍 동평로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100164744/hakruk/20260514121144485_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100164744/gyungruk/20260514121144594_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165530",
+      "name": "최성미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4406/Hb100165530/gicho/thumbnail.100165530.JPG?ver=2124609",
+      "birth": "19680215",
+      "gender": "여",
+      "age": 58,
+      "job": "지역활동가",
+      "edu": [
+        "한국외국어대학교 포르투갈(브라질)어과 졸업"
+      ],
+      "career": [
+        "(현) 충청남도 도민감사관 태안 대표",
+        "(전) 국민의힘 충남도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "20억 1,400만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,725만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100165530/junkwa/20260515110246896_9.PDF"
+      ],
+      "addr": "충청남도 태안군 태안읍 삭선길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100165530/hakruk/20260515110246946_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100165530/gyungruk/20260515110247037_11.PDF"
+      ]
+    }
+  ]
+}

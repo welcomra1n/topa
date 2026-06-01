@@ -1,0 +1,108 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "홍성군라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161006",
+      "name": "이정희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4413/Hb100161006/gicho/thumbnail.100161006.JPG?ver=2029733",
+      "birth": "19711120",
+      "gender": "여",
+      "age": 54,
+      "job": "홍성군의회의원",
+      "edu": [
+        "청운대학교 대학원 사회복지학과 졸업(석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 부대변인",
+        "(현)홍성군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,845만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,021만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 홍성군 홍성읍 홍장북로441번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100161006/hakruk/20260330134554300_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100161006/gyungruk/20260513213040014_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162476",
+      "name": "박만",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4413/Hb100162476/gicho/thumbnail.100162476.JPG?ver=2054632",
+      "birth": "19530305",
+      "gender": "남",
+      "age": 73,
+      "job": "농업인",
+      "edu": [
+        "광천상업고등학교 졸업"
+      ],
+      "career": [
+        "(전)서부면장",
+        "(전)홍성군의회의원 7대 후반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,881만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,599만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100162476/byeonguk/20260514153522502_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100162476/byeonguk/20260514153522593_5.PDF"
+      ],
+      "addr": "충청남도 홍성군 결성면 백야로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100162476/hakruk/20260416172416251_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100162476/gyungruk/20260514153522851_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163039",
+      "name": "김덕배",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19570905",
+      "gender": "남",
+      "age": 68,
+      "job": "홍성군의회의원",
+      "edu": [
+        "갈산중학교 졸업"
+      ],
+      "career": [
+        "(전)홍성군의회 후반기 7대 의장",
+        "(현)홍성군의회 후반기 9대 의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 홍성군 갈산면 여술길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100163039/hakruk/20260427173749480_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100163039/gyungruk/20260513192207665_9.PDF"
+      ]
+    }
+  ]
+}

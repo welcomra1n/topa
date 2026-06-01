@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "청주시제12선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157825",
+      "name": "정재우",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19951228",
+      "gender": "남",
+      "age": 30,
+      "job": "청주시의회의원",
+      "edu": [
+        "연세대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)국회의원 비서관",
+        "(현)청주시의회 예산결산특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 오창읍 오창중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100157825/hakruk/20260319173241113_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100157825/gyungruk/20260512104459352_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155271",
+      "name": "최진현",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19710907",
+      "gender": "남",
+      "age": 54,
+      "job": "국민의힘 충북도당 부위원장",
+      "edu": [
+        "건국대학교 일반대학원 정치학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)충청북도 정무수석보좌관",
+        "(전)청주시의회의원(3선)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 오창읍 양청택지1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100155271/hakruk/20260220174459842_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100155271/gyungruk/20260514115459203_1.PDF"
+      ]
+    }
+  ]
+}

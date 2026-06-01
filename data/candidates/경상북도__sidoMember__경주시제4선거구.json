@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "경주시제4선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100162802",
+      "name": "이동협",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100162802/gicho/thumbnail.100162802.JPG?ver=2072378",
+      "birth": "19620115",
+      "gender": "남",
+      "age": 64,
+      "job": "경주시의회의장",
+      "edu": [
+        "경주대학교 도시공학과 졸업(현. 신경주대학교)"
+      ],
+      "career": [
+        "(현) 경상북도시군의회 의장협의회 회장",
+        "(현) 대한민국시군자치구의회 의장협의회 부회장 겸 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "2억 7,037만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,178만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100162802/junkwa/20260423112934563_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100162802/byeonguk/20260514212925405_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100162802/byeonguk/20260514212925515_4.PDF"
+      ],
+      "addr": "경상북도 경주시 구매3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100162802/hakruk/20260423112934673_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100162802/gyungruk/20260514212925854_7.PDF"
+      ]
+    }
+  ]
+}

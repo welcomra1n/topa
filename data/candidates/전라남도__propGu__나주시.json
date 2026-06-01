@@ -1,0 +1,170 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "나주시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165425",
+      "name": "정서연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100165425/gicho/thumbnail.100165425.JPG?ver=2120523",
+      "birth": "19751103",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 일반대학원 유아교육학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 1,062만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,545만원",
+        "체납": "263만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 나주시 대호길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100165425/hakruk/20260515142557905_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100165425/gyungruk/20260515142557986_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165430",
+      "name": "이용천",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100165430/gicho/thumbnail.100165430.JPG?ver=2120554",
+      "birth": "19810326",
+      "gender": "남",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "목포대학교 일반대학원 신소재공학과졸업(공학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,547만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "378만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100165430/byeonguk/20260515143039705_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100165430/byeonguk/20260515143039747_2.PDF"
+      ],
+      "addr": "전라남도 나주시 세지면 압지길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100165430/hakruk/20260515143040236_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100165430/gyungruk/20260515143040339_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165388",
+      "name": "김지니",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100165388/gicho/thumbnail.100165388.JPG?ver=2120598",
+      "birth": "19720826",
+      "gender": "여",
+      "age": 53,
+      "job": "자영업",
+      "edu": [
+        "송원대학 실내건축과 2학년졸업(현 송원대학교)"
+      ],
+      "career": [
+        "(현)나주여성경제인연합회회장",
+        "(현)조국혁신당 전남도당 시민자치특위위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,186만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "77만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 나주시 북망문길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100165388/hakruk/20260515143346087_6.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100165388/gyungruk/20260515143346155_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165443",
+      "name": "추은주",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19730720",
+      "gender": "여",
+      "age": 52,
+      "job": "교육공무직 조리사",
+      "edu": [
+        "백제여자상업고등학교(졸업) (현 백제고등학교)"
+      ],
+      "career": [
+        "(현)학교비정규직노동조합전남지부나주지회장",
+        "(현)진보당 나주시 지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165449",
+      "name": "김원숙",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100165449/gicho/thumbnail.100165449.JPG?ver=2120712",
+      "birth": "19671024",
+      "gender": "여",
+      "age": 58,
+      "job": "농민",
+      "edu": [
+        "전남대학교 인문과학대학 영어영문학과 졸업"
+      ],
+      "career": [
+        "(현)나주시여성농민회 사무국장",
+        "(현)진보당 나주시위원회 대의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,664만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,260만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 나주시 노안면 회룡길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100165449/hakruk/20260515143954693_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100165449/gyungruk/20260515143954795_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100165449/gyungruk/20260515143954897_9.PDF"
+      ]
+    }
+  ]
+}

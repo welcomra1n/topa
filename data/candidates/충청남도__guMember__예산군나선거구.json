@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "예산군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159251",
+      "name": "이정호",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19660515",
+      "gender": "남",
+      "age": 60,
+      "job": "법무사사무소 사무장",
+      "edu": [
+        "예산고등학교졸업"
+      ],
+      "career": [
+        "(전)대술면번영회장",
+        "(전)신양농협감사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 대술면 방산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159251/hakruk/20260322104901355_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159251/gyungruk/20260513143144170_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161928",
+      "name": "박중수",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19590328",
+      "gender": "남",
+      "age": 67,
+      "job": "예산군의회의원",
+      "edu": [
+        "호서대학교 문학사(사회복지학 전공) 수료"
+      ],
+      "career": [
+        "(전)예산군 광시면장",
+        "(현)예산군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 광시면 은사길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100161928/hakruk/20260407165926975_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100161928/gyungruk/20260514172329801_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161797",
+      "name": "이상우",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19580502",
+      "gender": "남",
+      "age": 68,
+      "job": "예산군의회의원",
+      "edu": [
+        "인천전문대학 전기과 졸업"
+      ],
+      "career": [
+        "(전)제8대 예산군의회의원",
+        "(현)예산군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 신양면 예당남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100161797/hakruk/20260406164035423_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100161797/gyungruk/20260513143640769_11.PDF"
+      ]
+    }
+  ]
+}

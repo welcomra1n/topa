@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "전주시제7선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157496",
+      "name": "박형배",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19710830",
+      "gender": "남",
+      "age": 54,
+      "job": "정치인",
+      "edu": [
+        "전북대학교 행정대학원 정치학석사"
+      ],
+      "career": [
+        "(전)전주시의회 도시건설위원장",
+        "(전)전북대학교 객원교수"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 세내로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100157496/hakruk/20260309111046847_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100157496/gyungruk/20260515112854756_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164981",
+      "name": "천서영",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19690715",
+      "gender": "여",
+      "age": 56,
+      "job": "전주시의회의원",
+      "edu": [
+        "전북대학교 법무대학원 법학과(부동산법) 석사과정 재학"
+      ],
+      "career": [
+        "(전)도시재생포럼 대표이사",
+        "(현)전주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 따박골4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100164981/hakruk/20260514164833726_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100164981/gyungruk/20260514164833829_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164409",
+      "name": "이수진",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19680714",
+      "gender": "여",
+      "age": 57,
+      "job": "정치인",
+      "edu": [
+        "경희대학교 대학원 행정학과 졸업(행정학 박사)"
+      ],
+      "career": [
+        "(전) 전북특별자치도의회의원",
+        "(전) 서울시 광진구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 세내로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100164409/hakruk/20260513205305024_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100164409/gyungruk/20260513205305135_9.PDF"
+      ]
+    }
+  ]
+}

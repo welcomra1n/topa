@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "당진시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161657",
+      "name": "김봉균",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4416/Hb100161657/gicho/thumbnail.100161657.JPG?ver=2035971",
+      "birth": "19680719",
+      "gender": "남",
+      "age": 57,
+      "job": "당진시의회의원",
+      "edu": [
+        "공주대학교 지역개발학부 졸업(지역사회개발학 전공)(현 국립공주대학교)"
+      ],
+      "career": [
+        "(현)제4대 당진시의회 후반기 의회운영위원장",
+        "(전)제4대 당진시의회 탄소중립녹색성장특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 5,822만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "569만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161657/junkwa/20260403171614911_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161657/byeonguk/20260514213242460_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161657/byeonguk/20260514213242540_5.PDF"
+      ],
+      "addr": "충청남도 당진시 합덕읍 덕평로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161657/hakruk/20260403171615004_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161657/gyungruk/20260514213242839_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161835",
+      "name": "이철수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4416/Hb100161835/gicho/thumbnail.100161835.JPG?ver=2038024",
+      "birth": "19600905",
+      "gender": "남",
+      "age": 65,
+      "job": "충청남도의회의원",
+      "edu": [
+        "한경대학교 산업대학원 토목공학과 졸업(토목공학석사) (현 한경국립대학교)"
+      ],
+      "career": [
+        "(전)당진군의회 5대, 6대 의원역임",
+        "(현)충청남도의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 1,297만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,409만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161835/junkwa/20260407100247219_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161835/byeonguk/20260514213910812_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161835/byeonguk/20260514213910910_5.PDF"
+      ],
+      "addr": "충청남도 당진시 시청2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161835/hakruk/20260407100247331_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161835/gyungruk/20260514213911241_8.PDF"
+      ]
+    }
+  ]
+}

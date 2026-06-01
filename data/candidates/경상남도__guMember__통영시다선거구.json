@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "통영시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157210",
+      "name": "김순덕",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100157210/gicho/thumbnail.100157210.JPG?ver=2005545",
+      "birth": "19700315",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "통영수산전문대학 수산경영과 졸업"
+      ],
+      "career": [
+        "(현)통영통제영 로타리클럽 회장",
+        "(현)민주평화통일자문회의 통영시협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,495만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,746만원",
+        "체납": "749만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 통영시 가죽고랑1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100157210/hakruk/20260305141218662_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100157210/gyungruk/20260512202652013_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156886",
+      "name": "김희자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100156886/gicho/thumbnail.100156886.JPG?ver=2003593",
+      "birth": "19830321",
+      "gender": "여",
+      "age": 43,
+      "job": "통영시의회의원",
+      "edu": [
+        "경동정보대학(현.호산대학교) 경찰경호태권도과 졸업"
+      ],
+      "career": [
+        "(현)제9대 통영시의회 의회운영위원회위원장",
+        "(전)중소기업은행 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,665만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,952만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 통영시 백운서재1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100156886/hakruk/20260303162000829_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100156886/gyungruk/20260513202633614_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158202",
+      "name": "신철기",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100158202/gicho/thumbnail.100158202.JPG?ver=2011737",
+      "birth": "19560328",
+      "gender": "남",
+      "age": 70,
+      "job": "정당인",
+      "edu": [
+        "통영고등학교졸업"
+      ],
+      "career": [
+        "(전)통영시문화예술과장",
+        "(현)통영시의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,763만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,452만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100158202/byeonguk/20260512200154333_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100158202/byeonguk/20260512200154443_4.PDF"
+      ],
+      "addr": "경상남도 통영시 동피랑길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100158202/hakruk/20260313160956165_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100158202/gyungruk/20260512200154832_8.PDF"
+      ]
+    }
+  ]
+}

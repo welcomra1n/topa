@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "동구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156289",
+      "name": "노진성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100156289/gicho/thumbnail.100156289.JPG?ver=2000484",
+      "birth": "19930112",
+      "gender": "남",
+      "age": 33,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 교육대학원 체육및여가교육 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전) 제9대 동구의회 의원",
+        "(현) 더불어민주당 중앙당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,482만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156289/byeonguk/20260514165600320_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156289/byeonguk/20260514165600423_2.PDF"
+      ],
+      "addr": "광주광역시 동구 용산1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156289/hakruk/20260225173923797_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156289/gyungruk/20260514165657937_1.PDF"
+      ]
+    }
+  ]
+}

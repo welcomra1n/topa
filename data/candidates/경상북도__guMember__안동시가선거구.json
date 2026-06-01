@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안동시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163001",
+      "name": "김새롬",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100163001/gicho/thumbnail.100163001.JPG?ver=2084032",
+      "birth": "19870112",
+      "gender": "여",
+      "age": 39,
+      "job": "안동시의회의원",
+      "edu": [
+        "안동대학교 행정경영대학원 복지정책학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)안동시의회 의원",
+        "(현)더불어민주당 경북도당 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 671만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "199만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 안동시 송하1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163001/hakruk/20260514103906014_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163001/gyungruk/20260514103906214_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161627",
+      "name": "여주희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100161627/gicho/thumbnail.100161627.JPG?ver=2035754",
+      "birth": "19690203",
+      "gender": "여",
+      "age": 57,
+      "job": "안동시의원",
+      "edu": [
+        "안동대학교 교육대학원 수학교육전공 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)안동시의원",
+        "(전)안동시의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,236만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "868만원",
+        "체납": "51만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 안동시 경북대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100161627/hakruk/20260514121552551_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100161627/gyungruk/20260514121552663_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163377",
+      "name": "우창하",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100163377/gicho/thumbnail.100163377.JPG?ver=2100476",
+      "birth": "19690315",
+      "gender": "남",
+      "age": 57,
+      "job": "안동시의회의원",
+      "edu": [
+        "안동고등학교 졸업"
+      ],
+      "career": [
+        "(현)안동시의회(의원연구단체) 문화복지정책연구회장",
+        "(전)안동시의회 예산결산 특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "29억 1,149만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "366만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163377/byeonguk/20260514103134316_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163377/byeonguk/20260514103134413_6.PDF"
+      ],
+      "addr": "경상북도 안동시 송현길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163377/hakruk/20260514103134985_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163377/gyungruk/20260514103135166_14.PDF"
+      ]
+    }
+  ]
+}

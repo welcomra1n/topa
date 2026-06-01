@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "영도구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155796",
+      "name": "홍희철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2604/Hb100155796/gicho/thumbnail.100155796.JPG?ver=1997559",
+      "birth": "19680111",
+      "gender": "남",
+      "age": 58,
+      "job": "지휘자",
+      "edu": [
+        "부산대학교 대학원 박사과정 수료(한국사 전공)"
+      ],
+      "career": [
+        "(전)을숙도문화회관 관장",
+        "(현)내란청산 사회대개혁 부산행동 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,907만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,412만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155796/byeonguk/20260514132325473_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155796/byeonguk/20260514132325571_5.PDF"
+      ],
+      "addr": "부산광역시 영도구 절영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155796/hakruk/20260223180051342_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155796/gyungruk/20260514132325893_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161103",
+      "name": "김은명",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2604/Hb100161103/gicho/thumbnail.100161103.JPG?ver=2029926",
+      "birth": "19740223",
+      "gender": "여",
+      "age": 52,
+      "job": "영도구의회의원",
+      "edu": [
+        "경성대학교 대학원 교육학과 교육학박사"
+      ],
+      "career": [
+        "(전)부산디자인진흥원3급(07년~22년)",
+        "(현)영도구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 5,493만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,249만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100161103/junkwa/20260330165200956_1.PDF"
+      ],
+      "addr": "부산광역시 영도구 번영길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100161103/hakruk/20260330165201058_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100161103/gyungruk/20260514133607523_9.PDF"
+      ]
+    }
+  ]
+}

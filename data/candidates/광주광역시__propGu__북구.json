@@ -1,0 +1,181 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "북구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165102",
+      "name": "박은정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100165102/gicho/thumbnail.100165102.JPG?ver=2119057",
+      "birth": "19740605",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "숙명여자고등학교 졸업"
+      ],
+      "career": [
+        "(전)녹색어머니광주 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 5,724만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,238만원",
+        "체납": "17만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 첨단연신로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100165102/hakruk/20260515113935802_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100165102/gyungruk/20260515113935900_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165108",
+      "name": "유영근",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100165108/gicho/thumbnail.100165108.JPG?ver=2119060",
+      "birth": "19830209",
+      "gender": "남",
+      "age": 43,
+      "job": "일곡 피닉스짐 관장",
+      "edu": [
+        "전남과학대학교 태권도체육학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 북구갑지역위원회 청년부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,565만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "30만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100165108/byeonguk/20260515114146271_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100165108/byeonguk/20260515114146366_5.PDF"
+      ],
+      "addr": "광주광역시 북구 동문대로69번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100165108/hakruk/20260515114146695_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100165108/gyungruk/20260515114146783_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165135",
+      "name": "변희영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100165135/gicho/thumbnail.100165135.JPG?ver=2119063",
+      "birth": "19641218",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "동강대학 노인복지과 졸업(현 동강대학교)"
+      ],
+      "career": [
+        "(현)더불어민주당 북구갑 지역위원회 소상공인위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,446만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,344만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 천지인로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100165135/hakruk/20260515114315642_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100165135/gyungruk/20260515114315740_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165021",
+      "name": "이정윤",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100165021/gicho/thumbnail.100165021.JPG?ver=2116819",
+      "birth": "19790418",
+      "gender": "여",
+      "age": 47,
+      "job": "에듀월드 학원 부원장",
+      "edu": [
+        "전남대학교 일반대학원 영어교육학과 수료(박사과정)"
+      ],
+      "career": [
+        "(현)조국혁신당 광주시당 대변인",
+        "(현)에듀월드 학원 부원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 488만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "427만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 서암대로315번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100165021/hakruk/20260515114620683_6.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100165021/gyungruk/20260515114620741_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165053",
+      "name": "정승희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100165053/gicho/thumbnail.100165053.JPG?ver=2117281",
+      "birth": "19710830",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "조선대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)광주 여성회 부대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,589만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,014만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 설죽로320번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100165053/hakruk/20260515114456045_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100165053/gyungruk/20260515114456146_10.PDF"
+      ]
+    }
+  ]
+}

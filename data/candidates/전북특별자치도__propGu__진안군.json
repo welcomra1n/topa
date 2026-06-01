@@ -1,0 +1,34 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "진안군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164191",
+      "name": "한효임",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19830505",
+      "gender": "여",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "우석대학교 인문사회과학대학 유통통상학부 졸업"
+      ],
+      "career": [
+        "(전)진안군청소년수련관 관장",
+        "(현)더불어민주당 진안군교육복지특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 진안군 진안읍 대광3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100164191/hakruk/20260515140731762_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100164191/gyungruk/20260515140453056_1.PDF"
+      ]
+    }
+  ]
+}

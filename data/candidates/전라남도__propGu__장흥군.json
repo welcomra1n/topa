@@ -1,0 +1,65 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "장흥군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164730",
+      "name": "김옥화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4615/Hb100164730/gicho/thumbnail.100164730.JPG?ver=2115303",
+      "birth": "19630306",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "광신대학교 국제한국어교원학과 졸업"
+      ],
+      "career": [
+        "(전) 장흥 축산업협동조합 전무",
+        "(전) 새마을금고 장흥군지부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 7,607만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 19만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100164730/junkwa/20260514134519788_12.PDF"
+      ],
+      "addr": "전라남도 장흥군 장흥읍 동부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100164730/hakruk/20260514134519872_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100164730/gyungruk/20260514134519945_14.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164733",
+      "name": "김동미",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19640117",
+      "gender": "여",
+      "age": 62,
+      "job": "서비스업(미용실)",
+      "edu": [
+        "학력인정홍지고등학교 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 교육연수위원회 부위원장",
+        "(현)더불어민주당 고흥보성장흥강진 지역위원회 관산읍 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

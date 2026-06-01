@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "금산군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157799",
+      "name": "박병훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4407/Hb100157799/gicho/thumbnail.100157799.JPEG?ver=2113556",
+      "birth": "19850615",
+      "gender": "남",
+      "age": 40,
+      "job": "금산군의회의원",
+      "edu": [
+        "명지대학교대학원 정치외교학과 석사 수료"
+      ],
+      "career": [
+        "(전)국회의원 비서관(5급상당)",
+        "(전)충남도청 기획조정실 정책기획관실 근무 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 7,870만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,849만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100157799/byeonguk/20260511190841941_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100157799/byeonguk/20260511190842052_7.PDF"
+      ],
+      "addr": "충청남도 금산군 금산읍 금산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100157799/hakruk/20260319164207871_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100157799/gyungruk/20260511190842554_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155455",
+      "name": "조재환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4407/Hb100155455/gicho/thumbnail.100155455.JPG?ver=1995854",
+      "birth": "19770322",
+      "gender": "남",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 대학원 한방재료가공학과 박사과정 졸업(이학박사)"
+      ],
+      "career": [
+        "(전)강동대학교 경영학 겸임교수",
+        "(전)제22대 국회의원선거 예비후보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 1,011만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "110만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100155455/junkwa/20260223130221444_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100155455/byeonguk/20260514104050383_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100155455/byeonguk/20260514104050512_6.PDF"
+      ],
+      "addr": "충청남도 금산군 남일면 신동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100155455/hakruk/20260223130221633_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100155455/gyungruk/20260514104050973_10.PDF"
+      ]
+    }
+  ]
+}

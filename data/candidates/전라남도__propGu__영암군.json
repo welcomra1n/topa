@@ -1,0 +1,40 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "영암군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165202",
+      "name": "심애란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4620/Hb100165202/gicho/thumbnail.100165202.JPG?ver=2118683",
+      "birth": "19700816",
+      "gender": "여",
+      "age": 55,
+      "job": "농업인",
+      "edu": [
+        "효성여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 영암무안신안 지역위원회 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 8,951만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "385만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 영암군 영암읍 영보로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100165202/hakruk/20260514173536993_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100165202/gyungruk/20260514173537075_12.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "포항시제7선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100161909",
+      "name": "이동업",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100161909/gicho/thumbnail.100161909.JPG?ver=2039024",
+      "birth": "19631020",
+      "gender": "남",
+      "age": 62,
+      "job": "경상북도의회 의원",
+      "edu": [
+        "경북대학교 정책정보대학원 졸업(정책정보학석사)"
+      ],
+      "career": [
+        "(현)경상북도의회 문화환경위원회 위원장",
+        "(전)연일읍 개발자문위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "19억 6,765만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "20억 7,566만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161909/junkwa/20260407162434024_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161909/byeonguk/20260514132904651_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161909/byeonguk/20260514132904761_5.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 연일읍 철강로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161909/hakruk/20260407162434137_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161909/gyungruk/20260514132904970_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157790",
+      "name": "주해남",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100157790/gicho/thumbnail.100157790.JPG?ver=2009139",
+      "birth": "19671001",
+      "gender": "남",
+      "age": 58,
+      "job": "회사원",
+      "edu": [
+        "위덕대학교 사회복지대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)포항시의회의원",
+        "(현)위덕대학교 사회복지학과 총동문회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 8,755만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,960만원",
+        "체납": "12만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157790/junkwa/20260504164333843_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157790/byeonguk/20260514152653925_2.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157790/byeonguk/20260514152654036_3.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 연일읍 동문로53번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157790/hakruk/20260504164333960_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157790/gyungruk/20260514155430027_2.PDF"
+      ]
+    }
+  ]
+}

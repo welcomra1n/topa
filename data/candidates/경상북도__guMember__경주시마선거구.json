@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "경주시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158407",
+      "name": "이강희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100158407/gicho/thumbnail.100158407.JPG?ver=2012953",
+      "birth": "19600612",
+      "gender": "여",
+      "age": 65,
+      "job": "경주시의회의원",
+      "edu": [
+        "대구산업정보대학 음악과 졸업"
+      ],
+      "career": [
+        "(현)경주시의회의원(더불어민주당비례)",
+        "(현)더불어민주당 탄소중립위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,678만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "166만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 경주시 안강읍 화전중앙길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158407/hakruk/20260316171942226_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158407/gyungruk/20260515151040952_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155659",
+      "name": "김영철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100155659/gicho/thumbnail.100155659.JPG?ver=1997114",
+      "birth": "19690218",
+      "gender": "남",
+      "age": 57,
+      "job": "자영업",
+      "edu": [
+        "성운대학교졸업(스마트평생교육학부)"
+      ],
+      "career": [
+        "(현)안강읍 주민자치위원회위원장",
+        "(전)안강읍 이장협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "14억 904만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,078만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155659/junkwa/20260223162049044_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155659/byeonguk/20260514213433548_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155659/byeonguk/20260514213433638_5.PDF"
+      ],
+      "addr": "경상북도 경주시 안강읍 화전북4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155659/hakruk/20260223162049313_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155659/gyungruk/20260514213433998_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160219",
+      "name": "정성룡",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100160219/gicho/thumbnail.100160219.JPG?ver=2021469",
+      "birth": "19750204",
+      "gender": "남",
+      "age": 51,
+      "job": "정치인",
+      "edu": [
+        "동국대학교 경영학(경영학사)졸업"
+      ],
+      "career": [
+        "(현)경주시의회 의원",
+        "(전)한국청년회의소 연수원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 2,295만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "732만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160219/junkwa/20260323174321193_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160219/byeonguk/20260514213657637_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160219/byeonguk/20260514213657748_5.PDF"
+      ],
+      "addr": "경상북도 경주시 안강읍 안강중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160219/hakruk/20260323174321256_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160219/gyungruk/20260514213658137_9.PDF"
+      ]
+    }
+  ]
+}

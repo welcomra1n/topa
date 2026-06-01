@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "창원시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155523",
+      "name": "박현재",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100155523/gicho/thumbnail.100155523.JPEG?ver=1997069",
+      "birth": "19651007",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 산업대학원 회계정보학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전)창원시의원",
+        "(현)허성무주민보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "1억 6,605만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "471만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100155523/junkwa/20260223162316375_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100155523/byeonguk/20260514185913382_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100155523/byeonguk/20260514185913422_4.PDF"
+      ],
+      "addr": "경상남도 창원시 성산구 중앙대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100155523/hakruk/20260223162316547_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100155523/gyungruk/20260514215414389_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157884",
+      "name": "김경희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100157884/gicho/thumbnail.100157884.JPG?ver=2009888",
+      "birth": "19600609",
+      "gender": "남",
+      "age": 65,
+      "job": "창원시의회의원",
+      "edu": [
+        "창원대학교 대학원 졸업(행정학 박사)"
+      ],
+      "career": [
+        "(전)3대 창원시의원",
+        "(현)4대 창원시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1,829만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "166만원",
+        "체납": "14만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157884/junkwa/20260311161109762_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157884/byeonguk/20260514184438022_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157884/byeonguk/20260514184438122_4.PDF"
+      ],
+      "addr": "경상남도 창원시 성산구 외동반림로80번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157884/hakruk/20260311161231006_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157884/gyungruk/20260514215328548_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160127",
+      "name": "이정희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100160127/gicho/thumbnail.100160127.JPG?ver=2020970",
+      "birth": "19700929",
+      "gender": "여",
+      "age": 55,
+      "job": "기초의원",
+      "edu": [
+        "창원전문대학(현 창원문성대학교) 유아교육과 졸업"
+      ],
+      "career": [
+        "(현)창원시의회의원(제4대)",
+        "(현)외동초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,712만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,039만원",
+        "체납": "335만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 성산구 용지로261번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100160127/hakruk/20260323164424658_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100160127/gyungruk/20260515090923582_10.PDF"
+      ]
+    }
+  ]
+}

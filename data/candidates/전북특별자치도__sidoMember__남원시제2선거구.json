@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "남원시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157650",
+      "name": "임종명",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19680909",
+      "gender": "남",
+      "age": 57,
+      "job": "전북특별자치도의회의원",
+      "edu": [
+        "중앙대학교 정경대학 신문방송학과 졸업(정치학사)"
+      ],
+      "career": [
+        "(현)전북특별자치도의회 제4기 예산결산특별위원회 부위원장",
+        "(현)더불어민주당 정책위 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 남원시 시묘길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100157650/hakruk/20260309173241851_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100157650/gyungruk/20260513185807153_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156407",
+      "name": "강용구",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19750223",
+      "gender": "남",
+      "age": 51,
+      "job": "(유)로뎀일자리센터 대표",
+      "edu": [
+        "전북대학교 행정대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(전)제 10,11대 전라북도의회의원",
+        "(현)조국혁신당 남원지역위 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 남원시 노송로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100156407/hakruk/20260226145431726_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100156407/gyungruk/20260514143344435_10.PDF"
+      ]
+    }
+  ]
+}

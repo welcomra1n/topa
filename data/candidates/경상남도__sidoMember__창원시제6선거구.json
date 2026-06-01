@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156097",
+      "name": "원성일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100156097/gicho/thumbnail.100156097.JPG?ver=2001912",
+      "birth": "19620906",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "창원대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현)허성무 국회의원 정무특보",
+        "(전)제11대 경상남도의회 도의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 7,143만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,524만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100156097/byeonguk/20260514192351779_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100156097/byeonguk/20260514192351887_2.PDF"
+      ],
+      "addr": "경상남도 창원시 성산구 충혼로175번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100156097/hakruk/20260227145617557_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100156097/gyungruk/20260514214050566_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158253",
+      "name": "이재두",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100158253/gicho/thumbnail.100158253.JPG?ver=2012925",
+      "birth": "19610420",
+      "gender": "남",
+      "age": 65,
+      "job": "경상남도 도의원",
+      "edu": [
+        "국립창원대학교 스마트헬스케어학과 졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 경남도당 부위원장",
+        "(현) 제12대 경상남도의회 의원(입법평가위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "1억 1,070만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "612만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100158253/junkwa/20260316174718851_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100158253/byeonguk/20260514212822651_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100158253/byeonguk/20260514212822760_2.PDF"
+      ],
+      "addr": "경상남도 창원시 성산구 동산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100158253/hakruk/20260316174719092_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100158253/gyungruk/20260514213120861_4.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100153966",
+      "name": "김서영",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100153966/gicho/thumbnail.100153966.JPG?ver=1990738",
+      "birth": "19960910",
+      "gender": "여",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "경남대학교 정치외교학과 재학중"
+      ],
+      "career": [
+        "(전)윤석열즉각퇴진 사회대개혁경남비상행동 집행위원",
+        "(현)진보당 성산구위원회 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,045만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "60만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 의창구 사림로85번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100153966/hakruk/20260220114214970_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100153966/gyungruk/20260515105728083_7.PDF"
+      ]
+    }
+  ]
+}

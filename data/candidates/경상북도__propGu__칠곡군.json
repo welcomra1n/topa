@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "칠곡군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164835",
+      "name": "박은화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100164835/gicho/thumbnail.100164835.JPG?ver=2115367",
+      "birth": "19660125",
+      "gender": "여",
+      "age": 60,
+      "job": "승우상사 이사",
+      "edu": [
+        "신일전문대학(현 수성대학교)일어과 중퇴(1986년3월~1987년8월)"
+      ],
+      "career": [
+        "(현)국민의힘 고령성주칠곡 당원협의회 부위원장",
+        "(전)바르게살기운동 왜관읍 위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,990만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "507만원",
+        "체납": "188만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 칠곡군 왜관읍 구상길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100164835/hakruk/20260514143518471_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100164835/gyungruk/20260514143518583_9.PDF"
+      ]
+    }
+  ]
+}

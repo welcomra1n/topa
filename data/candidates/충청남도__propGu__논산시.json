@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "논산시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165067",
+      "name": "국중숙",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630419",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "건양대학교 경영사회복지대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 논산계룡금산지역위원회 여성위원장",
+        "(현)논산시 지역아동센터 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 시민로132번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100165067/hakruk/20260514165401313_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100165067/gyungruk/20260514165401390_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165073",
+      "name": "조아라",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19790804",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "건양대학교 일반대학원 행정학 박사과정 수료"
+      ],
+      "career": [
+        "(현)더불어민주당 논산계룡금산 지역위원회 아동보육특별위원장",
+        "(전)우송정보대학 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 채운면 채운로130번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100165073/hakruk/20260514165557777_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100165073/gyungruk/20260514165557876_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165064",
+      "name": "홍경임",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19600605",
+      "gender": "여",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "서해대학 케어사회복지과 졸업"
+      ],
+      "career": [
+        "(전)강경 농협 상무",
+        "(현)논산시 문화 관광 재단 이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 강경읍 계백로167번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100165064/hakruk/20260514165519527_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100165064/gyungruk/20260514165519646_10.PDF"
+      ]
+    }
+  ]
+}

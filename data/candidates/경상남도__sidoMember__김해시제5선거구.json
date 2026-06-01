@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "김해시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155826",
+      "name": "하선영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100155826/gicho/thumbnail.100155826.JPG?ver=1997804",
+      "birth": "19641030",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "인제대학교 대학원 사회복지학과 박사과정수료"
+      ],
+      "career": [
+        "(전)김해시의회 5, 6대의원",
+        "(전)경상남도의회 10대의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,312만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,216만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 김해시 번화1로84번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100155826/hakruk/20260223181613607_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100155826/gyungruk/20260515093514675_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157816",
+      "name": "주봉한",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100157816/gicho/thumbnail.100157816.JPG?ver=2009272",
+      "birth": "19521217",
+      "gender": "남",
+      "age": 73,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 행정학과 재학중"
+      ],
+      "career": [
+        "(현)경상남도도의원",
+        "(현)경상남도의회 일자리대책특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 2,216만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,786만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100157816/junkwa/20260310172737881_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100157816/byeonguk/20260515101656090_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100157816/byeonguk/20260515101656211_7.PDF"
+      ],
+      "addr": "경상남도 김해시 진례면 진례로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100157816/hakruk/20260310172738200_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100157816/gyungruk/20260515101656384_10.PDF"
+      ]
+    }
+  ]
+}

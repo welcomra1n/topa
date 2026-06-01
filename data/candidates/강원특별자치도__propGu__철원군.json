@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "철원군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164440",
+      "name": "김명숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5218/Hb100164440/gicho/thumbnail.100164440.JPG?ver=2112373",
+      "birth": "19570805",
+      "gender": "여",
+      "age": 68,
+      "job": "주부",
+      "edu": [
+        "춘천여자고등학교 졸업"
+      ],
+      "career": [
+        "(전) 철원군여성단체협의회장",
+        "(현) 갈말발전협의회부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 517만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,708만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 철원군 갈말읍 삼부연로17번안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5218/Hb100164440/hakruk/20260514175903689_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5218/Hb100164440/gyungruk/20260514175903728_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164390",
+      "name": "문성명",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5218/Hb100164390/gicho/thumbnail.100164390.JPG?ver=2112375",
+      "birth": "19660622",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "철원여자고등학교 졸업"
+      ],
+      "career": [
+        "(전) 철원군청 관광정책실 실장",
+        "(현) 철원여성포럼 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 1,412만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,136만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 철원군 갈말읍 명성로139번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5218/Hb100164390/hakruk/20260514180042293_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5218/Hb100164390/gyungruk/20260514180042346_11.PDF"
+      ]
+    }
+  ]
+}

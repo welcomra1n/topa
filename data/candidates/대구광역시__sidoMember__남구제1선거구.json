@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "남구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163294",
+      "name": "이정현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2704/Hb100163294/gicho/thumbnail.100163294.JPG?ver=2099233",
+      "birth": "19840206",
+      "gender": "남",
+      "age": 42,
+      "job": "대구광역시 남구의회의원",
+      "edu": [
+        "경북대학교 행정대학원 지방자치전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)제8,9대 남구의회의원",
+        "(전)코로나19 파견의료인력"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,226만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "572만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100163294/byeonguk/20260515090842765_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100163294/byeonguk/20260515090842869_5.PDF"
+      ],
+      "addr": "대구광역시 남구 대명로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100163294/hakruk/20260430171908887_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100163294/gyungruk/20260515090843143_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162499",
+      "name": "권오섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2704/Hb100162499/gicho/thumbnail.100162499.JPG?ver=2054756",
+      "birth": "19630417",
+      "gender": "남",
+      "age": 63,
+      "job": "(주)청구푸드시스템 대표이사",
+      "edu": [
+        "경주대학교(현 신경주대학교) 경영학 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 대구시당 대변인",
+        "(전)국민의힘 대구시당 상임부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "6건",
+        "재산": "119억 9,464만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5억 8,955만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100162499/junkwa/20260416170251734_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100162499/byeonguk/20260515091148544_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100162499/byeonguk/20260515091148625_7.PDF"
+      ],
+      "addr": "대구광역시 남구 효성중앙길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100162499/hakruk/20260416170251848_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100162499/gyungruk/20260515091148995_11.PDF"
+      ]
+    }
+  ]
+}

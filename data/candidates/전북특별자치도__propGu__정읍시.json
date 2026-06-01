@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "정읍시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165747",
+      "name": "김경란",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19641220",
+      "gender": "여",
+      "age": 61,
+      "job": "농업인",
+      "edu": [
+        "전북과학대학교 복지계열 졸업(사회복지전공)"
+      ],
+      "career": [
+        "(전) 정읍시새마을부녀회장",
+        "(현) 더불어민주당 정읍고창 지역위원회 사회봉사특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 정우면 초강4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100165747/hakruk/20260515162253037_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100165747/gyungruk/20260515162253125_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165748",
+      "name": "이정순",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630505",
+      "gender": "여",
+      "age": 63,
+      "job": "무직",
+      "edu": [
+        "전북과학대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)신태인농협 감곡지점 지점장",
+        "(현)더불어민주당 정읍고창지역위원회 정읍지역사회복지정책특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 신태인읍 정신로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100165748/hakruk/20260515162903267_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100165748/gyungruk/20260515162903381_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165439",
+      "name": "이슬비",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19820705",
+      "gender": "여",
+      "age": 43,
+      "job": "타라컨설팅 대표",
+      "edu": [
+        "미시간주립대학교 호텔경영학 학사학위과정(호텔경영학 전공 문학사)(2001.8.~2005.8)"
+      ],
+      "career": [
+        "(현)타라컨설팅대표",
+        "(전)반얀트리 호텔그룹 브랜드 커뮤니케이션 부사장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 고부면 만화길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100165439/hakruk/20260514191246818_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100165439/gyungruk/20260514191246907_10.PDF"
+      ]
+    }
+  ]
+}

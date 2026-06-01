@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "북구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155883",
+      "name": "이재봉",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100155883/gicho/thumbnail.100155883.JPG?ver=1998527",
+      "birth": "19790805",
+      "gender": "남",
+      "age": 46,
+      "job": "건양사이버대학교 겸임교수",
+      "edu": [
+        "조선대학교 대학원 특수교육학과 졸업(교육학박사)"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(전)광주통합발달교육연구소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,994만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "645만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155883/byeonguk/20260512182849411_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155883/byeonguk/20260512182849501_5.PDF"
+      ],
+      "addr": "광주광역시 북구 월동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155883/hakruk/20260224175225240_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155883/gyungruk/20260512182849869_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158363",
+      "name": "최기영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100158363/gicho/thumbnail.100158363.JPG?ver=2012545",
+      "birth": "19631012",
+      "gender": "남",
+      "age": 62,
+      "job": "광주광역시 북구의회의원",
+      "edu": [
+        "조선대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현)광주광역시 북구의회 의원",
+        "(전)더불어민주당 광주광역시당 윤리심판원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 2,810만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "816만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100158363/byeonguk/20260515094154882_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100158363/byeonguk/20260515094154971_6.PDF"
+      ],
+      "addr": "광주광역시 북구 군왕로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100158363/hakruk/20260316165213493_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100158363/gyungruk/20260515094155061_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157719",
+      "name": "김영순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100157719/gicho/thumbnail.100157719.JPG?ver=2008858",
+      "birth": "19640413",
+      "gender": "여",
+      "age": 62,
+      "job": "북구의회의원",
+      "edu": [
+        "국가평생교육진흥원 가정전문학사학위 취득"
+      ],
+      "career": [
+        "(전)제8대 후반기 북구의회부의장",
+        "(현)북구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 1,997만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "443만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 삼정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157719/hakruk/20260310143242705_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157719/gyungruk/20260515094044461_6.PDF"
+      ]
+    }
+  ]
+}

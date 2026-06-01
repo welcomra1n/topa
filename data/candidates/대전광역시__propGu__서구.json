@@ -1,0 +1,114 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "서구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165241",
+      "name": "최혜연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100165241/gicho/thumbnail.100165241.JPG?ver=2118795",
+      "birth": "19790403",
+      "gender": "여",
+      "age": 47,
+      "job": "(주)헤윰 대표이사",
+      "edu": [
+        "서울장신대학교 예배찬양사역대학원 예배찬양사역학과 졸업(예배찬양사역학 석사)"
+      ],
+      "career": [
+        "(현)대전광역시당 여성위원회 부위원장",
+        "(현)서구을지역위원회 문화예술특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 5,835만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,000만원",
+        "체납": "667만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100165241/junkwa/20260514180008168_9.PDF"
+      ],
+      "addr": "대전광역시 서구 둔산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100165241/hakruk/20260514180008264_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100165241/gyungruk/20260514180008359_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165251",
+      "name": "한명자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100165251/gicho/thumbnail.100165251.JPG?ver=2118840",
+      "birth": "19641026",
+      "gender": "여",
+      "age": 61,
+      "job": "느리울마을11단지아파트 입주자대표회장",
+      "edu": [
+        "대덕대학 복지학부 사회복지전공 졸업(행정전문학사)"
+      ],
+      "career": [
+        "(현)대전광역시당 기본사회위원회 부위원장",
+        "(전)(재)대전광역시 사회서비스원 돌봄사례관리지원단 보라미 자원봉사자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,396만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,060만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 관저동로90번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100165251/hakruk/20260514180148407_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100165251/gyungruk/20260514180148494_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165203",
+      "name": "함미정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100165203/gicho/thumbnail.100165203.JPG?ver=2118841",
+      "birth": "19641230",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "건양사이버대학교 노인복지학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 대전광역시당 부위원장",
+        "(현)국민의힘 대전서구을당협 여성지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 3,604만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 305만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 탄방로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100165203/hakruk/20260514180440744_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100165203/gyungruk/20260514180440835_10.PDF"
+      ]
+    }
+  ]
+}

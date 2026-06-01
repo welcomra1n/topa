@@ -1,0 +1,357 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "연제구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156993",
+      "name": "윤지영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100156993/gicho/thumbnail.100156993.JPG?ver=2117867",
+      "birth": "19651112",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 경영대학원 경영학석사"
+      ],
+      "career": [
+        "(전)농협은행토곡지점장",
+        "(현)민주평화통일자문회의연제구협의회자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 2,099만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 861만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100156993/junkwa/20260304133212898_1.PDF"
+      ],
+      "addr": "부산광역시 연제구 해맞이로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100156993/hakruk/20260304133213072_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100156993/gyungruk/20260514210233176_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158642",
+      "name": "이성화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100158642/gicho/thumbnail.100158642.JPG?ver=2013966",
+      "birth": "19680102",
+      "gender": "여",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "신라대학교 일반대학원 유아교육학과 박사학위과정 수료"
+      ],
+      "career": [
+        "(전) 신라대학교 유아교육과 겸임조교수",
+        "(현) 더불어민주당 연제구 지역위원회 자치분권위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 6,143만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,905만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 연제구 아시아드대로22번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100158642/hakruk/20260319134244518_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100158642/gyungruk/20260514212621724_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160501",
+      "name": "임현남",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100160501/gicho/thumbnail.100160501.JPG?ver=2025358",
+      "birth": "19800619",
+      "gender": "남",
+      "age": 45,
+      "job": "임태균산부인과 행정실 실장",
+      "edu": [
+        "서강대학교 경영학부 졸업(경영학 전공)"
+      ],
+      "career": [
+        "(현) 국민의힘 중앙위원회 부산연합회 부회장",
+        "(현) 한국교통장애인 부산광역시협회 환경보건위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,942만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 4,526만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100160501/byeonguk/20260513221445486_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100160501/byeonguk/20260513221445603_5.PDF"
+      ],
+      "addr": "부산광역시 연제구 아시아드대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100160501/hakruk/20260325131415353_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100160501/gyungruk/20260513221445889_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157594",
+      "name": "차성민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100157594/gicho/thumbnail.100157594.JPG?ver=2007901",
+      "birth": "19580504",
+      "gender": "남",
+      "age": 68,
+      "job": "연제구의회 의원",
+      "edu": [
+        "한양대학교 공과대학 토목공학과 졸업"
+      ],
+      "career": [
+        "(현)부산시 산업재해장애인 후원회부회장",
+        "(현)연제구 당협시민고충 처리위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "29억 9,134만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,827만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100157594/byeonguk/20260514211553038_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100157594/byeonguk/20260514211553116_6.PDF"
+      ],
+      "addr": "부산광역시 연제구 거제대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100157594/hakruk/20260309165131263_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100157594/gyungruk/20260514211553385_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156634",
+      "name": "이효성",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100156634/gicho/thumbnail.100156634.JPG?ver=2002399",
+      "birth": "19940214",
+      "gender": "남",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 행정대학원 행정학 석사 졸업"
+      ],
+      "career": [
+        "(현)조국혁신당 부산광역시당 청년위원장",
+        "(전)국회의원 김준형 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,687만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "66만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100156634/byeonguk/20260512201644929_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100156634/byeonguk/20260512201645022_4.PDF"
+      ],
+      "addr": "부산광역시 연제구 아시아드대로46번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100156634/hakruk/20260227154914757_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100156634/gyungruk/20260512201645370_8.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100161995",
+      "name": "고귀한",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100161995/gicho/thumbnail.100161995.JPG?ver=2039751",
+      "birth": "19901103",
+      "gender": "남",
+      "age": 35,
+      "job": "자영업",
+      "edu": [
+        "고등학교 졸업학력 검정고시 합격"
+      ],
+      "career": [
+        "(전)카페 원플러스원 본부장(창립멤버)",
+        "(현)개혁신당 부산시당 소상공인위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,902만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100161995/junkwa/20260408155838013_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100161995/byeonguk/20260512200316115_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100161995/byeonguk/20260512200316247_4.PDF"
+      ],
+      "addr": "부산광역시 연제구 아시아드대로22번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100161995/hakruk/20260408155838091_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100161995/gyungruk/20260512200316654_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155186",
+      "name": "노민현",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100155186/gicho/thumbnail.100155186.JPG?ver=1993243",
+      "birth": "19781204",
+      "gender": "여",
+      "age": 47,
+      "job": "사단법인 청년오늘 상임이사",
+      "edu": [
+        "부산대학교 공과대학 응용화학공학부 졸업(화학공학전공)"
+      ],
+      "career": [
+        "(현)사단법인 청년오늘 상임이사",
+        "(전)부산MBC<라디오 시민세상> 진행자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 5,069만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,032만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100155186/junkwa/20260220173528213_1.PDF"
+      ],
+      "addr": "부산광역시 연제구 아시아드대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100155186/hakruk/20260220173528397_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100155186/gyungruk/20260515141755274_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100161525",
+      "name": "김기준",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100161525/gicho/thumbnail.100161525.JPG?ver=2034682",
+      "birth": "19880708",
+      "gender": "남",
+      "age": 37,
+      "job": "연제구의회 의원",
+      "edu": [
+        "한국외국어대학교 석사학위과정 재학중(의회행정전공)"
+      ],
+      "career": [
+        "(현) 연제구의회 안전환경상임위원장",
+        "(현) 기업 경영인(대표이사)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,460만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,756만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100161525/byeonguk/20260515170500011_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100161525/byeonguk/20260515170500071_5.PDF"
+      ],
+      "addr": "부산광역시 연제구 거제천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100161525/hakruk/20260402171457974_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100161525/gyungruk/20260515170500372_8.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100163581",
+      "name": "이헌봉",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100163581/gicho/thumbnail.100163581.JPG?ver=2103245",
+      "birth": "19630324",
+      "gender": "남",
+      "age": 63,
+      "job": "물리학 강사",
+      "edu": [
+        "부산대학교 대학원 물리학과 졸업(이학박사)"
+      ],
+      "career": [
+        "(전) 옥석농장 대표",
+        "(현) 물리학 강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1,854만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "259만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100163581/junkwa/20260507133949918_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100163581/byeonguk/20260513213751408_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100163581/byeonguk/20260513213751448_4.PDF"
+      ],
+      "addr": "부산광역시 연제구 화지로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100163581/hakruk/20260507170802649_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100163581/gyungruk/20260513213751759_7.PDF"
+      ]
+    }
+  ]
+}

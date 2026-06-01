@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "청주시하선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161613",
+      "name": "변은영",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19700520",
+      "gender": "여",
+      "age": 56,
+      "job": "청주시의회의원",
+      "edu": [
+        "충북대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(전)청주시의회 행정문화위원장",
+        "(현)청주시의회 보건환경위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 율봉로160번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100161613/hakruk/20260403170021767_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100161613/gyungruk/20260512115321299_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161729",
+      "name": "이한국",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19831224",
+      "gender": "남",
+      "age": 42,
+      "job": "청주시의회의원",
+      "edu": [
+        "한국교원대학교 대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)국회사무처 5급 비서관",
+        "(현)청주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 율봉로159번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100161729/hakruk/20260406151841241_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100161729/gyungruk/20260512115121953_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100158984",
+      "name": "이인숙",
+      "party": "개혁신당",
+      "photo": "",
+      "birth": "19680927",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "서원대학교 비전학부 졸업(사회복지학전공)"
+      ],
+      "career": [
+        "(전)청주시의회 농업정책위원회 위원",
+        "(전)국민의힘 충북도당 아동청소년정책특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 충청대로107번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100158984/hakruk/20260423180130768_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100158984/gyungruk/20260513163349383_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100153986",
+      "name": "안기원",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19820524",
+      "gender": "여",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "충북대학교 독어독문학과 졸업"
+      ],
+      "career": [
+        "(전)청주청년회 희망나눔센터 대표",
+        "(현)진보당 충북도당 청원지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 율중로7번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100153986/hakruk/20260220134649175_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100153986/gyungruk/20260512115843214_8.PDF"
+      ]
+    }
+  ]
+}

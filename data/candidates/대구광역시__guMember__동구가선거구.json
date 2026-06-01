@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155378",
+      "name": "윤영덕",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100155378/gicho/thumbnail.100155378.JPG?ver=2125636",
+      "birth": "19730806",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "계명대학교 경영대학 경영정보학전공 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 대구광역시당 정책국장",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,068만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "84만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100155378/byeonguk/20260514155454601_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100155378/byeonguk/20260514155454695_2.PDF"
+      ],
+      "addr": "대구광역시 동구 송라로32길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100155378/hakruk/20260514160023077_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100155378/gyungruk/20260515195721785_3.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162790",
+      "name": "김진락",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100162790/gicho/thumbnail.100162790.JPG?ver=2148232",
+      "birth": "19870909",
+      "gender": "남",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 행정대학원 지방자치전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 대구동구군위군갑 청년위원장",
+        "(현)국민의힘 대구시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 516만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,417만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162790/byeonguk/20260514144741167_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162790/byeonguk/20260514144741257_4.PDF"
+      ],
+      "addr": "대구광역시 동구 신암남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162790/hakruk/20260514144741565_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162790/gyungruk/20260514144741639_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163011",
+      "name": "박정심",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100163011/gicho/thumbnail.100163011.JPG?ver=2086984",
+      "birth": "19660612",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 정책정보대학원 커뮤니티및사이버심리전공 졸업(심리학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 동구군위군갑 여성위원장",
+        "(현)대구 동구 바르게살기운동 신암5동 분과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,740만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "548만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 동구 동북로77길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100163011/hakruk/20260514193735143_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100163011/gyungruk/20260514193735215_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161168",
+      "name": "주형숙",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100161168/gicho/thumbnail.100161168.JPG?ver=2125640",
+      "birth": "19620414",
+      "gender": "여",
+      "age": 64,
+      "job": "동구의회의원",
+      "edu": [
+        "대구대학교 미래융합학부(실버복지상담학 전공)졸업"
+      ],
+      "career": [
+        "(현)제9대 동구의회의원",
+        "(전)지방이전 2차 공공기관 대구동구유치특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 2,556만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,670만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 동구 아양로9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100161168/hakruk/20260514150047918_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100161168/gyungruk/20260514150048014_12.PDF"
+      ]
+    }
+  ]
+}

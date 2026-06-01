@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "울릉군선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100154170",
+      "name": "정윤태",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4703/Hb100154170/gicho/thumbnail.100154170.JPG?ver=2102047",
+      "birth": "19650928",
+      "gender": "남",
+      "age": 60,
+      "job": "무직",
+      "edu": [
+        "동국대학교 일반대학원 경영학과 졸업(경영학 박사)"
+      ],
+      "career": [
+        "(전) 울릉읍장",
+        "(현) 동국대학교 총동창회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "38억 3,819만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,031만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100154170/byeonguk/20260514212854554_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100154170/byeonguk/20260514212854653_5.PDF"
+      ],
+      "addr": "경상북도 울릉군 울릉읍 행남길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100154170/hakruk/20260430162733032_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100154170/gyungruk/20260514212855066_9.PDF"
+      ]
+    }
+  ]
+}

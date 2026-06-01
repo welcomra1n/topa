@@ -1,0 +1,121 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "나주시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155713",
+      "name": "김소영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100155713/gicho/thumbnail.100155713.JPEG?ver=2120298",
+      "birth": "19830128",
+      "gender": "여",
+      "age": 43,
+      "job": "지역문화연구소 재이 소장",
+      "edu": [
+        "서울미디어대학원대학교 융합예술디자인학과 미디어아트&디자인전공 휴학"
+      ],
+      "career": [
+        "(현)지역문화연구 및 문화활동가",
+        "(현)나주시 청년새마을연대 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "627만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 나주시 남교2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155713/hakruk/20260515111108061_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155713/gyungruk/20260515110755747_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156238",
+      "name": "신상용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100156238/gicho/thumbnail.100156238.JPG?ver=2000278",
+      "birth": "19880215",
+      "gender": "남",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 행정전문대학원 행정학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)더불어민주당 신정훈 국회의원 비서관",
+        "(전)나주시의회 정책지원관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,046만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "542만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100156238/byeonguk/20260515111745357_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100156238/byeonguk/20260515111745458_5.PDF"
+      ],
+      "addr": "전라남도 나주시 예향로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100156238/hakruk/20260225164952910_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100156238/gyungruk/20260515111745707_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157631",
+      "name": "최정기",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100157631/gicho/thumbnail.100157631.JPG?ver=2008064",
+      "birth": "19790417",
+      "gender": "남",
+      "age": 47,
+      "job": "정치인",
+      "edu": [
+        "서울디지털대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)나주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "73만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "232만원",
+        "체납": "30만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157631/junkwa/20260515190408874_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157631/byeonguk/20260515112245818_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157631/byeonguk/20260515112245897_5.PDF"
+      ],
+      "addr": "전라남도 나주시 이창택지길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157631/hakruk/20260515190408976_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157631/gyungruk/20260515112246158_8.PDF"
+      ]
+    }
+  ]
+}

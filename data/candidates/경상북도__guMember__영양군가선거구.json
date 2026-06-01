@@ -1,0 +1,245 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영양군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161102",
+      "name": "김상선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100161102/gicho/thumbnail.100161102.JPG?ver=2030061",
+      "birth": "19741223",
+      "gender": "남",
+      "age": 51,
+      "job": "농업",
+      "edu": [
+        "경북대학교 농업생명과학대학 동물공학과 제적(2004.3.~2004.4.)"
+      ],
+      "career": [
+        "(전)영양영덕봉화울진 지역위원장(더불어민주당)",
+        "(전)제18대 민주평화통일자문회의 영양군 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 342만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,208만원",
+        "체납": "55만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100161102/junkwa/20260330164447653_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100161102/byeonguk/20260515135834378_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100161102/byeonguk/20260515135834478_6.PDF"
+      ],
+      "addr": "경상북도 영양군 영양읍 영양창수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100161102/hakruk/20260330164447728_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100161102/gyungruk/20260515135834848_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159434",
+      "name": "신승배",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100159434/gicho/thumbnail.100159434.JPG?ver=2016823",
+      "birth": "19650220",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "영양고등학교 졸업"
+      ],
+      "career": [
+        "(전)영양읍주민자치위원회 위원장",
+        "(전)양수발전소영양군유치를위한범군민유치위원회 집행위원회 총괄팀장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,554만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "844만원",
+        "체납": "19만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159434/byeonguk/20260513212446209_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159434/byeonguk/20260513212446287_4.PDF"
+      ],
+      "addr": "경상북도 영양군 영양읍 시장4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159434/hakruk/20260322150721964_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159434/gyungruk/20260513212446679_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159941",
+      "name": "오창옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100159941/gicho/thumbnail.100159941.JPG?ver=2020011",
+      "birth": "19610810",
+      "gender": "여",
+      "age": 64,
+      "job": "무직",
+      "edu": [
+        "사이버한국외국어대학교 지방행정.의회학부 졸업(행정학사)"
+      ],
+      "career": [
+        "(현)사단법인 한국공공정책평가협회 경북지회장",
+        "(전)영양군의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,425만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,414만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 영양군 영양읍 동서대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159941/hakruk/20260323171017121_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100159941/gyungruk/20260513213124709_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160575",
+      "name": "우승원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100160575/gicho/thumbnail.100160575.JPG?ver=2025656",
+      "birth": "19661017",
+      "gender": "남",
+      "age": 59,
+      "job": "영양군의회의원",
+      "edu": [
+        "가톨릭상지대학교 경영과 졸업"
+      ],
+      "career": [
+        "(전)영양농협 비상임이사",
+        "(현)영양군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 3,461만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,219만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100160575/junkwa/20260325151003714_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100160575/byeonguk/20260513213951859_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100160575/byeonguk/20260513213951969_6.PDF"
+      ],
+      "addr": "경상북도 영양군 영양읍 금지1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100160575/hakruk/20260325151003800_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100160575/gyungruk/20260513213952329_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160460",
+      "name": "김영범",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100160460/gicho/thumbnail.100160460.JPG?ver=2024147",
+      "birth": "19620109",
+      "gender": "남",
+      "age": 64,
+      "job": "정치인",
+      "edu": [
+        "대구사이버대학교 상담심리학과 제적(2022.3.~2023.3.)"
+      ],
+      "career": [
+        "(현)영양군의회의장",
+        "(전)영양군청 행정복지국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "2억 4,807만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,128만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100160460/junkwa/20260504171520654_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100160460/byeonguk/20260513215148938_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100160460/byeonguk/20260513215148999_5.PDF"
+      ],
+      "addr": "경상북도 영양군 영양읍 군청길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100160460/hakruk/20260504171520702_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100160460/gyungruk/20260513215149379_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163022",
+      "name": "김석현",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100163022/gicho/thumbnail.100163022.JPG?ver=2085287",
+      "birth": "19690825",
+      "gender": "남",
+      "age": 56,
+      "job": "영양군의회의원",
+      "edu": [
+        "가톨릭상지대학 경영과 졸업"
+      ],
+      "career": [
+        "(전)제8대 영양군의회의원·제9대 영양군의회 전반기 의장",
+        "(현)제9대 영양군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 4,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,494만원",
+        "체납": "13만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100163022/byeonguk/20260513214547539_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100163022/byeonguk/20260513214547648_8.PDF"
+      ],
+      "addr": "경상북도 영양군 영양읍 자부2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100163022/hakruk/20260504171312702_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100163022/gyungruk/20260513214548048_12.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "창녕군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160438",
+      "name": "박종수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4813/Hb100160438/gicho/thumbnail.100160438.JPEG?ver=2023845",
+      "birth": "19550826",
+      "gender": "남",
+      "age": 70,
+      "job": "농업",
+      "edu": [
+        "한국방송통신대학교 경영학과 경영학사 졸업"
+      ],
+      "career": [
+        "(전)21대 대통령선거 창녕군 공동선대본부장",
+        "(전)21대 대통령선거 밀양시의령군함안군창녕군 농어민특보단"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 4,866만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,265만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100160438/junkwa/20260324171620752_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100160438/byeonguk/20260513112626696_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100160438/byeonguk/20260513112626796_6.PDF"
+      ],
+      "addr": "경상남도 창녕군 대합면 옥산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100160438/hakruk/20260324171620863_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100160438/gyungruk/20260513112627235_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163531",
+      "name": "김재한",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4813/Hb100163531/gicho/thumbnail.100163531.JPG?ver=2102330",
+      "birth": "19600210",
+      "gender": "남",
+      "age": 66,
+      "job": "창녕군의회의원",
+      "edu": [
+        "대성중학교 졸업"
+      ],
+      "career": [
+        "(전)대성중학교 학교운영위원장",
+        "(전)창녕군의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,373만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "710만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100163531/byeonguk/20260513175312549_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100163531/byeonguk/20260513175312651_5.PDF"
+      ],
+      "addr": "경상남도 창녕군 대합면 평지1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100163531/hakruk/20260506162953089_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100163531/gyungruk/20260513175313027_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162645",
+      "name": "노영도",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4813/Hb100162645/gicho/thumbnail.100162645.JPG?ver=2062223",
+      "birth": "19730228",
+      "gender": "남",
+      "age": 53,
+      "job": "기초의원",
+      "edu": [
+        "경북대학교 농업생명과학대학 농산업학과 졸업"
+      ],
+      "career": [
+        "(전)국제로타리3722지구창녕클럽회장",
+        "(현)창녕군의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 7,126만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "893만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100162645/byeonguk/20260513120710406_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100162645/byeonguk/20260513120710511_7.PDF"
+      ],
+      "addr": "경상남도 창녕군 이방면 이방로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100162645/hakruk/20260420165649317_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100162645/gyungruk/20260513120710944_11.PDF"
+      ]
+    }
+  ]
+}

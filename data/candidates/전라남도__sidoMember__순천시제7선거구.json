@@ -1,0 +1,125 @@
+{
+  "electionType": "시·도의원",
+  "district": "순천시제7선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154823",
+      "name": "정희선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100154823/gicho/thumbnail.100154823.JPG?ver=1992104",
+      "birth": "19820205",
+      "gender": "여",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "조선대학교 자연과학대학 식품영양학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위 부의장",
+        "(현)더불어민주당 전남도당 청년부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,988만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,558만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 순천시 해룡면 신대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154823/hakruk/20260220180743782_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154823/gyungruk/20260513235715034_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100158572",
+      "name": "홍성훈",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100158572/gicho/thumbnail.100158572.JPG?ver=2013734",
+      "birth": "19750228",
+      "gender": "남",
+      "age": 51,
+      "job": "회사원",
+      "edu": [
+        "진주산업대학교 융합기술공과대학 기계공학과 졸업(현 경상국립대학교)"
+      ],
+      "career": [
+        "(현)순천 신대지구 중흥2차 입주자 대표회의 회장",
+        "(전)순천 신대지구발전위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 9,734만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,749만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100158572/junkwa/20260317144734818_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100158572/byeonguk/20260513233119804_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100158572/byeonguk/20260513233119915_5.PDF"
+      ],
+      "addr": "전라남도 순천시 해룡면 신대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100158572/hakruk/20260317144734924_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100158572/gyungruk/20260513233120333_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162212",
+      "name": "임종기",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100162212/gicho/thumbnail.100162212.JPEG?ver=2045125",
+      "birth": "19570314",
+      "gender": "남",
+      "age": 69,
+      "job": "무직",
+      "edu": [
+        "연세대학교 법과대학 졸업"
+      ],
+      "career": [
+        "(전)제7대 후반기 순천시의회 의장",
+        "(전)제11대 전라남도의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "2억 7,601만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,853만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162212/junkwa/20260413102431293_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162212/byeonguk/20260513231706443_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162212/byeonguk/20260513231706554_4.PDF"
+      ],
+      "addr": "전라남도 순천시 해룡면 좌야로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162212/hakruk/20260514113834043_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100162212/gyungruk/20260513231706994_8.PDF"
+      ]
+    }
+  ]
+}

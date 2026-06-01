@@ -1,0 +1,181 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "횡성군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161110",
+      "name": "이수정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100161110/gicho/thumbnail.100161110.JPG?ver=2112679",
+      "birth": "19710523",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "춘천교육대학교 교육대학원 초등교육학과(유아교육)졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)횡성군어린이집연합회 회장",
+        "(현)횡성군여성단체협의회 총무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "21억 1,957만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,296만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 횡성읍 북천서로7번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100161110/hakruk/20260330161618599_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100161110/gyungruk/20260514212936262_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161149",
+      "name": "백오인",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100161149/gicho/thumbnail.100161149.JPG?ver=2163517",
+      "birth": "19730728",
+      "gender": "남",
+      "age": 52,
+      "job": "횡성군의회의원",
+      "edu": [
+        "강원대학교 일반대학원 정치외교학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)문화일보 기자",
+        "(현)횡성군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,168만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,438만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 횡성읍 앞들서3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100161149/hakruk/20260330171551318_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100161149/gyungruk/20260514210501461_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161098",
+      "name": "박승남",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100161098/gicho/thumbnail.100161098.JPG?ver=2112774",
+      "birth": "19570509",
+      "gender": "여",
+      "age": 69,
+      "job": "횡성군의회의원",
+      "edu": [
+        "상지대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)동횡성농업협동조합 상무",
+        "(현)횡성군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,797만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,025만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 횡성읍 화성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100161098/hakruk/20260330155656975_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100161098/gyungruk/20260514205559514_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159395",
+      "name": "정운현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100159395/gicho/thumbnail.100159395.JPG?ver=2016760",
+      "birth": "19730828",
+      "gender": "남",
+      "age": 52,
+      "job": "횡성군의회의원",
+      "edu": [
+        "상지대학교대학원 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)횡성군의회 부의장",
+        "(전)횡성군자원봉사센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 8,814만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "741만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 횡성읍 앞들서2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100159395/hakruk/20260322145831154_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100159395/gyungruk/20260514213255929_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159398",
+      "name": "김은숙",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100159398/gicho/thumbnail.100159398.JPG?ver=2016779",
+      "birth": "19590708",
+      "gender": "여",
+      "age": 66,
+      "job": "횡성군의회의원",
+      "edu": [
+        "상지대학교 사회복지정책대학원 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)대동여자중학교 총동문회장",
+        "(전)전국여성지방의원 네트워크 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,421만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "949만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 횡성읍 읍하로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100159398/hakruk/20260322144035547_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100159398/gyungruk/20260514211644112_9.PDF"
+      ]
+    }
+  ]
+}

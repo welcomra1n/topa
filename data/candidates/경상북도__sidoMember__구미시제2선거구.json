@@ -1,0 +1,132 @@
+{
+  "electionType": "시·도의원",
+  "district": "구미시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163230",
+      "name": "권성철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100163230/gicho/thumbnail.100163230.JPG?ver=2098642",
+      "birth": "19720423",
+      "gender": "남",
+      "age": 54,
+      "job": "건설업",
+      "edu": [
+        "동국대학교 불교대학원 불교학과 불교학전공 졸업(문학석사)"
+      ],
+      "career": [
+        "(전)구미시 옥계동부초등학교 운영위원장 ",
+        "(현)더불어민주당당대표특보단(특별보좌역)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 6,200만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "255만원",
+        "체납": "141만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100163230/junkwa/20260515111555442_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100163230/byeonguk/20260514153740233_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100163230/byeonguk/20260514153740294_2.PDF"
+      ],
+      "addr": "경상북도 구미시 산호대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100163230/hakruk/20260430133536333_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100163230/gyungruk/20260514162916318_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162281",
+      "name": "정세현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162281/gicho/thumbnail.100162281.JPG?ver=2051841",
+      "birth": "19750513",
+      "gender": "남",
+      "age": 51,
+      "job": "국민의힘 구미시갑 당원협의회 사무국장 ",
+      "edu": [
+        "한국외국어대학교 통번역대학 영어과 졸업 "
+      ],
+      "career": [
+        "(전)경상북도의회의원",
+        "(현)국민의힘 구미시갑 당원협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 3,311만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "135만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162281/junkwa/20260413155438247_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162281/byeonguk/20260514163119731_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162281/byeonguk/20260514163119840_2.PDF"
+      ],
+      "addr": "경상북도 구미시 송동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162281/hakruk/20260413155438354_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162281/gyungruk/20260514163120129_6.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162247",
+      "name": "황두영",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162247/gicho/thumbnail.100162247.JPG?ver=2106877",
+      "birth": "19640912",
+      "gender": "남",
+      "age": 61,
+      "job": "경상북도의회의원",
+      "edu": [
+        "충남대학교 미술학과 졸업"
+      ],
+      "career": [
+        "(현)경상북도의회의원",
+        "(현)경상북도의회 윤리특별위원회 위원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 2,327만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,016만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162247/junkwa/20260413133633486_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162247/byeonguk/20260514163314038_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162247/byeonguk/20260514163314129_2.PDF"
+      ],
+      "addr": "경상북도 구미시 송동로7안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162247/hakruk/20260413133633596_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162247/gyungruk/20260514163314440_5.PDF"
+      ]
+    }
+  ]
+}

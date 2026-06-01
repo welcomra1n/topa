@@ -1,0 +1,163 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "홍성군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160871",
+      "name": "송효진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4413/Hb100160871/gicho/thumbnail.100160871.JPEG?ver=2028282",
+      "birth": "19630824",
+      "gender": "남",
+      "age": 62,
+      "job": "학원 원장",
+      "edu": [
+        "청주대학교 수학교육과 졸업 "
+      ],
+      "career": [
+        "(전)더불어민주당 홍성예산지역위원회 사무국장",
+        "(현)서울학원 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 9,328만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,298만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100160871/junkwa/20260515192040930_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100160871/byeonguk/20260515141331336_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100160871/byeonguk/20260515141331436_5.PDF"
+      ],
+      "addr": "충청남도 홍성군 홍성읍 홍성천길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100160871/hakruk/20260515192041043_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100160871/gyungruk/20260515141331687_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160944",
+      "name": "최선경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4413/Hb100160944/gicho/thumbnail.100160944.JPG?ver=2029000",
+      "birth": "19690417",
+      "gender": "여",
+      "age": 57,
+      "job": "홍성군의회의원",
+      "edu": [
+        "중앙대학교 일반대학원 의회학과 박사과정 수료"
+      ],
+      "career": [
+        "(현) 홍성군의회의원",
+        "(현) 대통령직속 지방시대위원회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 9,736만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 2,727만원",
+        "체납": "3,520만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100160944/junkwa/20260515192420109_1.PDF"
+      ],
+      "addr": "충청남도 홍성군 홍성읍 충서로1301번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100160944/hakruk/20260515192420178_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100160944/gyungruk/20260514181427572_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158619",
+      "name": "권영식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4413/Hb100158619/gicho/thumbnail.100158619.JPG?ver=2122282",
+      "birth": "19640626",
+      "gender": "남",
+      "age": 61,
+      "job": "홍성군의회의원",
+      "edu": [
+        "청운대학교 창업경영학과 졸업"
+      ],
+      "career": [
+        "(전)원도심 활성화 특별위원회 위원장",
+        "(현)홍성군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "33억 6,462만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 1,123만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100158619/junkwa/20260515191811300_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100158619/byeonguk/20260513205147369_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100158619/byeonguk/20260513205147469_6.PDF"
+      ],
+      "addr": "충청남도 홍성군 홍성읍 충서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100158619/hakruk/20260515191811409_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100158619/gyungruk/20260513205147829_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161458",
+      "name": "김은미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4413/Hb100161458/gicho/thumbnail.100161458.JPG?ver=2034099",
+      "birth": "19720826",
+      "gender": "여",
+      "age": 53,
+      "job": "홍성군의회의원",
+      "edu": [
+        "혜전전문대학교 전산정보처리과 졸업"
+      ],
+      "career": [
+        "(전)제8대 홍성군의회의원",
+        "(현)제9대 홍성군의회 후반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "23억 7,775만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,279만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 홍성군 홍성읍 충서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100161458/hakruk/20260515192546708_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100161458/gyungruk/20260513205816808_10.PDF"
+      ]
+    }
+  ]
+}

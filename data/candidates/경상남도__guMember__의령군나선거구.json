@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "의령군나선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100161303",
+      "name": "김행연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100161303/gicho/thumbnail.100161303.JPEG?ver=2031829",
+      "birth": "19640301",
+      "gender": "여",
+      "age": 62,
+      "job": "의령군의회의원",
+      "edu": [
+        "창원전문대학 관광과 졸업"
+      ],
+      "career": [
+        "(현)제9대 의령군의회의원",
+        "(전)한국여성농업인 의령군연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 1,862만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,255만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100161303/junkwa/20260331174803295_1.PDF"
+      ],
+      "addr": "경상남도 의령군 가례면 가례로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100161303/hakruk/20260331174803347_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100161303/gyungruk/20260515144112213_11.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100161303/gyungruk/20260515144112291_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163491",
+      "name": "오민자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100163491/gicho/thumbnail.100163491.JPG?ver=2102267",
+      "birth": "19630222",
+      "gender": "여",
+      "age": 63,
+      "job": "의령군의회의원",
+      "edu": [
+        "대구대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)의령군화정면장",
+        "(현)의령군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,324만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 373만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 의령군 화정면 화정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100163491/hakruk/20260506115232846_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100163491/gyungruk/20260515160109164_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159731",
+      "name": "손우기",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100159731/gicho/thumbnail.100159731.JPG?ver=2017926",
+      "birth": "19630115",
+      "gender": "남",
+      "age": 63,
+      "job": "농업인",
+      "edu": [
+        "한국해양대학교 대학원 전자통신공학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)과학기술정보통신부 대구전파관리소 이용자보호과장",
+        "(현)고향귀농 4년차 농업인 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 3,780만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,498만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100159731/junkwa/20260322172854681_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100159731/byeonguk/20260514142433061_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100159731/byeonguk/20260514142433176_2.PDF"
+      ],
+      "addr": "경상남도 의령군 가례면 운암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100159731/hakruk/20260514180955913_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100159731/gyungruk/20260513214113904_6.PDF"
+      ]
+    }
+  ]
+}

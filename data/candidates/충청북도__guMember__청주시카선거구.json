@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "청주시카선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155248",
+      "name": "배성철",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19771011",
+      "gender": "남",
+      "age": 48,
+      "job": "하나종합공구 공동대표",
+      "edu": [
+        "주성대학 공업경영학과 졸업(현 충북보건과학대학교)"
+      ],
+      "career": [
+        "(현)더불어민주당 청주 청원구 지역위원회 내수읍 당원 협의회장",
+        "(현)내수읍모해센터&소극장 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 내수읍 청암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100155248/hakruk/20260220174240280_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100155248/gyungruk/20260513192819877_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161448",
+      "name": "정영석",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19710125",
+      "gender": "남",
+      "age": 55,
+      "job": "청주시의회의원",
+      "edu": [
+        "충북대학교 행정대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)내수신협 이사장",
+        "(현)청주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 내수읍 청암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100161448/hakruk/20260402114457028_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100161448/gyungruk/20260513193052063_9.PDF"
+      ]
+    }
+  ]
+}

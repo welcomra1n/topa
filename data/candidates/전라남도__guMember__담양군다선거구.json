@@ -1,0 +1,213 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "담양군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161312",
+      "name": "김삼중",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100161312/gicho/thumbnail.100161312.JPG?ver=2032490",
+      "birth": "19740121",
+      "gender": "남",
+      "age": 52,
+      "job": "자영업",
+      "edu": [
+        "담양공업고등학교 졸업"
+      ],
+      "career": [
+        "(전)대전면 청년회회장 (2015년3월~2017년2월)",
+        "(현)대전면 의용소방대 대장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 4,152만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,909만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161312/byeonguk/20260514171215658_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161312/byeonguk/20260514171215761_2.PDF"
+      ],
+      "addr": "전라남도 담양군 대전면 대치4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161312/hakruk/20260401105150156_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161312/gyungruk/20260514171323432_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160333",
+      "name": "장명영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100160333/gicho/thumbnail.100160333.JPG?ver=2022890",
+      "birth": "19670130",
+      "gender": "남",
+      "age": 59,
+      "job": "담양군의회의원",
+      "edu": [
+        "호남대학교 복지행정대학원 사회복지학과 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전)제9대 담양군의회 전반기 의회운영위원장",
+        "(현)제9대 담양군의회 후반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 3,034만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,394만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100160333/junkwa/20260324150208537_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100160333/byeonguk/20260514171933646_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100160333/byeonguk/20260514171933700_2.PDF"
+      ],
+      "addr": "전라남도 담양군 수북면 대흥길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100160333/hakruk/20260324150225357_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100160333/gyungruk/20260514172042611_1.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100161792",
+      "name": "조관훈",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100161792/gicho/thumbnail.100161792.JPG?ver=2037749",
+      "birth": "19600104",
+      "gender": "남",
+      "age": 66,
+      "job": "담양군의회의원",
+      "edu": [
+        "전남전문대학(현 전남과학대학교)사무자동화과 졸업"
+      ],
+      "career": [
+        "(전) 담양군4-H연합회장",
+        "(현) 담양군의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 5,108만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "359만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161792/junkwa/20260406174842377_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161792/byeonguk/20260514173340477_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161792/byeonguk/20260514173340572_2.PDF"
+      ],
+      "addr": "전라남도 담양군 대전면 대치9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161792/hakruk/20260406181654121_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161792/gyungruk/20260514173506843_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159803",
+      "name": "진철",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100159803/gicho/thumbnail.100159803.JPG?ver=2018365",
+      "birth": "19671014",
+      "gender": "남",
+      "age": 58,
+      "job": "농업인",
+      "edu": [
+        "조선대학교 기계공학과 졸업"
+      ],
+      "career": [
+        "(전) 봉산면 주민자치회장",
+        "(현) 봉산면 체육회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "3억 9,018만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "223만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159803/junkwa/20260506152715841_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159803/byeonguk/20260514173818757_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159803/byeonguk/20260514173818841_2.PDF"
+      ],
+      "addr": "전라남도 담양군 봉산면 신학길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159803/hakruk/20260506152715912_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159803/gyungruk/20260514173941104_1.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100161590",
+      "name": "방평원",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100161590/gicho/thumbnail.100161590.JPG?ver=2035537",
+      "birth": "19660622",
+      "gender": "남",
+      "age": 59,
+      "job": "자영업",
+      "edu": [
+        "전남도립대학교 드론기계학과 졸업"
+      ],
+      "career": [
+        "(현)담양군 산림조합 이사",
+        "(현)전라남도청 민원메신저 담양지역장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "5억 1,479만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "427만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161590/junkwa/20260424182257365_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161590/byeonguk/20260514181238549_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161590/byeonguk/20260514181238608_2.PDF"
+      ],
+      "addr": "전라남도 담양군 대전면 병풍내동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161590/hakruk/20260424182257470_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161590/gyungruk/20260514181333614_1.PDF"
+      ]
+    }
+  ]
+}

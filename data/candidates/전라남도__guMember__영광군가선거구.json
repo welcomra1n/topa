@@ -1,0 +1,207 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영광군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159514",
+      "name": "김홍재",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4622/Hb100159514/gicho/thumbnail.100159514.JPG?ver=2017014",
+      "birth": "19801103",
+      "gender": "남",
+      "age": 45,
+      "job": "하랑정보통신 대표",
+      "edu": [
+        "호남대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당청년위원회 부위원장",
+        "(현)영광수영연맹 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 4,017만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "805만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159514/byeonguk/20260513165309136_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159514/byeonguk/20260513165309227_8.PDF"
+      ],
+      "addr": "전라남도 영광군 영광읍 백산길1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159514/hakruk/20260513220147089_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159514/gyungruk/20260513165309572_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159560",
+      "name": "정용호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4622/Hb100159560/gicho/thumbnail.100159560.JPG?ver=2111421",
+      "birth": "19670209",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "군산수산전문대학(현 국립군산대학교) 수산가공과 졸업"
+      ],
+      "career": [
+        "(전)영광군청 해양수산과 과장",
+        "(현)더불어민주당 영광지역위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,176만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,666만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159560/byeonguk/20260513191858053_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159560/byeonguk/20260513191858144_5.PDF"
+      ],
+      "addr": "전라남도 영광군 영광읍 현암길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159560/hakruk/20260513220507549_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159560/gyungruk/20260513191858506_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159535",
+      "name": "조일영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4622/Hb100159535/gicho/thumbnail.100159535.JPG?ver=2017090",
+      "birth": "19640806",
+      "gender": "남",
+      "age": 61,
+      "job": "영광군의회의원",
+      "edu": [
+        "서남대학교 부동산학과 졸업"
+      ],
+      "career": [
+        "(전)영광군생활체육회 회장",
+        "(현)제9대 영광군의회 후반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "19억 5,234만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,508만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159535/junkwa/20260513220556062_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159535/byeonguk/20260513192220072_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159535/byeonguk/20260513192220183_7.PDF"
+      ],
+      "addr": "전라남도 영광군 영광읍 옥당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159535/hakruk/20260513220556169_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159535/gyungruk/20260513192220613_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159642",
+      "name": "임영민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4622/Hb100159642/gicho/thumbnail.100159642.JPG?ver=2017492",
+      "birth": "19610906",
+      "gender": "남",
+      "age": 64,
+      "job": "영광군의회의원",
+      "edu": [
+        "전남대학교 일어일문학과 졸업"
+      ],
+      "career": [
+        "(전)제8대 영광군의회의원",
+        "(현)제9대 영광군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 8,761만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,475만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159642/junkwa/20260513220253873_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159642/byeonguk/20260513193754963_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159642/byeonguk/20260513193755042_4.PDF"
+      ],
+      "addr": "전라남도 영광군 영광읍 물무로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159642/hakruk/20260513220253979_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159642/gyungruk/20260513193755312_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160090",
+      "name": "임세훈",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4622/Hb100160090/gicho/thumbnail.100160090.JPG?ver=2020717",
+      "birth": "19770929",
+      "gender": "남",
+      "age": 48,
+      "job": "농업경영인",
+      "edu": [
+        "중앙대학교 대학원 정보경영전공(경영학석사)"
+      ],
+      "career": [
+        "(전)영광군 소통팀장",
+        "(전)신영증권 IT Center"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,108만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "755만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100160090/byeonguk/20260513193406343_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100160090/byeonguk/20260513193406424_5.PDF"
+      ],
+      "addr": "전라남도 영광군 영광읍 백산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100160090/hakruk/20260513220641640_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100160090/gyungruk/20260513193406813_9.PDF"
+      ]
+    }
+  ]
+}

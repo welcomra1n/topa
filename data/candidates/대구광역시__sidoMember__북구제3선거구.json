@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "북구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164324",
+      "name": "김태훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100164324/gicho/thumbnail.100164324.JPG?ver=2111648",
+      "birth": "19800317",
+      "gender": "남",
+      "age": 46,
+      "job": "금계산9988 대표",
+      "edu": [
+        "한국과학기술원(KAIST) 대학원 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(전)로봇키오스크 특허등록 벤처기업인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "36만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100164324/junkwa/20260514163442242_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100164324/byeonguk/20260514163441966_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100164324/byeonguk/20260514163442047_6.PDF"
+      ],
+      "addr": "대구광역시 수성구 용학로40길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100164324/hakruk/20260514163442336_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100164324/gyungruk/20260514163442426_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162285",
+      "name": "최수열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100162285/gicho/thumbnail.100162285.JPG?ver=2046085",
+      "birth": "19671103",
+      "gender": "남",
+      "age": 58,
+      "job": "북구의회의원",
+      "edu": [
+        "경희대학교 산업정보대학원 졸업(체육학석사)"
+      ],
+      "career": [
+        "(전)북구 태권도협회 회장",
+        "(현)북구의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,934만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,630만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162285/byeonguk/20260513151457396_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162285/byeonguk/20260513151457473_2.PDF"
+      ],
+      "addr": "대구광역시 북구 매천로25길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162285/hakruk/20260413160931020_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162285/gyungruk/20260514142402828_1.PDF"
+      ]
+    }
+  ]
+}

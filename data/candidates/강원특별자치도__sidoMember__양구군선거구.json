@@ -1,0 +1,111 @@
+{
+  "electionType": "시·도의원",
+  "district": "양구군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155262",
+      "name": "곽원일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5217/Hb100155262/gicho/thumbnail.100155262.JPG?ver=2003572",
+      "birth": "19611029",
+      "gender": "남",
+      "age": 64,
+      "job": "현대자동차 양구판매대리점 대표",
+      "edu": [
+        "강원대학교 농과대학 원예학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 강원특별자치도당 부위원장",
+        "(전)강원대학교 총동창회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 7,840만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 9,108만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 양구군 양구읍 중앙길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5217/Hb100155262/hakruk/20260220181559194_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5217/Hb100155262/gyungruk/20260515153509911_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157696",
+      "name": "이병구",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5217/Hb100157696/gicho/thumbnail.100157696.JPG?ver=2107068",
+      "birth": "19660405",
+      "gender": "남",
+      "age": 60,
+      "job": "농업",
+      "edu": [
+        "강원대학교 일반대학원 평화학과 석사과정 휴학 중"
+      ],
+      "career": [
+        "(전)양구읍장",
+        "(현)바르게살기운동 양구군협의회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,353만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,409만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 양구군 국토정중앙면 정중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5217/Hb100157696/hakruk/20260310140806292_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5217/Hb100157696/gyungruk/20260514194344967_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156829",
+      "name": "김규호",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5217/Hb100156829/gicho/thumbnail.100156829.JPG?ver=2107069",
+      "birth": "19620825",
+      "gender": "남",
+      "age": 63,
+      "job": "무직",
+      "edu": [
+        "강원대학교 일반대학원 사학과 박사과정 졸업"
+      ],
+      "career": [
+        "(전)강원도의회 기획행정위원회위원장",
+        "(전)강원대학교 인문대학 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 3,549만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,505만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 양구군 양구읍 청춘로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5217/Hb100156829/hakruk/20260303171456331_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5217/Hb100156829/gyungruk/20260514194650598_7.PDF"
+      ]
+    }
+  ]
+}

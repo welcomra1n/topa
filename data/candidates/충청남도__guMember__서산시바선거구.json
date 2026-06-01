@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서산시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159201",
+      "name": "이경화",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19730406",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "한서대학교 항공정보산업대학원 가족상담학과 졸업(상담학 석사)"
+      ],
+      "career": [
+        "(현) 서산시의회의원",
+        "(현) 더불어민주당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 고운로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100159201/hakruk/20260320143810807_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100159201/gyungruk/20260512181948016_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156869",
+      "name": "최형식",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19560625",
+      "gender": "남",
+      "age": 69,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현) 서산시태권도협회장",
+        "(현) 더불어민주당전략기획위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 학동3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100156869/hakruk/20260303153733156_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100156869/gyungruk/20260514165749250_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162428",
+      "name": "조동식",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19560305",
+      "gender": "남",
+      "age": 70,
+      "job": "서산시의회의원",
+      "edu": [
+        "한서대학교 대학원 노인복지학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)서령고등학교총동문회장",
+        "(현)제9대서산시의회후반기의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 안견로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100162428/hakruk/20260415171103970_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100162428/gyungruk/20260514170030346_10.PDF"
+      ]
+    }
+  ]
+}

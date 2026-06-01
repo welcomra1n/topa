@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "영양군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164352",
+      "name": "최민경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100164352/gicho/thumbnail.100164352.JPG?ver=2111753",
+      "birth": "19660923",
+      "gender": "여",
+      "age": 59,
+      "job": "(주)정원종합건설 대표이사",
+      "edu": [
+        "안동과학대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)생활개선영양군연합회 회장",
+        "(현)영양군자원봉사협의회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 1,675만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,624만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 영양군 석보면 석영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100164352/hakruk/20260514130633849_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100164352/gyungruk/20260514130633949_11.PDF"
+      ]
+    }
+  ]
+}

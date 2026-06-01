@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "음성군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158870",
+      "name": "강영훈",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19650524",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "연세대학교 정경대학원 (경영학) 석사"
+      ],
+      "career": [
+        "(현)음성군 씨름협회 회장",
+        "(전)더불어민주당 중부3군 지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 음성군 금왕읍 대금로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100158870/hakruk/20260322092934609_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100158870/gyungruk/20260511174122791_15.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158876",
+      "name": "송병림",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19691028",
+      "gender": "남",
+      "age": 56,
+      "job": "농업",
+      "edu": [
+        "극동정보대학(현 강동대학교) 졸업 행정전문학사"
+      ],
+      "career": [
+        "(현)금왕장학회 이사",
+        "(전)바르게살기운동 음성군협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 음성군 금왕읍 무극로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100158876/hakruk/20260512170054982_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100158876/gyungruk/20260512170055070_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159767",
+      "name": "송춘홍",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19620920",
+      "gender": "여",
+      "age": 63,
+      "job": "음성군의회의원",
+      "edu": [
+        "한국방송통신대학교 경영학과 중퇴 (2002.3. ~ 2003.8.)"
+      ],
+      "career": [
+        "(전)생극면주민자치위원장",
+        "(현)음성군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 음성군 생극면 능안로4번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100159767/hakruk/20260322153701021_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100159767/gyungruk/20260511174325852_11.PDF"
+      ]
+    }
+  ]
+}

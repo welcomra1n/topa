@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "진주시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155673",
+      "name": "이동섭",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100155673/gicho/thumbnail.100155673.JPG?ver=2106704",
+      "birth": "19720912",
+      "gender": "남",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "경희대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(전)경남도의원 후보",
+        "(전)더불어민주당 진주시갑 지방자치위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 5,123만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "529만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100155673/byeonguk/20260512130101138_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100155673/byeonguk/20260512130101252_5.PDF"
+      ],
+      "addr": "경상남도 진주시 진주역로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100155673/hakruk/20260223162902836_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100155673/gyungruk/20260512130101661_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161901",
+      "name": "정재욱",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100161901/gicho/thumbnail.100161901.JPG?ver=2038726",
+      "birth": "19831008",
+      "gender": "남",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "경상국립대학교 대학원 지식재산융합학과졸업(지식재산학석사)"
+      ],
+      "career": [
+        "(전) 진주시의회의원",
+        "(현) 경상남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "497만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161901/junkwa/20260407153851772_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161901/byeonguk/20260512210730459_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161901/byeonguk/20260512210730538_5.PDF"
+      ],
+      "addr": "경상남도 진주시 에나로175번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161901/hakruk/20260407153851872_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161901/gyungruk/20260512210730990_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "괴산군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159167",
+      "name": "박천웅",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19681121",
+      "gender": "남",
+      "age": 57,
+      "job": "농업",
+      "edu": [
+        "괴산고등학교 졸업"
+      ],
+      "career": [
+        "(전)감물면이장협의회장",
+        "(전)감물면주민자치위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 감물면 광전5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159167/hakruk/20260320175238005_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159167/gyungruk/20260514201457415_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159314",
+      "name": "김주성",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19590810",
+      "gender": "남",
+      "age": 66,
+      "job": "괴산군의회의원",
+      "edu": [
+        "청주기계공업고등학교(현 청주공업고등학교) 졸업"
+      ],
+      "career": [
+        "(전)괴산군 불정면장",
+        "(현)제9대 괴산군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 불정면 한불로가동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159314/hakruk/20260320175326435_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159314/gyungruk/20260514195832492_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160773",
+      "name": "송영순",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19571213",
+      "gender": "여",
+      "age": 68,
+      "job": "괴산군의회의원",
+      "edu": [
+        "신성여자상업고등학교졸업"
+      ],
+      "career": [
+        "(전)군자농협이사",
+        "(현)괴산군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 연풍면 유상1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100160773/hakruk/20260326163717006_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100160773/gyungruk/20260514195953552_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158665",
+      "name": "박선옥",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19760314",
+      "gender": "여",
+      "age": 50,
+      "job": "충청대학교 평생교육융합학부 강사",
+      "edu": [
+        "충북대학교 대학원 박사과정수료(기술경영전공)"
+      ],
+      "career": [
+        "(전)괴산군지역활성화센터 사무국장",
+        "(현)충청대학교 평생교육융합학부 강사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 연풍면 연풍로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100158665/hakruk/20260512180030530_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100158665/gyungruk/20260514201712014_9.PDF"
+      ]
+    }
+  ]
+}

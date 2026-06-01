@@ -1,0 +1,280 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "군위군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161269",
+      "name": "김현주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2709/Hb100161269/gicho/thumbnail.100161269.JPG?ver=2031528",
+      "birth": "19700701",
+      "gender": "여",
+      "age": 55,
+      "job": "여성수리공작소협동조합 대표",
+      "edu": [
+        "대구과학대학교 금융부동산과 졸업"
+      ],
+      "career": [
+        "(전)(사)소비자교육중앙회 군위군지회 회장",
+        "(현)여성수리공작소협동조합 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,708만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "138만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 군위군 군위읍 군위금성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100161269/hakruk/20260331162752537_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100161269/gyungruk/20260514101444824_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159630",
+      "name": "조만석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2709/Hb100159630/gicho/thumbnail.100159630.JPG?ver=2017445",
+      "birth": "19761123",
+      "gender": "남",
+      "age": 49,
+      "job": "군위카랜드 대표",
+      "edu": [
+        "국립경국대학교 AI기기응용과 졸업"
+      ],
+      "career": [
+        "(전)군위라이온스클럽 회장 41, 43, 44대",
+        "(전)국제라이온스협회356-E지구 지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 5,868만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "68만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100159630/junkwa/20260322132959795_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100159630/byeonguk/20260513203715148_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100159630/byeonguk/20260513203715252_5.PDF"
+      ],
+      "addr": "대구광역시 군위군 군위읍 동산새길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100159630/hakruk/20260322132959891_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100159630/gyungruk/20260514101722816_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163900",
+      "name": "서대식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2709/Hb100163900/gicho/thumbnail.100163900.JPG?ver=2106822",
+      "birth": "19740730",
+      "gender": "남",
+      "age": 51,
+      "job": "9대 군위군의회의원",
+      "edu": [
+        "대구과학대학교 청소년교육지도학과 재학중"
+      ],
+      "career": [
+        "(현)9대 군위군의회의원",
+        "(전)9대 군위군의회의원 전반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "30만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163900/byeonguk/20260513204122366_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163900/byeonguk/20260513204122445_5.PDF"
+      ],
+      "addr": "대구광역시 군위군 군위읍 동산새길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163900/hakruk/20260511153201293_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163900/gyungruk/20260514101536875_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163946",
+      "name": "홍복순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2709/Hb100163946/gicho/thumbnail.100163946.JPG?ver=2107922",
+      "birth": "19560330",
+      "gender": "여",
+      "age": 70,
+      "job": "군위군의원",
+      "edu": [
+        "영진전문대학 행정과 졸업"
+      ],
+      "career": [
+        "(전)2018년 군위군의원(자유한국당)",
+        "(전)2014년 군위군의원(새누리당비례대표)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "43억 5,871만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 6,165만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 군위군 군위읍 골안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163946/hakruk/20260512112402158_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163946/gyungruk/20260514101629033_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160002",
+      "name": "류원식",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2709/Hb100160002/gicho/thumbnail.100160002.JPG?ver=2110082",
+      "birth": "19630114",
+      "gender": "남",
+      "age": 63,
+      "job": "농업",
+      "edu": [
+        "영진전문대학교 파크골프경영과 졸업"
+      ],
+      "career": [
+        "(전)효령면 부면장",
+        "(현)군위군체육회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,968만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,584만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100160002/byeonguk/20260512202004127_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100160002/byeonguk/20260512202004188_2.PDF"
+      ],
+      "addr": "대구광역시 군위군 효령면 오천1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100160002/hakruk/20260506192051567_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100160002/gyungruk/20260512210327231_1.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100160116",
+      "name": "신부호",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2709/Hb100160116/gicho/thumbnail.100160116.JPG?ver=2020850",
+      "birth": "19711118",
+      "gender": "남",
+      "age": 54,
+      "job": "농업인",
+      "edu": [
+        "군위고등학교 졸업"
+      ],
+      "career": [
+        "(현)한국후계농업경영인군위군연합회군회장",
+        "(전)군위축협이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 3,649만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "255만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100160116/junkwa/20260504172234992_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100160116/byeonguk/20260512205114849_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100160116/byeonguk/20260512205114967_2.PDF"
+      ],
+      "addr": "대구광역시 군위군 군위읍 용산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100160116/hakruk/20260504172235081_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100160116/gyungruk/20260512210242391_1.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100163605",
+      "name": "박운표",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2709/Hb100163605/gicho/thumbnail.100163605.JPG?ver=2103467",
+      "birth": "19550304",
+      "gender": "남",
+      "age": 71,
+      "job": "축산업",
+      "edu": [
+        "학력인정한남중미용정보고등학교 졸업"
+      ],
+      "career": [
+        "(전)제8대 군위군의회 의원",
+        "(전)제7대 군위군의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3,946만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "824만원",
+        "체납": "97만원",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163605/junkwa/20260507153018904_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163605/byeonguk/20260512203026012_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163605/byeonguk/20260512203026129_2.PDF"
+      ],
+      "addr": "대구광역시 군위군 효령면 거매2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163605/hakruk/20260507153019014_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100163605/gyungruk/20260512210411118_1.PDF"
+      ]
+    }
+  ]
+}

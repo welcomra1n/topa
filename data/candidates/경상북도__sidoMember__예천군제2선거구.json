@@ -1,0 +1,101 @@
+{
+  "electionType": "시·도의원",
+  "district": "예천군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160907",
+      "name": "정광주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100160907/gicho/thumbnail.100160907.JPEG?ver=2028457",
+      "birth": "19731205",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "경북도립대학교(현 국립경국대학교) 지방행정과(야) 졸업"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 예천군협의회 자문위원",
+        "(전)예천군 아픈아이 병원동행 서비스센터 센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,431만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "58만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 예천군 호명읍 새움3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160907/hakruk/20260327150920904_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160907/gyungruk/20260514132020020_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160103",
+      "name": "최병욱",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100160103/gicho/thumbnail.100160103.JPG?ver=2020702",
+      "birth": "19630404",
+      "gender": "남",
+      "age": 63,
+      "job": "예천군의회의원",
+      "edu": [
+        "경북도립대학 행정복지계열 지방행정전공(야) 졸업"
+      ],
+      "career": [
+        "(전)제9대 예천군의회 전반기 의장",
+        "(현)예천군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,137만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,096만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160103/byeonguk/20260514114823817_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160103/byeonguk/20260514114823917_5.PDF"
+      ],
+      "addr": "경상북도 예천군 지보면 지보로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160103/hakruk/20260323155530469_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160103/gyungruk/20260514114824232_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155754",
+      "name": "이승희",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19831205",
+      "gender": "남",
+      "age": 42,
+      "job": "정치인",
+      "edu": [
+        "경희대학교 경영대학원 경영학과 재학중(석사과정)"
+      ],
+      "career": [
+        "(전)호명초등학교 학교운영위원",
+        "(전)예천군소상공인연합회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

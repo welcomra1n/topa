@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "진안군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157651",
+      "name": "전용태",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19690311",
+      "gender": "남",
+      "age": 57,
+      "job": "전북특별자치도의회의원",
+      "edu": [
+        "디지털서울문화예술대학교 평생교육·청소년학 학사"
+      ],
+      "career": [
+        "(전)진안군청 근무",
+        "(현)전북특별자치도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 진안군 마령면 오동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100157651/hakruk/20260311113016067_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100157651/gyungruk/20260514153519885_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163634",
+      "name": "박석주",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19641019",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "전남도립대학(현 국립목포대학교) 토목환경과 졸업"
+      ],
+      "career": [
+        "(현)진안읍체육회장",
+        "(현)진안이장협의회 감사(우화4동 이장)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 진안군 진안읍 진장로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100163634/hakruk/20260507181014003_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100163634/gyungruk/20260514160106233_1.PDF"
+      ]
+    }
+  ]
+}

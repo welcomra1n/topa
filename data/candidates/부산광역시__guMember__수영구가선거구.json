@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "수영구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158391",
+      "name": "조선민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2615/Hb100158391/gicho/thumbnail.100158391.JPG?ver=2012649",
+      "birth": "19940721",
+      "gender": "여",
+      "age": 31,
+      "job": "수영구의회의원",
+      "edu": [
+        "부산대학교 경제통상대학원 졸업(공공정책학 석사)"
+      ],
+      "career": [
+        "(전)더불어민주당 수영구지역위원회 사무국장",
+        "(현)수영구의회 주민도시위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,928만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 수영구 광안해변로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2615/Hb100158391/hakruk/20260316152047391_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2615/Hb100158391/gyungruk/20260512201325022_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161144",
+      "name": "권창환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2615/Hb100161144/gicho/thumbnail.100161144.JPG?ver=2030238",
+      "birth": "19671026",
+      "gender": "남",
+      "age": 58,
+      "job": "유노아이티 대표이사",
+      "edu": [
+        "동명대학교 대학원 수료(경영학 박사)"
+      ],
+      "career": [
+        "(전)수영구 민주평화통일 자문회의 자문위원",
+        "(현)국민의힘 수영구 당원협의회 남천2동 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 9,953만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,357만원",
+        "체납": "48만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2615/Hb100161144/byeonguk/20260513195502536_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2615/Hb100161144/byeonguk/20260513195502617_4.PDF"
+      ],
+      "addr": "부산광역시 수영구 광안해변로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2615/Hb100161144/hakruk/20260330172321745_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2615/Hb100161144/gyungruk/20260513195503003_8.PDF"
+      ]
+    }
+  ]
+}

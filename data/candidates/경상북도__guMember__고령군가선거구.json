@@ -1,0 +1,123 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고령군가선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100158444",
+      "name": "김진수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4715/Hb100158444/gicho/thumbnail.100158444.JPG?ver=2014955",
+      "birth": "19650426",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "대구미래대학 행정법률정보과(산업체) 졸업"
+      ],
+      "career": [
+        "(전)고령군 대가야읍장",
+        "(전)고령군의회 사무과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,637만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,291만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158444/byeonguk/20260512151301539_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158444/byeonguk/20260512151301639_4.PDF"
+      ],
+      "addr": "경상북도 고령군 대가야읍 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158444/hakruk/20260322131427729_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158444/gyungruk/20260512151302072_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159345",
+      "name": "성원환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4715/Hb100159345/gicho/thumbnail.100159345.JPG?ver=2016726",
+      "birth": "19590328",
+      "gender": "남",
+      "age": 67,
+      "job": "고령군의회의원 ",
+      "edu": [
+        "심인고등학교 졸업"
+      ],
+      "career": [
+        "(현)고령군의회 의원",
+        "(전)고령군의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,524만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,919만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100159345/byeonguk/20260512151949338_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100159345/byeonguk/20260512151949451_5.PDF"
+      ],
+      "addr": "경상북도 고령군 대가야읍 대가야로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100159345/hakruk/20260322135552999_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100159345/gyungruk/20260514100827629_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161132",
+      "name": "김기창",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4715/Hb100161132/gicho/thumbnail.100161132.JPG?ver=2030132",
+      "birth": "19671218",
+      "gender": "남",
+      "age": 58,
+      "job": "고령군의회 의원",
+      "edu": [
+        "영남대학교 경영대학원 일반경영학전공 석사과정졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)고령군의회 의원",
+        "(전)고령군 자원봉사센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "645만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100161132/byeonguk/20260513100729456_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100161132/byeonguk/20260513100729545_5.PDF"
+      ],
+      "addr": "경상북도 고령군 대가야읍 주산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100161132/hakruk/20260513143642409_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100161132/gyungruk/20260513100729940_9.PDF"
+      ]
+    }
+  ]
+}

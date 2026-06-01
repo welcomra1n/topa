@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "완주군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156013",
+      "name": "윤수봉",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19710921",
+      "gender": "남",
+      "age": 54,
+      "job": "전북특별자치도의회의원",
+      "edu": [
+        "전북대학교 공공정책대학원 석사졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)전북특별자치도의회 전반기 원내수석부대표",
+        "(현)전북특별자치도의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 완주군 이서면 이문길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100156013/hakruk/20260303164541401_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100156013/gyungruk/20260514204142046_10.PDF"
+      ]
+    }
+  ]
+}

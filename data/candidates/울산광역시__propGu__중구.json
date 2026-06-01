@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "중구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164611",
+      "name": "박정원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100164611/gicho/thumbnail.100164611.JPG?ver=2121183",
+      "birth": "20030430",
+      "gender": "여",
+      "age": 23,
+      "job": "정당인",
+      "edu": [
+        "양산여자고등학교(졸업)"
+      ],
+      "career": [
+        "(현) 민주당 울산시당 청년대변인",
+        "(현) 민주당 울산중구 청년위수석부 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,385만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "15만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 곽남12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100164611/hakruk/20260514091119667_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100164611/gyungruk/20260514091119771_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164610",
+      "name": "엄희순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100164610/gicho/thumbnail.100164610.JPG?ver=2121209",
+      "birth": "19741006",
+      "gender": "여",
+      "age": 51,
+      "job": "프리랜서",
+      "edu": [
+        "울산대학교 정책대학원 재학중(공공정책전공)"
+      ],
+      "career": [
+        "(현)국민의힘 울산시당여성위원회 위원장",
+        "(현)울산애니원고등학교운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 3,659만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,624만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 학성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100164610/hakruk/20260514092212196_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100164610/gyungruk/20260515130714563_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164613",
+      "name": "노정자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100164613/gicho/thumbnail.100164613.JPG?ver=2121211",
+      "birth": "19720528",
+      "gender": "여",
+      "age": 54,
+      "job": "자영업",
+      "edu": [
+        "한국방송통신대학교 농학과 졸업"
+      ],
+      "career": [
+        "(현)(사)한국화원협회 울산광역시지회 부지회장",
+        "(현)중구종갓집 정책자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,806만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,387만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 화합로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100164613/hakruk/20260514092449222_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100164613/gyungruk/20260514092449330_11.PDF"
+      ]
+    }
+  ]
+}

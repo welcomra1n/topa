@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "북구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160584",
+      "name": "문영남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100160584/gicho/thumbnail.100160584.JPG?ver=2025702",
+      "birth": "19790616",
+      "gender": "남",
+      "age": 46,
+      "job": "한국공공클라우드연구원(주) 대표이사",
+      "edu": [
+        "신라대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)제7대 북구의회의원",
+        "(전)부산광역시 민원제도보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 5,507만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "766만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160584/byeonguk/20260513212724046_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160584/byeonguk/20260513212724158_4.PDF"
+      ],
+      "addr": "부산광역시 북구 만덕대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160584/hakruk/20260325162227586_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160584/gyungruk/20260513212724577_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160102",
+      "name": "강영두",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100160102/gicho/thumbnail.100160102.JPG?ver=2020894",
+      "birth": "19530802",
+      "gender": "남",
+      "age": 72,
+      "job": "정당인",
+      "edu": [
+        "영남대학교 환경보건대학원 석사학위과정 수료"
+      ],
+      "career": [
+        "(전)부산광역시북구청 총무국장",
+        "(전)부산시지방부이사관 명예퇴직"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,050만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "55만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160102/byeonguk/20260513212151348_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160102/byeonguk/20260513212151459_4.PDF"
+      ],
+      "addr": "부산광역시 북구 덕천로259번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160102/hakruk/20260323162459160_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160102/gyungruk/20260513212151705_7.PDF"
+      ]
+    }
+  ]
+}

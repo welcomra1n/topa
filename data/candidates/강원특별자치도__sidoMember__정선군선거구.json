@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "정선군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156581",
+      "name": "나일주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5207/Hb100156581/gicho/thumbnail.100156581.JPG?ver=2002286",
+      "birth": "19670613",
+      "gender": "남",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "세경대학교 박물관큐레이터과 졸업"
+      ],
+      "career": [
+        "(전)10대 강원도의회 의원",
+        "(현)흥복전력(주)대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 1,542만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "890만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 정선군 남면 별어곡2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5207/Hb100156581/hakruk/20260227152225441_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5207/Hb100156581/gyungruk/20260514164450926_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161779",
+      "name": "김기철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5207/Hb100161779/gicho/thumbnail.100161779.JPG?ver=2037530",
+      "birth": "19530905",
+      "gender": "남",
+      "age": 72,
+      "job": "강원특별자치도의회 의원",
+      "edu": [
+        "한림정보산업대학 환경과(현 한림성심대학교 환경시스템관리과) 졸업"
+      ],
+      "career": [
+        "(전)제6회 강원도의회 의원",
+        "(현)제8회 강원특별자치도의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 9,602만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 7,448만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 정선군 정선읍 용담길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5207/Hb100161779/hakruk/20260406165622850_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5207/Hb100161779/gyungruk/20260514160014776_1.PDF"
+      ]
+    }
+  ]
+}

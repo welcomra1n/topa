@@ -1,0 +1,45 @@
+{
+  "electionType": "구·시·군의 장",
+  "district": "남구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158111",
+      "name": "김병내",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2903/Hb100158111/gicho/thumbnail.100158111.JPG?ver=2011129",
+      "birth": "19730516",
+      "gender": "남",
+      "age": 53,
+      "job": "(현) 남구청장",
+      "edu": [
+        "고려대학교 대학원 북한학과 박사과정 수료"
+      ],
+      "career": [
+        "(현) 남구청장",
+        "(전) 대통령비서실 정무수석비서관 자치분권비서관 행정관(3급상당)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 3,657만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,563만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100158111/byeonguk/20260514165505631_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100158111/byeonguk/20260514165505733_5.PDF"
+      ],
+      "addr": "광주광역시 남구 서문대로663번안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100158111/hakruk/20260313141256680_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100158111/gyungruk/20260514165506040_9.PDF"
+      ]
+    }
+  ]
+}

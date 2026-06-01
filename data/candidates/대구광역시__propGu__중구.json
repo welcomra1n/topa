@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "중구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164905",
+      "name": "양순정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2701/Hb100164905/gicho/thumbnail.100164905.JPG?ver=2117503",
+      "birth": "19750826",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "영남전문대학(현 영남이공대학교) 전자과 졸업"
+      ],
+      "career": [
+        "(전)민주평화통일 자문회의 대구중구협의회 자문위원",
+        "(현)남산3동청소년지도협의회회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 852만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "112만원",
+        "체납": "67만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 중구 명덕로35길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100164905/hakruk/20260514172356792_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100164905/gyungruk/20260514172413057_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165005",
+      "name": "유성자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2701/Hb100165005/gicho/thumbnail.100165005.JPEG?ver=2119342",
+      "birth": "19510615",
+      "gender": "여",
+      "age": 74,
+      "job": "주부",
+      "edu": [
+        "대구공업대학 사회복지경영전공 졸업"
+      ],
+      "career": [
+        "(현) 중구 노인복지관 자치운영위원장",
+        "(전) 국회의원 중구 지구당 비서"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 5,112만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 5,350만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 중구 달구벌대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100165005/hakruk/20260514171211364_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100165005/gyungruk/20260514171231858_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164978",
+      "name": "이도겸",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2701/Hb100164978/gicho/thumbnail.100164978.JPEG?ver=2117500",
+      "birth": "19920224",
+      "gender": "여",
+      "age": 34,
+      "job": "자영업",
+      "edu": [
+        "홍익대학교 졸업"
+      ],
+      "career": [
+        "(현)중구체육회 이사",
+        "(현)중구청년위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "393만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 중구 달구벌대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100164978/hakruk/20260514171829787_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100164978/gyungruk/20260514171842289_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "문경시제2선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100162248",
+      "name": "김창기",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4711/Hb100162248/gicho/thumbnail.100162248.JPG?ver=2045645",
+      "birth": "19621129",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "경북도립대학교 지방행정과(야) 졸업"
+      ],
+      "career": [
+        "(현)경상북도의회의원(건설소방위원)",
+        "(전)제7대, 제8대 문경시의회의원(제8대 후반기 의장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "46억 310만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 629만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100162248/byeonguk/20260515114746237_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100162248/byeonguk/20260515114746346_6.PDF"
+      ],
+      "addr": "경상북도 문경시 신흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100162248/hakruk/20260413141911387_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100162248/gyungruk/20260515114746735_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "천안시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165145",
+      "name": "엄소영",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19730815",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "호서대학교 일반대학원졸업(사회복지학 박사)"
+      ],
+      "career": [
+        "(현)더불어민주당 전략기획위원회 부위원장",
+        "(현)더불어민주당 충남도당 천안병 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 월봉1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100165145/hakruk/20260515153623991_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100165145/gyungruk/20260515153624220_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165147",
+      "name": "변일추",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19721229",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "천안여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)더불어민주당 충남도당 천안을 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 늘푸른1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100165147/hakruk/20260515154248050_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100165147/gyungruk/20260515154248201_14.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165693",
+      "name": "김연정",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19760131",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "이화여자대학교 대학원 북한학 수료(박사학위과정)"
+      ],
+      "career": [
+        "(현)천안 갑 당원협의회 여성위원장",
+        "(전)2012여수세계박람회자원봉사센터 국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 목천읍 삼성5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100165693/hakruk/20260515151057681_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100165693/gyungruk/20260515151057881_14.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165699",
+      "name": "윤주남",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19581029",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "유원대학교 문화복지융합학과 졸업"
+      ],
+      "career": [
+        "(전)천안문화재단 이사",
+        "(현)민주평통 천안시 협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 두지길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100165699/hakruk/20260515152938052_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100165699/gyungruk/20260515152938262_4.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165149",
+      "name": "주은숙",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19840322",
+      "gender": "여",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "상주대학교(현 경북대학교) 아동복지학과 졸업"
+      ],
+      "career": [
+        "(현)민주평화통일자문위원회자문위원",
+        "(현)조국혁신당 충청남도당 천안시성평등위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 일봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100165149/hakruk/20260515154958831_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100165149/gyungruk/20260515154959010_12.PDF"
+      ]
+    }
+  ]
+}

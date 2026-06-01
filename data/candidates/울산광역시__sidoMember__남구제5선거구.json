@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "남구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157031",
+      "name": "황숲",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100157031/gicho/thumbnail.100157031.JPG?ver=2004486",
+      "birth": "19840812",
+      "gender": "여",
+      "age": 41,
+      "job": "학교예술강사",
+      "edu": [
+        "단국대학교 예술대학 예술학부 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)학교예술강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,529만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "304만원",
+        "체납": "145만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 남구 삼산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100157031/hakruk/20260304152322872_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100157031/gyungruk/20260513105443787_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162007",
+      "name": "김대영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100162007/gicho/thumbnail.100162007.JPEG?ver=2042740",
+      "birth": "19810424",
+      "gender": "남",
+      "age": 45,
+      "job": "울산광역시 남구의회의원",
+      "edu": [
+        "울산대학교 일반대학원 행정학 박사과정 수료"
+      ],
+      "career": [
+        "(현)국민의힘 울산시당 청년위원장",
+        "(전)제8대 남구의회 전반기 행정자치위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "70억 7,090만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 7,955만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162007/junkwa/20260408163755509_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162007/byeonguk/20260512103706617_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162007/byeonguk/20260512103706720_5.PDF"
+      ],
+      "addr": "울산광역시 남구 신선로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162007/hakruk/20260408163755609_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162007/gyungruk/20260512103707096_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100162930",
+      "name": "최신성",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100162930/gicho/thumbnail.100162930.JPG?ver=2087972",
+      "birth": "19730501",
+      "gender": "남",
+      "age": 53,
+      "job": "울산광역시남구의회의원",
+      "edu": [
+        "한국방송통신대학교 경영학과 졸업(경영학사)"
+      ],
+      "career": [
+        "(현)제8대 남구의회의원",
+        "(전)제7대 남구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,300만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "412만원",
+        "체납": "118만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162930/byeonguk/20260512103817967_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162930/byeonguk/20260512103818073_6.PDF"
+      ],
+      "addr": "울산광역시 남구 삼산로125번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162930/hakruk/20260424170053804_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162930/gyungruk/20260512103818457_10.PDF"
+      ]
+    }
+  ]
+}

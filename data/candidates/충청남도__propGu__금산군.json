@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "금산군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164944",
+      "name": "길영예",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19680328",
+      "gender": "여",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "충남여자고등학교 졸업"
+      ],
+      "career": [
+        "(전)금산군여성의용소방대연합회장역임",
+        "(전)금산군 여성단체 협의회 총무/수석부회장 역임"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 금산군 금산읍 금산천1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100164944/hakruk/20260514162755286_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100164944/gyungruk/20260514162755386_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164500",
+      "name": "이정림",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19710927",
+      "gender": "여",
+      "age": 54,
+      "job": "금산군 문화관광해설사",
+      "edu": [
+        "한국방송통신대학교 중어중문학과 졸업"
+      ],
+      "career": [
+        "(현)충남도지사 정책특별보좌관",
+        "(현)국민의힘 충청남도당 여성위원회 논계금 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 금산군 금산읍 뒷담말길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100164500/hakruk/20260513221450600_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100164500/gyungruk/20260513221117533_7.PDF"
+      ]
+    }
+  ]
+}

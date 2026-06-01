@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "해운대구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156715",
+      "name": "마준영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100156715/gicho/thumbnail.100156715.JPG?ver=2002792",
+      "birth": "19990123",
+      "gender": "남",
+      "age": 27,
+      "job": "DK안전 기획실장",
+      "edu": [
+        "동명대학교 글로벌문화콘텐츠학과 졸업"
+      ],
+      "career": [
+        "(전)민주당 해운대(을) 대학생위원장",
+        "(현)민주평통 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,176만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,592만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100156715/byeonguk/20260513194619727_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100156715/byeonguk/20260513194619806_7.PDF"
+      ],
+      "addr": "부산광역시 해운대구 재송1로20번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100156715/hakruk/20260313164555248_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100156715/gyungruk/20260513194620170_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158735",
+      "name": "박기훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100158735/gicho/thumbnail.100158735.JPG?ver=2014457",
+      "birth": "19700719",
+      "gender": "남",
+      "age": 55,
+      "job": "해운대구의회의원",
+      "edu": [
+        "동서대학교 일반대학원 졸업(관광학석사)"
+      ],
+      "career": [
+        "(현)희망의 등불달기 봉사단장",
+        "(현)해사랑산악회 재송동 명예회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 6,104만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,579만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100158735/byeonguk/20260514131823222_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100158735/byeonguk/20260514131823325_7.PDF"
+      ],
+      "addr": "부산광역시 해운대구 해운대로153번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100158735/hakruk/20260318151615885_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100158735/gyungruk/20260514131823743_11.PDF"
+      ]
+    }
+  ]
+}

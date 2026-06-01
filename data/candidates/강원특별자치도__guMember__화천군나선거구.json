@@ -1,0 +1,216 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "화천군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159439",
+      "name": "최호기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5216/Hb100159439/gicho/thumbnail.100159439.JPG?ver=2017101",
+      "birth": "19680621",
+      "gender": "남",
+      "age": 57,
+      "job": "화천양봉협의회 농업법인(주) 대표이사",
+      "edu": [
+        "한림전문대학 전산정보처리과 졸업(현 한림성심대학교)"
+      ],
+      "career": [
+        "(전)화천군 농업인단체협의회 사무국장",
+        "(현)화천양봉협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "31억 4,125만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,349만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 화천군 상서면 신풍길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100159439/hakruk/20260322131014042_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100159439/gyungruk/20260513193730655_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159687",
+      "name": "임성규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5216/Hb100159687/gicho/thumbnail.100159687.JPG?ver=2017759",
+      "birth": "19561029",
+      "gender": "남",
+      "age": 69,
+      "job": "농업",
+      "edu": [
+        "서울사이버대학교 상담심리대학원 상담심리전공 졸업(상담심리학석사)"
+      ],
+      "career": [
+        "(전)화천군 소상공인 연합회 회장",
+        "(전)새마을금고 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 5,706만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,124만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 화천군 사내면 수피령로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100159687/hakruk/20260322150941991_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100159687/gyungruk/20260513181704637_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160444",
+      "name": "이선희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5216/Hb100160444/gicho/thumbnail.100160444.JPEG?ver=2023931",
+      "birth": "19620305",
+      "gender": "여",
+      "age": 64,
+      "job": "화천군의회의원",
+      "edu": [
+        "한일여자실업고등학교 졸업(현 한일여자고등학교)"
+      ],
+      "career": [
+        "(전)제9대 화천군의회의원 전반기 부의장",
+        "(현)화천군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,438만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,249만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 화천군 사내면 사내로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100160444/hakruk/20260324172434209_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100160444/gyungruk/20260513200414439_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157948",
+      "name": "김명진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5216/Hb100157948/gicho/thumbnail.100157948.JPG?ver=2013490",
+      "birth": "19630302",
+      "gender": "남",
+      "age": 63,
+      "job": "화천군의회의원",
+      "edu": [
+        "행정전문학사(사회복지전공)"
+      ],
+      "career": [
+        "(현)제9대 화천군의회 의원",
+        "(전)화천군인재육성재단 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1,947만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "434만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 화천군 사내면 포화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100157948/hakruk/20260322131134076_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100157948/gyungruk/20260513194313765_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160427",
+      "name": "김흥기",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5216/Hb100160427/gicho/thumbnail.100160427.JPG?ver=2025920",
+      "birth": "19690615",
+      "gender": "남",
+      "age": 56,
+      "job": "농업",
+      "edu": [
+        "춘천기계공업고등학교 졸업"
+      ],
+      "career": [
+        "(현)화천군 체육회 이사",
+        "(전)전국이통장연합회 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 9,935만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "346만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 화천군 상서면 신월동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100160427/hakruk/20260325163429460_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100160427/gyungruk/20260513195311732_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160614",
+      "name": "한원희",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5216/Hb100160614/gicho/thumbnail.100160614.JPG?ver=2025908",
+      "birth": "19601009",
+      "gender": "남",
+      "age": 65,
+      "job": "법인 대표 (주)한투어리스트",
+      "edu": [
+        "경희대학교 경영대학원 관광경영학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전)사내중고총동문회장",
+        "(전)한림성심대학교 관광일어과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,577만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,126만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 화천군 사내면 사내로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100160614/hakruk/20260325162939481_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100160614/gyungruk/20260514163112558_8.PDF"
+      ]
+    }
+  ]
+}

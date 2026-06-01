@@ -1,0 +1,125 @@
+{
+  "electionType": "시·도의원",
+  "district": "여수시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160562",
+      "name": "최동익",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100160562/gicho/thumbnail.100160562.JPG?ver=2025554",
+      "birth": "19680812",
+      "gender": "남",
+      "age": 57,
+      "job": "전라남도의회의원",
+      "edu": [
+        "전남대학교 일반대학원 수산과학과 졸업(이학석사)"
+      ],
+      "career": [
+        "(현)전라남도의회의원",
+        "(현)더불어민주당 전라남도의회 원내수석부대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "19억 8,792만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "755만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160562/junkwa/20260514231456430_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160562/byeonguk/20260514231455988_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160562/byeonguk/20260514231456098_5.PDF"
+      ],
+      "addr": "전라남도 여수시 돌산읍 평사로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160562/hakruk/20260325171002464_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160562/gyungruk/20260514231456542_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156282",
+      "name": "배민우",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100156282/gicho/thumbnail.100156282.JPG?ver=2000452",
+      "birth": "19781010",
+      "gender": "남",
+      "age": 47,
+      "job": "공인중개사",
+      "edu": [
+        "원광대학교 법과대학 법학과 졸업"
+      ],
+      "career": [
+        "(현)공인중개사",
+        "(전)익산시청 별정7급"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 5,400만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,444만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156282/junkwa/20260515003619309_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156282/byeonguk/20260514221113396_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156282/byeonguk/20260514221113507_4.PDF"
+      ],
+      "addr": "전라남도 여수시 봉산남4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156282/hakruk/20260515003619424_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156282/gyungruk/20260514221113616_5.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155745",
+      "name": "김근선",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100155745/gicho/thumbnail.100155745.JPG?ver=1997383",
+      "birth": "19691219",
+      "gender": "여",
+      "age": 56,
+      "job": "사단법인 한국대중문화예술연예협회 이사장",
+      "edu": [
+        "호남대학교 경영대학 경영학과 졸업"
+      ],
+      "career": [
+        "(현)사단법인 한국대중문화예술협회 이사장",
+        "(현)여수여성라이온스클럽 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,778만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "22만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 여수시 광무북4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100155745/hakruk/20260429174706048_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100155745/gyungruk/20260515140957846_8.PDF"
+      ]
+    }
+  ]
+}

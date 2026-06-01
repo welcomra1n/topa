@@ -1,0 +1,129 @@
+{
+  "electionType": "시·도의원",
+  "district": "수성구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162829",
+      "name": "차현민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100162829/gicho/thumbnail.100162829.JPG?ver=2072994",
+      "birth": "19770218",
+      "gender": "남",
+      "age": 49,
+      "job": "수성구의회의원",
+      "edu": [
+        "연세대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현) 수성구의회의원",
+        "(현) 더불어민주당 중앙당 중앙위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 167만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,907만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162829/byeonguk/20260515104245715_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162829/byeonguk/20260515104245744_6.PDF"
+      ],
+      "addr": "대구광역시 수성구 수성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162829/hakruk/20260516140245408_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162829/gyungruk/20260515104246044_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160401",
+      "name": "김중군",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100160401/gicho/thumbnail.100160401.JPG?ver=2056902",
+      "birth": "19730210",
+      "gender": "남",
+      "age": 53,
+      "job": "대구광역시 수성구의회의원",
+      "edu": [
+        "경북대학교 행정대학원 정책.도시전공(행정학석사)"
+      ],
+      "career": [
+        "(현) 대구광역시 수성구의회의원",
+        "(전) 대구광역시 수성구체육회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "25억 2,666만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 1,150만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160401/junkwa/20260324163830954_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160401/byeonguk/20260515104818795_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160401/byeonguk/20260515104818895_7.PDF"
+      ],
+      "addr": "대구광역시 수성구 동원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160401/hakruk/20260516135249579_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160401/gyungruk/20260515104819264_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161030",
+      "name": "황기호",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100161030/gicho/thumbnail.100161030.JPG?ver=2029599",
+      "birth": "19651220",
+      "gender": "남",
+      "age": 60,
+      "job": "미화스텐 대표",
+      "edu": [
+        "경북대학교 정책정보대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(전) 수성구의회의원",
+        "(전) 민주평화통일 자문회의 대구수성구협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 7,796만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "773만원",
+        "체납": "58만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161030/junkwa/20260427174330773_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161030/byeonguk/20260515105428651_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161030/byeonguk/20260515105428736_5.PDF"
+      ],
+      "addr": "대구광역시 수성구 공경로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161030/hakruk/20260516135416856_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161030/gyungruk/20260515105429091_9.PDF"
+      ]
+    }
+  ]
+}

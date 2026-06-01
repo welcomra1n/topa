@@ -1,0 +1,75 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "양구군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165243",
+      "name": "배종화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5217/Hb100165243/gicho/thumbnail.100165243.JPG?ver=2118801",
+      "birth": "19590109",
+      "gender": "여",
+      "age": 67,
+      "job": "사물놀이 강사",
+      "edu": [
+        "원광디지털대학교 전통공연예술학과 졸업"
+      ],
+      "career": [
+        "(현)양구문화원사물놀이강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,521만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,563만원",
+        "체납": "11만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 양구군 양구읍 해시계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5217/Hb100165243/hakruk/20260514192640029_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5217/Hb100165243/gyungruk/20260514192640137_14.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165223",
+      "name": "홍성미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5217/Hb100165223/gicho/thumbnail.100165223.JPG?ver=2118849",
+      "birth": "19660801",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "양구여자고등학교 졸업"
+      ],
+      "career": [
+        "(전) 강원도민일보양구지사장",
+        "(전) 아이코리아 양구지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,547만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,831만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 양구군 양구읍 청춘로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5217/Hb100165223/hakruk/20260514193403038_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5217/Hb100165223/gyungruk/20260514193403217_15.PDF"
+      ]
+    }
+  ]
+}

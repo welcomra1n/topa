@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "진도군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160653",
+      "name": "박금례",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4619/Hb100160653/gicho/thumbnail.100160653.JPG?ver=2112687",
+      "birth": "19580326",
+      "gender": "여",
+      "age": 68,
+      "job": "진도군의회의원",
+      "edu": [
+        "서영대학교 유아교육과 졸업"
+      ],
+      "career": [
+        "(현) 제9대 진도군의회 후반기 의장",
+        "(현) 더불어민주당 전남도당 상무위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,326만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "10만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 진도군 진도읍 성동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100160653/hakruk/20260325180653456_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100160653/gyungruk/20260514181428953_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158286",
+      "name": "이문포",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4619/Hb100158286/gicho/thumbnail.100158286.JPG?ver=2016195",
+      "birth": "19621203",
+      "gender": "남",
+      "age": 63,
+      "job": "농업",
+      "edu": [
+        "전남대학교 국사교육과(현 역사교육과) 졸업"
+      ],
+      "career": [
+        "(전) 진도교육지원청 교육장",
+        "(전) 노화고등학교 교장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 8,030만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 8,843만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100158286/byeonguk/20260514210601907_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100158286/byeonguk/20260514210602009_5.PDF"
+      ],
+      "addr": "전라남도 진도군 임회면 매정길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100158286/hakruk/20260322150843274_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100158286/gyungruk/20260514210602431_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158928",
+      "name": "김종열",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4619/Hb100158928/gicho/thumbnail.100158928.JPG?ver=2016198",
+      "birth": "19581113",
+      "gender": "남",
+      "age": 67,
+      "job": "농어업",
+      "edu": [
+        "목포공업고등학교 기계과 졸업"
+      ],
+      "career": [
+        "(전) 도서식수원개발사업 위원장",
+        "(전) 재경대마도향우회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,877만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "47만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100158928/byeonguk/20260514181652402_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100158928/byeonguk/20260514181652502_5.PDF"
+      ],
+      "addr": "전라남도 진도군 조도면 대마도길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100158928/hakruk/20260322150908373_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100158928/gyungruk/20260514181652783_8.PDF"
+      ]
+    }
+  ]
+}

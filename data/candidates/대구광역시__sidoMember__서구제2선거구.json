@@ -1,0 +1,123 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163105",
+      "name": "노태룡",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100163105/gicho/thumbnail.100163105.JPG?ver=2096346",
+      "birth": "19890130",
+      "gender": "남",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 IT대학 전자공학부 졸업"
+      ],
+      "career": [
+        "(전)HD현대마린솔루션 디지털제어설계부 책임",
+        "(전)삼성중공업 생산혁신그룹·기계시운전부 엔지니어"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,325만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,789만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163105/byeonguk/20260514193827824_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163105/byeonguk/20260514193827930_6.PDF"
+      ],
+      "addr": "대구광역시 서구 북비산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163105/hakruk/20260428153229535_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163105/gyungruk/20260514193828185_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161880",
+      "name": "김준범",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100161880/gicho/thumbnail.100161880.JPG?ver=2038339",
+      "birth": "19721208",
+      "gender": "남",
+      "age": 53,
+      "job": "한국공무연수개발원 대표",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)제7대서구의회의원",
+        "(전)제7대서구의회 전반기 기획행정위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 7,070만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "125만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100161880/byeonguk/20260514194209256_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100161880/byeonguk/20260514194209345_5.PDF"
+      ],
+      "addr": "대구광역시 서구 북비산로74길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100161880/hakruk/20260407142939030_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100161880/gyungruk/20260514194209564_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161439",
+      "name": "이규근",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100161439/gicho/thumbnail.100161439.JPG?ver=2033825",
+      "birth": "19671126",
+      "gender": "남",
+      "age": 58,
+      "job": "서구의회의원",
+      "edu": [
+        "경북대학교 행정대학원 석사과정 재학"
+      ],
+      "career": [
+        "(현)제9대 서구의회의원",
+        "(현)사단법인 한국외식업중앙회 대구서구지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "32억 9,269만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 72만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100161439/byeonguk/20260514180642852_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100161439/byeonguk/20260514180642943_7.PDF"
+      ],
+      "addr": "대구광역시 서구 달서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100161439/hakruk/20260420165122792_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100161439/gyungruk/20260514180643307_11.PDF"
+      ]
+    }
+  ]
+}

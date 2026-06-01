@@ -1,0 +1,99 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "함안군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164514",
+      "name": "하미옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4812/Hb100164514/gicho/thumbnail.100164514.JPG?ver=2112662",
+      "birth": "19680612",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "창원대학교(현 국립창원대학교) 생물학과 졸업"
+      ],
+      "career": [
+        "(전)우순이축구단단장",
+        "(전)함안바웃다합창단단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 5,574만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "995만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100164514/junkwa/20260514153133792_4.PDF"
+      ],
+      "addr": "경상남도 함안군 가야읍 성내북길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100164514/hakruk/20260514153133883_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100164514/gyungruk/20260514153133987_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164211",
+      "name": "윤지원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4812/Hb100164211/gicho/thumbnail.100164211.JPEG?ver=2111904",
+      "birth": "19650524",
+      "gender": "여",
+      "age": 61,
+      "job": "농업",
+      "edu": [
+        "경남대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(전)바르게살기운동 함안군협의회 여성회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "53억 8,764만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,227만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 함안군 산인면 내인길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100164211/hakruk/20260513174445166_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100164211/gyungruk/20260513174445254_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164407",
+      "name": "이성희",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19700926",
+      "gender": "여",
+      "age": 55,
+      "job": "조리실무사",
+      "edu": [
+        "함안여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(현)정혜경 국회의원 주민보좌관",
+        "(전)안전한노동 행복한급식 100만청원 경남운동본부 함안 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

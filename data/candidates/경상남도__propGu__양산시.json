@@ -1,0 +1,117 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "양산시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164432",
+      "name": "이순천",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100164432/gicho/thumbnail.100164432.JPG?ver=2112134",
+      "birth": "19680118",
+      "gender": "여",
+      "age": 58,
+      "job": "복지관 강사",
+      "edu": [
+        "한국방송통신대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(전) 더불어민주당경남도당 다문화위원장",
+        "(현) 웅상노인복지관영어강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 5,967만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,705만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100164432/junkwa/20260514161749880_1.PDF"
+      ],
+      "addr": "경상남도 양산시 삼호로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100164432/hakruk/20260514161716532_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100164432/gyungruk/20260514161646058_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164898",
+      "name": "최연화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100164898/gicho/thumbnail.100164898.JPG?ver=2117157",
+      "birth": "19700220",
+      "gender": "여",
+      "age": 56,
+      "job": "국회의원 김태호의원실 비서관",
+      "edu": [
+        "동국대학교 대학원 사회복지학과 졸업(사회복지학박사)"
+      ],
+      "career": [
+        "(현) 신라대학교 초빙조교수",
+        "(현) 국민의힘 양산시(을) 당원협의회 여성부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 7,147만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,124만원",
+        "체납": "251만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100164898/junkwa/20260514171501264_3.PDF"
+      ],
+      "addr": "경상남도 양산시 신덕계3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100164898/hakruk/20260514171501334_4.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100164898/gyungruk/20260514165103840_16.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164788",
+      "name": "구영순",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100164788/gicho/thumbnail.100164788.JPG?ver=2114510",
+      "birth": "19690402",
+      "gender": "여",
+      "age": 57,
+      "job": "조리실무사",
+      "edu": [
+        "제주대학교 무역학과 졸업"
+      ],
+      "career": [
+        "(현) 전국학교비정규직노동조합 경남지부 양산지회장",
+        "(전) 정혜경 국회의원 주민보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,741만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 양산시 양주로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100164788/hakruk/20260514132053827_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100164788/gyungruk/20260514132053937_11.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "electionType": "시·도의원",
+  "district": "횡성군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155924",
+      "name": "김세종",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100155924/gicho/thumbnail.100155924.JPG?ver=1998991",
+      "birth": "19690108",
+      "gender": "남",
+      "age": 57,
+      "job": "무직",
+      "edu": [
+        "강원대학교 불어불문학과 졸업"
+      ],
+      "career": [
+        "(전)제21대 대통령선거 이재명후보 지방분권혁신위원회 공동위원장",
+        "(전)더불어민주당 강원특별자치도당 강원해파랑연구소 부소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 2,541만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,889만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 횡성읍 문화체육로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100155924/hakruk/20260224172806735_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100155924/gyungruk/20260514211531530_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160171",
+      "name": "김영래",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100160171/gicho/thumbnail.100160171.JPG?ver=2021208",
+      "birth": "19730614",
+      "gender": "남",
+      "age": 52,
+      "job": "무직",
+      "edu": [
+        "청주대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)횡성인재육성장학회 교육국장",
+        "(전)아름다운노인요양원 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 7,014만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,813만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 횡성읍 교항로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100160171/hakruk/20260323172356020_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100160171/gyungruk/20260514211949074_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157270",
+      "name": "한창수",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100157270/gicho/thumbnail.100157270.JPG?ver=2005916",
+      "birth": "19591220",
+      "gender": "남",
+      "age": 66,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "상지대학교 행정학부 졸업 (행정학전공, 법학복수전공)"
+      ],
+      "career": [
+        "(전)강원특별자치도의회 부의장",
+        "(전)횡성군의회 7대 전반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,032만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "731만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 횡성읍 읍마북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100157270/hakruk/20260406173225883_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100157270/gyungruk/20260514213421900_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "유성구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165721",
+      "name": "박현선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100165721/gicho/thumbnail.100165721.JPG?ver=2128759",
+      "birth": "19690729",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "배재대학(현 배재대학교) 유아교육과 졸업"
+      ],
+      "career": [
+        "(현)유성구을지역위원회 부위원장",
+        "(전)신성동 주민자치회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,751만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,997만원",
+        "체납": "13만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 유성구 가정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100165721/hakruk/20260515164442458_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100165721/gyungruk/20260515164442548_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165847",
+      "name": "김현중",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100165847/gicho/thumbnail.100165847.JPG?ver=2129062",
+      "birth": "19890425",
+      "gender": "남",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업(행정학사)"
+      ],
+      "career": [
+        "(현)국회의원 비서관(7급 상당)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,195만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "291만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100165847/byeonguk/20260515180245608_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100165847/byeonguk/20260515180245698_5.PDF"
+      ],
+      "addr": "대전광역시 유성구 동서대로656번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100165847/hakruk/20260515180246099_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100165847/gyungruk/20260515180246158_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165248",
+      "name": "유미자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100165248/gicho/thumbnail.100165248.JPG?ver=2118963",
+      "birth": "19670811",
+      "gender": "여",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "건양사이버대학교 보건의료복지학과 졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 대전광역시당 여성정책개발특별위원장",
+        "(현) 국민의힘 유성갑당협여성지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,693만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "576만원",
+        "체납": "97만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 유성구 유성대로680번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100165248/hakruk/20260514202209107_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100165248/gyungruk/20260514202019285_9.PDF"
+      ]
+    }
+  ]
+}

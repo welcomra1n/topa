@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "구미시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162375",
+      "name": "이지연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162375/gicho/thumbnail.100162375.JPG?ver=2049776",
+      "birth": "19670403",
+      "gender": "여",
+      "age": 59,
+      "job": "구미시의회의원",
+      "edu": [
+        "영남대학교 문과대학 사회학과 2학년 제적(1985.03-1986.03)"
+      ],
+      "career": [
+        "(전)제8대 구미시의회의원",
+        "(현)제9대 구미시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,403만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,985만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 구미시 산호대로39길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162375/hakruk/20260414170513402_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162375/gyungruk/20260514163909552_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158319",
+      "name": "백순창",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100158319/gicho/thumbnail.100158319.JPG?ver=2016071",
+      "birth": "19670907",
+      "gender": "남",
+      "age": 58,
+      "job": "경상북도의회의원",
+      "edu": [
+        "경북대학교 스마트농생명식품융합대학원 식품산업공학전공 졸업(농학석사)"
+      ],
+      "career": [
+        "(현)경상북도의회의원",
+        "(현)양포동발전협의회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 7,997만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,365만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158319/byeonguk/20260514164728215_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158319/byeonguk/20260514164728370_2.PDF"
+      ],
+      "addr": "경상북도 구미시 산호대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158319/hakruk/20260316114441305_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158319/gyungruk/20260514164728800_5.PDF"
+      ]
+    }
+  ]
+}

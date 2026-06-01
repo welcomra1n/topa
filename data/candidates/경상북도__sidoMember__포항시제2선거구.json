@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "포항시제2선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100163326",
+      "name": "장명수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100163326/gicho/thumbnail.100163326.JPG?ver=2100014",
+      "birth": "19701003",
+      "gender": "남",
+      "age": 55,
+      "job": "(주)태경포장 대표이사",
+      "edu": [
+        "위덕대학교 경영학과 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 포항북당협 부위원장",
+        "(현)포항제조업협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 8,798만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,443만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163326/byeonguk/20260513203535141_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163326/byeonguk/20260513203535237_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 흥해읍 초곡지구로57번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163326/hakruk/20260504110156520_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163326/gyungruk/20260513203535640_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163502",
+      "name": "이성일",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100163502/gicho/thumbnail.100163502.JPG?ver=2101962",
+      "birth": "19801007",
+      "gender": "남",
+      "age": 45,
+      "job": "자영업(서비스업)",
+      "edu": [
+        "포항선린전문대학 웹&컴퓨터응용계열 졸업"
+      ],
+      "career": [
+        "(현)흥해읍 개발자문위원회 위원",
+        "(전)흥해향토청년회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 6,332만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,079만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163502/byeonguk/20260514204830000_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163502/byeonguk/20260514204830098_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 흥해읍 초곡지구로57번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163502/hakruk/20260506132900264_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163502/gyungruk/20260514204830481_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "electionType": "시·도의원",
+  "district": "포항시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161896",
+      "name": "박성필",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100161896/gicho/thumbnail.100161896.JPG?ver=2038594",
+      "birth": "19711225",
+      "gender": "남",
+      "age": 54,
+      "job": "자영업",
+      "edu": [
+        "영남대학교 법과대학 졸업(법학사)"
+      ],
+      "career": [
+        "(전)국회의장실 정책비서관",
+        "(전)한국산업단지공단 비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 200만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "519만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161896/junkwa/20260407154318961_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161896/byeonguk/20260514163802453_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161896/byeonguk/20260514163802568_2.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 오천읍 문덕로54번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161896/hakruk/20260407154319076_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161896/gyungruk/20260514163901756_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158353",
+      "name": "박정호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100158353/gicho/thumbnail.100158353.JPG?ver=2014966",
+      "birth": "19701018",
+      "gender": "남",
+      "age": 55,
+      "job": "자영업",
+      "edu": [
+        "동국대학교 사회과학대학원 행정학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전)포항시의회의원",
+        "(현)국민의힘 포항시 남구·울릉군 당원협의회 정책특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "20억 1,022만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 215만원",
+        "체납": "1,814만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100158353/junkwa/20260316152437406_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100158353/byeonguk/20260514132634603_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100158353/byeonguk/20260514132634661_5.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 오천읍 해병로489번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100158353/hakruk/20260316152437473_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100158353/gyungruk/20260514132635012_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162246",
+      "name": "김진엽",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100162246/gicho/thumbnail.100162246.JPG?ver=2045571",
+      "birth": "19680115",
+      "gender": "남",
+      "age": 58,
+      "job": "경상북도의회 의원",
+      "edu": [
+        "동국대학교 미술학과 졸업"
+      ],
+      "career": [
+        "(현) 경상북도의회 건설소방위원회 부위원장",
+        "(전) 국민의힘 포항남.울릉당원협의회 오천읍협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 4,868만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,415만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162246/byeonguk/20260514175250912_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162246/byeonguk/20260514175251010_2.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 오천읍 도솔로46번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162246/hakruk/20260515160917840_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162246/gyungruk/20260514175332456_1.PDF"
+      ]
+    }
+  ]
+}

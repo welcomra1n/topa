@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158188",
+      "name": "김영미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100158188/gicho/thumbnail.100158188.JPG?ver=2012038",
+      "birth": "19611004",
+      "gender": "여",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "대전대학교 대학원 졸업(행정학박사)"
+      ],
+      "career": [
+        "(전)서구의회 3선의원",
+        "(현)장종태 국회의원 정책특별보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 2,366만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "985만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 가장로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158188/hakruk/20260313175307694_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158188/gyungruk/20260514145251623_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161911",
+      "name": "김영삼",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100161911/gicho/thumbnail.100161911.JPG?ver=2038841",
+      "birth": "19740521",
+      "gender": "남",
+      "age": 52,
+      "job": "대전광역시의회의원",
+      "edu": [
+        "충남대학교 행정대학원 행정학과 석사과정 재학"
+      ],
+      "career": [
+        "(현)대전광역시의회 부의장",
+        "(전)대전광역시의회 국민의힘 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,900만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,189만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161911/byeonguk/20260514151809228_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161911/byeonguk/20260514151809273_2.PDF"
+      ],
+      "addr": "대전광역시 서구 신갈마로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161911/hakruk/20260407160801821_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161911/gyungruk/20260514152423351_1.PDF"
+      ]
+    }
+  ]
+}

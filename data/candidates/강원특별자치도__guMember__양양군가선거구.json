@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "양양군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158793",
+      "name": "최근배",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5210/Hb100158793/gicho/thumbnail.100158793.JPG?ver=2014731",
+      "birth": "19700130",
+      "gender": "남",
+      "age": 56,
+      "job": "KB손해보험 양양영업소 소장",
+      "edu": [
+        "강원대학교사범대학부속고등학교 졸업"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 양양군협의회장",
+        "(현)강원특별자치도교육청 주민참여예산위원회 인성분과위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,742만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,519만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 양양군 양양읍 한고개길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5210/Hb100158793/hakruk/20260322113423420_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5210/Hb100158793/gyungruk/20260513163053316_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158377",
+      "name": "고정순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5210/Hb100158377/gicho/thumbnail.100158377.JPG?ver=2012609",
+      "birth": "19701005",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "경동대학교 사회복지경영학부 졸업 (사회복지학전공)"
+      ],
+      "career": [
+        "(전)양양군체육회 대회운영과장",
+        "(현)양양군지체장애인협회 감사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 2,510만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,736만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 양양군 양양읍 한고개길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5210/Hb100158377/hakruk/20260322142644236_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5210/Hb100158377/gyungruk/20260513163954396_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161133",
+      "name": "이명숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5210/Hb100161133/gicho/thumbnail.100161133.JPG?ver=2104376",
+      "birth": "19650312",
+      "gender": "여",
+      "age": 61,
+      "job": "양양군의원",
+      "edu": [
+        "강릉원주대학교 경영정책과학대학원 관광학과졸업(관광학석사)"
+      ],
+      "career": [
+        "(현)양양군의회후반기부의장",
+        "(전)양양군여성단체협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 7,668만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,799만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 양양군 양양읍 관아길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5210/Hb100161133/hakruk/20260330164102760_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5210/Hb100161133/gyungruk/20260513164316046_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158442",
+      "name": "최선남",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5210/Hb100158442/gicho/thumbnail.100158442.JPG?ver=2061489",
+      "birth": "19660814",
+      "gender": "여",
+      "age": 59,
+      "job": "양양군의회의원",
+      "edu": [
+        "강원대학교산업대학원 토목공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)양양군의회의원",
+        "(전)한국자유총연맹 전국여성협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "49억 3,164만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,614만원",
+        "체납": "11만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 양양군 양양읍 남문6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5210/Hb100158442/hakruk/20260420143716962_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5210/Hb100158442/gyungruk/20260513190839412_12.PDF"
+      ]
+    }
+  ]
+}

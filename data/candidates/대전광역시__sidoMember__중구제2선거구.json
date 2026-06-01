@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "중구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159213",
+      "name": "유수열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3002/Hb100159213/gicho/thumbnail.100159213.JPG?ver=2016199",
+      "birth": "19650205",
+      "gender": "남",
+      "age": 61,
+      "job": "대전중구의회 의원",
+      "edu": [
+        "중앙대학교 사범대학 외국어교육학과(영어전공) 졸업"
+      ],
+      "career": [
+        "(현)중구의회의원",
+        "(전)중구체육회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 972만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "681만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100159213/byeonguk/20260514141351166_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100159213/byeonguk/20260514141351257_7.PDF"
+      ],
+      "addr": "대전광역시 중구 수침로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100159213/hakruk/20260320150318778_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100159213/gyungruk/20260514141351483_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158688",
+      "name": "오한숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3002/Hb100158688/gicho/thumbnail.100158688.JPG?ver=2016203",
+      "birth": "19750718",
+      "gender": "여",
+      "age": 50,
+      "job": "중구의회 의원",
+      "edu": [
+        "건양대학교 교육대학원 유아교육전공 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)제9대 중구의회 의원",
+        "(전)국공립중촌사회복지관어린이집 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 5,166만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,229만원",
+        "체납": "63만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 중구 목동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100158688/hakruk/20260320153156756_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100158688/gyungruk/20260514142319423_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부산진구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162352",
+      "name": "오용성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100162352/gicho/thumbnail.100162352.JPG?ver=2049329",
+      "birth": "19880713",
+      "gender": "남",
+      "age": 37,
+      "job": "(주)마케팅블랭크 대표이사",
+      "edu": [
+        "경주대학교 국토·도시계획학과 졸업"
+      ],
+      "career": [
+        "(현)대통령직속 민주평통 부산진구 간사",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 5,656만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,061만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100162352/junkwa/20260414143444457_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100162352/byeonguk/20260515130134364_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100162352/byeonguk/20260515130134454_4.PDF"
+      ],
+      "addr": "부산광역시 부산진구 마철로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100162352/hakruk/20260414161033958_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100162352/gyungruk/20260515130134834_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163014",
+      "name": "성낙욱",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100163014/gicho/thumbnail.100163014.JPG?ver=2084811",
+      "birth": "19601217",
+      "gender": "남",
+      "age": 65,
+      "job": "부산진구의회 의원",
+      "edu": [
+        "경성대학교대학원 행정학박사 졸업"
+      ],
+      "career": [
+        "(전)시민공원새마을금고 이사장",
+        "(전)국립한국해양대학교 겸임교원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,583만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "779만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163014/byeonguk/20260515125348799_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163014/byeonguk/20260515125348890_5.PDF"
+      ],
+      "addr": "부산광역시 부산진구 범양로117번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163014/hakruk/20260427154750871_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163014/gyungruk/20260515125349181_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "경주시자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154261",
+      "name": "이종일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100154261/gicho/thumbnail.100154261.JPG?ver=1996929",
+      "birth": "19590715",
+      "gender": "남",
+      "age": 66,
+      "job": "자영업",
+      "edu": [
+        "한국방송통신대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 경북기본사회위원회 부위원장",
+        "(전)더불어민주당 경북도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 2,300만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "308만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154261/byeonguk/20260514211334514_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154261/byeonguk/20260514211334629_4.PDF"
+      ],
+      "addr": "경상북도 경주시 서면 부운율전길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154261/hakruk/20260504205321885_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154261/gyungruk/20260514211335013_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156113",
+      "name": "김태수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100156113/gicho/thumbnail.100156113.JPG?ver=2127517",
+      "birth": "19650405",
+      "gender": "남",
+      "age": 61,
+      "job": "행정사",
+      "edu": [
+        "영남대학교 공법학과 졸업"
+      ],
+      "career": [
+        "(전)경주경찰서 건천,서면,산내 파출소장",
+        "(현)김태수 행정사 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,760만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,792만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100156113/byeonguk/20260514211538747_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100156113/byeonguk/20260514211538835_4.PDF"
+      ],
+      "addr": "경상북도 경주시 산내면 임동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100156113/hakruk/20260504205353947_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100156113/gyungruk/20260514211539184_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160864",
+      "name": "박광호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100160864/gicho/thumbnail.100160864.JPG?ver=2028158",
+      "birth": "19720808",
+      "gender": "남",
+      "age": 53,
+      "job": "경주시의회의원",
+      "edu": [
+        "경일대학교 공업화학과 4학년 제적(2002.2.28~2003.4.25)"
+      ],
+      "career": [
+        "(현) 경주시의회 의원",
+        "(전) 건천 보배주유소 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 7,423만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160864/byeonguk/20260514213844384_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160864/byeonguk/20260514213844469_5.PDF"
+      ],
+      "addr": "경상북도 경주시 건천읍 양포길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160864/hakruk/20260504155515825_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160864/gyungruk/20260514213844724_8.PDF"
+      ]
+    }
+  ]
+}

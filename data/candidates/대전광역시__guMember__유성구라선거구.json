@@ -1,0 +1,236 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "유성구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162569",
+      "name": "박정수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100162569/gicho/thumbnail.100162569.JPG?ver=2057713",
+      "birth": "19931103",
+      "gender": "남",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "우송대학교 금융·세무경영학과 졸업"
+      ],
+      "career": [
+        "(전) 황정아 국회의원 비서관",
+        "(현) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "631만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "135만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100162569/byeonguk/20260513192209823_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100162569/byeonguk/20260513192209933_4.PDF"
+      ],
+      "addr": "대전광역시 유성구 반석서로19번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100162569/hakruk/20260417180938509_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100162569/gyungruk/20260513192210195_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158760",
+      "name": "김인중",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100158760/gicho/thumbnail.100158760.JPG?ver=2014574",
+      "birth": "19670319",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "대전산업대학교(현 국립한밭대학교) 화학공학과 졸업"
+      ],
+      "career": [
+        "(전) 유성구 관평동장",
+        "(전) 유성구 전민동장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 538만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,776만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158760/byeonguk/20260515104940038_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158760/byeonguk/20260515104940127_6.PDF"
+      ],
+      "addr": "대전광역시 유성구 테크노중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158760/hakruk/20260318162009216_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158760/gyungruk/20260515104940467_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162131",
+      "name": "이희환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100162131/gicho/thumbnail.100162131.JPG?ver=2042827",
+      "birth": "19570321",
+      "gender": "남",
+      "age": 69,
+      "job": "유성구의회의원",
+      "edu": [
+        "사이버한국외국어대학교 경영학부(구 지방행정·의회학부)졸업(행정학사)"
+      ],
+      "career": [
+        "(현)국민의힘 전국위원회위원",
+        "(전)육군원사정년퇴역(35년 근무, 특전사/군수사)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,650만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,452만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100162131/byeonguk/20260515140032394_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100162131/byeonguk/20260515140032490_5.PDF"
+      ],
+      "addr": "대전광역시 유성구 구즉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100162131/hakruk/20260410140058008_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100162131/gyungruk/20260515140032737_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161987",
+      "name": "이명숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100161987/gicho/thumbnail.100161987.JPG?ver=2039704",
+      "birth": "19671021",
+      "gender": "여",
+      "age": 58,
+      "job": "유성구의원",
+      "edu": [
+        "국립한밭대학교 스포츠건강과학과 4학년 재학중"
+      ],
+      "career": [
+        "(전) 유성구배드민턴협회 회장",
+        "(현) 제9대유성구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 7,607만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,579만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 유성구 송강로42번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161987/hakruk/20260408153552466_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161987/gyungruk/20260514192525236_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100158015",
+      "name": "임대호",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100158015/gicho/thumbnail.100158015.JPG?ver=2010644",
+      "birth": "19700821",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "한밭대학교 영어영문학과3학년 제적(2005.3.2~2018.5.4)"
+      ],
+      "career": [
+        "(현)조국혁신당 대전시당 장애인위원회위원장",
+        "(현)황운하국회의원 특별보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,516만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "197만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158015/byeonguk/20260513153600504_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158015/byeonguk/20260513153600532_4.PDF"
+      ],
+      "addr": "대전광역시 유성구 배울1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158015/hakruk/20260312140543531_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158015/gyungruk/20260513153600740_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154238",
+      "name": "손민기",
+      "party": "자유통일당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100154238/gicho/thumbnail.100154238.JPG?ver=1990698",
+      "birth": "19791222",
+      "gender": "남",
+      "age": 46,
+      "job": "엔제이어스 본부 팀장",
+      "edu": [
+        "충남대학교 평화안보대학원 평화안보학과 제적(2007.3.2.~2011.5.30.),(국가전략전공)"
+      ],
+      "career": [
+        "(전)육군 소령",
+        "(전)대전부사관장교학원 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,543만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "511만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100154238/byeonguk/20260514195956109_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100154238/byeonguk/20260514195956198_5.PDF"
+      ],
+      "addr": "대전광역시 유성구 전민로46번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100154238/hakruk/20260220154216972_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100154238/gyungruk/20260514195956555_9.PDF"
+      ]
+    }
+  ]
+}

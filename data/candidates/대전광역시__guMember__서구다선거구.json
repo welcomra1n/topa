@@ -1,0 +1,243 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158411",
+      "name": "박순호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100158411/gicho/thumbnail.100158411.JPG?ver=2012704",
+      "birth": "19620424",
+      "gender": "남",
+      "age": 64,
+      "job": "장종태국회의원 특별보좌관",
+      "edu": [
+        "행정학사(사회복지학전공)"
+      ],
+      "career": [
+        "(전)도안동 적십자봉사회 회장",
+        "(현)대전 서구갑 도안동 당원협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 2,170만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "348만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158411/junkwa/20260316155104466_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158411/byeonguk/20260514124359144_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158411/byeonguk/20260514124359235_4.PDF"
+      ],
+      "addr": "대전광역시 서구 도안동로31번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158411/hakruk/20260316155143533_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158411/gyungruk/20260514124359455_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162372",
+      "name": "강정수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100162372/gicho/thumbnail.100162372.JPG?ver=2049752",
+      "birth": "19840914",
+      "gender": "남",
+      "age": 41,
+      "job": "서구의회의원",
+      "edu": [
+        "혜천대학(현 대전과학기술대학교) 실내건축디자인과 졸업"
+      ],
+      "career": [
+        "(전)박병석 국회의원 사무실 비서관(5급상당)",
+        "(현)제8대, 9대 대전서구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,736만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "922만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162372/byeonguk/20260514125230186_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162372/byeonguk/20260514125230275_5.PDF"
+      ],
+      "addr": "대전광역시 서구 흑석4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162372/hakruk/20260414165147160_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162372/gyungruk/20260514125230635_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154059",
+      "name": "김세원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100154059/gicho/thumbnail.100154059.JPEG?ver=2048945",
+      "birth": "19850722",
+      "gender": "남",
+      "age": 40,
+      "job": "상원축산 대표",
+      "edu": [
+        "한밭대학교 전기공학과 졸업"
+      ],
+      "career": [
+        "(전)도안동 축협 하나로마트 점장",
+        "(현)국민의힘 중앙청년위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,156만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,062만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100154059/byeonguk/20260514181840088_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100154059/byeonguk/20260514181840178_5.PDF"
+      ],
+      "addr": "대전광역시 서구 구봉산북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100154059/hakruk/20260220155506617_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100154059/gyungruk/20260514181840508_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162120",
+      "name": "정홍근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100162120/gicho/thumbnail.100162120.JPG?ver=2042692",
+      "birth": "19671111",
+      "gender": "남",
+      "age": 58,
+      "job": "서구의회의원",
+      "edu": [
+        "배재대학 독어독문학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 대전시당 주민편의입법추진특별위원회 위원장",
+        "(현)선암초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,290만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,568만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162120/byeonguk/20260514182250878_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162120/byeonguk/20260514182250938_6.PDF"
+      ],
+      "addr": "대전광역시 서구 관저남로25번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162120/hakruk/20260410113121061_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162120/gyungruk/20260514182251277_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100155063",
+      "name": "신상명",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100155063/gicho/thumbnail.100155063.JPG?ver=1992730",
+      "birth": "19880205",
+      "gender": "남",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "중부대학교 경찰행정학과 졸업"
+      ],
+      "career": [
+        "(현)조국혁신당 대전광역시당 청년위원장",
+        "(현)황운하 국회의원 정책특별보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,354만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,031만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100155063/byeonguk/20260514152648246_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100155063/byeonguk/20260514152648276_5.PDF"
+      ],
+      "addr": "대전광역시 서구 가수원중로57번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100155063/hakruk/20260220155602523_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100155063/gyungruk/20260514152648557_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100158041",
+      "name": "조동운",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100158041/gicho/thumbnail.100158041.JPG?ver=2010788",
+      "birth": "19620120",
+      "gender": "남",
+      "age": 64,
+      "job": "서울디지털대학교 객원교수",
+      "edu": [
+        "대전대학교 대학원 졸업(법학박사)"
+      ],
+      "career": [
+        "(현)개혁신당 중앙당 정책위 부의장",
+        "(전)경찰대학 경찰학과 교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,695만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,708만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158041/byeonguk/20260514182708759_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158041/byeonguk/20260514182708848_5.PDF"
+      ],
+      "addr": "대전광역시 서구 대덕대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158041/hakruk/20260312152044343_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158041/gyungruk/20260514182709137_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "달성군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163095",
+      "name": "김소형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2708/Hb100163095/gicho/thumbnail.100163095.JPG?ver=2113724",
+      "birth": "19710718",
+      "gender": "여",
+      "age": 54,
+      "job": "직업재활훈련교사(재활상담사1급)",
+      "edu": [
+        "한국방송통신대학교 교육학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당달성군장애인위원장",
+        "(현) 더불어민주당정책위원회부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,947만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "85만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달성군 현풍읍 테크노북로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100163095/hakruk/20260515111444444_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100163095/gyungruk/20260515111444544_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162843",
+      "name": "하중환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2708/Hb100162843/gicho/thumbnail.100162843.JPG?ver=2073354",
+      "birth": "19651217",
+      "gender": "남",
+      "age": 60,
+      "job": "대구시의회 의원",
+      "edu": [
+        "수원대학교 체육학사(체육학전공)"
+      ],
+      "career": [
+        "(전) 제7대, 제8대 달성군의회 의원",
+        "(현) 대구광역시의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 3,461만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,338만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162843/byeonguk/20260515092201940_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162843/byeonguk/20260515092202041_5.PDF"
+      ],
+      "addr": "대구광역시 달성군 화원읍 비슬로510길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162843/hakruk/20260423163309025_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162843/gyungruk/20260515092202086_6.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "완주군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157704",
+      "name": "권요안",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19700317",
+      "gender": "남",
+      "age": 56,
+      "job": "전북특별자치도의회의원",
+      "edu": [
+        "전북대학교 지방자치학과 석사 수료"
+      ],
+      "career": [
+        "(현)전북특별자치도의회 농업복지환경위원회 부위원장",
+        "(현)완주군 교육거버넌스위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 완주군 용진읍 원구억1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100157704/hakruk/20260310135713921_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100157704/gyungruk/20260514204356803_9.PDF"
+      ]
+    }
+  ]
+}

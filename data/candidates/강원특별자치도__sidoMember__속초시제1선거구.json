@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "속초시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158911",
+      "name": "최종현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100158911/gicho/thumbnail.100158911.JPG?ver=2015384",
+      "birth": "19720729",
+      "gender": "남",
+      "age": 53,
+      "job": "속초시의원",
+      "edu": [
+        "경희사이버대학교 NGO학과 졸업 (정치사회학사)"
+      ],
+      "career": [
+        "(전) 송훈석 국회의원 보좌관",
+        "(전) 속초시의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,150만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,107만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 청대마을길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100158911/hakruk/20260423164441582_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100158911/gyungruk/20260514183653756_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157620",
+      "name": "유정수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100157620/gicho/thumbnail.100157620.JPG?ver=2008087",
+      "birth": "19880216",
+      "gender": "남",
+      "age": 38,
+      "job": "한약사",
+      "edu": [
+        "상지대학교 대학원 졸업(한의학 석사)"
+      ],
+      "career": [
+        "(현) 법무부 법무보호위원 속초지역위원회 사무국장",
+        "(현) 중앙약국 약국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,224만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "929만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 만천4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100157620/hakruk/20260427174851542_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100157620/gyungruk/20260514183751529_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "양산시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156062",
+      "name": "성동은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100156062/gicho/thumbnail.100156062.JPG?ver=1999383",
+      "birth": "19800520",
+      "gender": "남",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "양산대학 생활체육전공 졸업"
+      ],
+      "career": [
+        "(전) 경상남도의회의원",
+        "(전) 김두관국회의원보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,601만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "350만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156062/byeonguk/20260515120024664_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156062/byeonguk/20260515120024733_4.PDF"
+      ],
+      "addr": "경상남도 양산시 평산회야로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156062/hakruk/20260224172406792_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156062/gyungruk/20260515120025042_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161604",
+      "name": "허용복",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100161604/gicho/thumbnail.100161604.JPG?ver=2035638",
+      "birth": "19630202",
+      "gender": "남",
+      "age": 63,
+      "job": "경상남도의회의원",
+      "edu": [
+        "부산대학교 행정대학원 행정학과 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(현) 경상남도의회의원(교육위원)",
+        "(전) 경남·부산행정통합특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "6,106만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "607만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161604/junkwa/20260403145705108_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161604/byeonguk/20260514180409892_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161604/byeonguk/20260514180409937_2.PDF"
+      ],
+      "addr": "경상남도 양산시 덕계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161604/hakruk/20260403145705216_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161604/gyungruk/20260514172529257_12.PDF"
+      ]
+    }
+  ]
+}

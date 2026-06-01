@@ -1,0 +1,317 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "수성구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155124",
+      "name": "배진형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100155124/gicho/thumbnail.100155124.JPG?ver=2056887",
+      "birth": "19710318",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "영남대학교 일반대학원 공법학과 박사학위과장 수료"
+      ],
+      "career": [
+        "(현)대구과학대학교 경찰경호행정학과 겸임조교수",
+        "(전)더불어민주당 대구광역시당 정책실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,932만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "364만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155124/byeonguk/20260515131103362_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155124/byeonguk/20260515131103460_5.PDF"
+      ],
+      "addr": "대구광역시 수성구 달구벌대로637길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155124/hakruk/20260516142015737_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155124/gyungruk/20260515131103715_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157843",
+      "name": "최명숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100157843/gicho/thumbnail.100157843.JPG?ver=2129969",
+      "birth": "19650527",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "수성대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(현) 수성구의회의원",
+        "(전)중앙당 국민통합위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 7,558만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,908만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 수성구 고산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100157843/hakruk/20260516141856685_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100157843/gyungruk/20260515120947735_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159905",
+      "name": "양정미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100159905/gicho/thumbnail.100159905.JPG?ver=2020227",
+      "birth": "19791003",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "대구가톨릭대학교 일반대학원 호텔관광학과 졸업(관광학박사)"
+      ],
+      "career": [
+        "(전) 대구광역시 수성구의회 정책지원관",
+        "(전) 한국관광공사 대구경북지사 전문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1,901만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "952만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100159905/junkwa/20260323135012956_1.PDF"
+      ],
+      "addr": "대구광역시 수성구 달구벌대로649길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100159905/hakruk/20260516142122614_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100159905/gyungruk/20260515143828615_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163529",
+      "name": "황치모",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100163529/gicho/thumbnail.100163529.JPG?ver=2102435",
+      "birth": "19661002",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "상지전문대학(현,가톨릭상지대학교) 행정과 졸업"
+      ],
+      "career": [
+        "(현)수성구의회 운영위원장",
+        "(현)욱수초등학교 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 4,079만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,417만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163529/junkwa/20260506173838700_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163529/byeonguk/20260515120021343_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163529/byeonguk/20260515120021440_6.PDF"
+      ],
+      "addr": "대구광역시 수성구 고산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163529/hakruk/20260516142317504_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163529/gyungruk/20260515120021800_10.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100155680",
+      "name": "오태훈",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100155680/gicho/thumbnail.100155680.JPG?ver=1996987",
+      "birth": "19931110",
+      "gender": "남",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 졸업"
+      ],
+      "career": [
+        "(전) 국회의원 비서관",
+        "(현) 개혁신당 대구시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,037만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "64만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155680/byeonguk/20260515132438304_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155680/byeonguk/20260515132438404_4.PDF"
+      ],
+      "addr": "대구광역시 수성구 노변공원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155680/hakruk/20260223160909963_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155680/gyungruk/20260515132438691_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157716",
+      "name": "김성년",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100157716/gicho/thumbnail.100157716.JPG?ver=2057117",
+      "birth": "19770623",
+      "gender": "남",
+      "age": 48,
+      "job": "정치인",
+      "edu": [
+        "영남대학교 환경보건대학원 환경관리학과 석사과정 수료"
+      ],
+      "career": [
+        "(전) 6,7,8대 수성구의회의원",
+        "(현) 정의당 수성구위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,142만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "127만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100157716/byeonguk/20260515120435165_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100157716/byeonguk/20260515120435269_4.PDF"
+      ],
+      "addr": "대구광역시 수성구 달구벌대로637길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100157716/hakruk/20260310132108373_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100157716/gyungruk/20260515120435582_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100154551",
+      "name": "김태은",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100154551/gicho/thumbnail.100154551.JPG?ver=2057118",
+      "birth": "19540405",
+      "gender": "남",
+      "age": 72,
+      "job": "법무사(법무사김태은사무소대표)",
+      "edu": [
+        "경북대학교 대학원 법학과 졸업(법학박사)"
+      ],
+      "career": [
+        "(현)하나타운 입주자대표회의 회장",
+        "(전)대구지방검찰청 집행과장(검찰부이사관 명퇴,34년 근무)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 3,008만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,458만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100154551/byeonguk/20260515131906856_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100154551/byeonguk/20260515131906912_5.PDF"
+      ],
+      "addr": "대구광역시 수성구 고산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100154551/hakruk/20260220171320341_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100154551/gyungruk/20260516092406531_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100154551/gyungruk/20260516092406634_2.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100154780",
+      "name": "정주봉",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100154780/gicho/thumbnail.100154780.JPG?ver=2129967",
+      "birth": "19560616",
+      "gender": "남",
+      "age": 69,
+      "job": "가나MT대표",
+      "edu": [
+        "영진전문대학 졸업"
+      ],
+      "career": [
+        "(전) 청구(주) 전기감독관",
+        "(현) 가나MT 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 6,186만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,652만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100154780/byeonguk/20260515142913250_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100154780/byeonguk/20260515142913322_4.PDF"
+      ],
+      "addr": "대구광역시 수성구 욱수천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100154780/hakruk/20260220172908327_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100154780/gyungruk/20260515142913599_7.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동래구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160919",
+      "name": "전주혁",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100160919/gicho/thumbnail.100160919.JPG?ver=2028557",
+      "birth": "19940513",
+      "gender": "남",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "경성대학교 법행정정치학부 법학전공 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 부산광역시당 청년위원회 부위원장",
+        "(전) 더불어민주당 전국청년위원회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 3,466만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160919/byeonguk/20260513202423562_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160919/byeonguk/20260513202423611_5.PDF"
+      ],
+      "addr": "부산광역시 동래구 충렬대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160919/hakruk/20260327152228360_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160919/gyungruk/20260513202423887_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161721",
+      "name": "권영원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100161721/gicho/thumbnail.100161721.JPG?ver=2036948",
+      "birth": "19601022",
+      "gender": "여",
+      "age": 65,
+      "job": "동래구의회의원",
+      "edu": [
+        "부산디지털대학교 복지학과 재학중(휴학)"
+      ],
+      "career": [
+        "(전) Kt 부산본부총무부 근무",
+        "(현) 동래구의회원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 5,519만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "843만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100161721/junkwa/20260406145630016_1.PDF"
+      ],
+      "addr": "부산광역시 동래구 충렬대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100161721/hakruk/20260406145630119_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100161721/gyungruk/20260513202239557_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160527",
+      "name": "정명철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100160527/gicho/thumbnail.100160527.JPG?ver=2025379",
+      "birth": "19850216",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현) 행정안전부 지방자치인재개발원 지방의정연수센터 출강 강사",
+        "(전) 동래구의회 정책지원관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,079만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "394만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160527/byeonguk/20260513202941528_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160527/byeonguk/20260513202941627_5.PDF"
+      ],
+      "addr": "부산광역시 동래구 아시아드대로134번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160527/hakruk/20260514134546163_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160527/gyungruk/20260513202941995_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161501",
+      "name": "이환기",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100161501/gicho/thumbnail.100161501.JPG?ver=2034496",
+      "birth": "19691123",
+      "gender": "남",
+      "age": 56,
+      "job": "부라더장식 대표",
+      "edu": [
+        "부산대학교 경제통상대학원 졸업(글로벌정책학 석사)"
+      ],
+      "career": [
+        "(전) 안락2동 청년회장",
+        "(전) 새마을지도자 안락2동협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 5,591만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "255만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100161501/byeonguk/20260513202716008_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100161501/byeonguk/20260513202716109_5.PDF"
+      ],
+      "addr": "부산광역시 동래구 연안로51번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100161501/hakruk/20260402155208094_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100161501/gyungruk/20260513202716508_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155480",
+      "name": "장준혁",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100155480/gicho/thumbnail.100155480.JPG?ver=1995926",
+      "birth": "19890622",
+      "gender": "남",
+      "age": 36,
+      "job": "정당인",
+      "edu": [
+        "영진사이버대학교 산업경영학과 재학"
+      ],
+      "career": [
+        "(현) 자유와혁신 부산시당 동래구당협위원장",
+        "(전) 생각대로 배달대행 부산센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "402만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "527만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100155480/byeonguk/20260514133629970_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100155480/byeonguk/20260514133630075_5.PDF"
+      ],
+      "addr": "부산광역시 동래구 연안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100155480/hakruk/20260514133630449_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100155480/gyungruk/20260514133630549_10.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100161694",
+      "name": "장영진",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100161694/gicho/thumbnail.100161694.JPG?ver=2036801",
+      "birth": "19740117",
+      "gender": "남",
+      "age": 52,
+      "job": "동래구의회 구의원",
+      "edu": [
+        "부산대학교 경제통상대학원 공공정책전공 재학중 (석사과정)"
+      ],
+      "career": [
+        "(현) 혜화여자중학교 운영위원장",
+        "(현) 명장1동 장학회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,208만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "779만원",
+        "체납": "330만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100161694/byeonguk/20260513203104206_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100161694/byeonguk/20260513203104308_9.PDF"
+      ],
+      "addr": "부산광역시 동래구 명안로77번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100161694/hakruk/20260406101551091_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100161694/gyungruk/20260513203104697_13.PDF"
+      ]
+    }
+  ]
+}

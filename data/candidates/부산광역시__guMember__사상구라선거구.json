@@ -1,0 +1,77 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "사상구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160407",
+      "name": "황수진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2616/Hb100160407/gicho/thumbnail.100160407.JPG?ver=2114184",
+      "birth": "19820708",
+      "gender": "여",
+      "age": 43,
+      "job": "사상구의회의원",
+      "edu": [
+        "한국방송통신대학교 생활과학부(식품영양학전공) 졸업"
+      ],
+      "career": [
+        "(현)사상구의회 예산결산특별위원장",
+        "(현)더불어민주당 부산시당 여성위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "786만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 사상구 엄궁북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100160407/hakruk/20260324163039237_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100160407/gyungruk/20260515141315778_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100160407/gyungruk/20260515141315889_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161106",
+      "name": "김진순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2616/Hb100161106/gicho/thumbnail.100161106.JPG?ver=2029973",
+      "birth": "19800728",
+      "gender": "여",
+      "age": 45,
+      "job": "주부",
+      "edu": [
+        "한국방송통신대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(전) 사상구새마을회 새마을문고 부회장",
+        "(현) 민주평화통일자문회의 사상구협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,366만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "615만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 사상구 대동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100161106/hakruk/20260330160207338_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100161106/gyungruk/20260515140452076_9.PDF"
+      ]
+    }
+  ]
+}

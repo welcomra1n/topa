@@ -1,0 +1,111 @@
+{
+  "electionType": "시·도의원",
+  "district": "횡성군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157219",
+      "name": "남홍순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100157219/gicho/thumbnail.100157219.JPG?ver=2005606",
+      "birth": "19591014",
+      "gender": "남",
+      "age": 66,
+      "job": "농업인",
+      "edu": [
+        "강원관광대학 관광품질경영과 졸업"
+      ],
+      "career": [
+        "(전)안흥농업협동조합장(12대,13대,15대)",
+        "(현)안흥면지역발전협의회이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "15억 3,662만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,935만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 안흥면 서동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100157219/hakruk/20260305164717015_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100157219/gyungruk/20260514210707249_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160790",
+      "name": "김영숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100160790/gicho/thumbnail.100160790.JPG?ver=2027504",
+      "birth": "19590916",
+      "gender": "여",
+      "age": 66,
+      "job": "횡성군의회의원",
+      "edu": [
+        "송호대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(현)횡성군의회 의원",
+        "(전)횡성군의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 9,514만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,859만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 청일면 청일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100160790/hakruk/20260326164924527_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100160790/gyungruk/20260514205932827_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159386",
+      "name": "최규만",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100159386/gicho/thumbnail.100159386.JPG?ver=2016702",
+      "birth": "19660529",
+      "gender": "남",
+      "age": 60,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "강원대학교 환경학과 졸업"
+      ],
+      "career": [
+        "(전)횡성군의회의원(제6, 8대)",
+        "(현)강원특별자치도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,365만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,151만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 우천면 우항3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100159386/hakruk/20260406173340217_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100159386/gyungruk/20260514211638224_13.PDF"
+      ]
+    }
+  ]
+}

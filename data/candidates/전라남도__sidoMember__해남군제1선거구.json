@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "해남군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156883",
+      "name": "김성일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100156883/gicho/thumbnail.100156883.JPG?ver=2003709",
+      "birth": "19660114",
+      "gender": "남",
+      "age": 60,
+      "job": "전라남도의회의원",
+      "edu": [
+        "순천대학교 농업경제학과 졸업"
+      ],
+      "career": [
+        "(현)제12대 전라남도의회의원",
+        "(현)더불어민주당 전남도당 농어민위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,972만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "749만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100156883/byeonguk/20260514140937414_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100156883/byeonguk/20260514140937454_8.PDF"
+      ],
+      "addr": "전라남도 해남군 황산면 고천암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100156883/hakruk/20260303155351742_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100156883/gyungruk/20260514140937856_12.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100162245",
+      "name": "민홍일",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100162245/gicho/thumbnail.100162245.JPG?ver=2045442",
+      "birth": "19690621",
+      "gender": "남",
+      "age": 56,
+      "job": "해남군의회 의원",
+      "edu": [
+        "동신대학교 건축학과 4학년 재학중"
+      ],
+      "career": [
+        "(현)해남군의회 의원",
+        "(전) 한국자유총연맹 해남군지회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 5,554만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "184만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100162245/byeonguk/20260514141326385_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100162245/byeonguk/20260514141326475_5.PDF"
+      ],
+      "addr": "전라남도 해남군 마산면 마산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100162245/hakruk/20260413133320747_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100162245/gyungruk/20260514141326686_8.PDF"
+      ]
+    }
+  ]
+}

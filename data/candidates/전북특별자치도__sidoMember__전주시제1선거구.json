@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "전주시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163520",
+      "name": "이병도",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19660325",
+      "gender": "남",
+      "age": 60,
+      "job": "전북특별자치도의회의원",
+      "edu": [
+        "전북대학교 행정대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(현)전북특별자치도의회의원",
+        "(전)제9대, 10대 전주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 석소로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100163520/hakruk/20260506160939524_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100163520/gyungruk/20260511194135163_9.PDF"
+      ]
+    }
+  ]
+}

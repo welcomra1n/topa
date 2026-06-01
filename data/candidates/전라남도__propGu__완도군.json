@@ -1,0 +1,75 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "완도군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165716",
+      "name": "김매숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100165716/gicho/thumbnail.100165716.JPG?ver=2127549",
+      "birth": "19710610",
+      "gender": "여",
+      "age": 54,
+      "job": "축산업",
+      "edu": [
+        "동아보건대학교 복수자율전공학부 사회복지전공 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 해남완도진도 지역위원회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "335만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 완도군 고금면 고금로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100165716/hakruk/20260515175614641_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100165716/gyungruk/20260515175614680_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165729",
+      "name": "손정희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100165729/gicho/thumbnail.100165729.JPG?ver=2127560",
+      "birth": "19640928",
+      "gender": "여",
+      "age": 61,
+      "job": "농업인",
+      "edu": [
+        "목포과학대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(전) 완도군 여성단체 협회장",
+        "(전) 민주당 전남도당 여성위 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,871만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "675만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 완도군 군외면 청해진로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100165729/hakruk/20260515175617842_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100165729/gyungruk/20260515175632136_1.PDF"
+      ]
+    }
+  ]
+}

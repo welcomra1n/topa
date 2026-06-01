@@ -1,0 +1,153 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "경산시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157766",
+      "name": "박미향",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100157766/gicho/thumbnail.100157766.JPG?ver=2111089",
+      "birth": "19640404",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "대구대학교 인문대학 중어중문학과-심화전공 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(현)더불어민주당 경북도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "620만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 경산시 삼성현로31길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100157766/hakruk/20260311113540109_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100157766/gyungruk/20260513220529174_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160767",
+      "name": "손말남",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100160767/gicho/thumbnail.100160767.JPG?ver=2027374",
+      "birth": "19570706",
+      "gender": "여",
+      "age": 68,
+      "job": "경산시의회의원",
+      "edu": [
+        "대구미래대학 졸업(사회복지전문학사)"
+      ],
+      "career": [
+        "(현)국민의힘 경북 경산시 당협 여성위원장",
+        "(현)한빛 경우회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "2억 9,784만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,715만원",
+        "체납": "1,637만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100160767/junkwa/20260504161028828_1.PDF"
+      ],
+      "addr": "경상북도 경산시 경청로221길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100160767/hakruk/20260326170638370_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100160767/gyungruk/20260515092101665_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163219",
+      "name": "최경목",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100163219/gicho/thumbnail.100163219.JPG?ver=2098591",
+      "birth": "19710307",
+      "gender": "남",
+      "age": 55,
+      "job": "(주)수성정비 대표",
+      "edu": [
+        "경북실업전문대학 자동차과 졸업"
+      ],
+      "career": [
+        "(현)문명중고등학교 총동창회 사무국장",
+        "(전)수성소방서 소방클린위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 804만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,995만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163219/byeonguk/20260513221526684_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163219/byeonguk/20260513221526776_5.PDF"
+      ],
+      "addr": "경상북도 경산시 경안로56길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163219/hakruk/20260430113710284_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163219/gyungruk/20260513221527222_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162169",
+      "name": "김화선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100162169/gicho/thumbnail.100162169.JPG?ver=2043076",
+      "birth": "19610224",
+      "gender": "여",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "대구한의대학교 한방생약자원학과 졸업"
+      ],
+      "career": [
+        "(전)경산초등학교 총동창회 회장",
+        "(전)바르게살기운동 경산시협의회 여성회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 5,101만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 4,941만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 경산시 성암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100162169/hakruk/20260410160605524_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100162169/gyungruk/20260513220702214_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "유성구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158009",
+      "name": "김은진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100158009/gicho/thumbnail.100158009.JPG?ver=2010661",
+      "birth": "19760610",
+      "gender": "여",
+      "age": 49,
+      "job": "마을활동가",
+      "edu": [
+        "한국방송통신대학교 문화교양학과 졸업"
+      ],
+      "career": [
+        "(현)유성구을지역위원회 여성위원장",
+        "(현)신성동마을공동체 마실 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 5,700만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "975만원",
+        "체납": "27만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158009/junkwa/20260312153328945_1.PDF"
+      ],
+      "addr": "대전광역시 유성구 가정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158009/hakruk/20260312153329077_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158009/gyungruk/20260514172027129_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156072",
+      "name": "황우일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100156072/gicho/thumbnail.100156072.JPG?ver=1999347",
+      "birth": "19690620",
+      "gender": "남",
+      "age": 56,
+      "job": "농업",
+      "edu": [
+        "국제사이버대학교 부동산학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당정책위원회 부의장",
+        "(전) 유성구 주민자치회 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 9,085만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "236만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100156072/junkwa/20260224174019146_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100156072/byeonguk/20260513190602215_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100156072/byeonguk/20260513190602321_6.PDF"
+      ],
+      "addr": "대전광역시 유성구 반석서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100156072/hakruk/20260224174055440_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100156072/gyungruk/20260513190602687_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157000",
+      "name": "양명환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100157000/gicho/thumbnail.100157000.JPG?ver=2119163",
+      "birth": "19720110",
+      "gender": "남",
+      "age": 54,
+      "job": "약사",
+      "edu": [
+        "충남대학교 행정대학원 행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)제9대 유성구의회의원(예산결산위원장)",
+        "(전)대전광역시 마약퇴치운동본부 사무국장 및 총무이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "37억 8,444만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 5,021만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100157000/byeonguk/20260513194325183_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100157000/byeonguk/20260513194325277_7.PDF"
+      ],
+      "addr": "대전광역시 유성구 엑스포로123번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100157000/hakruk/20260304110434002_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100157000/gyungruk/20260513194325608_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100161617",
+      "name": "김성환",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100161617/gicho/thumbnail.100161617.JPG?ver=2035684",
+      "birth": "19660325",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 대학원 무역학과 수료(박사과정)"
+      ],
+      "career": [
+        "(현)황운하 국회의원 특별보좌관",
+        "(전)노은3동 주민자치회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 7,230만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 6,494만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161617/byeonguk/20260513163604394_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161617/byeonguk/20260513163604485_5.PDF"
+      ],
+      "addr": "대전광역시 유성구 지족로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161617/hakruk/20260403152959583_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161617/gyungruk/20260513163604830_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154960",
+      "name": "신민기",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100154960/gicho/thumbnail.100154960.JPG?ver=1992453",
+      "birth": "19970116",
+      "gender": "남",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "한국과학기술원(KAIST) 전산학부 졸업 (공학석사)"
+      ],
+      "career": [
+        "(전) 2024년 카이스트 졸업식 입틀막 당사자",
+        "(현) 정의당 유성구위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "500만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "45만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100154960/byeonguk/20260514195707052_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100154960/byeonguk/20260514195707088_4.PDF"
+      ],
+      "addr": "대전광역시 유성구 신성로72번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100154960/hakruk/20260220154039788_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100154960/gyungruk/20260514195707346_7.PDF"
+      ]
+    }
+  ]
+}

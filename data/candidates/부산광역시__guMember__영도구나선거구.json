@@ -1,0 +1,281 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영도구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155432",
+      "name": "신성환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2604/Hb100155432/gicho/thumbnail.100155432.JPG?ver=1996869",
+      "birth": "19730403",
+      "gender": "남",
+      "age": 53,
+      "job": "자영업",
+      "edu": [
+        "국립한국해양대학교 대학원 경제산업학과 박사과정 재학중(경제학전공)"
+      ],
+      "career": [
+        "(전)부산광역시 영도구 제8대 구의원",
+        "(현)더불어민주당 부산시당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 8,139만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,271만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155432/junkwa/20260223151857085_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155432/byeonguk/20260512113237804_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155432/byeonguk/20260512113237894_5.PDF"
+      ],
+      "addr": "부산광역시 영도구 대교로14번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155432/hakruk/20260223151857200_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155432/gyungruk/20260512115649399_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155286",
+      "name": "박승중",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2604/Hb100155286/gicho/thumbnail.100155286.JPG?ver=2002159",
+      "birth": "19610801",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "동아대학교 경영대학원 경영학과 경영학석사(마아케팅전공)"
+      ],
+      "career": [
+        "(전)더불어민주당 중구영도구지역위원회 사무국장",
+        "(전)국민건강보험공단 하동, 남해지사근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,846만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "183만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155286/byeonguk/20260514184555788_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155286/byeonguk/20260514184555891_4.PDF"
+      ],
+      "addr": "부산광역시 영도구 태종로422번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155286/hakruk/20260227133133267_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155286/gyungruk/20260514184556142_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161181",
+      "name": "김승찬",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2604/Hb100161181/gicho/thumbnail.100161181.JPG?ver=2030652",
+      "birth": "19870109",
+      "gender": "남",
+      "age": 39,
+      "job": "자영업",
+      "edu": [
+        "동의대학교 전기공학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 영도구 당원협의회 청년위원장",
+        "(현)국민의힘 부산시당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "266만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100161181/junkwa/20260331112751312_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100161181/byeonguk/20260514163859497_17.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100161181/byeonguk/20260514163859577_18.PDF"
+      ],
+      "addr": "부산광역시 영도구 태종로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100161181/hakruk/20260331112751416_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100161181/gyungruk/20260514163859808_21.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159275",
+      "name": "서정희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2604/Hb100159275/gicho/thumbnail.100159275.JPG?ver=2016406",
+      "birth": "19660129",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "부경대학교 경영대학원(경제학석사)"
+      ],
+      "career": [
+        "(전)영도구청 행정관리국장",
+        "(전)동삼1동장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 508만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,502만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100159275/byeonguk/20260514162043345_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100159275/byeonguk/20260514162043393_5.PDF"
+      ],
+      "addr": "부산광역시 영도구 태종로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100159275/hakruk/20260320164529638_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100159275/gyungruk/20260514162043772_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155259",
+      "name": "장귀선",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2604/Hb100155259/gicho/thumbnail.100155259.JPG?ver=1993763",
+      "birth": "19670920",
+      "gender": "여",
+      "age": 58,
+      "job": "요양보호사",
+      "edu": [
+        "부산대학교 인문대학 중어중문학과 졸업"
+      ],
+      "career": [
+        "(전)부산광역시 시정자문위원회 위원",
+        "(현)진보당 중구영도구위원회 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,310만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "12만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 영도구 와치로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155259/hakruk/20260220192039759_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100155259/gyungruk/20260513210754903_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100157097",
+      "name": "문상웅",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2604/Hb100157097/gicho/thumbnail.100157097.JPG?ver=2103869",
+      "birth": "19810303",
+      "gender": "남",
+      "age": 45,
+      "job": "땅스부대찌개동삼점 대표",
+      "edu": [
+        "동아대학교 법무대학원(법학석사)"
+      ],
+      "career": [
+        "(전)동아대학교 법무대학원 원우회장",
+        "(전)대우전자 과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,247만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "562만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100157097/byeonguk/20260515131534326_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100157097/byeonguk/20260515131534412_4.PDF"
+      ],
+      "addr": "부산광역시 영도구 남항새싹길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100157097/hakruk/20260304165439700_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100157097/gyungruk/20260515131534632_7.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100162331",
+      "name": "최찬훈",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2604/Hb100162331/gicho/thumbnail.100162331.JPEG?ver=2048787",
+      "birth": "19620706",
+      "gender": "남",
+      "age": 63,
+      "job": "영도구의회 의장",
+      "edu": [
+        "동아대학교 법무대학원 법학석사(부동산법학)"
+      ],
+      "career": [
+        "(전)8대영도구의회의원",
+        "(현)영도구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 5,642만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,409만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100162331/byeonguk/20260512163833953_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100162331/byeonguk/20260512163834057_6.PDF"
+      ],
+      "addr": "부산광역시 영도구 태종로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100162331/hakruk/20260414132851996_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100162331/gyungruk/20260512163834373_10.PDF"
+      ]
+    }
+  ]
+}

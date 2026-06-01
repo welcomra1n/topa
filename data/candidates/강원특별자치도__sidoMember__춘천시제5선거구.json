@@ -1,0 +1,111 @@
+{
+  "electionType": "시·도의원",
+  "district": "춘천시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153930",
+      "name": "정재웅",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100153930/gicho/thumbnail.100153930.JPG?ver=1990791",
+      "birth": "19610722",
+      "gender": "남",
+      "age": 64,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "강원대학교 경제학과 졸업"
+      ],
+      "career": [
+        "(현)강원특별자치도의회의원(3선)",
+        "(현)더불어민주당강원도당 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "3억 7,571만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "562만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 안마산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100153930/hakruk/20260220154105985_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100153930/gyungruk/20260513171602844_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100153879",
+      "name": "임미선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100153879/gicho/thumbnail.100153879.JPG?ver=2007751",
+      "birth": "19780521",
+      "gender": "여",
+      "age": 48,
+      "job": "변호사",
+      "edu": [
+        "강원대학교 법과대학 법학부 졸업"
+      ],
+      "career": [
+        "(현) 강원특별자치도의회의원",
+        "(현) 임미선법률사무소 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "28억 8,410만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,062만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 퇴계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100153879/hakruk/20260220104155599_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100153879/gyungruk/20260513171706801_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155901",
+      "name": "유정선",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100155901/gicho/thumbnail.100155901.JPG?ver=1998594",
+      "birth": "19660429",
+      "gender": "여",
+      "age": 60,
+      "job": "정치인",
+      "edu": [
+        "강원대학교 일반대학원 신문방송학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)퇴계동 자원봉사단 단장",
+        "(전)강원도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 135만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "206만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 안마산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100155901/hakruk/20260504151954688_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100155901/gyungruk/20260513171824579_7.PDF"
+      ]
+    }
+  ]
+}

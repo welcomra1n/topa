@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "양산시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156485",
+      "name": "성낙평",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100156485/gicho/thumbnail.100156485.JPG?ver=2001510",
+      "birth": "19660120",
+      "gender": "남",
+      "age": 60,
+      "job": "현대 행정사사무소 대표",
+      "edu": [
+        "영산대학교 태권도전공 졸업(체육학사)"
+      ],
+      "career": [
+        "(현) 현대 행정사사무소 대표",
+        "(전) 서창동 13통 푸르지오마을 통장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 4,078만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "620만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156485/byeonguk/20260514175913939_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156485/byeonguk/20260514175914063_5.PDF"
+      ],
+      "addr": "경상남도 양산시 삼호로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156485/hakruk/20260226171512760_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156485/gyungruk/20260514175914469_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162421",
+      "name": "박인",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100162421/gicho/thumbnail.100162421.JPEG?ver=2052237",
+      "birth": "19600925",
+      "gender": "남",
+      "age": 65,
+      "job": "경상남도의회의원",
+      "edu": [
+        "연세대학교 행정대학원 지방자치 · 도시행정전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현) 경상남도의회 부의장(도의원)",
+        "(전) 국회의장 정책 비서관(3급 상당)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 663만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,553만원",
+        "체납": "없음",
+        "입후보": "11회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162421/byeonguk/20260514175216728_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162421/byeonguk/20260514175216838_5.PDF"
+      ],
+      "addr": "경상남도 양산시 대운로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162421/hakruk/20260415162101807_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162421/gyungruk/20260514175217196_10.PDF"
+      ]
+    }
+  ]
+}

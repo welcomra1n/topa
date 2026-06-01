@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "서천군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164376",
+      "name": "최애순",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19590202",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "충북대학교 대학원 지역건설공학과 졸업(공학박사)"
+      ],
+      "career": [
+        "(현)서천군발전협의회 부회장",
+        "(전)충북대학교 지역개발공학 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서천군 마서면 합전길68번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100164376/hakruk/20260516141711615_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100164376/gyungruk/20260516141711720_14.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164322",
+      "name": "이혜주",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19720603",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "군장대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)서천군 여성단체협의회 운영실장",
+        "(현)국민의힘 충남도당 여성정책위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서천군 서천읍 사곡로28번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100164322/hakruk/20260516145031249_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100164322/gyungruk/20260516145031340_8.PDF"
+      ]
+    }
+  ]
+}

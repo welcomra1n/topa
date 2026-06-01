@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "의성군제1선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100158156",
+      "name": "박지혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100158156/gicho/thumbnail.100158156.JPG?ver=2011442",
+      "birth": "19741210",
+      "gender": "남",
+      "age": 51,
+      "job": "사회복지법인 영해복지재단 대표이사",
+      "edu": [
+        "대구가톨릭대학교 사회복지대학원 석사과정 졸업"
+      ],
+      "career": [
+        "(전)민주평화통일자문회의 의성군협의회장",
+        "(현)경상북도컬링협회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 3,753만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,475만원",
+        "체납": "530만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100158156/junkwa/20260313170047051_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100158156/byeonguk/20260515090557664_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100158156/byeonguk/20260515090557763_5.PDF"
+      ],
+      "addr": "경상북도 의성군 의성읍 북원3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100158156/hakruk/20260313170047244_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100158156/gyungruk/20260515090558082_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158857",
+      "name": "최태림",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100158857/gicho/thumbnail.100158857.JPG?ver=2015057",
+      "birth": "19560816",
+      "gender": "남",
+      "age": 69,
+      "job": "경상북도의회의원",
+      "edu": [
+        "경북대학교 농업생명융합대학원 졸업 (농학석사)"
+      ],
+      "career": [
+        "(전) 경상북도의회 행정보건복지위원회 위원장",
+        "(현) 경상북도의회 기획경제위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "7억 3,533만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,935만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100158857/junkwa/20260416174457597_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100158857/byeonguk/20260515090918204_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100158857/byeonguk/20260515090918302_7.PDF"
+      ],
+      "addr": "경상북도 의성군 춘산면 금오길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100158857/hakruk/20260416174457700_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100158857/gyungruk/20260515090918673_11.PDF"
+      ]
+    }
+  ]
+}

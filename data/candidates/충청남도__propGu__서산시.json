@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "서산시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164983",
+      "name": "김애란",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19690720",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "서울기독대학교 치유상담대학원 치유상담학과 졸업(문학석사)"
+      ],
+      "career": [
+        "(현)사단법인 기본사회 서산본부 상임대표",
+        "(현)충남 촛불행동 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 해미면 대곡2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100164983/hakruk/20260514164735709_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100164983/gyungruk/20260514164735807_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164988",
+      "name": "송영미",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19730113",
+      "gender": "여",
+      "age": 53,
+      "job": "회사원",
+      "edu": [
+        "신성대학교 물리치료학과 졸업(보건학사)"
+      ],
+      "career": [
+        "(현)더불어민주당 충남도당 직능위원회 부위원장",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 석림1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100164988/hakruk/20260514164955647_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100164988/gyungruk/20260514164955737_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164970",
+      "name": "이만",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19730105",
+      "gender": "여",
+      "age": 53,
+      "job": "자영업",
+      "edu": [
+        "한서대학교사회복지학과졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 충청남도당 여성위원회 서산태안지회장",
+        "(현) 국민의힘 충청남도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 호수공원11로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100164970/hakruk/20260514163406110_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100164970/gyungruk/20260514163438612_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164976",
+      "name": "한정인",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19980329",
+      "gender": "남",
+      "age": 28,
+      "job": "자영업",
+      "edu": [
+        "서산중앙고등학교졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 SNS 서포터즈",
+        "(현) 서산시 청년정책네트워크회원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 석림4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100164976/hakruk/20260514163620378_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100164976/gyungruk/20260514163620477_9.PDF"
+      ]
+    }
+  ]
+}

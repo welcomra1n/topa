@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "완주군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159988",
+      "name": "김규성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5310/Hb100159988/gicho/thumbnail.100159988.JPG?ver=2118585",
+      "birth": "19711212",
+      "gender": "남",
+      "age": 54,
+      "job": "완주군의회의원",
+      "edu": [
+        "우석대학교과학기술대학조경학과 재학"
+      ],
+      "career": [
+        "(현)완주군의회 산업건설위원장",
+        "(현)더불어민주당전북도당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,644만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100159988/byeonguk/20260514212400572_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100159988/byeonguk/20260514212400652_6.PDF"
+      ],
+      "addr": "전북특별자치도 완주군 화산면 춘산예곡길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100159988/hakruk/20260430195306492_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100159988/gyungruk/20260514212400965_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159833",
+      "name": "김상식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5310/Hb100159833/gicho/thumbnail.100159833.JPG?ver=2018629",
+      "birth": "19590811",
+      "gender": "남",
+      "age": 66,
+      "job": "무직",
+      "edu": [
+        "전북대학교 대학원 생태조경디자인학과 졸업 (이학박사)"
+      ],
+      "career": [
+        "(전)제5,6대 완주군의회의원",
+        "(전)전북대학교 생태조경디자인학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,180만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "76만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100159833/byeonguk/20260514212630614_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100159833/byeonguk/20260514212630723_4.PDF"
+      ],
+      "addr": "전북특별자치도 완주군 고산면 읍내6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100159833/hakruk/20260430195357872_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100159833/gyungruk/20260514212631150_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163619",
+      "name": "임귀현",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5310/Hb100163619/gicho/thumbnail.100163619.JPG?ver=2103649",
+      "birth": "19600510",
+      "gender": "남",
+      "age": 66,
+      "job": "농업인",
+      "edu": [
+        "호원대학교 건축학과 졸업"
+      ],
+      "career": [
+        "(전)완주군의회 제7대, 제8대 의원",
+        "(전)완주지킴이운동본부 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2,051만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,634만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100163619/junkwa/20260507172600453_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100163619/byeonguk/20260514213125181_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100163619/byeonguk/20260514213125282_4.PDF"
+      ],
+      "addr": "전북특별자치도 완주군 비봉면 율백로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100163619/hakruk/20260507172600514_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100163619/gyungruk/20260514213125582_7.PDF"
+      ]
+    }
+  ]
+}

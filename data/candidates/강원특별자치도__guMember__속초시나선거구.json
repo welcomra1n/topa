@@ -1,0 +1,216 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "속초시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154290",
+      "name": "최재문",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100154290/gicho/thumbnail.100154290.JPG?ver=1992661",
+      "birth": "19791220",
+      "gender": "남",
+      "age": 46,
+      "job": "자영업",
+      "edu": [
+        "관동대학교 정보기술공학부(전자정보공학 전공) 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 속초인제고성양양지역위원회 속초교동협의회장",
+        "(전) 더불어민주당 속초인제고성양양지역위원회 사무국장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "292만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 온정로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100154290/hakruk/20260506190554107_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100154290/gyungruk/20260514185013928_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155492",
+      "name": "김용태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100155492/gicho/thumbnail.100155492.JPG?ver=1995994",
+      "birth": "19690905",
+      "gender": "남",
+      "age": 56,
+      "job": "자영업",
+      "edu": [
+        "강원도립대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(현) 미소유리 대표",
+        "(전) 속초시자율방범 연합대장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 1,938만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "365만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 미시령로3337번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100155492/hakruk/20260506190434292_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100155492/gyungruk/20260514184806356_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154292",
+      "name": "유인숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100154292/gicho/thumbnail.100154292.JPG?ver=1991086",
+      "birth": "19640820",
+      "gender": "여",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "부천공업전문대학 유아교육과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 속초시여성위원장",
+        "(전)속초시 학부모연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,601만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,427만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 미시령로3359번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100154292/hakruk/20260511091801900_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100154292/gyungruk/20260514185240386_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156625",
+      "name": "정인교",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100156625/gicho/thumbnail.100156625.JPG?ver=2002422",
+      "birth": "19821211",
+      "gender": "남",
+      "age": 43,
+      "job": "속초시의회의원",
+      "edu": [
+        "한국산업기술대학교(현, 한국공학대학교) 기계설계공학과 졸업"
+      ],
+      "career": [
+        "(현)속초시의회 의원",
+        "(현)민족통일강원특별자치도협의회 부회장(청년위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,395만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "338만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 청대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100156625/hakruk/20260507180541762_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100156625/gyungruk/20260514190256493_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160940",
+      "name": "방원욱",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100160940/gicho/thumbnail.100160940.JPG?ver=2029194",
+      "birth": "19610622",
+      "gender": "남",
+      "age": 64,
+      "job": "속초시의회의원(현 의장)",
+      "edu": [
+        "경일대학교 공업화학과 졸업"
+      ],
+      "career": [
+        "(현) 9대 속초시의회의원(의장)",
+        "(전) 수도권매립지관리공사 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,588만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "371만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100160940/hakruk/20260507152715250_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100160940/gyungruk/20260514191254583_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100154289",
+      "name": "진장수",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100154289/gicho/thumbnail.100154289.JPG?ver=1991540",
+      "birth": "19650508",
+      "gender": "남",
+      "age": 61,
+      "job": "속초시복싱연맹체육관장",
+      "edu": [
+        "용인대학교 교육대학원 석사"
+      ],
+      "career": [
+        "(전) 속초시체육회 사무국장",
+        "(전) 현북중, 양양중, 설악여중체육교사(기간제)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "18억 9,017만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,652만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 청학로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100154289/hakruk/20260508153938967_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100154289/gyungruk/20260514185602807_9.PDF"
+      ]
+    }
+  ]
+}

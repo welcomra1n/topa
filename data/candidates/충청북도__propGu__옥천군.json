@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "옥천군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164807",
+      "name": "박영미",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19661120",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "충북도립대학교 환경보건학과 졸업 "
+      ],
+      "career": [
+        "(전) 옥천고등학교 학부모회장",
+        "(현) 더불어민주당 충청북도당 동남부4군지역위원회 옥천군 여성위원장 "
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 옥천군 옥천읍 문장로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4309/Hb100164807/hakruk/20260516181506374_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4309/Hb100164807/gyungruk/20260516181506465_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164952",
+      "name": "김경숙",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19720325",
+      "gender": "여",
+      "age": 54,
+      "job": "옥천군의회의원 ",
+      "edu": [
+        "혜전전문대학(현 혜전전문대학교) 의상디자인과 졸업 "
+      ],
+      "career": [
+        "(현) 옥천군의회의원",
+        "(전) 태봉건설주식회사 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 옥천군 옥천읍 매동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4309/Hb100164952/hakruk/20260516182057845_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4309/Hb100164952/gyungruk/20260516182057933_12.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "춘천시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157105",
+      "name": "이승진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100157105/gicho/thumbnail.100157105.JPG?ver=2004793",
+      "birth": "19730113",
+      "gender": "여",
+      "age": 53,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "고려대학교 미디어대학원 광고PR전공 졸업(미디어학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 춘천철원화천양구갑 지역위원회 대변인",
+        "(전)SBS 기상캐스터"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "12억 5,067만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "790만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 지석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100157105/hakruk/20260304162911992_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100157105/gyungruk/20260514153214897_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156997",
+      "name": "이무철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100156997/gicho/thumbnail.100156997.JPG?ver=2004342",
+      "birth": "19640912",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 토목공학과 졸업"
+      ],
+      "career": [
+        "(전)춘천시청 총무과장",
+        "(현)강원특별자치도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 1,678만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,267만원",
+        "체납": "14만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 퇴계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100156997/hakruk/20260304110945369_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100156997/gyungruk/20260513171449006_8.PDF"
+      ]
+    }
+  ]
+}

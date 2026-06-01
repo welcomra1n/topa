@@ -1,0 +1,200 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김제시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154854",
+      "name": "최보선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100154854/gicho/thumbnail.100154854.JPG?ver=1993507",
+      "birth": "19650723",
+      "gender": "남",
+      "age": 60,
+      "job": "무직",
+      "edu": [
+        "전북대학교 사회학과 졸업"
+      ],
+      "career": [
+        "(전)김제시청 경제복지국장",
+        "(현)더불어민주당 군산시김제시부안군을 산업정책특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 6,328만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,094만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100154854/byeonguk/20260515131116064_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100154854/byeonguk/20260515131116173_5.PDF"
+      ],
+      "addr": "전북특별자치도 김제시 진봉면 갈전길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100154854/hakruk/20260220193513836_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100154854/gyungruk/20260515131116574_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156260",
+      "name": "오승경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100156260/gicho/thumbnail.100156260.JPG?ver=2000322",
+      "birth": "19691216",
+      "gender": "남",
+      "age": 56,
+      "job": "김제시의회의원",
+      "edu": [
+        "경희대학교 경영학사"
+      ],
+      "career": [
+        "(현)김제시의회 의원",
+        "(현)김제시의회 새만금 특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,123만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "147만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100156260/byeonguk/20260515115031496_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100156260/byeonguk/20260515115031606_6.PDF"
+      ],
+      "addr": "전북특별자치도 김제시 성덕면 남포5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100156260/hakruk/20260225172626502_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100156260/gyungruk/20260515115031928_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160387",
+      "name": "김영자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100160387/gicho/thumbnail.100160387.JPG?ver=2023245",
+      "birth": "19630602",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 행정대학원 행정학석사 졸업"
+      ],
+      "career": [
+        "(전)7대, 8대 김제시의회의원",
+        "(전)8대 김제시의회 전반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,162만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "761만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 김제시 동서1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100160387/hakruk/20260430194115899_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100160387/gyungruk/20260515112349848_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100163659",
+      "name": "박성운",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100163659/gicho/thumbnail.100163659.JPG?ver=2104302",
+      "birth": "19671226",
+      "gender": "남",
+      "age": 58,
+      "job": "소상공인",
+      "edu": [
+        "한국방송통신대 농학과(3학년 재학중)"
+      ],
+      "career": [
+        "(현)김제신용협동조합이사",
+        "(현)성운상사 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "419만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100163659/junkwa/20260508144017462_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100163659/byeonguk/20260515113838576_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100163659/byeonguk/20260515113838656_6.PDF"
+      ],
+      "addr": "전북특별자치도 김제시 진봉면 해망2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100163659/hakruk/20260508144017507_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100163659/gyungruk/20260515113839017_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165246",
+      "name": "조성원",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100165246/gicho/thumbnail.100165246.JPG?ver=2119548",
+      "birth": "19650918",
+      "gender": "남",
+      "age": 60,
+      "job": "농업",
+      "edu": [
+        "한국체육대학교 교육대학원 특수체육교육학과 졸업"
+      ],
+      "career": [
+        "(전)전북특별자치도교육청교사 31년",
+        "(현)20대 죽산초·남초 총동문회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,674만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,025만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100165246/byeonguk/20260515132010694_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100165246/byeonguk/20260515132010773_4.PDF"
+      ],
+      "addr": "전북특별자치도 김제시 죽산면 화초2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100165246/hakruk/20260515132011344_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100165246/gyungruk/20260515132011563_12.PDF"
+      ]
+    }
+  ]
+}

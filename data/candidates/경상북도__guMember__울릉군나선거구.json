@@ -1,0 +1,168 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "울릉군나선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100162683",
+      "name": "이상식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4703/Hb100162683/gicho/thumbnail.100162683.JPG?ver=2065499",
+      "birth": "19640602",
+      "gender": "남",
+      "age": 62,
+      "job": "울릉군의회의원",
+      "edu": [
+        "울릉북중학교(현 울릉중학교) 졸업"
+      ],
+      "career": [
+        "(전) 울릉군 서면 남양1리장",
+        "(현) 울릉군의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "35만원",
+        "체납": "101만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162683/junkwa/20260421133631377_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162683/byeonguk/20260514225926037_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162683/byeonguk/20260514225926147_5.PDF"
+      ],
+      "addr": "경상북도 울릉군 서면 남양4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162683/hakruk/20260421133631453_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162683/gyungruk/20260514225926586_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162596",
+      "name": "최병호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4703/Hb100162596/gicho/thumbnail.100162596.JPG?ver=2061246",
+      "birth": "19570208",
+      "gender": "남",
+      "age": 69,
+      "job": "울릉군의회의원",
+      "edu": [
+        "울릉종합고등학교(현 울릉고등학교) 졸업"
+      ],
+      "career": [
+        "(전) 울릉군의회의장",
+        "(현) 울릉군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,294만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,327만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162596/byeonguk/20260514230705902_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162596/byeonguk/20260514230705991_5.PDF"
+      ],
+      "addr": "경상북도 울릉군 북면 현포1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162596/hakruk/20260420133959759_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162596/gyungruk/20260514230706243_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162883",
+      "name": "백운배",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4703/Hb100162883/gicho/thumbnail.100162883.JPG?ver=2076308",
+      "birth": "19770114",
+      "gender": "남",
+      "age": 49,
+      "job": "두남자초콜릿공장 대표",
+      "edu": [
+        "운봉공업고등학교(현 인천대중예술고등학교) 전기과 졸업"
+      ],
+      "career": [
+        "(전) 울릉군이장연합회 사무국장",
+        "(현) 민주평통자문회의울릉군협의회 기획홍보분과 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,595만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "90만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162883/byeonguk/20260515160531966_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162883/byeonguk/20260515160532047_5.PDF"
+      ],
+      "addr": "경상북도 울릉군 서면 학포길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162883/hakruk/20260424153412371_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162883/gyungruk/20260515160532366_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100162761",
+      "name": "이철우",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4703/Hb100162761/gicho/thumbnail.100162761.JPG?ver=2069528",
+      "birth": "19530517",
+      "gender": "남",
+      "age": 73,
+      "job": "자영업",
+      "edu": [
+        "울릉북중학교(현 울릉중학교) 졸업"
+      ],
+      "career": [
+        "(전) 울릉군의회 4선 의원(의장, 부의장)",
+        "(현) 울릉군 북면 장학회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 2,173만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 581만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162761/junkwa/20260422160129183_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162761/byeonguk/20260514230244431_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162761/byeonguk/20260514230244541_4.PDF"
+      ],
+      "addr": "경상북도 울릉군 북면 천부1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162761/hakruk/20260422160129254_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4703/Hb100162761/gyungruk/20260514230244872_7.PDF"
+      ]
+    }
+  ]
+}

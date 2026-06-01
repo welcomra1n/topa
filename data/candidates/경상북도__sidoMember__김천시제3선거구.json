@@ -1,0 +1,86 @@
+{
+  "electionType": "시·도의원",
+  "district": "김천시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162015",
+      "name": "박성현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100162015/gicho/thumbnail.100162015.JPG?ver=2039924",
+      "birth": "19710628",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "인하대학교 전기공학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 김천시 지역위원회 부위원장",
+        "(전)더불어민주당 제21대 대선 후보총괄특보단 경북특보단 김천시특보본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 240만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "63만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162015/junkwa/20260408170336232_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162015/byeonguk/20260511152200798_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162015/byeonguk/20260511152200914_4.PDF"
+      ],
+      "addr": "경상북도 김천시 시청2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162015/hakruk/20260408170336314_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162015/gyungruk/20260511152201217_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161609",
+      "name": "조용진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100161609/gicho/thumbnail.100161609.JPG?ver=2035972",
+      "birth": "19790118",
+      "gender": "남",
+      "age": 47,
+      "job": "(현)경상북도의회의원",
+      "edu": [
+        "배재대학교 경영대학 전자상거래학부 전자상거래학 졸업"
+      ],
+      "career": [
+        "(현)제12대 경상북도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,624만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "65만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161609/byeonguk/20260514082843770_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161609/byeonguk/20260514082843870_4.PDF"
+      ],
+      "addr": "경상북도 김천시 혁신4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161609/hakruk/20260403150925352_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161609/gyungruk/20260514082844250_8.PDF"
+      ]
+    }
+  ]
+}

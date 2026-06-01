@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "춘천시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156411",
+      "name": "박재균",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100156411/gicho/thumbnail.100156411.JPG?ver=2001299",
+      "birth": "19810728",
+      "gender": "남",
+      "age": 44,
+      "job": "IT사업가",
+      "edu": [
+        "한림대학교 창의미래융합대학원 디지털마케팅학과 졸업(디지털마케팅학석사)"
+      ],
+      "career": [
+        "(전)춘천시의회의원, 경제도시위원장",
+        "(전)한림대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 793만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "774만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 동면 소양강로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100156411/hakruk/20260226150240409_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100156411/gyungruk/20260513172006595_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156422",
+      "name": "양숙희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100156422/gicho/thumbnail.100156422.JPG?ver=2110353",
+      "birth": "19640204",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "홍익대학교 미술대학원 동양화전공 졸업(미술학석사)"
+      ],
+      "career": [
+        "(현)강원특별자치도의원(안전건설위원회 부위원장)",
+        "(전)국민의힘강원특별자치도당 여성위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 5,774만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,262만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 우두상리4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100156422/hakruk/20260226151559985_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100156422/gyungruk/20260513172115950_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "합천군라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158707",
+      "name": "신경자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100158707/gicho/thumbnail.100158707.JPG?ver=2014325",
+      "birth": "19620125",
+      "gender": "여",
+      "age": 64,
+      "job": "합천군의회의원",
+      "edu": [
+        "진주산업대학교 벤처창업대학원 석사과정 아동복지학과 졸업 "
+      ],
+      "career": [
+        "(전) 제8대 합천군의회의원",
+        "(현) 제9대 합천군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 9,255만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,817만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 합천군 삼가면 삼가중앙길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100158707/hakruk/20260323152512763_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100158707/gyungruk/20260514111637434_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100158707/gyungruk/20260514111637534_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159798",
+      "name": "임재진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100159798/gicho/thumbnail.100159798.JPG?ver=2018372",
+      "birth": "19540919",
+      "gender": "남",
+      "age": 71,
+      "job": "농업",
+      "edu": [
+        "영진사이버대학교 노인복지학과 졸업"
+      ],
+      "career": [
+        "(전) 합천군의회 의원",
+        "(전) 대양면이장협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,607만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,548만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100159798/byeonguk/20260514165119614_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100159798/byeonguk/20260514165119736_5.PDF"
+      ],
+      "addr": "경상남도 합천군 대양면 함지길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100159798/hakruk/20260322164655057_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100159798/gyungruk/20260514165119973_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160132",
+      "name": "성종태",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100160132/gicho/thumbnail.100160132.JPG?ver=2021918",
+      "birth": "19640407",
+      "gender": "남",
+      "age": 62,
+      "job": "합천군의회의원",
+      "edu": [
+        "삼가고등학교 졸업"
+      ],
+      "career": [
+        "(현) 합천군의회 복지행정위원장",
+        "(전) 합천군의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,032만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "625만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100160132/byeonguk/20260515094012125_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100160132/byeonguk/20260515094012272_5.PDF"
+      ],
+      "addr": "경상남도 합천군 쌍백면 평지3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100160132/hakruk/20260324143403145_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100160132/gyungruk/20260515094012656_9.PDF"
+      ]
+    }
+  ]
+}

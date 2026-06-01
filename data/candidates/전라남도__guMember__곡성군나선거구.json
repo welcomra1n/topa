@@ -1,0 +1,279 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "곡성군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159820",
+      "name": "강기순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4610/Hb100159820/gicho/thumbnail.100159820.JPG?ver=2018562",
+      "birth": "19691204",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "전남과학대학교 아동복지재활과 졸업"
+      ],
+      "career": [
+        "(전)곡성군 옥과면 이장단 단장",
+        "(현)더불어민주당 곡성군여성부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,395만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,709만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 곡성군 옥과면 무창2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159820/hakruk/20260322165742358_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159820/gyungruk/20260515132850983_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159655",
+      "name": "김요순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4610/Hb100159655/gicho/thumbnail.100159655.JPG?ver=2017511",
+      "birth": "19780112",
+      "gender": "남",
+      "age": 48,
+      "job": "정치인",
+      "edu": [
+        "조선대학교 중국어과 졸업"
+      ],
+      "career": [
+        "(현)제9대 곡성군의회 후반기 부의장",
+        "(전)제9대 곡성군의회 전반기 운영행정위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 1,001만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "534만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159655/junkwa/20260322142329889_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159655/byeonguk/20260513200000007_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159655/byeonguk/20260513200000096_6.PDF"
+      ],
+      "addr": "전라남도 곡성군 옥과면 소룡길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159655/hakruk/20260322142329970_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159655/gyungruk/20260513200000527_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160087",
+      "name": "김홍순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4610/Hb100160087/gicho/thumbnail.100160087.JPG?ver=2110016",
+      "birth": "19611219",
+      "gender": "여",
+      "age": 64,
+      "job": "곡성군의회의원",
+      "edu": [
+        "전남과학대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)제9대 곡성군의회 전반기 부의장",
+        "(전)제9대 곡성군의회 후반기 산업건설위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 3,522만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "655만원",
+        "체납": "23만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100160087/junkwa/20260323165921724_1.PDF"
+      ],
+      "addr": "전라남도 곡성군 옥과면 배감길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100160087/hakruk/20260323165921837_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100160087/gyungruk/20260513105241986_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100159426",
+      "name": "설단숙",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4610/Hb100159426/gicho/thumbnail.100159426.JPG?ver=2118379",
+      "birth": "19650503",
+      "gender": "여",
+      "age": 61,
+      "job": "농업 (청계블루베리 농장 대표)",
+      "edu": [
+        "전남대학교 대학원 수료(문화유산융합학과 석사과정)"
+      ],
+      "career": [
+        "(현)초고압 송전탑 변전소 곡성군민대책위 집행위원장",
+        "(전)국민건강보험공단 광주서부지사 장기요양운영센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 308만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,996만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 곡성군 삼기면 청계길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159426/hakruk/20260514104555430_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159426/gyungruk/20260513141539312_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161328",
+      "name": "윤영규",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4610/Hb100161328/gicho/thumbnail.100161328.JPG?ver=2032602",
+      "birth": "19630315",
+      "gender": "남",
+      "age": 63,
+      "job": "곡성군의회의원",
+      "edu": [
+        "전남과학대학(현 전남과학대학교) 화훼원예과 졸업"
+      ],
+      "career": [
+        "(전)제9대 곡성군의회 전반기 의장",
+        "(현)제9대 곡성군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 6,724만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,851만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100161328/byeonguk/20260514113542746_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100161328/byeonguk/20260514113542836_6.PDF"
+      ],
+      "addr": "전라남도 곡성군 입면 송전내동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100161328/hakruk/20260504173946524_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100161328/gyungruk/20260513170952849_10.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100159419",
+      "name": "양해영",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4610/Hb100159419/gicho/thumbnail.100159419.JPG?ver=2016803",
+      "birth": "19750418",
+      "gender": "남",
+      "age": 51,
+      "job": "금강토건유한회사 대표",
+      "edu": [
+        "전남과학대학(현 전남과학대학교) 환경위생과 졸업"
+      ],
+      "career": [
+        "(전)석곡초등학교 운영위원장",
+        "(현)국제로타리3610지구 석곡로타리클럽 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "25억 880만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5,108만원",
+        "체납": "1,571만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159419/junkwa/20260322121859506_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159419/byeonguk/20260513161057750_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159419/byeonguk/20260513161057849_6.PDF"
+      ],
+      "addr": "전라남도 곡성군 석곡면 석곡10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159419/hakruk/20260322121859612_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159419/gyungruk/20260513161058240_10.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100159422",
+      "name": "허문회",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4610/Hb100159422/gicho/thumbnail.100159422.JPG?ver=2016805",
+      "birth": "19560630",
+      "gender": "남",
+      "age": 69,
+      "job": "농업인",
+      "edu": [
+        "전남과학대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)곡성경찰서 발전위원회 위원",
+        "(현)곡성군 입면농협 비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 7,484만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,036만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159422/junkwa/20260322115317465_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159422/byeonguk/20260512125231325_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159422/byeonguk/20260512125231434_5.PDF"
+      ],
+      "addr": "전라남도 곡성군 입면 금산상금길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159422/hakruk/20260322115317573_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159422/gyungruk/20260512125231765_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "electionType": "시·도의원",
+  "district": "원주시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162038",
+      "name": "안정민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100162038/gicho/thumbnail.100162038.JPG?ver=2040705",
+      "birth": "19681018",
+      "gender": "여",
+      "age": 57,
+      "job": "원주시의회의원",
+      "edu": [
+        "상지대학교 대학원 경영학과 수료(박사과정)"
+      ],
+      "career": [
+        "(전)제8대 원주시의회의원",
+        "(현)제9대 원주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,218만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,035만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 오성마을길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100162038/hakruk/20260428130703926_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100162038/gyungruk/20260514221236143_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155596",
+      "name": "배근형",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100155596/gicho/thumbnail.100155596.JPG?ver=1996789",
+      "birth": "19750902",
+      "gender": "남",
+      "age": 50,
+      "job": "늘따뜻한간병 대표",
+      "edu": [
+        "대성고등학교 졸업"
+      ],
+      "career": [
+        "(현)원주시유도회회장",
+        "(현)원주중원회 3기 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "1억 306만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "425만원",
+        "체납": "15만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 나비허리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155596/hakruk/20260424092110179_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155596/gyungruk/20260515090739804_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162779",
+      "name": "류인출",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100162779/gicho/thumbnail.100162779.JPG?ver=2070005",
+      "birth": "19670108",
+      "gender": "남",
+      "age": 59,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "대구대학교 사범대학 물리교육과 졸업"
+      ],
+      "career": [
+        "(전)제6.7.8.대 원주시의회의원",
+        "(현)강원특별자치도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 5,646만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "298만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 남원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100162779/hakruk/20260422170854973_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100162779/gyungruk/20260515090621128_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "electionType": "시·도의원",
+  "district": "북구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154369",
+      "name": "이주언",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100154369/gicho/thumbnail.100154369.JPEG?ver=1992758",
+      "birth": "19710617",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 사회과학대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)제7대 울산광역시북구의회 전반기의장 ",
+        "(현)더불어민주당 중앙당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,796만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "768만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100154369/byeonguk/20260514133149363_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100154369/byeonguk/20260514133149469_4.PDF"
+      ],
+      "addr": "울산광역시 북구 아진로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100154369/hakruk/20260220180850061_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100154369/gyungruk/20260514133149828_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160722",
+      "name": "문석주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100160722/gicho/thumbnail.100160722.JPG?ver=2027108",
+      "birth": "19620827",
+      "gender": "남",
+      "age": 63,
+      "job": "울산광역시의회 의원",
+      "edu": [
+        "영산대학교 법무경영대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)울산광역시의회 의원",
+        "(전)제8대 울산광역시의회 산업건설위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 6,850만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,313만원",
+        "체납": "23만원",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100160722/byeonguk/20260514133418048_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100160722/byeonguk/20260514133418139_5.PDF"
+      ],
+      "addr": "울산광역시 북구 달천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100160722/hakruk/20260326142430181_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100160722/gyungruk/20260514133418529_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154378",
+      "name": "임민정",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19831205",
+      "gender": "여",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 졸업(중어중문학전공, 불교아동학 복수전공)"
+      ],
+      "career": [
+        "(현)진보당 북구지역위원회 버스대책위원장",
+        "(현)천곡 공영주차장 건립추진위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "포항시차선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156771",
+      "name": "최광열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100156771/gicho/thumbnail.100156771.JPG?ver=2003204",
+      "birth": "19680228",
+      "gender": "남",
+      "age": 58,
+      "job": "포항시의회의원",
+      "edu": [
+        "고려대학교 경제학과 졸업 (경제학사)"
+      ],
+      "career": [
+        "(현)포항시의회의원",
+        "(전)포항급식연대대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "14억 7,868만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "416만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156771/junkwa/20260504113552244_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156771/byeonguk/20260514133617197_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156771/byeonguk/20260514133617301_8.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 대송면 장동홍계길220번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156771/hakruk/20260504113552355_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156771/gyungruk/20260514133617679_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154067",
+      "name": "안대천",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100154067/gicho/thumbnail.100154067.JPG?ver=1991106",
+      "birth": "19731014",
+      "gender": "남",
+      "age": 52,
+      "job": "안대천카서비스 대표",
+      "edu": [
+        "경일대학교 스마트산업학부 졸업"
+      ],
+      "career": [
+        "(전)연일향토청년회 회장",
+        "(현)국민의힘 포항남.울릉 당원협의회 연일읍 남(南)협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 8,685만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,221만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100154067/byeonguk/20260514164008073_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100154067/byeonguk/20260514164008168_2.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 연일읍 연일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100154067/hakruk/20260504131052339_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100154067/gyungruk/20260514164039241_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157230",
+      "name": "최해곤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100157230/gicho/thumbnail.100157230.JPG?ver=2006176",
+      "birth": "19680308",
+      "gender": "남",
+      "age": 58,
+      "job": "포항시의회 의원",
+      "edu": [
+        "위덕대학교  전기공학전공 졸업"
+      ],
+      "career": [
+        "(전)한국전기공사협회 경상북도 포항시협의회장",
+        "(현)포항시의회  복지환경위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "36억 5,763만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 7,802만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157230/junkwa/20260504131500874_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157230/byeonguk/20260514134150821_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157230/byeonguk/20260514134150921_7.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 대송면 장동홍계길220번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157230/hakruk/20260504131500973_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157230/gyungruk/20260514134151342_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154038",
+      "name": "김홍열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100154038/gicho/thumbnail.100154038.JPG?ver=1990612",
+      "birth": "19680612",
+      "gender": "남",
+      "age": 57,
+      "job": "형산물류 대표",
+      "edu": [
+        "영일종합고등학교졸업(현 영일고등학교)"
+      ],
+      "career": [
+        "(현)연일읍 개발자문위원회 부위원장",
+        "(현)공정경제 포항시민연합 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "7억 1,991만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,159만원",
+        "체납": "69만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100154038/junkwa/20260504114828817_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100154038/byeonguk/20260514134615652_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100154038/byeonguk/20260514134615733_5.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 연일읍 유강길9번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100154038/hakruk/20260504114828929_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100154038/gyungruk/20260514134616071_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156011",
+      "name": "윤석열",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100156011/gicho/thumbnail.100156011.JPG?ver=2010928",
+      "birth": "19650401",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "위덕대학교 사회복지대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)포항시 명예청렴 감사관",
+        "(전)상대동 지역사회보장협의체 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,711만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,980만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156011/byeonguk/20260514165528299_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156011/byeonguk/20260514165528386_2.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 상도로8번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156011/hakruk/20260504172744887_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156011/gyungruk/20260514165554203_1.PDF"
+      ]
+    }
+  ]
+}

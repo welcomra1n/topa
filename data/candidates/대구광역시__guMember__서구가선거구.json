@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162363",
+      "name": "손효원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100162363/gicho/thumbnail.100162363.JPG?ver=2049565",
+      "birth": "19950127",
+      "gender": "남",
+      "age": 31,
+      "job": "개인사업자(지오푸드대표)",
+      "edu": [
+        "대구한의대학교 한방식품약리학과 졸업"
+      ],
+      "career": [
+        "(전)민주평화통일자문회의 대구서구자문위원",
+        "(현)더불어민주당 전략기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,373만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,007만원",
+        "체납": "2,857만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162363/byeonguk/20260515093651918_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162363/byeonguk/20260515093652007_5.PDF"
+      ],
+      "addr": "대구광역시 서구 평리로50길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162363/hakruk/20260414154720799_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162363/gyungruk/20260515093652287_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154089",
+      "name": "오진영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100154089/gicho/thumbnail.100154089.JPG?ver=1990546",
+      "birth": "19700525",
+      "gender": "남",
+      "age": 56,
+      "job": "공인중개사",
+      "edu": [
+        "김천대학교 항공호텔조리학부 졸업"
+      ],
+      "career": [
+        "(현)이편한세상두류역 입주자대표 회장",
+        "(현)두류초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,218만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "185만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100154089/byeonguk/20260514181937483_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100154089/byeonguk/20260514181937544_4.PDF"
+      ],
+      "addr": "대구광역시 서구 달구벌대로361길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100154089/hakruk/20260220095305258_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100154089/gyungruk/20260514181937772_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163340",
+      "name": "김진출",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100163340/gicho/thumbnail.100163340.JPG?ver=2100146",
+      "birth": "19520224",
+      "gender": "남",
+      "age": 74,
+      "job": "서구의회의원",
+      "edu": [
+        "계명대학교 정책대학원 행정학과 석사과정 졸업"
+      ],
+      "career": [
+        "(전)제9대 서구의회 전반기 의장",
+        "(현)서구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "31억 3,160만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 732만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163340/junkwa/20260504130939764_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163340/byeonguk/20260514181123167_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163340/byeonguk/20260514181123222_6.PDF"
+      ],
+      "addr": "대구광역시 서구 달구벌대로375길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163340/hakruk/20260504120756464_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163340/gyungruk/20260514181123545_10.PDF"
+      ]
+    }
+  ]
+}

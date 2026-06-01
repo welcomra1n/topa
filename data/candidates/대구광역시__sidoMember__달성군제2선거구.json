@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "달성군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161866",
+      "name": "이대곤",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2708/Hb100161866/gicho/thumbnail.100161866.JPG?ver=2038220",
+      "birth": "19591011",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "대구농림고등학교(현 대구농업마이스터고등학교) 졸업"
+      ],
+      "career": [
+        "(전) 제8대 달성군의원",
+        "(현) 달성군 지체장애인협회 고문"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 7,232만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "923만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100161866/junkwa/20260407132541422_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100161866/byeonguk/20260515094518357_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100161866/byeonguk/20260515094518446_5.PDF"
+      ],
+      "addr": "대구광역시 달성군 옥포읍 시저로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100161866/hakruk/20260407132541534_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100161866/gyungruk/20260515094518818_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162116",
+      "name": "최재규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2708/Hb100162116/gicho/thumbnail.100162116.JPG?ver=2042616",
+      "birth": "19900713",
+      "gender": "남",
+      "age": 35,
+      "job": "달성군의회의원",
+      "edu": [
+        "성덕대학 작업치료과 졸업"
+      ],
+      "career": [
+        "(현)달성군의회 행정복지위원회 부위원장",
+        "(현)국민의힘 중앙청년위원회 청년사회공헌분과 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,935만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,560만원",
+        "체납": "2,351만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162116/byeonguk/20260515093648346_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162116/byeonguk/20260515093648447_5.PDF"
+      ],
+      "addr": "대구광역시 달성군 유가읍 테크노대로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162116/hakruk/20260410105353951_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162116/gyungruk/20260515093648767_9.PDF"
+      ]
+    }
+  ]
+}

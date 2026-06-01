@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "영광군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157810",
+      "name": "박원종",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4622/Hb100157810/gicho/thumbnail.100157810.JPG?ver=2009305",
+      "birth": "19860418",
+      "gender": "남",
+      "age": 40,
+      "job": "전라남도의회의원",
+      "edu": [
+        "단국대학교 생명산업과학부 졸업(식량자원학 전공)"
+      ],
+      "career": [
+        "(현)제12대 전라남도의회의원",
+        "(현)더불어민주당 전략기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 2,199만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,170만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100157810/byeonguk/20260513191206985_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100157810/byeonguk/20260513191207096_6.PDF"
+      ],
+      "addr": "전라남도 영광군 영광읍 중앙로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100157810/hakruk/20260513215652390_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100157810/gyungruk/20260513191207523_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160860",
+      "name": "정영남",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4622/Hb100160860/gicho/thumbnail.100160860.JPG?ver=2028124",
+      "birth": "19651007",
+      "gender": "남",
+      "age": 60,
+      "job": "무직",
+      "edu": [
+        "중앙대학교 심리학과 졸업"
+      ],
+      "career": [
+        "(현)군남면번영회장",
+        "(전)영광찰보리신활력플러스추진단 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8,455만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "86만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100160860/junkwa/20260513215742260_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100160860/byeonguk/20260513203302941_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100160860/byeonguk/20260513203303040_4.PDF"
+      ],
+      "addr": "전라남도 영광군 군남면 군불로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100160860/hakruk/20260513215742321_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100160860/gyungruk/20260513203303281_7.PDF"
+      ]
+    }
+  ]
+}

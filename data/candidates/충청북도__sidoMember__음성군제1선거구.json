@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "음성군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158681",
+      "name": "곽상선",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19681008",
+      "gender": "남",
+      "age": 57,
+      "job": "기아자동차 서비스업",
+      "edu": [
+        "강동대학교 창업경영학과 졸업"
+      ],
+      "career": [
+        "(전)충청북도 주민자치회장",
+        "(전)음성군 주민자치협의회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 음성군 음성읍 용광로270번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100158681/hakruk/20260318195333447_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100158681/gyungruk/20260511172034801_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159010",
+      "name": "안해성",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19560205",
+      "gender": "남",
+      "age": 70,
+      "job": "음성군의회의원",
+      "edu": [
+        "음성고등학교 졸업"
+      ],
+      "career": [
+        "(전)제9대음성군의회 전반기의장",
+        "(현)음성군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 음성군 음성읍 수정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100159010/hakruk/20260320173552296_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100159010/gyungruk/20260511172301571_11.PDF"
+      ]
+    }
+  ]
+}

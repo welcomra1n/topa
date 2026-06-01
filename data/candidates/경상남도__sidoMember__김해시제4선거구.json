@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "김해시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156146",
+      "name": "김호대",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100156146/gicho/thumbnail.100156146.JPG?ver=1999967",
+      "birth": "19620320",
+      "gender": "남",
+      "age": 64,
+      "job": "법무사",
+      "edu": [
+        "부산대학교 행정대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 경남도당 부위원장",
+        "(전)경상남도의회 의회운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 2,843만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,661만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100156146/byeonguk/20260514142349595_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100156146/byeonguk/20260514142349672_5.PDF"
+      ],
+      "addr": "경상남도 김해시 진영읍 진산대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100156146/hakruk/20260225135301029_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100156146/gyungruk/20260514142350048_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159283",
+      "name": "류명열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100159283/gicho/thumbnail.100159283.JPG?ver=2016382",
+      "birth": "19620614",
+      "gender": "남",
+      "age": 63,
+      "job": "김해시의회의원",
+      "edu": [
+        "성지공업전문대학 기계설계과 졸업"
+      ],
+      "career": [
+        "(현)김해시민주평화통일자문위원",
+        "(전)김해시의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "11억 2,575만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,428만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100159283/junkwa/20260320170432810_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100159283/byeonguk/20260515114458102_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100159283/byeonguk/20260515114458211_7.PDF"
+      ],
+      "addr": "경상남도 김해시 진영읍 진영로218번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100159283/hakruk/20260320170446977_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100159283/gyungruk/20260516094829542_1.PDF"
+      ]
+    }
+  ]
+}

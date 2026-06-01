@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "괴산군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158702",
+      "name": "이완철",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19651117",
+      "gender": "남",
+      "age": 60,
+      "job": "대성농장 대표",
+      "edu": [
+        "중원대학교 스포츠지도학과 졸업"
+      ],
+      "career": [
+        "(전)괴산군체육회 회장",
+        "(현)더불어민주당 충청북도당 보은·옥천·영동·괴산군 지역위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 소수면 원소로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100158702/hakruk/20260319112303992_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100158702/gyungruk/20260514195341113_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158215",
+      "name": "이태훈",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19811103",
+      "gender": "남",
+      "age": 44,
+      "job": "충청북도의회의원",
+      "edu": [
+        "중원대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)대한민국 국회 5급 비서관",
+        "(전)청와대 대통령비서실 근무"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 문광면 대명길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100158215/hakruk/20260313165948175_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100158215/gyungruk/20260514195638252_10.PDF"
+      ]
+    }
+  ]
+}

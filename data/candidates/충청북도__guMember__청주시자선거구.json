@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "청주시자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154994",
+      "name": "박수민",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19850827",
+      "gender": "여",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "충북대학교 대학원 바이오산업협동과정 졸업(기능성식품전공, 이학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 흥덕구지역위원회  청년위원장",
+        "(전)(재) FTTI시험연구원 근무"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 봉명로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100154994/hakruk/20260306140857415_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100154994/gyungruk/20260514175211881_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163452",
+      "name": "노순옥",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19680328",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "충북대학교 교육대학원 교육학석사(유아교육) 졸업"
+      ],
+      "career": [
+        "(전)신봉 어린이집 원장(보육경력 26년)",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 사직대로29번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100163452/hakruk/20260514114525168_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100163452/gyungruk/20260514114525248_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161807",
+      "name": "김준석",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19850805",
+      "gender": "남",
+      "age": 40,
+      "job": "청주시의회의원",
+      "edu": [
+        "충청대학(현 충청대학교) 경영회계학부 경영전공 졸업"
+      ],
+      "career": [
+        "(현)청주시의회의원",
+        "(현)국민의힘 중앙청년위원회 대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 송화로214번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100161807/hakruk/20260407170501250_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100161807/gyungruk/20260514174416332_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163166",
+      "name": "유광욱",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19871024",
+      "gender": "남",
+      "age": 38,
+      "job": "청주시의회의원",
+      "edu": [
+        "홍익대학교 대학원 건축학과 석사학위과정 수료"
+      ],
+      "career": [
+        "(현)청주시의회의원(복지교육위원회 위원장)",
+        "(전)흥덕고등학교 학교운영위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 진재로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100163166/hakruk/20260429174737652_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100163166/gyungruk/20260514172004900_11.PDF"
+      ]
+    }
+  ]
+}

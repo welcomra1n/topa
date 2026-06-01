@@ -1,0 +1,129 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "완도군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160435",
+      "name": "박병수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100160435/gicho/thumbnail.100160435.JPG?ver=2034067",
+      "birth": "19550314",
+      "gender": "남",
+      "age": 71,
+      "job": "완도군의회의원",
+      "edu": [
+        "초당대학교 사회복지학과 졸업(사회복지학전공)"
+      ],
+      "career": [
+        "(전) 완도군청 친환경농업과장",
+        "(현) 완도군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 1,834만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,290만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160435/byeonguk/20260515093238973_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160435/byeonguk/20260515093239030_2.PDF"
+      ],
+      "addr": "전라남도 완도군 군외면 원동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160435/hakruk/20260402114305336_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160435/gyungruk/20260515093340600_5.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159230",
+      "name": "허동조",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100159230/gicho/thumbnail.100159230.JPG?ver=2017140",
+      "birth": "19650415",
+      "gender": "남",
+      "age": 61,
+      "job": "농업",
+      "edu": [
+        "동신대학교 공과대학 환경조경학과 졸업"
+      ],
+      "career": [
+        "(전) 군외면장",
+        "(전) 신지면장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 3,979만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4,838만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159230/junkwa/20260322114531012_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159230/byeonguk/20260515093623421_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159230/byeonguk/20260515093623529_2.PDF"
+      ],
+      "addr": "전라남도 완도군 군외면 초평1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159230/hakruk/20260322114604154_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159230/gyungruk/20260515093819747_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159596",
+      "name": "정은상",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100159596/gicho/thumbnail.100159596.JPEG?ver=2017323",
+      "birth": "19611124",
+      "gender": "남",
+      "age": 64,
+      "job": "무직",
+      "edu": [
+        "송원대학 U-건설디자인계열 2학년 (현 송원대학교) 졸업"
+      ],
+      "career": [
+        "(전) 제10대, 11대 신지면청년회장",
+        "(전) 제4대, 5대 완도군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "3억 838만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "7,559만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159596/junkwa/20260322131039373_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159596/byeonguk/20260515094656285_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159596/byeonguk/20260515094656341_2.PDF"
+      ],
+      "addr": "전라남도 완도군 신지면 땅골길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159596/hakruk/20260322131039479_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159596/gyungruk/20260515094733171_1.PDF"
+      ]
+    }
+  ]
+}

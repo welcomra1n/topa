@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "함안군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160059",
+      "name": "김주석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4812/Hb100160059/gicho/thumbnail.100160059.JPG?ver=2021391",
+      "birth": "19640301",
+      "gender": "남",
+      "age": 62,
+      "job": "농업",
+      "edu": [
+        "경남대학교 대학원 NGO협동과정 석사수료"
+      ],
+      "career": [
+        "(전)제6,7대 함안군의회의원",
+        "(전)제7대 함안군의회 하반기의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,810만원",
+        "체납": "356만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160059/junkwa/20260323152454006_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160059/byeonguk/20260513184834926_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160059/byeonguk/20260513184835015_7.PDF"
+      ],
+      "addr": "경상남도 함안군 가야읍 검암천남길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160059/hakruk/20260513184835374_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100160059/gyungruk/20260513184835465_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154555",
+      "name": "이관맹",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4812/Hb100154555/gicho/thumbnail.100154555.JPG?ver=1992112",
+      "birth": "19711224",
+      "gender": "남",
+      "age": 54,
+      "job": "농업인",
+      "edu": [
+        "진주산업대학교(현 경상국립대학교) 졸업"
+      ],
+      "career": [
+        "(전)제8대 함안군의원",
+        "(현)국민의힘 밀양·의령·함안·창녕 당협 상생과 통합위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 670만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 8,083만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100154555/byeonguk/20260514161523433_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100154555/byeonguk/20260514185747445_1.PDF"
+      ],
+      "addr": "경상남도 함안군 가야읍 도항2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100154555/hakruk/20260220144712583_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4812/Hb100154555/gyungruk/20260514161134459_1.PDF"
+      ]
+    }
+  ]
+}

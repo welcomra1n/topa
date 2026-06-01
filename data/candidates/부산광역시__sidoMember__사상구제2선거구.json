@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "사상구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160698",
+      "name": "정춘희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2616/Hb100160698/gicho/thumbnail.100160698.JPG?ver=2026704",
+      "birth": "19680108",
+      "gender": "여",
+      "age": 58,
+      "job": "사상구의회의원",
+      "edu": [
+        "대구보건전문대학(현 대구보건대학교) 물리치료과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 부산광역시당 부대변인",
+        "(현)제9대 사상구의회 복지도시위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "29억 6,765만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 3,165만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 사상구 가야대로284번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100160698/hakruk/20260326113453672_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100160698/gyungruk/20260515113240981_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154832",
+      "name": "서경태",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2616/Hb100154832/gicho/thumbnail.100154832.JPG?ver=2111880",
+      "birth": "19681005",
+      "gender": "남",
+      "age": 57,
+      "job": "유성하이메탈 대표",
+      "edu": [
+        "동아대학교 교육대학원 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(현) 민주평화통일자문회의 사상구 자문위원",
+        "(현) 사상구 문화원 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "73억 3,259만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2억 2,290만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100154832/byeonguk/20260515120323832_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100154832/byeonguk/20260515120323940_2.PDF"
+      ],
+      "addr": "부산광역시 사상구 학감대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100154832/hakruk/20260220153456460_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100154832/gyungruk/20260515120324260_5.PDF"
+      ]
+    }
+  ]
+}

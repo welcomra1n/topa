@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "제천시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160201",
+      "name": "권오규",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19670124",
+      "gender": "남",
+      "age": 59,
+      "job": "제천시의회의원",
+      "edu": [
+        "경희대학교 경영대학원 EMBA학과 석사과정 제2학기재학중"
+      ],
+      "career": [
+        "(현) 제천시의회의원",
+        "(전) 신백동 주민참여예산위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 관전로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100160201/hakruk/20260423103911912_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100160201/gyungruk/20260514192000827_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158656",
+      "name": "김호경",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19640305",
+      "gender": "남",
+      "age": 62,
+      "job": "충청북도의회의원",
+      "edu": [
+        "세명대학교 대학원 전기전자공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전) 제6, 7대 제천시의회의원",
+        "(현) 충청북도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 의병대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100158656/hakruk/20260423104005111_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100158656/gyungruk/20260514192152127_9.PDF"
+      ]
+    }
+  ]
+}

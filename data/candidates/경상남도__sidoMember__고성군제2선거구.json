@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "고성군제2선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100159320",
+      "name": "허옥희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100159320/gicho/thumbnail.100159320.JPEG?ver=2017359",
+      "birth": "19591009",
+      "gender": "여",
+      "age": 66,
+      "job": "고성군의회의원",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현)고성군의회의원",
+        "(전)고성읍장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 7,772만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,793만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 고성군 회화면 영회로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159320/hakruk/20260323104754846_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159320/gyungruk/20260512101314272_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163617",
+      "name": "허동원",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100163617/gicho/thumbnail.100163617.JPG?ver=2103589",
+      "birth": "19691210",
+      "gender": "남",
+      "age": 56,
+      "job": "경상남도도의원",
+      "edu": [
+        "한국외국어대학교 대학원 법학과 졸업(법학박사)"
+      ],
+      "career": [
+        "(현)경상남도의회 경제위원장",
+        "(현)아시아교류협회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,402만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,050만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100163617/byeonguk/20260512213927058_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100163617/byeonguk/20260512213927168_4.PDF"
+      ],
+      "addr": "경상남도 고성군 거류면 송산2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100163617/hakruk/20260507164415354_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100163617/gyungruk/20260512213927598_8.PDF"
+      ]
+    }
+  ]
+}

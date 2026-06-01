@@ -1,0 +1,113 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "사하구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165052",
+      "name": "문미란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100165052/gicho/thumbnail.100165052.JPG?ver=2122085",
+      "birth": "19670818",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "동아대학교 신문방송학과(문학사) 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 부산광역시당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,230만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,655만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 사하구 하신번영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100165052/hakruk/20260515093639267_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100165052/gyungruk/20260515160516445_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165063",
+      "name": "김예종",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100165063/gicho/thumbnail.100165063.JPG?ver=2122093",
+      "birth": "19650425",
+      "gender": "여",
+      "age": 61,
+      "job": "코리아(전,부울경)퍼실리테이터협동조합이사장",
+      "edu": [
+        "부경대학교(현 국립부경대학교)대학원 교육컨설팅협동과정 박사과정 수료"
+      ],
+      "career": [
+        "(현)화신사이버대학교 특임교수",
+        "(현)아트교육컨설팅 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "43억 9,350만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,827만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 사하구 비봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100165063/hakruk/20260515093702372_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100165063/gyungruk/20260515155923059_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165065",
+      "name": "양영진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100165065/gicho/thumbnail.100165065.JPG?ver=2125901",
+      "birth": "19670104",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "부산여자전문대학(현 부산여자대학교) 경영과 졸업"
+      ],
+      "career": [
+        "(현) 사하을 당원협의회 여성위원장",
+        "(현) 서부산 교육발전협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6,543만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "953만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100165065/junkwa/20260515093726007_1.PDF"
+      ],
+      "addr": "부산광역시 사하구 다송로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100165065/hakruk/20260515093726037_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100165065/gyungruk/20260515153934947_8.PDF"
+      ]
+    }
+  ]
+}

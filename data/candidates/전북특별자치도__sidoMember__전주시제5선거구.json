@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "전주시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154469",
+      "name": "송재영",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19640627",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 법과대학 법학과 졸업"
+      ],
+      "career": [
+        "(전)우석대학교 겸임조교수",
+        "(현)더불어민주당 전북특별자치도당 주민소통특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 중인2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100154469/hakruk/20260220174154671_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100154469/gyungruk/20260514184307275_9.PDF"
+      ]
+    }
+  ]
+}

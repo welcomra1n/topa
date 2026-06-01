@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157776",
+      "name": "윤지환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2602/Hb100157776/gicho/thumbnail.100157776.JPG?ver=2009075",
+      "birth": "19680322",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 산업미술대학 졸업"
+      ],
+      "career": [
+        "(전) 대통령직속 국가균형발전위원회 위원",
+        "(전) 더불어민주당 중앙당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "104만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100157776/junkwa/20260310162928045_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100157776/byeonguk/20260515135921482_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100157776/byeonguk/20260515135921588_4.PDF"
+      ],
+      "addr": "부산광역시 서구 시약로96번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100157776/hakruk/20260310162928264_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100157776/gyungruk/20260515135921846_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161226",
+      "name": "송상조",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2602/Hb100161226/gicho/thumbnail.100161226.JPEG?ver=2031088",
+      "birth": "19650920",
+      "gender": "남",
+      "age": 60,
+      "job": "부산광역시의회의원",
+      "edu": [
+        "동아대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(현) 부산광역시의회 행정문화위원장",
+        "(전) 부산시 축구연합회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 481만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,345만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100161226/byeonguk/20260514114223110_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100161226/byeonguk/20260514114223211_5.PDF"
+      ],
+      "addr": "부산광역시 서구 구덕로279번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100161226/hakruk/20260331142028139_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100161226/gyungruk/20260514114223582_8.PDF"
+      ]
+    }
+  ]
+}

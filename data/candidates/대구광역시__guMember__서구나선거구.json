@@ -1,0 +1,167 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155905",
+      "name": "김성규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100155905/gicho/thumbnail.100155905.JPG?ver=2110458",
+      "birth": "19740120",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 대학원 정치학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)더불어민주당 대구서구지역위원회 여성위원장",
+        "(현)더불어민주당 전략기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 553만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "58만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 서구 통학로16길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100155905/hakruk/20260224132202631_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100155905/gyungruk/20260514182441944_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162848",
+      "name": "최오원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100162848/gicho/thumbnail.100162848.JPG?ver=2073388",
+      "birth": "19730318",
+      "gender": "남",
+      "age": 53,
+      "job": "기업인",
+      "edu": [
+        "경북대학교 과학기술대학원 생물응용학과 졸업 (농학석사)"
+      ],
+      "career": [
+        "(전)중리롯데캐슬 입주자대표회장",
+        "(현)상중이동 방위협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "32억 6,786만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,031만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162848/junkwa/20260423164954332_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162848/byeonguk/20260514183029766_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162848/byeonguk/20260514183029820_6.PDF"
+      ],
+      "addr": "대구광역시 서구 국채보상로34길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162848/hakruk/20260423164954420_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162848/gyungruk/20260514183030102_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163355",
+      "name": "정영수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100163355/gicho/thumbnail.100163355.JPG?ver=2100256",
+      "birth": "19660203",
+      "gender": "남",
+      "age": 60,
+      "job": "서구의회의원",
+      "edu": [
+        "군위고등학교졸업"
+      ],
+      "career": [
+        "(현)대구광역시 서구의회 의장",
+        "(전)대구광역시 서구의회 의회운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,947만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "533만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163355/junkwa/20260504135752548_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163355/byeonguk/20260514182657192_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163355/byeonguk/20260514182657285_5.PDF"
+      ],
+      "addr": "대구광역시 서구 국채보상로50길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163355/hakruk/20260504135752638_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100163355/gyungruk/20260514182657612_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162079",
+      "name": "김한태",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100162079/gicho/thumbnail.100162079.JPG?ver=2041200",
+      "birth": "19570422",
+      "gender": "남",
+      "age": 69,
+      "job": "서구의회 사회도시위원장",
+      "edu": [
+        "남산중학교 2년 중퇴(1970.3.5~1971.9.6)"
+      ],
+      "career": [
+        "(현) 대구 서구방위협의회 수석부회장",
+        "(현) 경덕여자고등학교 운영위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "15억 1,961만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,758만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162079/junkwa/20260409163850671_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162079/byeonguk/20260514183558814_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162079/byeonguk/20260514183558904_5.PDF"
+      ],
+      "addr": "대구광역시 서구 평리로35길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162079/hakruk/20260409163850768_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162079/gyungruk/20260514183559262_9.PDF"
+      ]
+    }
+  ]
+}

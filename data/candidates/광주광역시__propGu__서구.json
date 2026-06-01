@@ -1,0 +1,151 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "서구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164094",
+      "name": "임수아",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100164094/gicho/thumbnail.100164094.JPG?ver=2112840",
+      "birth": "19750302",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "광주대학교 예술대학 사진학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 중앙당 문화예술특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "30억 6,795만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4억 1,103만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 서구 시청로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164094/hakruk/20260514084953813_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164094/gyungruk/20260514084953905_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164166",
+      "name": "나성주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100164166/gicho/thumbnail.100164166.JPG?ver=2112836",
+      "birth": "19800722",
+      "gender": "남",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "호남대학교 환경이공대학 스포츠레저학부 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 광주 서구을 지역위원회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "939만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "590만원",
+        "체납": "12만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164166/junkwa/20260514085154066_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164166/byeonguk/20260514085153582_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164166/byeonguk/20260514085153679_4.PDF"
+      ],
+      "addr": "광주광역시 서구 시청로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164166/hakruk/20260514085154116_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164166/gyungruk/20260514085154197_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164208",
+      "name": "유주숙",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100164208/gicho/thumbnail.100164208.JPG?ver=2112838",
+      "birth": "19630507",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 교육대학원 교육학과 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전) 법무부 광주보호관찰소 순천지소장",
+        "(전) 서창동주민자치위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 4,091만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,346만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 서구 백석길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164208/hakruk/20260514155341443_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164208/gyungruk/20260514085332464_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164213",
+      "name": "박미라",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100164213/gicho/thumbnail.100164213.JPG?ver=2112841",
+      "birth": "19740407",
+      "gender": "여",
+      "age": 52,
+      "job": "자영업",
+      "edu": [
+        "광주대학교 예술대학 문예창작과 졸업"
+      ],
+      "career": [
+        "(현) 진보당 광주시당 서구소상공인지원위원장",
+        "(현) 사랑의 몰래산타 광주본부 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,158만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,077만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 서구 동천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164213/hakruk/20260514085507786_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100164213/gyungruk/20260514085507865_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "진주시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162170",
+      "name": "손미영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100162170/gicho/thumbnail.100162170.JPG?ver=2043112",
+      "birth": "19670930",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "진주전문대학 행정과 졸업(행정전문학사)"
+      ],
+      "career": [
+        "(전)제8회 지방선거 더불어민주당 비례대표진주시의회의원선거 2번 후보자",
+        "(전)더불어민주당 진주시 갑지역 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 5,797만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,198만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 진주시 새들말로22번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100162170/hakruk/20260410173959689_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100162170/gyungruk/20260514223821188_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158486",
+      "name": "박재식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100158486/gicho/thumbnail.100158486.JPG?ver=2013053",
+      "birth": "19700820",
+      "gender": "남",
+      "age": 55,
+      "job": "진주시의회의원",
+      "edu": [
+        "진주국제대학교 인터넷비즈니스학과 졸업(경영전문학사)"
+      ],
+      "career": [
+        "(전)더불어민주당 진주시갑 지역위원회 사무국장",
+        "(현)진주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,846만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "89만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100158486/byeonguk/20260514223527753_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100158486/byeonguk/20260514223527858_5.PDF"
+      ],
+      "addr": "경상남도 진주시 상대로119번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100158486/hakruk/20260316175445120_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100158486/gyungruk/20260514223528138_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161817",
+      "name": "강묘영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100161817/gicho/thumbnail.100161817.JPG?ver=2037733",
+      "birth": "19670818",
+      "gender": "여",
+      "age": 58,
+      "job": "진주시의원",
+      "edu": [
+        "진주실업전문대학 무역과 졸업"
+      ],
+      "career": [
+        "(전)국제라이온스협회 355-E지구 여성부총재",
+        "(현)제9대 진주시의회 도시환경위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,218만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "207만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 진주시 정촌면 화개길236번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161817/hakruk/20260406173741766_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161817/gyungruk/20260514224029485_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157715",
+      "name": "안성황",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100157715/gicho/thumbnail.100157715.JPG?ver=2008770",
+      "birth": "19850724",
+      "gender": "남",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "경남과학기술대학교(현 경상국립대학교) 건축학부 건축공학전공 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 진주시갑 미래세대위원회 위원장 ",
+        "(현)진주문화원 운영위원 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "400만원",
+        "체납": "13만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157715/junkwa/20260310140717040_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157715/byeonguk/20260515173930427_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157715/byeonguk/20260515173930517_4.PDF"
+      ],
+      "addr": "경상남도 진주시 충의로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157715/hakruk/20260310140621767_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157715/gyungruk/20260515173930907_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100153940",
+      "name": "전옥희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100153940/gicho/thumbnail.100153940.JPG?ver=1990713",
+      "birth": "19821204",
+      "gender": "여",
+      "age": 43,
+      "job": "여성운동가",
+      "edu": [
+        "부산대학교 대학원 여성학협동과정 졸업(여성학 석사)"
+      ],
+      "career": [
+        "(전)윤석열퇴진 진주시민대회(진주촛불집회) 사회자 ",
+        "(현)진주여성회 대표 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,094만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "326만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 진주시 금산면 금산순환로80번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100153940/hakruk/20260219201454914_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100153940/gyungruk/20260514224747748_9.PDF"
+      ]
+    }
+  ]
+}

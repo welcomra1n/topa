@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "영암군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161459",
+      "name": "손남일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4620/Hb100161459/gicho/thumbnail.100161459.JPG?ver=2113314",
+      "birth": "19680826",
+      "gender": "남",
+      "age": 57,
+      "job": "전라남도의회의원",
+      "edu": [
+        "동신전문대학(現 동강대학교) 토목과 졸업"
+      ],
+      "career": [
+        "(현)제12대 전라남도의회의원",
+        "(전)더불어민주당 전남도당 다문화위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 5,108만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,740만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100161459/junkwa/20260402114548704_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100161459/byeonguk/20260514104301786_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100161459/byeonguk/20260514104301895_7.PDF"
+      ],
+      "addr": "전라남도 영암군 삼호읍 대불로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100161459/hakruk/20260402114548779_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100161459/gyungruk/20260514104302141_11.PDF"
+      ]
+    }
+  ]
+}

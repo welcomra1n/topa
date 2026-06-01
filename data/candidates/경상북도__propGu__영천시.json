@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "영천시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164505",
+      "name": "조상임",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4709/Hb100164505/gicho/thumbnail.100164505.JPG?ver=2125305",
+      "birth": "19620606",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "대구대학교 대학원 수료(상담학과 박사과정)"
+      ],
+      "career": [
+        "(전)더불어민주당 다문화위원회 부위원장",
+        "(현)대구가정법원 위탁보호위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,419만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,648만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 영천시 완산9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100164505/hakruk/20260515133018693_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100164505/gyungruk/20260515132740911_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100164505/gyungruk/20260515132741022_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165483",
+      "name": "김명희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4709/Hb100165483/gicho/thumbnail.100165483.JPG?ver=2125356",
+      "birth": "19741107",
+      "gender": "여",
+      "age": 51,
+      "job": "브런치카페 대표",
+      "edu": [
+        "대경대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(현)브런치카페 운영",
+        "(전)약국근무(청통)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 9,577만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,323만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100165483/junkwa/20260515131749830_11.PDF"
+      ],
+      "addr": "경상북도 영천시 청통면 금송로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100165483/hakruk/20260515131749870_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100165483/gyungruk/20260515131749961_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165484",
+      "name": "김상운",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4709/Hb100165484/gicho/thumbnail.100165484.JPG?ver=2125359",
+      "birth": "19810210",
+      "gender": "남",
+      "age": 45,
+      "job": "(주)영천장례식장 대표이사",
+      "edu": [
+        "대구미래대학교 제과데코레이션과 졸업"
+      ],
+      "career": [
+        "(현)영천시청년연합회 회장",
+        "(현)영천남성의용소방대 방호부장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 2,010만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,801만원",
+        "체납": "82만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100165484/byeonguk/20260515131902509_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100165484/byeonguk/20260515131902582_6.PDF"
+      ],
+      "addr": "경상북도 영천시 한방로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100165484/hakruk/20260515131903041_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100165484/gyungruk/20260515131903121_12.PDF"
+      ]
+    }
+  ]
+}

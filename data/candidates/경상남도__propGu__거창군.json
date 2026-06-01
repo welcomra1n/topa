@@ -1,0 +1,114 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "거창군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164288",
+      "name": "백종숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4819/Hb100164288/gicho/thumbnail.100164288.JPG?ver=2122785",
+      "birth": "19661220",
+      "gender": "여",
+      "age": 59,
+      "job": "창원대학교 거창캠퍼스 간호학과 강사",
+      "edu": [
+        "계명대학교 대학원 사회학과 졸업(사회학박사)"
+      ],
+      "career": [
+        "(전)거창한들신문 이사장 및 편집국장",
+        "(현)지역사회문화연구소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 7,301만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "585만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100164288/junkwa/20260513200042535_9.PDF"
+      ],
+      "addr": "경상남도 거창군 거창읍 죽전길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100164288/hakruk/20260513200042646_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100164288/gyungruk/20260513200042757_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164319",
+      "name": "배은미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4819/Hb100164319/gicho/thumbnail.100164319.JPG?ver=2122803",
+      "birth": "19590728",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "경상대학교 교육대학원 교육학과 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)전교조 거창지부 조직국장",
+        "(전)거창여자고등학교국어교사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 391만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,172만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 거창군 거창읍 샛단길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100164319/hakruk/20260513200620616_3.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100164319/gyungruk/20260513200249650_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164297",
+      "name": "김미영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4819/Hb100164297/gicho/thumbnail.100164297.JPG?ver=2122794",
+      "birth": "19681115",
+      "gender": "여",
+      "age": 57,
+      "job": "농업",
+      "edu": [
+        "한국승강기대학교 선샤인융합학부 파크골프전공 재학중"
+      ],
+      "career": [
+        "(전)거창농협 상무",
+        "(전)거창 농협 4개(월천,창남,대동,아림)지점 지점장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 8,576만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3억 5,548만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 거창군 거창읍 송정2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100164297/hakruk/20260513195240294_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100164297/gyungruk/20260513195518773_4.PDF"
+      ]
+    }
+  ]
+}

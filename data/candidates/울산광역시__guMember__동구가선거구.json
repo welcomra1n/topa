@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155226",
+      "name": "유봉선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3103/Hb100155226/gicho/thumbnail.100155226.JPG?ver=1994064",
+      "birth": "19730510",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "한국복지사이버대학 노인복지학과 졸업"
+      ],
+      "career": [
+        "(전) 동구의회 의원",
+        "(현) 더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 4,162만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,799만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 동구 방어진순환도로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155226/hakruk/20260513200532227_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155226/gyungruk/20260514113447256_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161405",
+      "name": "임채윤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3103/Hb100161405/gicho/thumbnail.100161405.JPG?ver=2033191",
+      "birth": "19770622",
+      "gender": "남",
+      "age": 48,
+      "job": "동구의회 의원",
+      "edu": [
+        "한양사이버대학교 경영대학원 IT MBA전공(경영학석사)"
+      ],
+      "career": [
+        "(현)동구의회 의원",
+        "(전)민주평화통일자문회의 동구협의회 간사(19기)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,722만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,161만원",
+        "체납": "907만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100161405/byeonguk/20260515150703684_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100161405/byeonguk/20260515150703785_5.PDF"
+      ],
+      "addr": "울산광역시 동구 월봉12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100161405/hakruk/20260515150704253_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100161405/gyungruk/20260515150704364_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155423",
+      "name": "조성희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3103/Hb100155423/gicho/thumbnail.100155423.JPG?ver=2128423",
+      "birth": "19760326",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 국어국문학과 4학년 제적(1995.03~1999.01)"
+      ],
+      "career": [
+        "(현)진보당동구여성위원장 · 사무국장",
+        "(현)울산 동구살리기 주민대회 교육돌봄위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,630만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "56만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 동구 화잠로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155423/hakruk/20260515133151537_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155423/gyungruk/20260515133151618_8.PDF"
+      ]
+    }
+  ]
+}

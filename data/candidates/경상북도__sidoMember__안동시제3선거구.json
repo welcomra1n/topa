@@ -1,0 +1,129 @@
+{
+  "electionType": "시·도의원",
+  "district": "안동시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163493",
+      "name": "손진걸",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100163493/gicho/thumbnail.100163493.JPG?ver=2101934",
+      "birth": "19650701",
+      "gender": "남",
+      "age": 60,
+      "job": "소상공인(교학사 대표)",
+      "edu": [
+        "동국대학교 국사학과 졸업(문학사)"
+      ],
+      "career": [
+        "(현)교학사 대표",
+        "(현)웅부어울림 마을관리 사회적협동조합 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "13억 5,500만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,528만원",
+        "체납": "10만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163493/junkwa/20260514122831207_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163493/byeonguk/20260514122830708_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163493/byeonguk/20260514122830808_4.PDF"
+      ],
+      "addr": "경상북도 안동시 대안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163493/hakruk/20260514122831307_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163493/gyungruk/20260514122831387_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162959",
+      "name": "김정대",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100162959/gicho/thumbnail.100162959.JPG?ver=2128855",
+      "birth": "19710420",
+      "gender": "남",
+      "age": 55,
+      "job": "(주)한옥기와지붕조명 대표이사",
+      "edu": [
+        "안동고등학교부설방송통신고등학교 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 안동.예천 당원협의회 운영위원",
+        "(전)사단법인 한국예술문화단체총연합회 안동지회 감사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,772만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,409만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162959/byeonguk/20260514120120559_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162959/byeonguk/20260514120120658_5.PDF"
+      ],
+      "addr": "경상북도 안동시 중평5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162959/hakruk/20260514120121018_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162959/gyungruk/20260514120121098_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163304",
+      "name": "김대일",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100163304/gicho/thumbnail.100163304.JPEG?ver=2099340",
+      "birth": "19660928",
+      "gender": "남",
+      "age": 59,
+      "job": "경상북도의회 의원",
+      "edu": [
+        "안동대학교 행정경영대학원 문화관광학과 졸업(관광학석사)"
+      ],
+      "career": [
+        "(현)경상북도의회 의원",
+        "(현)경상북도의회 예산결산특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 918만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "847만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163304/junkwa/20260515120315637_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163304/byeonguk/20260514114049218_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163304/byeonguk/20260514114049318_4.PDF"
+      ],
+      "addr": "경상북도 안동시 말구리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163304/hakruk/20260515120315743_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163304/gyungruk/20260514114049678_9.PDF"
+      ]
+    }
+  ]
+}

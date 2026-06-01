@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영덕군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159564",
+      "name": "김미애",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4722/Hb100159564/gicho/thumbnail.100159564.JPG?ver=2017256",
+      "birth": "19860731",
+      "gender": "여",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "경주대학교 졸업(경찰행정학사)"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(현)제22기 민주평화통일자문회의 경북여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 3,931만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "730만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 영덕군 강구면 강영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100159564/hakruk/20260512155504259_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100159564/gyungruk/20260512155504355_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158997",
+      "name": "나현주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4722/Hb100158997/gicho/thumbnail.100158997.JPG?ver=2015583",
+      "birth": "19740324",
+      "gender": "여",
+      "age": 52,
+      "job": "무직",
+      "edu": [
+        "영남대학교 대학원 유아교육학전공(교육학석사)"
+      ],
+      "career": [
+        "(전)키즈베이비어린이집 원장",
+        "(현)영덕군파크골프협회 사무차장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 6,148만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,995만원",
+        "체납": "124만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 영덕군 영덕읍 덕곡천길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100158997/hakruk/20260512154318073_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100158997/gyungruk/20260512154318130_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159893",
+      "name": "박현규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4722/Hb100159893/gicho/thumbnail.100159893.JPEG?ver=2019718",
+      "birth": "19650928",
+      "gender": "남",
+      "age": 60,
+      "job": "행정사",
+      "edu": [
+        "영남대학교 산업대학원 토목공학전공(공학석사)"
+      ],
+      "career": [
+        "(전)영덕군청 지역경제 개발국장",
+        "(전)영덕읍장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 2,786만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "8,196만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100159893/byeonguk/20260514103042289_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100159893/byeonguk/20260514103042385_5.PDF"
+      ],
+      "addr": "경상북도 영덕군 영덕읍 읍사무소길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100159893/hakruk/20260514103042865_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100159893/gyungruk/20260514103042964_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161666",
+      "name": "배재현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4722/Hb100161666/gicho/thumbnail.100161666.JPG?ver=2036019",
+      "birth": "19600201",
+      "gender": "남",
+      "age": 66,
+      "job": "영덕군의회의원",
+      "edu": [
+        "영남외국어대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(현)영덕군의회의원(부의장)",
+        "(전)대구광역시 수성구청 행정사무관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,887만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "953만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100161666/byeonguk/20260511164759152_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100161666/byeonguk/20260511164759270_5.PDF"
+      ],
+      "addr": "경상북도 영덕군 강구면 나비산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100161666/hakruk/20260511164759648_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100161666/gyungruk/20260512110847422_1.PDF"
+      ]
+    }
+  ]
+}

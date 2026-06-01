@@ -1,0 +1,77 @@
+{
+  "electionType": "시·도의원",
+  "district": "수성구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162409",
+      "name": "김호희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100162409/gicho/thumbnail.100162409.JPG?ver=2057109",
+      "birth": "19831005",
+      "gender": "여",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "대구사이버대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 중앙당 대변인단 부대변인",
+        "(현)대구청년새마을연대 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,454만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,616만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 동구 이노밸리로29길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162409/hakruk/20260516134720006_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162409/gyungruk/20260516164248290_3.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161717",
+      "name": "박종필",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100161717/gicho/thumbnail.100161717.JPG?ver=2162219",
+      "birth": "19660109",
+      "gender": "여",
+      "age": 60,
+      "job": "대구광역시의회의원",
+      "edu": [
+        "대구가톨릭대학교 국제·다문화대학원 석사 졸업(문학석사)"
+      ],
+      "career": [
+        "(현) 대구시의회 맑은물공급 특별위원회 위원장",
+        "(현) 국민의힘 대구시당 여성위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "29억 3,134만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 1,450만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 수성구 들안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161717/hakruk/20260516135711456_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161717/gyungruk/20260515112512571_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161717/gyungruk/20260515112512632_11.PDF"
+      ]
+    }
+  ]
+}

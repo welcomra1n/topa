@@ -1,0 +1,207 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영주시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163611",
+      "name": "김기훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4708/Hb100163611/gicho/thumbnail.100163611.JPEG?ver=2103533",
+      "birth": "19590331",
+      "gender": "남",
+      "age": 67,
+      "job": "보건의료 교육문화 전문가",
+      "edu": [
+        "경북대학교 대학원 보건학과 졸업 (보건학 박사)"
+      ],
+      "career": [
+        "(전) 경북전문대학교 보건행정과 교수",
+        "(전) 일본 동경대학 의학부 국제보건학 객원연구원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9,695만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 1,009만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100163611/junkwa/20260507155718691_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100163611/byeonguk/20260514190007043_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100163611/byeonguk/20260514190007128_4.PDF"
+      ],
+      "addr": "경상북도 영주시 원당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100163611/hakruk/20260507155718775_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100163611/gyungruk/20260514190007416_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162082",
+      "name": "이재창",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4708/Hb100162082/gicho/thumbnail.100162082.JPG?ver=2041420",
+      "birth": "19580528",
+      "gender": "남",
+      "age": 68,
+      "job": "그랜드컨벤션웨딩 대표이사",
+      "edu": [
+        "경북전문대학 경영과 졸업"
+      ],
+      "career": [
+        "(전)영주시의회 의원",
+        "(현)민족통일영주시협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "17억 5,203만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5,353만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100162082/junkwa/20260409164826661_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100162082/byeonguk/20260515151443887_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100162082/byeonguk/20260515151443980_5.PDF"
+      ],
+      "addr": "경상북도 영주시 원당로225번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100162082/hakruk/20260409164826740_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100162082/gyungruk/20260515151444351_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154232",
+      "name": "이정석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4708/Hb100154232/gicho/thumbnail.100154232.JPG?ver=1991065",
+      "birth": "19830510",
+      "gender": "남",
+      "age": 43,
+      "job": "농업법인 피치업 대표",
+      "edu": [
+        "경북전문대학교 건축인테리어과 졸업"
+      ],
+      "career": [
+        "(전) 영주시청년새마을연대 회장",
+        "(현) 영광여자중학교 학교운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,665만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "617만원",
+        "체납": "299만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100154232/byeonguk/20260513230753314_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100154232/byeonguk/20260513230753426_7.PDF"
+      ],
+      "addr": "경상북도 영주시 원당로247번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100154232/hakruk/20260220110817057_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100154232/gyungruk/20260513230753834_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155507",
+      "name": "이재민",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4708/Hb100155507/gicho/thumbnail.100155507.JPG?ver=1996058",
+      "birth": "19700505",
+      "gender": "남",
+      "age": 56,
+      "job": "중화요리 예빈 대표",
+      "edu": [
+        "영광고등학교 졸업"
+      ],
+      "career": [
+        "(전) 제10대 영주 자율방범대연합대 대장",
+        "(전) 제5기 상망동 사회보장협의체 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,710만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "223만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100155507/byeonguk/20260514181451043_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100155507/byeonguk/20260514181451072_5.PDF"
+      ],
+      "addr": "경상북도 영주시 향교길20번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100155507/hakruk/20260506180427880_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100155507/gyungruk/20260514181451403_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163418",
+      "name": "김병기",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4708/Hb100163418/gicho/thumbnail.100163418.JPG?ver=2100799",
+      "birth": "19580909",
+      "gender": "남",
+      "age": 67,
+      "job": "영주시의회의원",
+      "edu": [
+        "독학"
+      ],
+      "career": [
+        "(전)8대 영주시의회의원",
+        "(현)9대 영주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,869만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,503만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100163418/byeonguk/20260512201444189_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100163418/byeonguk/20260512201444296_2.PDF"
+      ],
+      "addr": "경상북도 영주시 조와로91번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100163418/hakruk/20260504162832571_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100163418/gyungruk/20260513093129499_1.PDF"
+      ]
+    }
+  ]
+}

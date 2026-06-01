@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "산청군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164731",
+      "name": "권은희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4818/Hb100164731/gicho/thumbnail.100164731.JPG?ver=2121799",
+      "birth": "19641229",
+      "gender": "여",
+      "age": 61,
+      "job": "산청양조장 공동대표",
+      "edu": [
+        "부산산업대학교 보육학과 졸업(현,경성대학교)"
+      ],
+      "career": [
+        "(현)한국여성농업인산청군연합회장",
+        "(전)국민의힘 산청군여성위원회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 7,914만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,229만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 산청군 산청읍 친환경로2720번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4818/Hb100164731/hakruk/20260514140456317_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4818/Hb100164731/gyungruk/20260514140456385_11.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안동시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162822",
+      "name": "김정림",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100162822/gicho/thumbnail.100162822.JPG?ver=2073523",
+      "birth": "19680215",
+      "gender": "여",
+      "age": 58,
+      "job": "안동시의원",
+      "edu": [
+        "안동대학교 일반대학원 졸업(문학석사)"
+      ],
+      "career": [
+        "(현)안동시의회 문화복지위원회 부위원장",
+        "(현)안동시의회 더불어민주당 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 2,622만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,175만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 안동시 경동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162822/hakruk/20260514114659551_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162822/gyungruk/20260514114659661_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162755",
+      "name": "이석원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100162755/gicho/thumbnail.100162755.JPG?ver=2069363",
+      "birth": "19690115",
+      "gender": "남",
+      "age": 57,
+      "job": "(주)길상건설 이사",
+      "edu": [
+        "국립경국대학교 행정경영대학원 자치행정학과 재학중(석사과정)"
+      ],
+      "career": [
+        "(전)대한적십자사 봉사회 안동시협의회 회장",
+        "(현)국민의힘 중앙위원회 경북도당연합회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 2,660만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,525만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162755/byeonguk/20260514102057455_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162755/byeonguk/20260514102057557_6.PDF"
+      ],
+      "addr": "경상북도 안동시 제비원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162755/hakruk/20260514102058004_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162755/gyungruk/20260514102058174_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163852",
+      "name": "안유안",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100163852/gicho/thumbnail.100163852.JPG?ver=2107114",
+      "birth": "19860115",
+      "gender": "남",
+      "age": 40,
+      "job": "안동시의원",
+      "edu": [
+        "성균관대학교 법과대학 법학과(법학사)"
+      ],
+      "career": [
+        "(현)안동시의회운영위원회 윤리특별위원회 부위원장",
+        "(현)제9대 안동시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 6,835만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "773만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163852/byeonguk/20260514113103219_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163852/byeonguk/20260514113103318_4.PDF"
+      ],
+      "addr": "경상북도 안동시 말구리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163852/hakruk/20260514113103658_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163852/gyungruk/20260514113103698_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163676",
+      "name": "손광영",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100163676/gicho/thumbnail.100163676.JPG?ver=2104746",
+      "birth": "19600213",
+      "gender": "남",
+      "age": 66,
+      "job": "무직",
+      "edu": [
+        "안동대학교 행정경영대학원 경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)안동시장애인단체연합회 후원회장",
+        "(현)임동초·중학교 총동창회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 9,311만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,025만원",
+        "체납": "없음",
+        "입후보": "8회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163676/byeonguk/20260514122105837_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163676/byeonguk/20260514122105939_6.PDF"
+      ],
+      "addr": "경상북도 안동시 경동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163676/hakruk/20260514122329403_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163676/gyungruk/20260514122106539_12.PDF"
+      ]
+    }
+  ]
+}

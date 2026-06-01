@@ -1,0 +1,77 @@
+{
+  "electionType": "시·도의원",
+  "district": "광산구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155184",
+      "name": "이영순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2905/Hb100155184/gicho/thumbnail.100155184.JPG?ver=1993162",
+      "birth": "19581214",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "광주여자대학교 일반대학원 미용과학과 졸업(미용학 박사)"
+      ],
+      "career": [
+        "(전)광산구의회 제7대전반기 의장",
+        "(전)제21대대통령선거 이재명후보 국민주권위원회 광주전남위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 5,811만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "853만원",
+        "체납": "107만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 광산구 임방울대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100155184/hakruk/20260220165423043_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100155184/gyungruk/20260514143727256_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100155184/gyungruk/20260514143727344_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155820",
+      "name": "김선미",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2905/Hb100155820/gicho/thumbnail.100155820.JPG?ver=1997752",
+      "birth": "19740118",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "조선대학교 공과대학 고분자공학과 4년 제적(1992.3~1996.6)"
+      ],
+      "career": [
+        "(현)진보당광산구갑지역위원회 공동위원장",
+        "(전)광산구의회 의원(제6대,제7대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,443만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "227만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 광산구 월곡산정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100155820/hakruk/20260223180239079_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100155820/gyungruk/20260513113946678_8.PDF"
+      ]
+    }
+  ]
+}

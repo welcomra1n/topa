@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "밀양시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162858",
+      "name": "정무권",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100162858/gicho/thumbnail.100162858.JPG?ver=2073586",
+      "birth": "19720626",
+      "gender": "남",
+      "age": 53,
+      "job": "밀양시의회의원",
+      "edu": [
+        "밀양산업대학교 기계공학과 졸업"
+      ],
+      "career": [
+        "(현)밀양시의회의원",
+        "(현)더불어민주당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 2,497만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "105만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100162858/junkwa/20260423172127700_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100162858/byeonguk/20260514103304762_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100162858/byeonguk/20260514103304862_6.PDF"
+      ],
+      "addr": "경상남도 밀양시 내이신촌1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100162858/hakruk/20260423172127794_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100162858/gyungruk/20260513155519002_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160394",
+      "name": "장병국",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100160394/gicho/thumbnail.100160394.JPG?ver=2023308",
+      "birth": "19661015",
+      "gender": "남",
+      "age": 59,
+      "job": "경상남도 도의원",
+      "edu": [
+        "밀양대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현)경상남도의원",
+        "(전)밀양시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 5,618만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,973만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160394/junkwa/20260324161055025_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160394/byeonguk/20260514103546877_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160394/byeonguk/20260514103546982_6.PDF"
+      ],
+      "addr": "경상남도 밀양시 미리벌중앙로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160394/hakruk/20260324161055130_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160394/gyungruk/20260513155102376_6.PDF"
+      ]
+    }
+  ]
+}

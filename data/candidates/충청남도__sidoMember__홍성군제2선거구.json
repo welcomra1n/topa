@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "홍성군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157678",
+      "name": "박현주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4413/Hb100157678/gicho/thumbnail.100157678.JPG?ver=2165947",
+      "birth": "19650501",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "청운대학교대학원 관광통상경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)국민건강보험공단 대전세종충청지역본부(홍성지사)",
+        "(전)홍주방문간호센터 사회복지사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,284만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,885만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100157678/byeonguk/20260513202032209_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100157678/byeonguk/20260513202032309_5.PDF"
+      ],
+      "addr": "충청남도 홍성군 홍성읍 월계천길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100157678/hakruk/20260515191935688_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100157678/gyungruk/20260513202032540_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162570",
+      "name": "장재석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4413/Hb100162570/gicho/thumbnail.100162570.JPG?ver=2057766",
+      "birth": "19630328",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "청운대학교대학원 건축토목환경공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)제8대 하반기 홍성군의회부의장",
+        "(현)제9대 홍성군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "3억 8,058만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "424만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100162570/junkwa/20260515192242051_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100162570/byeonguk/20260513202651800_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100162570/byeonguk/20260513202651868_5.PDF"
+      ],
+      "addr": "충청남도 홍성군 은하면 충서로69번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100162570/hakruk/20260515192242149_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4413/Hb100162570/gyungruk/20260513202652231_8.PDF"
+      ]
+    }
+  ]
+}

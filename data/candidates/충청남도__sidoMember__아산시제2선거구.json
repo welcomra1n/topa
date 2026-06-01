@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "아산시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154910",
+      "name": "황재만",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4404/Hb100154910/gicho/thumbnail.100154910.GIF?ver=1992957",
+      "birth": "19661217",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "단국대학교정책경영대학원 문화예술학과졸업(예술학석사)"
+      ],
+      "career": [
+        "(전) 아산시의회의장",
+        "(현) 더불어민주당부위원장(아산시갑)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 4,090만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,342만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100154910/byeonguk/20260514185348159_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100154910/byeonguk/20260514185348250_5.PDF"
+      ],
+      "addr": "충청남도 아산시 삼동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100154910/hakruk/20260220152042757_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100154910/gyungruk/20260514185348639_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162122",
+      "name": "김응규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4404/Hb100162122/gicho/thumbnail.100162122.JPG?ver=2043282",
+      "birth": "19550729",
+      "gender": "남",
+      "age": 70,
+      "job": "정당인",
+      "edu": [
+        "단국대학교 행정대학원 도시행정학과 도시행정 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)아산시의회의장",
+        "(현)충청남도의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 1,865만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4억 2,794만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162122/junkwa/20260410115738706_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162122/byeonguk/20260515162535672_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162122/byeonguk/20260515162535752_9.PDF"
+      ],
+      "addr": "충청남도 아산시 문화로243번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162122/hakruk/20260410115738817_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162122/gyungruk/20260515162536139_13.PDF"
+      ]
+    }
+  ]
+}

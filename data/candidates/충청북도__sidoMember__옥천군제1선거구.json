@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "옥천군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156118",
+      "name": "박형용",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19600606",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "대전대학교경영행정·사회복지대학원졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전) 충청북도의회의원",
+        "(전)국민건강보험공단 근무"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 옥천군 옥천읍 관성로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4309/Hb100156118/hakruk/20260225132541487_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4309/Hb100156118/gyungruk/20260513203913396_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161582",
+      "name": "박용규",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19590129",
+      "gender": "남",
+      "age": 67,
+      "job": "충청북도의회의원",
+      "edu": [
+        "배재대학교 독일어문화학과 졸업"
+      ],
+      "career": [
+        "(전) 대한민국시도의회운영위원장협의회 수석부회장 ",
+        "(현) 충청북도의회 의회운영위원회 위원장 "
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 옥천군 군북면 이백2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4309/Hb100161582/hakruk/20260509170303580_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4309/Hb100161582/gyungruk/20260513192017405_7.PDF"
+      ]
+    }
+  ]
+}

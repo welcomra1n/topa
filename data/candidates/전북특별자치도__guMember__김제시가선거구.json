@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김제시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155770",
+      "name": "이정자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100155770/gicho/thumbnail.100155770.JPG?ver=1997463",
+      "birth": "19660813",
+      "gender": "여",
+      "age": 59,
+      "job": "김제시의회의원",
+      "edu": [
+        "행정학사(사회복지학 전공)"
+      ],
+      "career": [
+        "(현)김제시의회 더불어민주당 원내대표",
+        "(현)김제시의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,908만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,907만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 김제시 요촌5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155770/hakruk/20260430184604905_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155770/gyungruk/20260515115617276_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155176",
+      "name": "주상현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100155176/gicho/thumbnail.100155176.JPG?ver=1993648",
+      "birth": "19650619",
+      "gender": "남",
+      "age": 60,
+      "job": "김제시의회의원",
+      "edu": [
+        "전북대학교 공공정책대학원 행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)김제시의회의원",
+        "(전)대한노인회 김제시지회 사무장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,718만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 8,521만원",
+        "체납": "15만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155176/byeonguk/20260515115856057_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155176/byeonguk/20260515115856156_6.PDF"
+      ],
+      "addr": "전북특별자치도 김제시 백산면 하서3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155176/hakruk/20260220193844439_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155176/gyungruk/20260515115856576_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157560",
+      "name": "남궁윤",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100157560/gicho/thumbnail.100157560.JPG?ver=2127728",
+      "birth": "19590309",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "동국대 대학원 교육학과 교육행정전공 교육학박사 졸업"
+      ],
+      "career": [
+        "(전)전북교육연구소 소장",
+        "(전)만경중고등학교 교사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 5,668만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 2,569만원",
+        "체납": "334만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100157560/byeonguk/20260515173836899_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100157560/byeonguk/20260515173836950_5.PDF"
+      ],
+      "addr": "전북특별자치도 김제시 만경읍 능제로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100157560/hakruk/20260309162306058_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100157560/gyungruk/20260515173837321_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160024",
+      "name": "유진우",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100160024/gicho/thumbnail.100160024.JPG?ver=2020380",
+      "birth": "19670220",
+      "gender": "남",
+      "age": 59,
+      "job": "농업",
+      "edu": [
+        "서해대학 경찰경호과 졸업"
+      ],
+      "career": [
+        "(전)농협중앙회근무",
+        "(전)김제시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "5억 9,616만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,094만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100160024/junkwa/20260323143451832_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100160024/byeonguk/20260515115455385_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100160024/byeonguk/20260515115455496_6.PDF"
+      ],
+      "addr": "전북특별자치도 김제시 만경읍 지평선로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100160024/hakruk/20260323143451935_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100160024/gyungruk/20260515115455917_10.PDF"
+      ]
+    }
+  ]
+}

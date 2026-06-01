@@ -1,0 +1,171 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "경주시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155367",
+      "name": "김경주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100155367/gicho/thumbnail.100155367.JPG?ver=1994416",
+      "birth": "20030926",
+      "gender": "남",
+      "age": 22,
+      "job": "정당인",
+      "edu": [
+        "대구대학교 공공인재대학 공공안전학부(소방,행정학전공) 휴학"
+      ],
+      "career": [
+        "(전)더불어민주당 경주지역위원회 청년위원장",
+        "(전)경주시의회의원 후보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,450만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155367/byeonguk/20260514212939475_2.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155367/byeonguk/20260514212939545_3.PDF"
+      ],
+      "addr": "경상북도 경주시 현곡면 새안현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155367/hakruk/20260504204907566_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155367/gyungruk/20260514212939831_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160877",
+      "name": "최재필",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100160877/gicho/thumbnail.100160877.JPG?ver=2028265",
+      "birth": "19690214",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 사회과학대학원 행정학과 정책개발전공 행정학석사 졸업"
+      ],
+      "career": [
+        "(현)경주시의회의원",
+        "(전)국회의원 비서관 5급"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 667만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,154만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160877/junkwa/20260504160758168_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160877/byeonguk/20260514212058986_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160877/byeonguk/20260514212059067_4.PDF"
+      ],
+      "addr": "경상북도 경주시 현곡면 용담로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160877/hakruk/20260504160758282_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160877/gyungruk/20260514212059377_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158218",
+      "name": "최영기",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100158218/gicho/thumbnail.100158218.JPG?ver=2127441",
+      "birth": "19680807",
+      "gender": "남",
+      "age": 57,
+      "job": "KGM경주대리점(구.쌍용자동차)대표",
+      "edu": [
+        "포항전문대학(현.포항대학교)전기과졸업"
+      ],
+      "career": [
+        "(전)경주시의회예산결산특별위원회위원장",
+        "(현)경주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 4,139만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,952만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158218/junkwa/20260504160544732_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158218/byeonguk/20260514211742427_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158218/byeonguk/20260514211742537_5.PDF"
+      ],
+      "addr": "경상북도 경주시 현곡면 용담로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158218/hakruk/20260504160544842_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158218/gyungruk/20260514211742946_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154271",
+      "name": "김철민",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100154271/gicho/thumbnail.100154271.JPG?ver=1991200",
+      "birth": "19701228",
+      "gender": "남",
+      "age": 55,
+      "job": "자영업",
+      "edu": [
+        "경주대학교 사회복지학과 2년중퇴(현 신경주대학교)(2016.2.25.~2018.9.27.)"
+      ],
+      "career": [
+        "(현)경주시 현곡면 청소년 지도위원",
+        "(현)경주시 현곡면 재향군인회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7,853만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "23만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154271/junkwa/20260504160705946_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154271/byeonguk/20260515150607784_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154271/byeonguk/20260515150607883_4.PDF"
+      ],
+      "addr": "경상북도 경주시 현곡면 금장5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154271/hakruk/20260504160706031_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154271/gyungruk/20260515150608308_8.PDF"
+      ]
+    }
+  ]
+}

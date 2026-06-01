@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "서천군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158912",
+      "name": "김아진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4412/Hb100158912/gicho/thumbnail.100158912.JPG?ver=2015219",
+      "birth": "19750401",
+      "gender": "여",
+      "age": 51,
+      "job": "서천군의회의원",
+      "edu": [
+        "중앙대학교 대학원 원예육종학과 졸업(농학석사)"
+      ],
+      "career": [
+        "(현)제9대 서천군의회 부의장",
+        "(현)더불어민주당 충남도당 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 137만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,421만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 서천군 한산면 종단길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100158912/hakruk/20260319144943709_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100158912/gyungruk/20260515155146357_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156879",
+      "name": "노희충",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4412/Hb100156879/gicho/thumbnail.100156879.JPG?ver=2003592",
+      "birth": "19670115",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 경영대학원 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)로앤림 유한회사 대표",
+        "(전)한국키스톤발부(유) 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "53억 646만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 1,382만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100156879/byeonguk/20260515170718966_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100156879/byeonguk/20260516104218104_1.PDF"
+      ],
+      "addr": "충청남도 서천군 기산면 대천뜰길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100156879/hakruk/20260303190931045_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100156879/gyungruk/20260515170719446_11.PDF"
+      ]
+    }
+  ]
+}

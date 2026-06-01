@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "김제시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156972",
+      "name": "김주택",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19671125",
+      "gender": "남",
+      "age": 58,
+      "job": "농업",
+      "edu": [
+        "전주대학교 경영행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)제8, 9대 김제시의원",
+        "(전)제8대 김제시의회 경제복지위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 김제시 입석5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100156972/hakruk/20260303195104937_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100156972/gyungruk/20260515132635533_9.PDF"
+      ]
+    }
+  ]
+}

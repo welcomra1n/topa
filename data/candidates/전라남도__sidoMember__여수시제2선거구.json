@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "여수시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157301",
+      "name": "서대현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100157301/gicho/thumbnail.100157301.JPG?ver=2006122",
+      "birth": "19610921",
+      "gender": "남",
+      "age": 64,
+      "job": "전라남도의회의원",
+      "edu": [
+        "전남대학교 정책대학원 일반행정전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)전라남도 교육위원회위원",
+        "(전)전라남도 보건복지환경위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "22억 4,659만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 5,619만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157301/junkwa/20260515003721604_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157301/byeonguk/20260514221734897_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157301/byeonguk/20260514221735005_7.PDF"
+      ],
+      "addr": "전라남도 여수시 박람회길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157301/hakruk/20260515003721726_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100157301/gyungruk/20260514231546838_1.PDF"
+      ]
+    }
+  ]
+}

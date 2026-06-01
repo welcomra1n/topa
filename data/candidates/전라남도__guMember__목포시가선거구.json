@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "목포시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156856",
+      "name": "박수경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100156856/gicho/thumbnail.100156856.JPG?ver=2103897",
+      "birth": "19610524",
+      "gender": "여",
+      "age": 65,
+      "job": "목포시의회 의원",
+      "edu": [
+        "조선대학교 교육대학원 교육학과 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현) 목포시의회 도시건설위원회 부위원장",
+        "(현) 더불어민주당 목포시지역위원회 여성위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 9,980만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,321만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156856/junkwa/20260303153521687_1.PDF"
+      ],
+      "addr": "전라남도 목포시 양을로232번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156856/hakruk/20260303165109603_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156856/gyungruk/20260515131211219_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162296",
+      "name": "박효상",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100162296/gicho/thumbnail.100162296.JPG?ver=2046599",
+      "birth": "19771005",
+      "gender": "남",
+      "age": 48,
+      "job": "목포시의회의원",
+      "edu": [
+        "조선이공대학 식품공업과 졸업"
+      ],
+      "career": [
+        "(현)목포시의회의원",
+        "(전)목포시의회 예산결산특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 2,797만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "16만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162296/junkwa/20260413164050298_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162296/byeonguk/20260515132604159_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162296/byeonguk/20260515132604238_4.PDF"
+      ],
+      "addr": "전라남도 목포시 영산로245번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162296/hakruk/20260413164050376_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162296/gyungruk/20260515132604492_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162244",
+      "name": "박용식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100162244/gicho/thumbnail.100162244.JPG?ver=2045381",
+      "birth": "19610926",
+      "gender": "남",
+      "age": 64,
+      "job": "목포시의회의원",
+      "edu": [
+        "목포과학대학교 웰빙복지학부 졸업(사회복지 전공)"
+      ],
+      "career": [
+        "(현)목포시의회의원",
+        "(현)목포시의회 의대유치특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,379만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 2,924만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162244/byeonguk/20260515131648354_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162244/byeonguk/20260515131648447_5.PDF"
+      ],
+      "addr": "전라남도 목포시 동목포길41번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162244/hakruk/20260413133049304_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162244/gyungruk/20260515131648760_8.PDF"
+      ]
+    }
+  ]
+}

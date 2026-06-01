@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "동구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161056",
+      "name": "김진오",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2603/Hb100161056/gicho/thumbnail.100161056.JPG?ver=2029728",
+      "birth": "19650131",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "부산외국어대학교 외교학과 졸업"
+      ],
+      "career": [
+        "(전)부산 동구 래추고도시재생현장지원센터 사무국장",
+        "(전)대구 달서구 도시재생지원센터 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1,340만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "351만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100161056/junkwa/20260330145727052_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100161056/byeonguk/20260513192039168_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100161056/byeonguk/20260513192039269_4.PDF"
+      ],
+      "addr": "부산광역시 동구 중앙대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100161056/hakruk/20260330145727156_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100161056/gyungruk/20260513192039587_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162374",
+      "name": "이상욱",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2603/Hb100162374/gicho/thumbnail.100162374.JPG?ver=2049826",
+      "birth": "19680615",
+      "gender": "남",
+      "age": 57,
+      "job": "부산광역시동구의회의원",
+      "edu": [
+        "부산대학교 경제통상대학원 공공정책학석사 졸업"
+      ],
+      "career": [
+        "(전)부산광역시동구의회 제9대 전반기 의장",
+        "(현)부산광역시동구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 7,024만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,291만원",
+        "체납": "276만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100162374/junkwa/20260414165940643_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100162374/byeonguk/20260514203914951_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100162374/byeonguk/20260514203915010_6.PDF"
+      ],
+      "addr": "부산광역시 동구 수정공원남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100162374/hakruk/20260414165940762_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2603/Hb100162374/gyungruk/20260514203915319_10.PDF"
+      ]
+    }
+  ]
+}

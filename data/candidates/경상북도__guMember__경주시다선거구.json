@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "경주시다선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100158849",
+      "name": "김상희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100158849/gicho/thumbnail.100158849.JPG?ver=2015059",
+      "birth": "19700501",
+      "gender": "남",
+      "age": 56,
+      "job": "양북전자냉동 대표",
+      "edu": [
+        "경주대학교(현 신경주대학교)외식조리학부2학년제적('16.2.~'18.3)"
+      ],
+      "career": [
+        "(현)문무대왕면 발전협의회장",
+        "(현)국민의힘 문무대왕면 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 9,028만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,009만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158849/junkwa/20260504204027992_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158849/byeonguk/20260514212735848_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158849/byeonguk/20260514212735907_5.PDF"
+      ],
+      "addr": "경상북도 경주시 문무대왕면 봉길해안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158849/hakruk/20260510102012096_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158849/gyungruk/20260514212736327_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157410",
+      "name": "주동열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100157410/gicho/thumbnail.100157410.JPG?ver=2007024",
+      "birth": "19660710",
+      "gender": "남",
+      "age": 59,
+      "job": "자영업",
+      "edu": [
+        "동국대학교 법학과졸업"
+      ],
+      "career": [
+        "(전)동경주이장연합회 회장",
+        "(현)경주시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 2,508만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,076만원",
+        "체납": "41만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100157410/junkwa/20260504204205758_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100157410/byeonguk/20260514212839198_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100157410/byeonguk/20260514212839321_5.PDF"
+      ],
+      "addr": "경상북도 경주시 양남면 양남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100157410/hakruk/20260504204205876_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100157410/gyungruk/20260514212839597_8.PDF"
+      ]
+    }
+  ]
+}

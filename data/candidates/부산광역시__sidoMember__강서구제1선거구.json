@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "강서구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157394",
+      "name": "강승주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2613/Hb100157394/gicho/thumbnail.100157394.JPG?ver=2006792",
+      "birth": "19810818",
+      "gender": "남",
+      "age": 44,
+      "job": "변호사",
+      "edu": [
+        "미국 메릴랜드대학교 볼티모어캠퍼스 로스쿨 Juris Doctor (2014.8.~2017.5.)"
+      ],
+      "career": [
+        "(현)가덕도신공항주민지원민관협의회 위원",
+        "(전)부산광역시 지방교육재정계획심의위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,857만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,952만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100157394/byeonguk/20260514165426928_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100157394/byeonguk/20260514165427029_2.PDF"
+      ],
+      "addr": "부산광역시 강서구 명지국제7로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100157394/hakruk/20260306151922043_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100157394/gyungruk/20260515083722725_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160889",
+      "name": "이종환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2613/Hb100160889/gicho/thumbnail.100160889.JPG?ver=2028387",
+      "birth": "19600620",
+      "gender": "남",
+      "age": 65,
+      "job": "부산광역시의회 부의장",
+      "edu": [
+        "동아대학교 사회복지대학원 보건복지상담학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)제9대 부산광역시의회 부의장",
+        "(현)제9대 부산광역시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "35억 3,934만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,643만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100160889/junkwa/20260327150230270_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100160889/byeonguk/20260514165601575_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100160889/byeonguk/20260514165601629_2.PDF"
+      ],
+      "addr": "부산광역시 강서구 명지오션시티11로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100160889/hakruk/20260327150129176_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100160889/gyungruk/20260515083555021_1.PDF"
+      ]
+    }
+  ]
+}

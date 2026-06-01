@@ -1,0 +1,121 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "보성군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160108",
+      "name": "조영남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4613/Hb100160108/gicho/thumbnail.100160108.JPEG?ver=2020955",
+      "birth": "19610609",
+      "gender": "여",
+      "age": 64,
+      "job": "농업인",
+      "edu": [
+        "한영대학(현 한영대학교) 호텔관광전공 졸업"
+      ],
+      "career": [
+        "(전)제7대, 8대 보성군의회의원",
+        "(현)더불어민주당 전남도당 농어민위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 6,483만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,143만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 보성군 조성면 조성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100160108/hakruk/20260323160242287_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100160108/gyungruk/20260514163320601_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160434",
+      "name": "김정구",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4613/Hb100160434/gicho/thumbnail.100160434.JPG?ver=2023840",
+      "birth": "19830118",
+      "gender": "남",
+      "age": 43,
+      "job": "(주)부흥상사 대표이사",
+      "edu": [
+        "광주대학교 건축공학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 3,670만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "181만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100160434/byeonguk/20260514141609418_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100160434/byeonguk/20260514141609512_9.PDF"
+      ],
+      "addr": "전라남도 보성군 조성면 조성4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100160434/hakruk/20260324171055003_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100160434/gyungruk/20260514141609855_13.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162928",
+      "name": "윤정재",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4613/Hb100162928/gicho/thumbnail.100162928.JPG?ver=2077266",
+      "birth": "19690412",
+      "gender": "남",
+      "age": 57,
+      "job": "비에이치씨(보성복내점) 대표",
+      "edu": [
+        "호남대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현)보성군농민회 농어촌기본소득추진위원장",
+        "(현)전남댐연합회 기획국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "8억 1,007만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,535만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100162928/junkwa/20260424165831804_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100162928/byeonguk/20260513191635295_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100162928/byeonguk/20260513191635396_7.PDF"
+      ],
+      "addr": "전라남도 보성군 복내면 송재로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100162928/hakruk/20260424165831917_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4613/Hb100162928/gyungruk/20260513191635475_8.PDF"
+      ]
+    }
+  ]
+}

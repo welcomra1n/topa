@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "경주시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155668",
+      "name": "최규학",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100155668/gicho/thumbnail.100155668.JPG?ver=1997468",
+      "birth": "19670408",
+      "gender": "남",
+      "age": 59,
+      "job": "농업인",
+      "edu": [
+        "동의공업대학(현 동의과학대학교) 자동차과 졸업"
+      ],
+      "career": [
+        "(전)경주시 내남면 이조1리 이장",
+        "(현)더불어민주당 경주시 지역위원회 농어민위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 599만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "845만원",
+        "체납": "853만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155668/byeonguk/20260514211735333_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155668/byeonguk/20260514211735434_5.PDF"
+      ],
+      "addr": "경상북도 경주시 내남면 충의당길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155668/hakruk/20260504160251121_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100155668/gyungruk/20260514211735754_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154250",
+      "name": "손윤희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100154250/gicho/thumbnail.100154250.JPG?ver=2109661",
+      "birth": "19690704",
+      "gender": "여",
+      "age": 56,
+      "job": "이안어린이집대표",
+      "edu": [
+        "대구대학교 교육대학원 교육학과(특수교육전공) 석사졸업"
+      ],
+      "career": [
+        "(전)국민의힘 경주시 당협 여성위원장",
+        "(전)경주시민간어린이집연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,221만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,669만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 경주시 충효5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154250/hakruk/20260504160044173_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154250/gyungruk/20260514212047739_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154256",
+      "name": "김학림",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100154256/gicho/thumbnail.100154256.JPG?ver=2102021",
+      "birth": "19870210",
+      "gender": "남",
+      "age": 39,
+      "job": "아레스스포츠&어패럴 대표",
+      "edu": [
+        "경북과학대학교 사회체육계열(사회체육전공) 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 경주시당협 청년위원회 부위원장",
+        "(전)경주청년회의소(JC) 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 400만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,139만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154256/byeonguk/20260514211845723_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154256/byeonguk/20260514211845804_5.PDF"
+      ],
+      "addr": "경상북도 경주시 태종로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154256/hakruk/20260504160148661_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154256/gyungruk/20260514211846164_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161566",
+      "name": "김동해",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100161566/gicho/thumbnail.100161566.JPG?ver=2035341",
+      "birth": "19640620",
+      "gender": "남",
+      "age": 61,
+      "job": "경주시의원",
+      "edu": [
+        "대구대학교 사범대학 역사교육과 졸업"
+      ],
+      "career": [
+        "(현)제9대 경주시의회의원",
+        "(전)제6.7.8대 경주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "5억 1,336만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,985만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100161566/junkwa/20260504155619492_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100161566/byeonguk/20260514212235344_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100161566/byeonguk/20260514212235405_6.PDF"
+      ],
+      "addr": "경상북도 경주시 충효3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100161566/hakruk/20260504155619553_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100161566/gyungruk/20260514212235664_9.PDF"
+      ]
+    }
+  ]
+}

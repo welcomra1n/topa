@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "천안시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162587",
+      "name": "류제국",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19680703",
+      "gender": "남",
+      "age": 57,
+      "job": "천안시의회의원",
+      "edu": [
+        "고려대학교 행정전문대학원 행정학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전)더불어민주당 정책위원회 부의장",
+        "(현)천안시의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 성남면 약수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100162587/hakruk/20260420112123251_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100162587/gyungruk/20260514195857661_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158098",
+      "name": "권오중",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19670415",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "호서대학교 신학과 졸업"
+      ],
+      "career": [
+        "(전)박찬우 국회의원 비서관",
+        "(현)제9대 천안시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 원성11길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100158098/hakruk/20260313163016347_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100158098/gyungruk/20260514200818317_9.PDF"
+      ]
+    }
+  ]
+}

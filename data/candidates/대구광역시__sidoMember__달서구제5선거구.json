@@ -1,0 +1,161 @@
+{
+  "electionType": "시·도의원",
+  "district": "달서구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163366",
+      "name": "김태형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163366/gicho/thumbnail.100163366.JPG?ver=2100537",
+      "birth": "19740707",
+      "gender": "남",
+      "age": 51,
+      "job": "대경문화콘텐츠연구소 대표",
+      "edu": [
+        "영남대학교 대학원 행정학과 박사학위과정 수료"
+      ],
+      "career": [
+        "(전)대경대학교 조교수",
+        "(전)달서구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,989만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5,784만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163366/byeonguk/20260513195603646_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163366/byeonguk/20260513195603737_4.PDF"
+      ],
+      "addr": "대구광역시 달서구 장기로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163366/hakruk/20260504145653869_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163366/gyungruk/20260513195604097_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156168",
+      "name": "진미숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100156168/gicho/thumbnail.100156168.JPG?ver=2000032",
+      "birth": "19710814",
+      "gender": "여",
+      "age": 54,
+      "job": "가족역량교육실천연구회 대표",
+      "edu": [
+        "계명대학교 대학원 사회학과 여성학 박사과정 수료"
+      ],
+      "career": [
+        "(현)대구 여성장애인 통합상담소 장애아동, 청소년 성 인권 강사",
+        "(현)대구시교육청 학교폭력전담조사관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,860만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,580만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 야외음악당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100156168/hakruk/20260509104421399_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100156168/gyungruk/20260511194135238_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161670",
+      "name": "최영오",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100161670/gicho/thumbnail.100161670.JPG?ver=2036070",
+      "birth": "19820422",
+      "gender": "남",
+      "age": 44,
+      "job": "회사원",
+      "edu": [
+        "대구교육대학교 초등교육과(과학교육 심화과정) 졸업"
+      ],
+      "career": [
+        "(현)전국학교비정규직노동조합 대구지부 조직국장",
+        "(현)진보당 대구시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "8,823만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "237만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161670/junkwa/20260403175028017_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161670/byeonguk/20260514202743127_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161670/byeonguk/20260514202743182_4.PDF"
+      ],
+      "addr": "대구광역시 달서구 대명천로6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161670/hakruk/20260403175028078_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161670/gyungruk/20260514202743449_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100155801",
+      "name": "윤권근",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100155801/gicho/thumbnail.100155801.JPG?ver=1997616",
+      "birth": "19590107",
+      "gender": "남",
+      "age": 67,
+      "job": "대구광역시의회의원",
+      "edu": [
+        "계명대학교 대학원 행정학과 석사졸업"
+      ],
+      "career": [
+        "(현)수성자동차 운전전문학원 대표이사",
+        "(전)달서구의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 5,698만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,977만원",
+        "체납": "47만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100155801/byeonguk/20260514164419540_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100155801/byeonguk/20260514164419617_6.PDF"
+      ],
+      "addr": "대구광역시 달서구 와룡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100155801/hakruk/20260223174456795_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100155801/gyungruk/20260514160001818_1.PDF"
+      ]
+    }
+  ]
+}

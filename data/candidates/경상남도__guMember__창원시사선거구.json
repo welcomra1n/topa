@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "창원시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165350",
+      "name": "백승규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100165350/gicho/thumbnail.100165350.JPG?ver=2119631",
+      "birth": "19620620",
+      "gender": "남",
+      "age": 63,
+      "job": "창원시의원",
+      "edu": [
+        "한국국제대학교 사회체육과 졸업"
+      ],
+      "career": [
+        "(현)제4대 창원시의원",
+        "(전)제3대 창원시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "7억 5,984만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,550만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100165350/junkwa/20260515093742805_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100165350/byeonguk/20260515093742339_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100165350/byeonguk/20260515093742418_5.PDF"
+      ],
+      "addr": "경상남도 창원시 성산구 불모산로66번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100165350/hakruk/20260515093742940_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100165350/gyungruk/20260515093743019_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156371",
+      "name": "박강우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100156371/gicho/thumbnail.100156371.JPG?ver=2002292",
+      "birth": "19630916",
+      "gender": "남",
+      "age": 62,
+      "job": "창원시의회의원",
+      "edu": [
+        "마산공업고등학교 기계과 졸업"
+      ],
+      "career": [
+        "(현)창원시의회의원",
+        "(전)창원시 이·통장연합회회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 287만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,889만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100156371/junkwa/20260303180307971_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100156371/byeonguk/20260514191342506_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100156371/byeonguk/20260514191342566_5.PDF"
+      ],
+      "addr": "경상남도 창원시 성산구 안민안길11번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100156371/hakruk/20260303173549630_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100156371/gyungruk/20260514191342805_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "달서구아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158057",
+      "name": "이연경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100158057/gicho/thumbnail.100158057.JPG?ver=2010838",
+      "birth": "19770616",
+      "gender": "여",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "경일대학교 사회복지학과 3학년 수료"
+      ],
+      "career": [
+        "(전)더불어민주당 달서구병 지역위원회 사무국장",
+        "(현)더불어민주당 당대표 특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,769만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "23만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 구마로12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158057/hakruk/20260312163332120_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158057/gyungruk/20260512110820732_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155377",
+      "name": "민상대",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100155377/gicho/thumbnail.100155377.JPG?ver=2029718",
+      "birth": "19671014",
+      "gender": "남",
+      "age": 58,
+      "job": "주)대한하우징 대표이사",
+      "edu": [
+        "계명대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 대구시당 부위원장",
+        "(현)성당래미안e편한세상 아파트 입주자 대표회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "23억 3,290만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 1,369만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100155377/junkwa/20260220184002190_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100155377/byeonguk/20260513145501643_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100155377/byeonguk/20260513145501757_10.PDF"
+      ],
+      "addr": "대구광역시 달서구 장기로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100155377/hakruk/20260309180316649_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100155377/gyungruk/20260513145502086_14.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156681",
+      "name": "고명욱",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100156681/gicho/thumbnail.100156681.JPG?ver=2002637",
+      "birth": "19830613",
+      "gender": "남",
+      "age": 42,
+      "job": "달서구의원",
+      "edu": [
+        "경북대학교 행정대학원 지방자치전공 석사과정 휴학중"
+      ],
+      "career": [
+        "(현)달서구의원",
+        "(현)달서구의회 경제도시위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,067만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "272만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100156681/byeonguk/20260512162054007_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100156681/byeonguk/20260512162054070_6.PDF"
+      ],
+      "addr": "대구광역시 달서구 구마로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100156681/hakruk/20260227165544800_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100156681/gyungruk/20260512162054365_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157220",
+      "name": "원종진",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100157220/gicho/thumbnail.100157220.JPG?ver=2005617",
+      "birth": "19621030",
+      "gender": "남",
+      "age": 63,
+      "job": "자영업",
+      "edu": [
+        "울산대학교 공업화학과 졸업"
+      ],
+      "career": [
+        "(전)8대 달서구의원(후반기 경제도시위원장)",
+        "(현)든들 사회적협동조합 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,666만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "315만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100157220/byeonguk/20260513165608635_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100157220/byeonguk/20260513165608731_5.PDF"
+      ],
+      "addr": "대구광역시 달서구 월배로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100157220/hakruk/20260305145246086_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100157220/gyungruk/20260513165609079_9.PDF"
+      ]
+    }
+  ]
+}

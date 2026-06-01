@@ -1,0 +1,79 @@
+{
+  "electionType": "시·도의원",
+  "district": "천안시제11선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156927",
+      "name": "김은나",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4417/Hb100156927/gicho/thumbnail.100156927.JPG?ver=2003861",
+      "birth": "19680623",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "호서대학교 경영대학원졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)제11대 충청남도의회 도의원",
+        "(전)제7대 천안시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 3,312만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,749만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100156927/junkwa/20260303172144801_1.PDF"
+      ],
+      "addr": "충청남도 천안시 서북구 충무로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100156927/hakruk/20260303172144963_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100156927/gyungruk/20260514210638505_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160856",
+      "name": "이현숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4417/Hb100160856/gicho/thumbnail.100160856.JPG?ver=2165553",
+      "birth": "19660501",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "창덕여자고등학교부설방송통신고등학교 졸업"
+      ],
+      "career": [
+        "(현)충남도의원(국민의힘 비례대표)",
+        "(현)전국주민자치여성회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,417만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,397만원",
+        "체납": "31만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 충무로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100160856/hakruk/20260515165340692_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100160856/gyungruk/20260514202312644_8.PDF"
+      ]
+    }
+  ]
+}

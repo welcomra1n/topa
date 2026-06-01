@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "울주군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159753",
+      "name": "서휘웅",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3105/Hb100159753/gicho/thumbnail.100159753.GIF?ver=2020289",
+      "birth": "19731222",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 정책대학원 공공정책전공 석사과정 3학기 재학중"
+      ],
+      "career": [
+        "(전) 제7대 울산광역시의회의원",
+        "(현) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 5,544만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "509만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100159753/junkwa/20260323140801271_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100159753/byeonguk/20260514115130112_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100159753/byeonguk/20260514115130212_6.PDF"
+      ],
+      "addr": "울산광역시 울주군 온양읍 대안3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100159753/hakruk/20260323140801385_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100159753/gyungruk/20260514115130518_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159380",
+      "name": "공진혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3105/Hb100159380/gicho/thumbnail.100159380.JPEG?ver=2016869",
+      "birth": "19750722",
+      "gender": "남",
+      "age": 50,
+      "job": "울산광역시의회의원",
+      "edu": [
+        "울산대학교 정책대학원 행정학석사"
+      ],
+      "career": [
+        "(현)울산광역시의회의원",
+        "(현)울산광역시의회운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "537만원",
+        "체납": "151만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100159380/junkwa/20260320181648748_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100159380/byeonguk/20260514131915774_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100159380/byeonguk/20260514131915862_5.PDF"
+      ],
+      "addr": "울산광역시 울주군 온양읍 태화5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100159380/hakruk/20260320181648847_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100159380/gyungruk/20260514131916182_9.PDF"
+      ]
+    }
+  ]
+}

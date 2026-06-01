@@ -1,0 +1,127 @@
+{
+  "electionType": "시·도의원",
+  "district": "부산진구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162005",
+      "name": "한갑용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100162005/gicho/thumbnail.100162005.JPG?ver=2039802",
+      "birth": "19580215",
+      "gender": "남",
+      "age": 68,
+      "job": "부산진구의회의원",
+      "edu": [
+        "동아대학교 전기공학과 졸업"
+      ],
+      "career": [
+        "(전)부산진구의회 제8대, 제9대 원내대표",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 5,976만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,701만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100162005/byeonguk/20260515105235460_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100162005/byeonguk/20260515105235531_7.PDF"
+      ],
+      "addr": "부산광역시 부산진구 당감로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100162005/hakruk/20260408170720419_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100162005/gyungruk/20260515105235850_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162752",
+      "name": "이대석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100162752/gicho/thumbnail.100162752.JPG?ver=2102501",
+      "birth": "19560628",
+      "gender": "남",
+      "age": 69,
+      "job": "부산광역시의회의원",
+      "edu": [
+        "부산대학교 국제전문대학원 국제학 석사"
+      ],
+      "career": [
+        "(현)부산광역시의회 부의장",
+        "(현)부산광역시의회 3선 의원(부산광역시의회 6,7,9대 의원)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "45억 173만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,342만원",
+        "체납": "없음",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100162752/byeonguk/20260515111220027_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100162752/byeonguk/20260515111220106_4.PDF"
+      ],
+      "addr": "부산광역시 부산진구 당감로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100162752/hakruk/20260422144602475_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100162752/gyungruk/20260515111220327_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155694",
+      "name": "강해복",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100155694/gicho/thumbnail.100155694.JPG?ver=1997033",
+      "birth": "19640811",
+      "gender": "남",
+      "age": 61,
+      "job": "무직",
+      "edu": [
+        "가야대학교 사회복지학과 학사과정 제적 (2022.02.25~2022.09.26)"
+      ],
+      "career": [
+        "(전)(주)현대물류넷 대표이사 역임",
+        "(전)대혁운수사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "14건",
+        "재산": "0원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,439만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100155694/junkwa/20260223164220878_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100155694/junkwa/20260223164221063_2.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100155694/byeonguk/20260515111848696_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100155694/byeonguk/20260515111848797_4.PDF"
+      ],
+      "addr": "부산광역시 부산진구 동평로115번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100155694/hakruk/20260224105951649_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100155694/gyungruk/20260515111849127_8.PDF"
+      ]
+    }
+  ]
+}

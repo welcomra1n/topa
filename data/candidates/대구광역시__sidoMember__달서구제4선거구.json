@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "달서구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163561",
+      "name": "우영식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163561/gicho/thumbnail.100163561.JPG?ver=2102684",
+      "birth": "19910103",
+      "gender": "남",
+      "age": 35,
+      "job": "인슈아이 주식회사 대표",
+      "edu": [
+        "경영학사(경영학전공)"
+      ],
+      "career": [
+        "(전)더불어민주당 대구광역시당 청년위원장",
+        "(전)더불어민주당 대구광역시당 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,917만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "930만원",
+        "체납": "77만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163561/byeonguk/20260515154807484_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163561/byeonguk/20260515154807526_4.PDF"
+      ],
+      "addr": "대구광역시 달서구 장기로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163561/hakruk/20260506183023072_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163561/gyungruk/20260515154807884_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163357",
+      "name": "이태손",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163357/gicho/thumbnail.100163357.JPEG?ver=2137496",
+      "birth": "19531115",
+      "gender": "여",
+      "age": 72,
+      "job": "대구시의원",
+      "edu": [
+        "대구한의대학교 대학원 노인의료복지학과 졸업(사회복지학 박사)"
+      ],
+      "career": [
+        "(현)대구시의원",
+        "(전)대한어머니회 대구시연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 1,637만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,005만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 미리샘길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163357/hakruk/20260504145622259_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163357/gyungruk/20260511193543842_10.PDF"
+      ]
+    }
+  ]
+}

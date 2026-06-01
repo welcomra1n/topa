@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영동군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159323",
+      "name": "안정훈",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19710623",
+      "gender": "남",
+      "age": 54,
+      "job": "영동군의회의원",
+      "edu": [
+        "유원대학교 보건행정학과 제적(2019.02~2021.06)"
+      ],
+      "career": [
+        "(전)용산면 이장협의회장",
+        "(현)영동군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 영동군 용산면 용산로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100159323/hakruk/20260323130927749_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100159323/gyungruk/20260514164851041_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159330",
+      "name": "임동호",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19610503",
+      "gender": "남",
+      "age": 65,
+      "job": "(주)강진건설 대표",
+      "edu": [
+        "충남대학교 농공학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 충북도당 부위원장",
+        "(현)영동군 체육회 이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 영동군 심천면 심천로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100159330/hakruk/20260322161616560_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100159330/gyungruk/20260514164928749_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160404",
+      "name": "이승주",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19610816",
+      "gender": "남",
+      "age": 64,
+      "job": "자영업",
+      "edu": [
+        "학산고등학교 졸업"
+      ],
+      "career": [
+        "(전)제8대 영동군의회의원",
+        "(현)제9대 영동군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 영동군 학산면 평촌2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100160404/hakruk/20260406130951924_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100160404/gyungruk/20260514162811128_11.PDF"
+      ]
+    }
+  ]
+}

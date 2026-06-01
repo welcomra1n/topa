@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "보은군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158988",
+      "name": "이재익",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630114",
+      "gender": "남",
+      "age": 63,
+      "job": "농업인",
+      "edu": [
+        "보은농업고등학교(현 충북생명산업고등학교) 졸업"
+      ],
+      "career": [
+        "(전) (사)한국쌀전업농 보은군연합회 회장",
+        "(전) 보은농업협동조합 감사(비상임)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 보은읍 감동2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100158988/hakruk/20260320154431708_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100158988/gyungruk/20260513133057271_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159710",
+      "name": "이은영",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19741219",
+      "gender": "여",
+      "age": 51,
+      "job": "임대사업자",
+      "edu": [
+        "대전실업전문대학 유아교육과(현 우송정보대학) 졸업"
+      ],
+      "career": [
+        "(전) 보은군학교학부모연합회장",
+        "(현) 기본사회보은상임대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 보은읍 교사1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159710/hakruk/20260322150604106_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159710/gyungruk/20260513143340779_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159895",
+      "name": "이경노",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19660120",
+      "gender": "남",
+      "age": 60,
+      "job": "보은군의회의원",
+      "edu": [
+        "한남대학교 전자계산공학과 졸업"
+      ],
+      "career": [
+        "(현) 제9대 보은군의회의원",
+        "(전) 보은군축구협회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 보은읍 뱃들로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159895/hakruk/20260323103441898_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159895/gyungruk/20260513160132098_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158708",
+      "name": "윤대성",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19700321",
+      "gender": "남",
+      "age": 56,
+      "job": "보은군의회의원",
+      "edu": [
+        "주성대학 (현 충북보건과학대학교) 여가문화학과 1년 제적 (1998.3.2.~2002.09.23.)"
+      ],
+      "career": [
+        "(전) 보은군 교육발전협의회 회장",
+        "(현) 보은군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 보은읍 월송로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100158708/hakruk/20260318142009784_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100158708/gyungruk/20260513192516375_6.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서산시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155655",
+      "name": "강석환",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19720602",
+      "gender": "남",
+      "age": 54,
+      "job": "자영업",
+      "edu": [
+        "호원대학교 경영학부 경영학과 졸업"
+      ],
+      "career": [
+        "(전)제21대 대통령선거 이재명 캠프 서산 연락소장",
+        "(현)더불어민주당 당대표 특별보좌역"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 성연면 성연2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100155655/hakruk/20260223154806714_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100155655/gyungruk/20260512112915594_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156232",
+      "name": "김용경",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19591129",
+      "gender": "남",
+      "age": 66,
+      "job": "서산시의회 의원",
+      "edu": [
+        "서산농림고등학교 (현 서산중앙고등학교) 졸업"
+      ],
+      "career": [
+        "(전) 서산시 정무비서실장",
+        "(현) 서산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 예천3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100156232/hakruk/20260225163603490_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100156232/gyungruk/20260514162255799_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161412",
+      "name": "이정수",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19850228",
+      "gender": "남",
+      "age": 41,
+      "job": "서산시의회의원",
+      "edu": [
+        "고려대학교 정책대학원 글로벌정치학과 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(전)국민의힘 전국청년지방의원협의회 충남 기초의원대표 ",
+        "(현)서산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 호수공원6로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100161412/hakruk/20260401164148510_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100161412/gyungruk/20260512162239166_4.PDF"
+      ]
+    }
+  ]
+}

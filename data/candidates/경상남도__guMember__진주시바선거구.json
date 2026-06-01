@@ -1,0 +1,275 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "진주시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157807",
+      "name": "신서경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100157807/gicho/thumbnail.100157807.JPG?ver=2009208",
+      "birth": "19681019",
+      "gender": "여",
+      "age": 57,
+      "job": "진주시의회 의원",
+      "edu": [
+        "서울대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 경남도당 대변인",
+        "(현)제9대 진주시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,636만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 진주시 하대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157807/hakruk/20260516182309458_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100157807/gyungruk/20260514000544650_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156414",
+      "name": "박철홍",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100156414/gicho/thumbnail.100156414.JPG?ver=2121742",
+      "birth": "19650416",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "경남대학교 철학과 졸업"
+      ],
+      "career": [
+        "(전)제8대 진주시의원",
+        "(현)성균관청년유도회 경남본부 사무처장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,115만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,413만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100156414/byeonguk/20260514000407521_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100156414/byeonguk/20260514000407634_5.PDF"
+      ],
+      "addr": "경상남도 진주시 공단로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100156414/hakruk/20260226155243420_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100156414/gyungruk/20260514000408062_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162540",
+      "name": "오경훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100162540/gicho/thumbnail.100162540.JPG?ver=2057124",
+      "birth": "19830630",
+      "gender": "남",
+      "age": 42,
+      "job": "진주시의회의원",
+      "edu": [
+        "경남대학교 대학원 정치외교학과 정치외교학전공 박사과정 수료"
+      ],
+      "career": [
+        "(전) 국회 강민국의원실 선임비서관",
+        "(전) 창원시청(안상수 시장) 비서실 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,383만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "890만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100162540/byeonguk/20260514000704385_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100162540/byeonguk/20260514000704503_5.PDF"
+      ],
+      "addr": "경상남도 진주시 솔밭로92번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100162540/hakruk/20260417153917296_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100162540/gyungruk/20260514000704820_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159287",
+      "name": "윤갑수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100159287/gicho/thumbnail.100159287.JPG?ver=2016386",
+      "birth": "19600325",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 지방자치·도시행정전공 석사과정 3학기 재적(2020.9.~2023.9)"
+      ],
+      "career": [
+        "(전)경남은행 지점장 2급",
+        "(현)국민의힘 경남도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 9,852만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,569만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100159287/byeonguk/20260514000813265_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100159287/byeonguk/20260514000813365_6.PDF"
+      ],
+      "addr": "경상남도 진주시 하대로26번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100159287/hakruk/20260320171749098_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100159287/gyungruk/20260514000813796_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154320",
+      "name": "김상대",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100154320/gicho/thumbnail.100154320.JPG?ver=1990722",
+      "birth": "19680420",
+      "gender": "남",
+      "age": 58,
+      "job": "노동자",
+      "edu": [
+        "창원전문대학(현 창원문성대학교) 사회복지전공 졸업"
+      ],
+      "career": [
+        "(전)상평동 주민자치위원",
+        "(현)진보당진주시위원회 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 1,302만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5,075만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100154320/byeonguk/20260514000927173_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100154320/byeonguk/20260514000927278_6.PDF"
+      ],
+      "addr": "경상남도 진주시 솔밭로92번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100154320/hakruk/20260219210054657_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100154320/gyungruk/20260514000927714_10.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163548",
+      "name": "하삼봉",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100163548/gicho/thumbnail.100163548.JPG?ver=2102525",
+      "birth": "19660201",
+      "gender": "남",
+      "age": 60,
+      "job": "대광환경스크랩대표",
+      "edu": [
+        "성덕대학교 사회복지계열 졸업 "
+      ],
+      "career": [
+        "(전)민주평화통일 자문위원(진주시협의회)",
+        "(전)진주시 배드민턴협회 회장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 768만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,258만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100163548/byeonguk/20260514001312868_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100163548/byeonguk/20260514001312976_5.PDF"
+      ],
+      "addr": "경상남도 진주시 상대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100163548/hakruk/20260506174311094_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100163548/gyungruk/20260514001313405_9.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100163479",
+      "name": "임기향",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100163479/gicho/thumbnail.100163479.JPG?ver=2102066",
+      "birth": "19730816",
+      "gender": "남",
+      "age": 52,
+      "job": "진주시의회의원",
+      "edu": [
+        "경남과학기술대학교 대학원 산림자원학과 졸업(농학석사)"
+      ],
+      "career": [
+        "(전)새누리당 경남도당 청년위원장",
+        "(현)남강초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,088만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "150만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100163479/byeonguk/20260514001048507_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100163479/byeonguk/20260514001048619_5.PDF"
+      ],
+      "addr": "경상남도 진주시 도동천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100163479/hakruk/20260506140023289_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100163479/gyungruk/20260514001049061_9.PDF"
+      ]
+    }
+  ]
+}

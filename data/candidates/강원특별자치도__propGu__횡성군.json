@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "횡성군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164539",
+      "name": "임유정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100164539/gicho/thumbnail.100164539.JPG?ver=2118776",
+      "birth": "19751116",
+      "gender": "여",
+      "age": 50,
+      "job": "농업",
+      "edu": [
+        "원주여자고등학교 졸업"
+      ],
+      "career": [
+        "(현)횡성에가면지역협의회장",
+        "(현)삼배리부녀회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,421만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "257만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 공근면 금계동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100164539/hakruk/20260514214713322_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100164539/gyungruk/20260514214713419_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164540",
+      "name": "이동수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100164540/gicho/thumbnail.100164540.JPG?ver=2112782",
+      "birth": "19940728",
+      "gender": "남",
+      "age": 31,
+      "job": "자영업",
+      "edu": [
+        "한림대학교 체육학과 졸업"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 횡성군협의회 청년분과위원장",
+        "(전)제21대 대통령 선거조직본부조직지원단 부단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,078만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "509만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 횡성읍 횡성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100164540/hakruk/20260514215245951_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100164540/gyungruk/20260514215246050_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164537",
+      "name": "정순연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5213/Hb100164537/gicho/thumbnail.100164537.JPG?ver=2119492",
+      "birth": "19651006",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)횡성고등학교 교육행정실장",
+        "(전)횡성중학교 교육행정실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,173만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,729만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 횡성군 횡성읍 읍하로33번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100164537/hakruk/20260514214738376_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5213/Hb100164537/gyungruk/20260514214738411_12.PDF"
+      ]
+    }
+  ]
+}

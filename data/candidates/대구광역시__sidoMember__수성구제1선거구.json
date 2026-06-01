@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "수성구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162013",
+      "name": "이지은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100162013/gicho/thumbnail.100162013.JPG?ver=2130060",
+      "birth": "19851116",
+      "gender": "여",
+      "age": 40,
+      "job": "기업인",
+      "edu": [
+        "한국방송통신대학교 법학과 재학"
+      ],
+      "career": [
+        "(현)원테이블 대표",
+        "(현)에듀로 지식경영연구소 소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 3,348만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "609만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 수성구 동대구로59길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162013/hakruk/20260408172920087_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162013/gyungruk/20260515103147355_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161270",
+      "name": "정일균",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100161270/gicho/thumbnail.100161270.JPG?ver=2031629",
+      "birth": "19650520",
+      "gender": "남",
+      "age": 61,
+      "job": "대구광역시의회의원",
+      "edu": [
+        "영남대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현) 대구광역시의회의원",
+        "(현) 국민의힘 대구시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "31억 9,757만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,201만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161270/junkwa/20260331165450020_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161270/byeonguk/20260515103657440_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161270/byeonguk/20260515103657525_5.PDF"
+      ],
+      "addr": "대구광역시 수성구 동대구로52길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161270/hakruk/20260331165450050_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161270/gyungruk/20260515103657868_9.PDF"
+      ]
+    }
+  ]
+}

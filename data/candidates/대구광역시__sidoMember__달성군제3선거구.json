@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "달성군제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162361",
+      "name": "박영동",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2708/Hb100162361/gicho/thumbnail.100162361.JPG?ver=2049549",
+      "birth": "19701020",
+      "gender": "남",
+      "age": 55,
+      "job": "달성군의회의원",
+      "edu": [
+        "대구한의대학교 평생교육 융합학부 평생교육 복지전공 재학중"
+      ],
+      "career": [
+        "(현)달성군의회의원",
+        "(현)더불어민주당정책위원회부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,516만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,432만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162361/byeonguk/20260515093935499_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162361/byeonguk/20260515093935587_5.PDF"
+      ],
+      "addr": "대구광역시 달성군 유가읍 테크노대로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162361/hakruk/20260414154003230_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162361/gyungruk/20260515093935956_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162336",
+      "name": "배창규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2708/Hb100162336/gicho/thumbnail.100162336.JPG?ver=2048829",
+      "birth": "19690202",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 과학기술대학원 토목공학전공 졸업"
+      ],
+      "career": [
+        "(전)제7대 대구광역시의회의원",
+        "(전)대구시의회 후반기 교육위원회 교육위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "33억 766만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 3,126만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162336/junkwa/20260414112828603_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162336/byeonguk/20260515094055006_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162336/byeonguk/20260515094055106_8.PDF"
+      ],
+      "addr": "대구광역시 달성군 다사읍 대실역남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162336/hakruk/20260414112828715_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100162336/gyungruk/20260515094055206_9.PDF"
+      ]
+    }
+  ]
+}

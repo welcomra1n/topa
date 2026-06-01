@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "구례군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155561",
+      "name": "김송식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4611/Hb100155561/gicho/thumbnail.100155561.JPG?ver=1996660",
+      "birth": "19621130",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "전남도립남도대학 관광레저과 졸업(현 국립목포대학교)"
+      ],
+      "career": [
+        "(전)제7대 구례군의회 의원",
+        "(전)제8대 구례군의회 전반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,872만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 3,033만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100155561/byeonguk/20260514121132484_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100155561/byeonguk/20260514121132585_6.PDF"
+      ],
+      "addr": "전라남도 구례군 구례읍 봉성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100155561/hakruk/20260223152649014_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100155561/gyungruk/20260514121133023_10.PDF"
+      ]
+    }
+  ]
+}

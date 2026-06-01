@@ -1,0 +1,209 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156674",
+      "name": "안태자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100156674/gicho/thumbnail.100156674.JPG?ver=2002588",
+      "birth": "19611210",
+      "gender": "여",
+      "age": 64,
+      "job": "더함초록주식회사 부사장",
+      "edu": [
+        "원광대학교 동양학대학원 예문화와 다도학과 재학중 (석사과정)"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(현)더불어민주당 광주동남을지역 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,494만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "308만원",
+        "체납": "36만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 동구 천변우로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156674/hakruk/20260227164938040_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156674/gyungruk/20260514173330355_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155018",
+      "name": "허성용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100155018/gicho/thumbnail.100155018.JPG?ver=1993426",
+      "birth": "19580403",
+      "gender": "남",
+      "age": 68,
+      "job": "성심 에스엔시 대표",
+      "edu": [
+        "광주대학교 언론홍보대학원 석사과정 수료"
+      ],
+      "career": [
+        "(전)동구의회의원",
+        "(현)더불어 민주당 동구남구을 실버(시니어)위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "12억 2,090만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "527만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100155018/junkwa/20260220160006995_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100155018/byeonguk/20260514173509357_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100155018/byeonguk/20260514173509383_2.PDF"
+      ],
+      "addr": "광주광역시 동구 칠전길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100155018/hakruk/20260220160007190_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100155018/gyungruk/20260514173604298_3.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155046",
+      "name": "김대성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100155046/gicho/thumbnail.100155046.JPG?ver=1992947",
+      "birth": "19700522",
+      "gender": "남",
+      "age": 56,
+      "job": "DS테크 대표",
+      "edu": [
+        "동신대학교 통계학과 졸업"
+      ],
+      "career": [
+        "(현)학동 바르게 살기 위원장",
+        "(현)학동 새마을협의회 지도자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 3,437만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,403만원",
+        "체납": "13만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100155046/junkwa/20260220155914764_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100155046/byeonguk/20260514173040380_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100155046/byeonguk/20260514173040476_2.PDF"
+      ],
+      "addr": "광주광역시 동구 남문로693번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100155046/hakruk/20260220155914983_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100155046/gyungruk/20260514173136019_1.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100158596",
+      "name": "박종균",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100158596/gicho/thumbnail.100158596.JPG?ver=2013739",
+      "birth": "19571106",
+      "gender": "남",
+      "age": 68,
+      "job": "광주광역시동구의회의원",
+      "edu": [
+        "전남도립대학교 실버케어과 졸업"
+      ],
+      "career": [
+        "(전)8대 동구의회 전반기 의장",
+        "(현)9대 동구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4,632만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "440만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100158596/junkwa/20260317153915117_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100158596/byeonguk/20260514173654261_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100158596/byeonguk/20260514173654333_2.PDF"
+      ],
+      "addr": "광주광역시 동구 남계길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100158596/hakruk/20260317153915226_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100158596/gyungruk/20260514173749557_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156929",
+      "name": "김영정",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100156929/gicho/thumbnail.100156929.JPG?ver=2003881",
+      "birth": "19720524",
+      "gender": "남",
+      "age": 54,
+      "job": "전국보건의료산업노동조합 광전지부 사무국장",
+      "edu": [
+        "조선대학교 정치외교학과 제4학년 제적(1991.3.4.~1997.4.15.)"
+      ],
+      "career": [
+        "(현)진보당 동구지역위원회 공동위원장",
+        "(전)옛전남도청복원을 위한 범시도민대책위원회 집행위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7,935만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "168만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156929/junkwa/20260303172902389_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156929/byeonguk/20260514173837404_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156929/byeonguk/20260514173838449_2.PDF"
+      ],
+      "addr": "광주광역시 동구 남문로724번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156929/hakruk/20260303172902623_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100156929/gyungruk/20260514173927167_1.PDF"
+      ]
+    }
+  ]
+}

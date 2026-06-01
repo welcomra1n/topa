@@ -1,0 +1,165 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "밀양시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155202",
+      "name": "이현민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100155202/gicho/thumbnail.100155202.JPG?ver=1993367",
+      "birth": "19740416",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "밀양산업대학교 조경학과 졸업"
+      ],
+      "career": [
+        "(전)전국민주노동조합총연맹 밀양시지부장",
+        "(현)밀양사회문제연구포럼 [공감] 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155202/byeonguk/20260514100946946_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155202/byeonguk/20260514100947036_4.PDF"
+      ],
+      "addr": "경상남도 밀양시 교동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155202/hakruk/20260220183016295_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155202/gyungruk/20260513162013612_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155301",
+      "name": "이준우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100155301/gicho/thumbnail.100155301.JPG?ver=1993794",
+      "birth": "19630305",
+      "gender": "남",
+      "age": 63,
+      "job": "경남청년정책연구원 대표",
+      "edu": [
+        "건국대학교 대학원(국제정치전공) 졸업(정치학박사)"
+      ],
+      "career": [
+        "(현)경남청년정책연구원 대표",
+        "(전)동서울대학교 학생과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 6,696만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,678만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155301/junkwa/20260220184608078_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155301/byeonguk/20260514100227356_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155301/byeonguk/20260514100227455_5.PDF"
+      ],
+      "addr": "경상남도 밀양시 시청로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155301/hakruk/20260220184608393_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155301/gyungruk/20260513162643807_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160827",
+      "name": "강창오",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100160827/gicho/thumbnail.100160827.JPG?ver=2027698",
+      "birth": "19700716",
+      "gender": "남",
+      "age": 55,
+      "job": "밀양시의회의원",
+      "edu": [
+        "부산대학교 대학원 예술·문화와영상매체협동과정 수료(석사과정)"
+      ],
+      "career": [
+        "(현)밀양시의회의원",
+        "(현)밀성여자중학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 2,652만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,261만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160827/byeonguk/20260514111855888_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160827/byeonguk/20260514111855969_5.PDF"
+      ],
+      "addr": "경상남도 밀양시 터미널3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160827/hakruk/20260326180656681_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160827/gyungruk/20260513165311350_4.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157933",
+      "name": "최남기",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100157933/gicho/thumbnail.100157933.JPG?ver=2111755",
+      "birth": "19550228",
+      "gender": "남",
+      "age": 71,
+      "job": "밀양시의회의원",
+      "edu": [
+        "밀성종합고등학교 졸업"
+      ],
+      "career": [
+        "(전)7대 밀양시의회 의원",
+        "(현)9대 밀양시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 5,645만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,164만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100157933/byeonguk/20260514101427498_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100157933/byeonguk/20260514101427545_7.PDF"
+      ],
+      "addr": "경상남도 밀양시 창밀로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100157933/hakruk/20260420162311295_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100157933/gyungruk/20260513162834627_7.PDF"
+      ]
+    }
+  ]
+}

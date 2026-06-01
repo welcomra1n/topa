@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "구미시제7선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162713",
+      "name": "문창균",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162713/gicho/thumbnail.100162713.JPG?ver=2066451",
+      "birth": "19610328",
+      "gender": "남",
+      "age": 65,
+      "job": "무직 ",
+      "edu": [
+        "경운대학교 아동복지학 전공졸업 "
+      ],
+      "career": [
+        "(전)구미시 정무보좌관 ",
+        "(현)더불어민주당 경북도당 직능위원회 부위원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 4,979만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,017만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162713/junkwa/20260421165718677_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162713/byeonguk/20260514164917713_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162713/byeonguk/20260514164917860_2.PDF"
+      ],
+      "addr": "경상북도 구미시 검성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162713/hakruk/20260421165718788_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162713/gyungruk/20260514164918453_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162522",
+      "name": "김창혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162522/gicho/thumbnail.100162522.JPG?ver=2139049",
+      "birth": "19750429",
+      "gender": "남",
+      "age": 51,
+      "job": "경상북도의회의원 ",
+      "edu": [
+        "경남대학교 건축공학 졸업 "
+      ],
+      "career": [
+        "(현)경상북도의회의원",
+        "(현)건축사 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,093만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,823만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162522/byeonguk/20260514165124095_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162522/byeonguk/20260514165124254_2.PDF"
+      ],
+      "addr": "경상북도 구미시 인동36길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162522/hakruk/20260417114126945_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162522/gyungruk/20260514165124831_6.PDF"
+      ]
+    }
+  ]
+}

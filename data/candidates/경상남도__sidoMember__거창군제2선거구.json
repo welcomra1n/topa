@@ -1,0 +1,126 @@
+{
+  "electionType": "시·도의원",
+  "district": "거창군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163438",
+      "name": "김위성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4819/Hb100163438/gicho/thumbnail.100163438.JPG?ver=2101014",
+      "birth": "19761107",
+      "gender": "남",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "국립창원대학교 건축인테리어학부 졸업(공학사)"
+      ],
+      "career": [
+        "(현) 민주평화통일자문회의 자문위원",
+        "(전) 사단법인 민부정책연구원 거창지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "1,400만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100163438/junkwa/20260504173635607_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100163438/byeonguk/20260513225827366_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100163438/byeonguk/20260513225827474_4.PDF"
+      ],
+      "addr": "경상남도 거창군 거창읍 김천1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100163438/hakruk/20260504173635716_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100163438/gyungruk/20260513225827805_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154534",
+      "name": "공재권",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4819/Hb100154534/gicho/thumbnail.100154534.JPG?ver=1991283",
+      "birth": "19740308",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "경상대학교 무역학과 졸업"
+      ],
+      "career": [
+        "(전)경찰청 총경",
+        "(전)국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 773만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,908만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100154534/byeonguk/20260514112310661_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100154534/byeonguk/20260514112310765_2.PDF"
+      ],
+      "addr": "경상남도 거창군 거창읍 거열로8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100154534/hakruk/20260220142922282_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100154534/gyungruk/20260513160007014_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164001",
+      "name": "성창헌",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4819/Hb100164001/gicho/thumbnail.100164001.JPG?ver=2110177",
+      "birth": "19731228",
+      "gender": "남",
+      "age": 52,
+      "job": "자영업 ",
+      "edu": [
+        "한국방송통신대학교 통계데이터과학과 (재학중)"
+      ],
+      "career": [
+        "(전)거창군소상공인연합회 회장",
+        "(전)한마음짜장면봉사단 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,337만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "436만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100164001/byeonguk/20260515100310881_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100164001/byeonguk/20260515100310993_2.PDF"
+      ],
+      "addr": "경상남도 거창군 거창읍 거열로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100164001/hakruk/20260513172739937_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4819/Hb100164001/gyungruk/20260515100311384_6.PDF"
+      ]
+    }
+  ]
+}

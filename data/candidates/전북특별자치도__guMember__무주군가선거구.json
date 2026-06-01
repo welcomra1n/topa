@@ -1,0 +1,203 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "무주군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159698",
+      "name": "박희용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5312/Hb100159698/gicho/thumbnail.100159698.JPG?ver=2017735",
+      "birth": "19770122",
+      "gender": "남",
+      "age": 49,
+      "job": "농업인",
+      "edu": [
+        "전북대학교 기계공학부 졸업"
+      ],
+      "career": [
+        "(전)적상면 구억마을 이장",
+        "(전)무주군 주민자치협의회 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,137만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "121만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159698/byeonguk/20260514185821401_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159698/byeonguk/20260514185821510_4.PDF"
+      ],
+      "addr": "전북특별자치도 무주군 적상면 구억로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159698/hakruk/20260322144111242_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159698/gyungruk/20260514185821750_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159744",
+      "name": "최윤선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5312/Hb100159744/gicho/thumbnail.100159744.JPG?ver=2017971",
+      "birth": "19770614",
+      "gender": "남",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "두원공과대학 소프트웨어개발과 졸업"
+      ],
+      "career": [
+        "(전)사단법인 무주읍진흥회 이사장",
+        "(현)제9대 무주군의회 산업건설위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 657만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,747만원",
+        "체납": "61만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159744/byeonguk/20260514190203883_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159744/byeonguk/20260514190203992_5.PDF"
+      ],
+      "addr": "전북특별자치도 무주군 무주읍 신교로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159744/hakruk/20260322151253131_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159744/gyungruk/20260514190204323_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161198",
+      "name": "이해양",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5312/Hb100161198/gicho/thumbnail.100161198.JPG?ver=2030997",
+      "birth": "19660903",
+      "gender": "여",
+      "age": 59,
+      "job": "무주군의회의원",
+      "edu": [
+        "한국방송통신대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(현)무주군의회의원",
+        "(현)사회복지사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,602만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "38만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 무주군 무주읍 신교로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100161198/hakruk/20260331114129363_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100161198/gyungruk/20260514185946860_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159730",
+      "name": "최일환",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5312/Hb100159730/gicho/thumbnail.100159730.JPG?ver=2017875",
+      "birth": "19590901",
+      "gender": "남",
+      "age": 66,
+      "job": "농업",
+      "edu": [
+        "무주종합고등학교(현 무주고등학교) 졸업"
+      ],
+      "career": [
+        "(전)무주농협감사",
+        "(전)세라젬 인도네시아 법인장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 2,791만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "103만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159730/junkwa/20260322151333294_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159730/byeonguk/20260514190652198_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159730/byeonguk/20260514190652235_4.PDF"
+      ],
+      "addr": "전북특별자치도 무주군 적상면 대농길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159730/hakruk/20260322151333410_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159730/gyungruk/20260514190652483_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100159505",
+      "name": "김주성",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5312/Hb100159505/gicho/thumbnail.100159505.JPG?ver=2016986",
+      "birth": "19680508",
+      "gender": "남",
+      "age": 58,
+      "job": "무직",
+      "edu": [
+        "중부대학교 사회체육학과 졸업"
+      ],
+      "career": [
+        "(전)무주도시재생주민협의체 위원장",
+        "(전)무주군학교운영위원장협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5,075만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "103만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159505/junkwa/20260322110708173_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159505/byeonguk/20260514190407623_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159505/byeonguk/20260514190407723_4.PDF"
+      ],
+      "addr": "전북특별자치도 무주군 무주읍 신교로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159505/hakruk/20260322110723770_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100159505/gyungruk/20260514190408132_8.PDF"
+      ]
+    }
+  ]
+}

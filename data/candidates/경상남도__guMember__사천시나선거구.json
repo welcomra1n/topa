@@ -1,0 +1,273 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "사천시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154871",
+      "name": "최용석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100154871/gicho/thumbnail.100154871.JPG?ver=1992291",
+      "birth": "19700915",
+      "gender": "남",
+      "age": 55,
+      "job": "자영업",
+      "edu": [
+        "경남과학기술대학교 대학원 박사과정 경영학과 수료"
+      ],
+      "career": [
+        "(전)사천시의원",
+        "(현)사단법인 한국문화창업진흥원 본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 813만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,400만원",
+        "체납": "41만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154871/byeonguk/20260513221929580_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154871/byeonguk/20260513221929708_6.PDF"
+      ],
+      "addr": "경상남도 사천시 사천읍 진삼로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154871/hakruk/20260220151158337_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154871/gyungruk/20260513221930126_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157150",
+      "name": "박병준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100157150/gicho/thumbnail.100157150.JPG?ver=2005258",
+      "birth": "19690302",
+      "gender": "남",
+      "age": 57,
+      "job": "사천시의회의원",
+      "edu": [
+        "진주전문대학 졸업"
+      ],
+      "career": [
+        "(전) 법무사 사무소 사무장",
+        "(현) 제9대 사천시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,416만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "705만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100157150/byeonguk/20260513215301453_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100157150/byeonguk/20260513215301550_7.PDF"
+      ],
+      "addr": "경상남도 사천시 정동면 읍동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100157150/hakruk/20260508195827059_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100157150/gyungruk/20260513215301966_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160726",
+      "name": "김영애",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100160726/gicho/thumbnail.100160726.JPG?ver=2027093",
+      "birth": "19750104",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "경남과학기술대학교 창업대학원 석사과정 창업학과 졸업"
+      ],
+      "career": [
+        "(전) 사천시의회의원",
+        "(현) 가온길 사천여고 사회적협동조합 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,260만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "471만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 사천시 용현면 해안산업로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160726/hakruk/20260326142414075_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160726/gyungruk/20260512224912472_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160368",
+      "name": "임봉남",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100160368/gicho/thumbnail.100160368.JPG?ver=2116835",
+      "birth": "19570320",
+      "gender": "여",
+      "age": 69,
+      "job": "사천시의회의원",
+      "edu": [
+        "호산대학교 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 경남도당 여성위원회 부위원장",
+        "(현)사천시의회 행정관광위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 2,069만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 8,378만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160368/junkwa/20260324152845589_1.PDF"
+      ],
+      "addr": "경상남도 사천시 사남면 진삼로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160368/hakruk/20260324152845700_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160368/gyungruk/20260513215254568_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160114",
+      "name": "강명수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100160114/gicho/thumbnail.100160114.JPEG?ver=2020754",
+      "birth": "19691001",
+      "gender": "남",
+      "age": 56,
+      "job": "사천시의회의원",
+      "edu": [
+        "성균관대학교 철학과 졸업"
+      ],
+      "career": [
+        "(현)선진성 라이온스클럽 이사",
+        "(현)사천시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,990만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "257만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160114/byeonguk/20260513145106123_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160114/byeonguk/20260513145106179_4.PDF"
+      ],
+      "addr": "경상남도 사천시 용현면 부곡4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160114/hakruk/20260323160259475_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160114/gyungruk/20260513145106401_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164541",
+      "name": "최인생",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100164541/gicho/thumbnail.100164541.JPG?ver=2112742",
+      "birth": "19561228",
+      "gender": "남",
+      "age": 69,
+      "job": "사천자동차학원학감",
+      "edu": [
+        "진주농림고등전문학교졸업(현 경상국립대학교)"
+      ],
+      "career": [
+        "(전)사천시의회의원",
+        "(전)사천수양로타리클럽 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 3,135만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,924만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100164541/junkwa/20260513230207001_11.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100164541/byeonguk/20260513230206549_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100164541/byeonguk/20260513230206644_7.PDF"
+      ],
+      "addr": "경상남도 사천시 사천읍 수양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100164541/hakruk/20260513230207108_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100164541/gyungruk/20260513230207179_13.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163384",
+      "name": "구정화",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100163384/gicho/thumbnail.100163384.JPG?ver=2100399",
+      "birth": "19590725",
+      "gender": "여",
+      "age": 66,
+      "job": "사천시의회의원",
+      "edu": [
+        "중앙대학교 대학원 의회학과 졸업"
+      ],
+      "career": [
+        "(전)사천YWCA 회장",
+        "(현)9대 사천시의회의원(3선)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 808만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "126만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 사천시 사남면 월성1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100163384/hakruk/20260504151535701_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100163384/gyungruk/20260513135836522_7.PDF"
+      ]
+    }
+  ]
+}

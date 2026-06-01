@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "강서구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157746",
+      "name": "정영수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2613/Hb100157746/gicho/thumbnail.100157746.JPG?ver=2008943",
+      "birth": "19761001",
+      "gender": "여",
+      "age": 49,
+      "job": "필라테스운동과학연구소 대표",
+      "edu": [
+        "성균관대학교 스포츠과학과 스포츠심리학전공 체육학박사"
+      ],
+      "career": [
+        "(전)츠쿠바대학교 외국인연구원",
+        "(전)동아대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,132만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "376만원",
+        "체납": "222만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 강서구 명지오션시티1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100157746/hakruk/20260310161608838_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100157746/gyungruk/20260514154812584_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157866",
+      "name": "송현준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2613/Hb100157866/gicho/thumbnail.100157866.JPG?ver=2009751",
+      "birth": "19860912",
+      "gender": "남",
+      "age": 39,
+      "job": "부산광역시의회의원",
+      "edu": [
+        "동아대학교 법학전문대학원 법학과 졸업(법학전문석사)"
+      ],
+      "career": [
+        "(전)법률사무소 이레 대표변호사",
+        "(현)부산광역시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,847만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "440만원",
+        "체납": "12만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100157866/byeonguk/20260515103101352_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100157866/byeonguk/20260515103101436_2.PDF"
+      ],
+      "addr": "부산광역시 강서구 명지오션시티10로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100157866/hakruk/20260311145059507_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100157866/gyungruk/20260515103514404_1.PDF"
+      ]
+    }
+  ]
+}

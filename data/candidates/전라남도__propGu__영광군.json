@@ -1,0 +1,77 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "영광군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165816",
+      "name": "김선옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4622/Hb100165816/gicho/thumbnail.100165816.JPG?ver=2128779",
+      "birth": "19670818",
+      "gender": "여",
+      "age": 58,
+      "job": "농업인",
+      "edu": [
+        "세한대학교 휴먼서비스학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "322만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100165816/junkwa/20260515171351084_9.PDF"
+      ],
+      "addr": "전라남도 영광군 백수읍 하사길3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100165816/hakruk/20260515171351174_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100165816/gyungruk/20260515171351265_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165813",
+      "name": "박노은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4622/Hb100165813/gicho/thumbnail.100165813.JPEG?ver=2128781",
+      "birth": "19601126",
+      "gender": "여",
+      "age": 65,
+      "job": "자영업",
+      "edu": [
+        "송원대학(현 송원대학교) 사회복지과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 을자기는민생실천위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 2,774만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,532만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 영광군 영광읍 옥당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100165813/hakruk/20260515171349545_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100165813/gyungruk/20260515171349626_12.PDF"
+      ]
+    }
+  ]
+}

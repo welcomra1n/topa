@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "나주시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155594",
+      "name": "이재창",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100155594/gicho/thumbnail.100155594.JPG?ver=1997203",
+      "birth": "19610329",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 일반대학원 낙농학과(농학박사)"
+      ],
+      "career": [
+        "(전)더불어민주당 신정훈 국회의원 보좌관",
+        "(전)나주대학교 부교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 2,758만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,996만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155594/junkwa/20260515110309855_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155594/byeonguk/20260515110309407_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155594/byeonguk/20260515110309485_4.PDF"
+      ],
+      "addr": "전라남도 나주시 영산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155594/hakruk/20260515110309955_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155594/gyungruk/20260515110310027_10.PDF"
+      ]
+    }
+  ]
+}

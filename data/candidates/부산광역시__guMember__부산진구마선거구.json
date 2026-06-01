@@ -1,0 +1,162 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부산진구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154546",
+      "name": "김철현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100154546/gicho/thumbnail.100154546.JPG?ver=1991752",
+      "birth": "19670510",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "동아대학교 전산공학과 졸업"
+      ],
+      "career": [
+        "(전)국무총리소속 10·27법난피해자명예회복심의위원회 명예회복지원팀장",
+        "(전)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,010만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "357만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100154546/byeonguk/20260514191143251_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100154546/byeonguk/20260514191143331_4.PDF"
+      ],
+      "addr": "부산광역시 부산진구 전포대로306번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100154546/hakruk/20260220153730312_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100154546/gyungruk/20260514191143691_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160172",
+      "name": "유제필",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100160172/gicho/thumbnail.100160172.JPG?ver=2021125",
+      "birth": "19600506",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "부산동래공업고등학교졸업"
+      ],
+      "career": [
+        "(전)부산진구청년연합회회장",
+        "(현)부산진구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,089만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "607만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100160172/byeonguk/20260514192803090_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100160172/byeonguk/20260514192803159_5.PDF"
+      ],
+      "addr": "부산광역시 부산진구 진남로356번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100160172/hakruk/20260323173724041_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100160172/gyungruk/20260514192803391_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100160172/gyungruk/20260514192803490_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154047",
+      "name": "김상희",
+      "party": "노동당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100154047/gicho/thumbnail.100154047.JPG?ver=1990481",
+      "birth": "19650128",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "현)부산노동민생상담소 부산진구 센터장",
+        "전)한국방송통신대학교 법학과 강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,985만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,403만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 부산진구 진남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100154047/hakruk/20260220153657412_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100154047/gyungruk/20260514192045309_6.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100165657",
+      "name": "김동효",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100165657/gicho/thumbnail.100165657.JPG?ver=2126808",
+      "birth": "19691220",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "부경대학교 국제대학원 정치학석사 졸업"
+      ],
+      "career": [
+        "(전)김동효태권도관장",
+        "(전)부산진구의회7,8대의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 6,908만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "315만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100165657/junkwa/20260515174022559_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100165657/byeonguk/20260515174022110_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100165657/byeonguk/20260515174022191_4.PDF"
+      ],
+      "addr": "부산광역시 부산진구 전포대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100165657/hakruk/20260515174022600_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100165657/gyungruk/20260515174022700_10.PDF"
+      ]
+    }
+  ]
+}

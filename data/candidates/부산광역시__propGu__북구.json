@@ -1,0 +1,75 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "북구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164393",
+      "name": "진영옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100164393/gicho/thumbnail.100164393.JPG?ver=2111976",
+      "birth": "19601020",
+      "gender": "여",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 생활과학부(가정복지상담학 전공) 졸업"
+      ],
+      "career": [
+        "(현)북구(갑)지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,760만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "403만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 북구 낙동북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100164393/hakruk/20260514113647386_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100164393/gyungruk/20260514113647488_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164401",
+      "name": "최태숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100164401/gicho/thumbnail.100164401.JPG?ver=2127324",
+      "birth": "19590118",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "동지여자고등학교 졸업"
+      ],
+      "career": [
+        "(현)북구을 당원협의회 여성위원장",
+        "(전)북구 생활문화연합 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,114만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "131만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 북구 금곡대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100164401/hakruk/20260514114830944_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100164401/gyungruk/20260514114831048_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "포항시제9선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153874",
+      "name": "김상헌",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100153874/gicho/thumbnail.100153874.JPG?ver=1991739",
+      "birth": "19750923",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "단국대학교 졸업(제1전공:영어영문학전공, 제2전공:법학전공)"
+      ],
+      "career": [
+        "(전)경북도의회의원",
+        "(전)더불어민주당 포항시남구울릉군지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 4,052만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,467만원",
+        "체납": "172만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100153874/junkwa/20260220143416294_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100153874/byeonguk/20260514133205773_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100153874/byeonguk/20260514133205809_4.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 희망대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100153874/hakruk/20260513175513418_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100153874/gyungruk/20260514133206068_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157298",
+      "name": "손희권",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100157298/gicho/thumbnail.100157298.JPG?ver=2009782",
+      "birth": "19840223",
+      "gender": "남",
+      "age": 42,
+      "job": "경상북도의회의원",
+      "edu": [
+        "경북대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(현)경상북도의원",
+        "(전)국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,034만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,120만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157298/byeonguk/20260514173152687_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157298/byeonguk/20260514173152786_5.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 포스코대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157298/hakruk/20260305174805000_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100157298/gyungruk/20260514173226903_1.PDF"
+      ]
+    }
+  ]
+}

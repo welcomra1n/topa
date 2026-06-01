@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고성군라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159133",
+      "name": "이승환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100159133/gicho/thumbnail.100159133.JPG?ver=2104719",
+      "birth": "19711013",
+      "gender": "남",
+      "age": 54,
+      "job": "자영업(치킨신드롬 운영중)",
+      "edu": [
+        "진주교육대학교 교육대학원 석사과정 재학중"
+      ],
+      "career": [
+        "(전) 거류면 주민자치회 회장",
+        "(현) (사) 자연보호 중앙연맹 고성군 협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 7,322만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "196만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159133/byeonguk/20260512164035709_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159133/byeonguk/20260512164035819_5.PDF"
+      ],
+      "addr": "경상남도 고성군 거류면 거류로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159133/hakruk/20260507151755639_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159133/gyungruk/20260512164036079_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159128",
+      "name": "손상재",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100159128/gicho/thumbnail.100159128.JPG?ver=2019777",
+      "birth": "19670812",
+      "gender": "남",
+      "age": 58,
+      "job": "거류영농조합법인 대표",
+      "edu": [
+        "진주산업대학교 작물생명과학과 졸업(現 경상국립대학교)"
+      ],
+      "career": [
+        "(현)거류면 발전위원장",
+        "(현)고성군쇼핑몰협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 9,229만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "613만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159128/junkwa/20260504205546850_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159128/byeonguk/20260512183437425_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159128/byeonguk/20260512183437505_8.PDF"
+      ],
+      "addr": "경상남도 고성군 거류면 은월1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159128/hakruk/20260504205546964_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159128/gyungruk/20260512183437825_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159148",
+      "name": "최두임",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100159148/gicho/thumbnail.100159148.JPG?ver=2048388",
+      "birth": "19560802",
+      "gender": "여",
+      "age": 69,
+      "job": "고성군의회의원",
+      "edu": [
+        "창원전문대학 사회복지과(2년제)졸업 (현 창원문성대학교)"
+      ],
+      "career": [
+        "(전) 고성동부농협 36년 근무",
+        "(현) 고성군의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 4,079만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,039만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159148/junkwa/20260504210151036_1.PDF"
+      ],
+      "addr": "경상남도 고성군 동해면 장기3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159148/hakruk/20260504210151176_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159148/gyungruk/20260512165304809_10.PDF"
+      ]
+    }
+  ]
+}

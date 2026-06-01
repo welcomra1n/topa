@@ -1,0 +1,75 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "수영구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164391",
+      "name": "장서인",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2615/Hb100164391/gicho/thumbnail.100164391.JPG?ver=2112454",
+      "birth": "19780817",
+      "gender": "여",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "동부산대학 경영정보과 졸업"
+      ],
+      "career": [
+        "(현)수영구지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 8,146만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,344만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 수영구 남천바다로10번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2615/Hb100164391/hakruk/20260513205852409_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2615/Hb100164391/gyungruk/20260513205852517_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165308",
+      "name": "김성매",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2615/Hb100165308/gicho/thumbnail.100165308.JPG?ver=2119044",
+      "birth": "19580306",
+      "gender": "여",
+      "age": 68,
+      "job": "회사원",
+      "edu": [
+        "기장종합고등학교 졸업"
+      ],
+      "career": [
+        "(현)수영구 당원협의회 여성위원장",
+        "(현)민주평화통일자문회의 수영구 감사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 6,433만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,670만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 수영구 수영로741번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2615/Hb100165308/hakruk/20260514174908739_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2615/Hb100165308/gyungruk/20260514174908834_3.PDF"
+      ]
+    }
+  ]
+}

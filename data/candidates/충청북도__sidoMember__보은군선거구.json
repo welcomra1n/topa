@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "보은군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157685",
+      "name": "김도화",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19671009",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "주성대학 산업디자인학과(현 충북보건과학대학교) 졸업"
+      ],
+      "career": [
+        "(전) 더불어민주당 정책위원회 부의장",
+        "(전) 제8대, 제9대 보은군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 보은읍 삼산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100157685/hakruk/20260312104612202_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100157685/gyungruk/20260513132815131_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159344",
+      "name": "최부림",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19671223",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "호산대학교 휴먼복지학부 2년제 졸업(평생교육복지전공)"
+      ],
+      "career": [
+        "(현) 제9대 보은군의회의원",
+        "(전) 제7대, 8대 보은군의회의원 "
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 산외면 탁주안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159344/hakruk/20260323105130439_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159344/gyungruk/20260513160820969_10.PDF"
+      ]
+    }
+  ]
+}

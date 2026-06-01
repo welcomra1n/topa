@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "증평군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161737",
+      "name": "최명호",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19670211",
+      "gender": "남",
+      "age": 59,
+      "job": "세무사",
+      "edu": [
+        "청주대학교 대학원 회계학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)서평세무회계사무소 소장",
+        "(현)증평군의원(제6대)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 증평군 증평읍 장뜰로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100161737/hakruk/20260406151203750_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100161737/gyungruk/20260513162518559_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158712",
+      "name": "민광준",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19611222",
+      "gender": "남",
+      "age": 64,
+      "job": "회사원",
+      "edu": [
+        "국립한밭대학교 산업대학원 환경공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)증평군 경제개발국장",
+        "(전)증평읍장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 증평군 증평읍 새터말길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100158712/hakruk/20260319110829564_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100158712/gyungruk/20260513162741007_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162329",
+      "name": "홍종숙",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19711210",
+      "gender": "여",
+      "age": 54,
+      "job": "교육컨설턴트",
+      "edu": [
+        "충북대학교 대학원 졸업(이학석사)"
+      ],
+      "career": [
+        "(전)오산대 평생교육원 숲아카데미 강사",
+        "(현)증평군의원(제6대)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 증평군 증평읍 죽리1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100162329/hakruk/20260416100945769_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100162329/gyungruk/20260513162946477_7.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "electionType": "시·도의원",
+  "district": "동구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155679",
+      "name": "노명환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3103/Hb100155679/gicho/thumbnail.100155679.JPG?ver=1997053",
+      "birth": "19640814",
+      "gender": "남",
+      "age": 61,
+      "job": "(주)안진플랜트 사내이사",
+      "edu": [
+        "전북대학교 철학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 대외협력위원회 부위원장",
+        "(현) 민주평화통일자문회의 상임위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "17억 4,196만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,552만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155679/junkwa/20260514164523907_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155679/byeonguk/20260514103336586_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155679/byeonguk/20260514103336686_7.PDF"
+      ],
+      "addr": "울산광역시 동구 봉수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155679/hakruk/20260514164524011_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155679/gyungruk/20260514103337008_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162364",
+      "name": "홍유준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3103/Hb100162364/gicho/thumbnail.100162364.JPEG?ver=2049630",
+      "birth": "19580411",
+      "gender": "남",
+      "age": 68,
+      "job": "울산광역시의원",
+      "edu": [
+        "울산대학교 정책대학원 졸업(공공정책 행정학 석사)"
+      ],
+      "career": [
+        "(전)동구 5대,6대,7대 의원 (6대 전반기 부의장,7대 후반기 의장)",
+        "(현)제8대 울산광역시의회 문화복지환경위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 7,210만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,558만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100162364/byeonguk/20260514164138202_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100162364/byeonguk/20260514164138307_2.PDF"
+      ],
+      "addr": "울산광역시 동구 진성12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100162364/hakruk/20260514164138699_6.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100162364/gyungruk/20260514164138800_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161043",
+      "name": "황성순",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19721004",
+      "gender": "남",
+      "age": 53,
+      "job": "시민사회단체 활동가",
+      "edu": [
+        "울산대학교 경영학과 2학년 제적(1991.03~1993.07)"
+      ],
+      "career": [
+        "(전)민주노총 울산지역본부 조직1국장",
+        "(현)내란청산 사회대개혁 울산운동본부 집행위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

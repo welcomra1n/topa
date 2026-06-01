@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "해운대구아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156399",
+      "name": "박호정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100156399/gicho/thumbnail.100156399.JPG?ver=2001109",
+      "birth": "19730127",
+      "gender": "남",
+      "age": 53,
+      "job": "자영업",
+      "edu": [
+        "부경대학교 글로벌정책대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)남흥아파트 입주자대표 회장",
+        "(현)(사)반송지구발전협의회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,121만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "172만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100156399/junkwa/20260226145528632_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100156399/byeonguk/20260513195402751_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100156399/byeonguk/20260513195402837_4.PDF"
+      ],
+      "addr": "부산광역시 해운대구 신반송로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100156399/hakruk/20260226145528851_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100156399/gyungruk/20260513195403226_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163345",
+      "name": "김성군",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100163345/gicho/thumbnail.100163345.JPG?ver=2100191",
+      "birth": "19620717",
+      "gender": "남",
+      "age": 63,
+      "job": "해운대구의회의원",
+      "edu": [
+        "경성대학교 경영대학원 석사과정 제적(2014.03.03-2015.09.30)"
+      ],
+      "career": [
+        "(전)동원과학기술대학교 겸임교수",
+        "(현)해운대구의회 후반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,275만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,821만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163345/byeonguk/20260513173514621_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163345/byeonguk/20260513173514732_4.PDF"
+      ],
+      "addr": "부산광역시 해운대구 아랫반송로21번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163345/hakruk/20260504132426030_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163345/gyungruk/20260513173515110_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160632",
+      "name": "송민우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100160632/gicho/thumbnail.100160632.JPG?ver=2025952",
+      "birth": "19730815",
+      "gender": "남",
+      "age": 52,
+      "job": "동경기획 대표",
+      "edu": [
+        "한국해양대학교 경제학전공 졸업"
+      ],
+      "career": [
+        "(전)제1대 반송2동 주민자치회 초대회장",
+        "(현)제9대 해운대구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,242만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "532만원",
+        "체납": "162만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160632/byeonguk/20260513171808538_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160632/byeonguk/20260513171808618_6.PDF"
+      ],
+      "addr": "부산광역시 해운대구 반송로892번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160632/hakruk/20260325164120054_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160632/gyungruk/20260513171808942_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155050",
+      "name": "손수진",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100155050/gicho/thumbnail.100155050.JPEG?ver=1992698",
+      "birth": "19840526",
+      "gender": "여",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "인제대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)진보당 해운대구 지역위원장",
+        "(현)해운대구주민대회 조직위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,232만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "34만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 해운대구 신반송로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100155050/hakruk/20260514162053898_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100155050/gyungruk/20260514162053985_10.PDF"
+      ]
+    }
+  ]
+}

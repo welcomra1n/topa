@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "북구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161946",
+      "name": "김지연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100161946/gicho/thumbnail.100161946.JPEG?ver=2165583",
+      "birth": "19810523",
+      "gender": "여",
+      "age": 45,
+      "job": "남부권경제연구소 소장",
+      "edu": [
+        "경북대학교 대학원 행정학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)제8대 대구광역시북구의회의원(비례)",
+        "(전)대한민국 국회 19,20대 비서"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,640만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 북구 칠곡중앙대로43길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100161946/hakruk/20260408100159933_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100161946/gyungruk/20260514134353337_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158917",
+      "name": "허정수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100158917/gicho/thumbnail.100158917.JPEG?ver=2015225",
+      "birth": "19710126",
+      "gender": "남",
+      "age": 55,
+      "job": "북구의회의원",
+      "edu": [
+        "계명대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 중앙당 소통위원회 부위원장",
+        "(전)국민의힘 대구시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 9,205만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4억 9,963만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158917/byeonguk/20260514134523036_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158917/byeonguk/20260514134523127_7.PDF"
+      ],
+      "addr": "대구광역시 북구 칠곡중앙대로126길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158917/hakruk/20260319145457355_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158917/gyungruk/20260514134523457_11.PDF"
+      ]
+    }
+  ]
+}

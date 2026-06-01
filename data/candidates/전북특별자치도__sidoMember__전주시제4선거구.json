@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "전주시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156068",
+      "name": "장연국",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19680423",
+      "gender": "남",
+      "age": 58,
+      "job": "전북특별자치도의회의원",
+      "edu": [
+        "전북대학교 행정학 석사"
+      ],
+      "career": [
+        "(현)전북특별자치도의회의원",
+        "(현)전북특별자치도의회 더불어민주당 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 안터3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100156068/hakruk/20260224173039368_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100156068/gyungruk/20260511193817802_8.PDF"
+      ]
+    }
+  ]
+}

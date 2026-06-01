@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "보령시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165789",
+      "name": "전춘순",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19650425",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "중앙대학교 대학원 의회학과 졸업(의회학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 부대변인",
+        "(전)더불어민주당 충남도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 흥곡천변로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100165789/hakruk/20260515182158141_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100165789/gyungruk/20260515182158253_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165794",
+      "name": "이은옥",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19721104",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "전북산업대학교(현 호원대학교) 산업디자인학과 3학년 제적(1993.3.~1997.12.)"
+      ],
+      "career": [
+        "(현)더불어민주당 충남도당 보령·서천 여성위원장",
+        "(전)보령시 녹색어머니회장(4회 역임)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 지장골길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100165794/hakruk/20260515182539861_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100165794/gyungruk/20260515182539960_12.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165799",
+      "name": "최미자",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19801004",
+      "gender": "여",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "국가평생교육진흥원 행정전문학사(사회복지전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 다문화위원회 부위원장",
+        "(현)더불어민주당 지속가능성평등위원회 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 주교면 가운데벌길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100165799/hakruk/20260515182718372_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100165799/gyungruk/20260515182718471_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165260",
+      "name": "강순자",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19630310",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "한서대학교 노인복지학과 졸업 (사회복지학 석사)"
+      ],
+      "career": [
+        "(현)충청남도 계약심의위원회 위원장",
+        "(현)국민의힘 보령당원협의회 여성위원회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 명천중앙길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100165260/hakruk/20260515182859951_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100165260/gyungruk/20260515182900062_14.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165282",
+      "name": "한선영",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19710610",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "한국침례신학대학교 신학과 재학중"
+      ],
+      "career": [
+        "(현)민주평화통일 자문회의 보령시협의회 자문위원",
+        "(현)대한웰다잉협회 임원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 주공로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100165282/hakruk/20260515183228221_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100165282/gyungruk/20260515183228301_10.PDF"
+      ]
+    }
+  ]
+}

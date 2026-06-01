@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "산청군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155811",
+      "name": "김진범",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4818/Hb100155811/gicho/thumbnail.100155811.JPG?ver=2118743",
+      "birth": "19660503",
+      "gender": "남",
+      "age": 60,
+      "job": "정치인",
+      "edu": [
+        "단국대학교 대학원 수료(체육학과 박사과정)"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 산청군협의회 수석부회장",
+        "(전)휴롬인재개발원 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,425만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,701만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4818/Hb100155811/byeonguk/20260514184118713_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4818/Hb100155811/byeonguk/20260514184118814_2.PDF"
+      ],
+      "addr": "경상남도 산청군 차황면 신차로1850번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4818/Hb100155811/hakruk/20260226100008504_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4818/Hb100155811/gyungruk/20260514184207934_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163047",
+      "name": "신종철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4818/Hb100163047/gicho/thumbnail.100163047.JPG?ver=2087110",
+      "birth": "19620120",
+      "gender": "남",
+      "age": 64,
+      "job": "자영업",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)제8대 경상남도의회의원",
+        "(현)제12대 경상남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 2,414만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 8,377만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4818/Hb100163047/junkwa/20260427174424097_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4818/Hb100163047/byeonguk/20260514143728270_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4818/Hb100163047/byeonguk/20260514143728383_6.PDF"
+      ],
+      "addr": "경상남도 산청군 산청읍 웅석봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4818/Hb100163047/hakruk/20260427174424144_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4818/Hb100163047/gyungruk/20260514205516540_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "의령군다선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100162764",
+      "name": "황성철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100162764/gicho/thumbnail.100162764.JPG?ver=2070112",
+      "birth": "19591106",
+      "gender": "남",
+      "age": 66,
+      "job": "의령군의회의원",
+      "edu": [
+        "마산대학 한약재개발과 졸업"
+      ],
+      "career": [
+        "(현)제9대 의령군의회의원",
+        "(전)제8대 의령군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,632만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "890만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100162764/byeonguk/20260514111336753_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100162764/byeonguk/20260514111336864_6.PDF"
+      ],
+      "addr": "경상남도 의령군 지정면 강변로8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100162764/hakruk/20260422170655177_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100162764/gyungruk/20260514111337178_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162893",
+      "name": "윤병열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100162893/gicho/thumbnail.100162893.JPG?ver=2077072",
+      "birth": "19590514",
+      "gender": "남",
+      "age": 67,
+      "job": "의령군의회의원",
+      "edu": [
+        "마산대학(현마산대학교) 한약재개발학과 졸업"
+      ],
+      "career": [
+        "(전)의령군의회 전반기 부의장",
+        "(현)의령군의회 윤리특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,122만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "126만원",
+        "체납": "440만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100162893/byeonguk/20260514105019213_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100162893/byeonguk/20260514105019255_5.PDF"
+      ],
+      "addr": "경상남도 의령군 지정면 함의로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100162893/hakruk/20260424150538613_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100162893/gyungruk/20260514105136575_4.PDF"
+      ]
+    }
+  ]
+}

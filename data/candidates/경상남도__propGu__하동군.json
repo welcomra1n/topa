@@ -1,0 +1,79 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "하동군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164814",
+      "name": "박영심",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100164814/gicho/thumbnail.100164814.JPG?ver=2119183",
+      "birth": "19691001",
+      "gender": "여",
+      "age": 56,
+      "job": "자영업",
+      "edu": [
+        "양산대학 졸업"
+      ],
+      "career": [
+        "(전)민주평화통일자문회의 자문위원",
+        "(현)더불어민주당 화개면협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 4,591만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "204만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 하동군 화개면 용강길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100164814/hakruk/20260514135549612_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100164814/gyungruk/20260514135549703_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164844",
+      "name": "유향",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4815/Hb100164844/gicho/thumbnail.100164844.JPG?ver=2119185",
+      "birth": "19630129",
+      "gender": "여",
+      "age": 63,
+      "job": "주부",
+      "edu": [
+        "영진사이버대학교 상담심리학과 졸업"
+      ],
+      "career": [
+        "(전)민주평화통일자문회의 하동군협의회장(20기)",
+        "(현)국민의힘 하동군 하동읍 여성협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "33억 6,425만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,083만원",
+        "체납": "34만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100164844/junkwa/20260514141704465_9.PDF"
+      ],
+      "addr": "경상남도 하동군 하동읍 하동공원길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100164844/hakruk/20260514141704574_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4815/Hb100164844/gyungruk/20260514141704664_11.PDF"
+      ]
+    }
+  ]
+}

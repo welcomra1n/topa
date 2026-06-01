@@ -1,0 +1,158 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "익산시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155276",
+      "name": "김숙영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100155276/gicho/thumbnail.100155276.JPG?ver=1993771",
+      "birth": "19790428",
+      "gender": "여",
+      "age": 47,
+      "job": "무직",
+      "edu": [
+        "한양대학교 교육대학원 석사과정수료(체육교육전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 전북특별자치도당문화예술위원장",
+        "(현)더불어민주당 익산시을홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,265만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "39만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 보석로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155276/hakruk/20260220174311386_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155276/gyungruk/20260514220534963_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158593",
+      "name": "유재구",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100158593/gicho/thumbnail.100158593.JPG?ver=2014580",
+      "birth": "19590218",
+      "gender": "남",
+      "age": 67,
+      "job": "익산시의회의원",
+      "edu": [
+        "원광대학교 무역학과 졸업"
+      ],
+      "career": [
+        "(전) 제8대 익산시의회 후반기 의장",
+        "(현) 제9대 익산시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 136만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,717만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158593/byeonguk/20260515091445289_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158593/byeonguk/20260515091445387_7.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 동천로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158593/hakruk/20260318163534429_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158593/gyungruk/20260515091445678_11.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158593/gyungruk/20260515091445780_12.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100154983",
+      "name": "박경원",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100154983/gicho/thumbnail.100154983.JPG?ver=1992525",
+      "birth": "19701112",
+      "gender": "남",
+      "age": 55,
+      "job": "회복정신건강상담센터장",
+      "edu": [
+        "원광대학교 대학원 사회복지학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)보배정신건강상담센터장",
+        "(전)국가인권위원회 인권상담센터 전문상담위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 4,313만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "928만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154983/junkwa/20260220152822102_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154983/byeonguk/20260515162528952_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154983/byeonguk/20260515162529062_4.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 평동로12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154983/hakruk/20260220152822167_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154983/gyungruk/20260515162529350_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156736",
+      "name": "손진영",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100156736/gicho/thumbnail.100156736.JPG?ver=2126096",
+      "birth": "19701018",
+      "gender": "여",
+      "age": 55,
+      "job": "정치인",
+      "edu": [
+        "충남대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현)익산시의회의원",
+        "(현)익산먹거리연대이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 3,477만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,554만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 옛둑1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100156736/hakruk/20260303093605540_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100156736/gyungruk/20260515093014218_9.PDF"
+      ]
+    }
+  ]
+}

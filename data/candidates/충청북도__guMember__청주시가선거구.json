@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "청주시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157001",
+      "name": "박병만",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19641120",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "청풍고등학교 졸업"
+      ],
+      "career": [
+        "(전)청주시 상당구 용암2동 주민자치위원장",
+        "(현)더불어민주당 청주상당지역위원회 장애인위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 상당구 원봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100157001/hakruk/20260304110316965_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100157001/gyungruk/20260514193045490_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161319",
+      "name": "남일현",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630727",
+      "gender": "남",
+      "age": 62,
+      "job": "청주시의회의원",
+      "edu": [
+        "충청대학교 도시건설정보과 졸업"
+      ],
+      "career": [
+        "(현)제1대~제3대 통합청주시의회의원",
+        "(현)청주시의회 농업정책위원회위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 상당구 남일면 효촌송암1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100161319/hakruk/20260401105420479_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100161319/gyungruk/20260514194807334_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159925",
+      "name": "이연숙",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19860510",
+      "gender": "여",
+      "age": 40,
+      "job": "혜안 스피치 대표",
+      "edu": [
+        "충주대학교(현 국립한국교통대학교) 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 충북도당 차세대 여성위원회 위원장",
+        "(전)청주시 청년정책위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 상당구 월평로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100159925/hakruk/20260323111722801_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100159925/gyungruk/20260514194915980_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163486",
+      "name": "김정일",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19660525",
+      "gender": "남",
+      "age": 60,
+      "job": "충청북도의회의원",
+      "edu": [
+        "호서대학교 일반대학원 졸업(철학박사)"
+      ],
+      "career": [
+        "(전)충북보건과학대학교 청소년문화복지과 교수",
+        "(현)충청북도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 상당구 중흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100163486/hakruk/20260506112307192_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100163486/gyungruk/20260514192120116_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156079",
+      "name": "배상철",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19701010",
+      "gender": "남",
+      "age": 55,
+      "job": "청소년지도사",
+      "edu": [
+        "한국방송통신대학교 대학원 청소년교육복지상담학과 졸업"
+      ],
+      "career": [
+        "(현)조국혁신당 충북청주시지역위원장",
+        "(현)마을N청소년 대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 상당구 동남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100156079/hakruk/20260224181407145_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100156079/gyungruk/20260514190651773_7.PDF"
+      ]
+    }
+  ]
+}

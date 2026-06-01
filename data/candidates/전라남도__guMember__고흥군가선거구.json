@@ -1,0 +1,123 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고흥군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161117",
+      "name": "박경석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4612/Hb100161117/gicho/thumbnail.100161117.JPEG?ver=2030013",
+      "birth": "19630226",
+      "gender": "남",
+      "age": 63,
+      "job": "고흥군의회의원",
+      "edu": [
+        "경원전문대학(현 가천대학교) 경영과 졸업"
+      ],
+      "career": [
+        "(전) 고흥군 점암면 이장단장",
+        "(현) 제9대 고흥군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 4,803만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "655만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100161117/byeonguk/20260514145024680_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100161117/byeonguk/20260514145024759_5.PDF"
+      ],
+      "addr": "전라남도 고흥군 점암면 장남1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100161117/hakruk/20260330162238394_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100161117/gyungruk/20260514145024992_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159747",
+      "name": "한승욱",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4612/Hb100159747/gicho/thumbnail.100159747.JPG?ver=2018032",
+      "birth": "19691024",
+      "gender": "남",
+      "age": 56,
+      "job": "고흥군의회의원",
+      "edu": [
+        "조선대학교병설공업전문대학 기계과 졸업"
+      ],
+      "career": [
+        "(전) 제9대 고흥군의회 행정자치위원회 부위원장",
+        "(현) 제9대 고흥군의회 산업건설위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,289만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "777만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100159747/byeonguk/20260513220632947_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100159747/byeonguk/20260513220633067_8.PDF"
+      ],
+      "addr": "전라남도 고흥군 두원면 고흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100159747/hakruk/20260322153103299_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100159747/gyungruk/20260513220633450_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160354",
+      "name": "류동철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4612/Hb100160354/gicho/thumbnail.100160354.JPG?ver=2022949",
+      "birth": "19590826",
+      "gender": "남",
+      "age": 66,
+      "job": "농업",
+      "edu": [
+        "전남대학교 농과대학 졸업(농학과)"
+      ],
+      "career": [
+        "(전) 제8대 고흥군의회의원",
+        "(현) 국민건강보험공단 고흥보성지사 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 7,805만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,766만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160354/byeonguk/20260513215717917_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160354/byeonguk/20260513215718018_5.PDF"
+      ],
+      "addr": "전라남도 고흥군 고흥읍 봉동주공길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160354/hakruk/20260324152127892_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160354/gyungruk/20260513215718412_9.PDF"
+      ]
+    }
+  ]
+}

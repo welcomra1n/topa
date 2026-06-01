@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "성주군나선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100161861",
+      "name": "장익봉",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4716/Hb100161861/gicho/thumbnail.100161861.JPG?ver=2038212",
+      "birth": "19731114",
+      "gender": "남",
+      "age": 52,
+      "job": "성주군의회의원",
+      "edu": [
+        "경북대학교 생명자원과학대학 환경원예학과 졸업"
+      ],
+      "career": [
+        "(현)성주군의회의원",
+        "(전)(사)한국농업경영인 성주군부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,368만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,952만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161861/byeonguk/20260514140526475_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161861/byeonguk/20260514140526585_6.PDF"
+      ],
+      "addr": "경상북도 성주군 수륜면 성주가야산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161861/hakruk/20260407132038848_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161861/gyungruk/20260514140526954_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161810",
+      "name": "김종식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4716/Hb100161810/gicho/thumbnail.100161810.JPG?ver=2037634",
+      "birth": "19651023",
+      "gender": "남",
+      "age": 60,
+      "job": "정치인",
+      "edu": [
+        "경운대학교 탄소중립생태전공 재학"
+      ],
+      "career": [
+        "(현)성주군의회 의원",
+        "(전)지방공무원(30년) 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "34억 5,061만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,837만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161810/byeonguk/20260514140009129_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161810/byeonguk/20260514140009244_2.PDF"
+      ],
+      "addr": "경상북도 성주군 용암면 운용로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161810/hakruk/20260406170929937_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100161810/gyungruk/20260514140009666_6.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160125",
+      "name": "김용희",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4716/Hb100160125/gicho/thumbnail.100160125.JPG?ver=2020887",
+      "birth": "19600601",
+      "gender": "여",
+      "age": 66,
+      "job": "농업",
+      "edu": [
+        "고령여자종합고등학교 졸업"
+      ],
+      "career": [
+        "(전)수륜농업협동조합장",
+        "(전)농협근무(34년)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 5,034만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3억 3,359만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100160125/junkwa/20260514165138735_10.PDF"
+      ],
+      "addr": "경상북도 성주군 수륜면 적송1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100160125/hakruk/20260514165138822_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100160125/gyungruk/20260514165138912_12.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100159850",
+      "name": "배재욱",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4716/Hb100159850/gicho/thumbnail.100159850.JPG?ver=2019816",
+      "birth": "19641213",
+      "gender": "남",
+      "age": 61,
+      "job": "농업",
+      "edu": [
+        "대경대학교 경호보안과 졸업"
+      ],
+      "career": [
+        "(현)미소육묘장 대표",
+        "(현)대가면체육회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "8억 4,068만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,721만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100159850/junkwa/20260323105514062_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100159850/byeonguk/20260514142557254_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100159850/byeonguk/20260514142557354_5.PDF"
+      ],
+      "addr": "경상북도 성주군 대가면 참별로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100159850/hakruk/20260323105514168_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4716/Hb100159850/gyungruk/20260514142557584_8.PDF"
+      ]
+    }
+  ]
+}

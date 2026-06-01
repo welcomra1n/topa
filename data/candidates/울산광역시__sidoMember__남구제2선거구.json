@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "남구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161816",
+      "name": "서진수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100161816/gicho/thumbnail.100161816.JPG?ver=2139843",
+      "birth": "19821006",
+      "gender": "남",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 수학과 졸업"
+      ],
+      "career": [
+        "(현)대통령직속 민주평화통일자문회의 자문위원",
+        "(현)더불어민주당 당대표 특별보좌역"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 264만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,087만원",
+        "체납": "495만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161816/junkwa/20260406172042653_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161816/byeonguk/20260513111843522_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161816/byeonguk/20260513111843622_4.PDF"
+      ],
+      "addr": "울산광역시 남구 거마로17번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161816/hakruk/20260406172042694_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161816/gyungruk/20260513111843912_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159145",
+      "name": "이장걸",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100159145/gicho/thumbnail.100159145.JPG?ver=2016053",
+      "birth": "19630622",
+      "gender": "남",
+      "age": 62,
+      "job": "울산광역시의원",
+      "edu": [
+        "울산과학대학 사회체육과 졸업"
+      ],
+      "career": [
+        "(현)제8대 울산광역시의원(후반기 행정자치위원장)",
+        "(전)제7대 울산남구의원(전반기 행정자치위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,207만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,428만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100159145/byeonguk/20260513154220445_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100159145/byeonguk/20260513154220547_6.PDF"
+      ],
+      "addr": "울산광역시 남구 대공원입구로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100159145/hakruk/20260320133322477_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100159145/gyungruk/20260513154220868_10.PDF"
+      ]
+    }
+  ]
+}

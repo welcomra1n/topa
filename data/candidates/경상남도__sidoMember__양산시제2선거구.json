@@ -1,0 +1,118 @@
+{
+  "electionType": "시·도의원",
+  "district": "양산시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160203",
+      "name": "김혜림",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100160203/gicho/thumbnail.100160203.JPG?ver=2021466",
+      "birth": "19890816",
+      "gender": "여",
+      "age": 36,
+      "job": "양산시의원",
+      "edu": [
+        "부산대학교대학원 사회복지학과 사회복지학전공 수료(박사과정)"
+      ],
+      "career": [
+        "(현) 제8대 양산시의회의원",
+        "(전) 제7대 양산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,613만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "581만원",
+        "체납": "14만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 양산시 물금읍 가촌서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100160203/hakruk/20260323172927667_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100160203/gyungruk/20260515132935828_14.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161188",
+      "name": "이영수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100161188/gicho/thumbnail.100161188.JPG?ver=2030700",
+      "birth": "19630902",
+      "gender": "남",
+      "age": 62,
+      "job": "경상남도의회의원",
+      "edu": [
+        "동명대학(현 동명대학교) 일본어과 졸업"
+      ],
+      "career": [
+        "(현) 12대 경상남도 도의원",
+        "(전) 양산시청 비서실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9,514만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,191만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161188/junkwa/20260331111506186_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161188/byeonguk/20260513213834606_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161188/byeonguk/20260513213834689_5.PDF"
+      ],
+      "addr": "경상남도 양산시 물금읍 가촌서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161188/hakruk/20260331111506292_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161188/gyungruk/20260513213835049_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156642",
+      "name": "윤영미",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100156642/gicho/thumbnail.100156642.JPG?ver=2002717",
+      "birth": "19831104",
+      "gender": "여",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "마산대학 보건복지학부 졸업"
+      ],
+      "career": [
+        "(현) 진보당 양산시위원회 부위원장",
+        "(전) 우리세금우리가쓰자양산시직접정치운동본부공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,952만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "732만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 양산시 평산북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156642/hakruk/20260227160820340_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156642/gyungruk/20260514111900091_8.PDF"
+      ]
+    }
+  ]
+}

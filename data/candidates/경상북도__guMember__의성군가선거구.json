@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "의성군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159405",
+      "name": "김우정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100159405/gicho/thumbnail.100159405.JPG?ver=2016764",
+      "birth": "19730106",
+      "gender": "여",
+      "age": 53,
+      "job": "상담심리사",
+      "edu": [
+        "대구가톨릭대학교 대학원 박사수료(심리학전공)"
+      ],
+      "career": [
+        "(전) 의성군의회의원",
+        "(현) 김우정인성교육연구소(상담센터) 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,181만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "234만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 의성군 의성읍 문소2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159405/hakruk/20260322152325149_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159405/gyungruk/20260515091344053_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161892",
+      "name": "지무진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100161892/gicho/thumbnail.100161892.JPG?ver=2038473",
+      "birth": "19640627",
+      "gender": "남",
+      "age": 61,
+      "job": "의성군의회의원",
+      "edu": [
+        "경북대학교 사회정책대학원 졸업(도시및지역개발학석사)"
+      ],
+      "career": [
+        "(전)의성군민신문 대표이사",
+        "(현)의성군의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 74만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "270만원",
+        "체납": "40만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100161892/junkwa/20260407150705215_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100161892/byeonguk/20260515092033702_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100161892/byeonguk/20260515092033785_5.PDF"
+      ],
+      "addr": "경상북도 의성군 의성읍 상리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100161892/hakruk/20260407150705251_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100161892/gyungruk/20260515092034062_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159403",
+      "name": "이상국",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100159403/gicho/thumbnail.100159403.JPG?ver=2112781",
+      "birth": "19700106",
+      "gender": "남",
+      "age": 56,
+      "job": "자영업",
+      "edu": [
+        "경북대학교 식물자원학과 졸업"
+      ],
+      "career": [
+        "(현) 의성소방서소방행정자문위원회 위원장",
+        "(현) 법무부청소년범죄예방위원 의성지역협의회 운영실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 8,681만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "785만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159403/byeonguk/20260515091822516_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159403/byeonguk/20260515091822624_6.PDF"
+      ],
+      "addr": "경상북도 의성군 의성읍 충효로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159403/hakruk/20260323100051269_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159403/gyungruk/20260515091822989_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162060",
+      "name": "김현찬",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100162060/gicho/thumbnail.100162060.JPG?ver=2040977",
+      "birth": "19890514",
+      "gender": "남",
+      "age": 37,
+      "job": "의성군의원",
+      "edu": [
+        "안동대학교 건축공학과 졸업"
+      ],
+      "career": [
+        "(현)의성군의회 예산결산특별위원회 위원장",
+        "(현)경북자원봉사센터 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "442만원",
+        "체납": "344만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100162060/junkwa/20260514161832141_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100162060/byeonguk/20260515091549856_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100162060/byeonguk/20260515091549964_5.PDF"
+      ],
+      "addr": "경상북도 의성군 의성읍 홍술로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100162060/hakruk/20260409144845009_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100162060/gyungruk/20260515091550326_9.PDF"
+      ]
+    }
+  ]
+}

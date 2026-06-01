@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "정읍시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155288",
+      "name": "오명제",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19610716",
+      "gender": "남",
+      "age": 64,
+      "job": "정읍시의회 의원",
+      "edu": [
+        "전북산업대학교(현 호원대학교) 토목공학과 졸업"
+      ],
+      "career": [
+        "(현) 제9대 정읍시의회 경제산업위원장",
+        "(전) 감곡면장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 신태인읍 감곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100155288/hakruk/20260220184415304_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100155288/gyungruk/20260514174726054_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158556",
+      "name": "고성환",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19710121",
+      "gender": "남",
+      "age": 55,
+      "job": "정읍시의회의원",
+      "edu": [
+        "고려대학교 철학과 졸업"
+      ],
+      "career": [
+        "(전)정읍시의회 예산결산 특별위 위원장",
+        "(현)정읍시의회 윤리특위위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 정우면 대산2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100158556/hakruk/20260317143039381_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100158556/gyungruk/20260514191919476_7.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100155630",
+      "name": "박철용",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19651211",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "전북과학대학교 복지계열(사회복지전공) 졸업"
+      ],
+      "career": [
+        "(현)조국혁신당 전북특별자치도당 농촌정책 특별위원장",
+        "(전)정읍시 서남권 추모공원(화장장) 반장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 감곡면 동곡길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100155630/hakruk/20260223160742337_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100155630/gyungruk/20260513202133947_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156986",
+      "name": "오승현",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19630228",
+      "gender": "남",
+      "age": 63,
+      "job": "정읍시의회의원",
+      "edu": [
+        "전북과학대학교 방송연예·미디어과 졸업"
+      ],
+      "career": [
+        "(현)정읍시의회의원",
+        "(전)한국후계농업경영인 정읍시연합회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 정우면 대서1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100156986/hakruk/20260325130249241_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100156986/gyungruk/20260513202618991_11.PDF"
+      ]
+    }
+  ]
+}

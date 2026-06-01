@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "안동시제1선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100163912",
+      "name": "김대진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100163912/gicho/thumbnail.100163912.JPG?ver=2107020",
+      "birth": "19691016",
+      "gender": "남",
+      "age": 56,
+      "job": "경북도의원",
+      "edu": [
+        "안동대학교 일반대학원 무역학과 경제학전공 졸업(경제학석사)"
+      ],
+      "career": [
+        "(현)경북도의원",
+        "(전)안동청년유도회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,543만원",
+        "체납": "330만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163912/junkwa/20260514105010554_11.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163912/byeonguk/20260514105010106_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163912/byeonguk/20260514105010195_7.PDF"
+      ],
+      "addr": "경상북도 안동시 옥서1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163912/hakruk/20260514105010754_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163912/gyungruk/20260514105010973_15.PDF"
+      ]
+    }
+  ]
+}

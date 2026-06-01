@@ -1,0 +1,110 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "담양군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164095",
+      "name": "김양희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100164095/gicho/thumbnail.100164095.JPG?ver=2124397",
+      "birth": "19600114",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "국가평생교육진흥원 행정학사(사회복지학전공)"
+      ],
+      "career": [
+        "(현)민주당 담양함평영광장성지역위원회 여성부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,020만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,471만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 담양군 담양읍 천변3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100164095/hakruk/20260515105544622_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100164095/gyungruk/20260515105544713_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164098",
+      "name": "오성순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100164098/gicho/thumbnail.100164098.JPG?ver=2124400",
+      "birth": "19731126",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "협성여자상업학교 상업과 졸업"
+      ],
+      "career": [
+        "(현)담양군의회 의정모니터단 부단장",
+        "(전)민주당전남도당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 909만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,923만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 담양군 담양읍 죽향대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100164098/hakruk/20260515145211862_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100164098/gyungruk/20260515105737921_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164153",
+      "name": "강순임",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100164153/gicho/thumbnail.100164153.JPG?ver=2123691",
+      "birth": "19640525",
+      "gender": "여",
+      "age": 62,
+      "job": "강순임슬로우푸드 대표",
+      "edu": [
+        "전남도립대학교 식품생명과학과 졸업"
+      ],
+      "career": [
+        "(현)강순임슬로우푸드 대표",
+        "(현)담양창평농헙이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 6,481만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,605만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 담양군 창평면 경동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100164153/hakruk/20260514163526997_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100164153/gyungruk/20260514163527096_12.PDF"
+      ]
+    }
+  ]
+}

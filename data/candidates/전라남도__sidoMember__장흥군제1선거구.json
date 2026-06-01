@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "장흥군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156740",
+      "name": "김재승",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4615/Hb100156740/gicho/thumbnail.100156740.JPG?ver=2003069",
+      "birth": "19731006",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "동신대학교 사회문화대학 관광경영학과 졸업"
+      ],
+      "career": [
+        "(전) 9대 장흥군의회 의장",
+        "(전) 대통령소속 자치분권위원회 정책자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,381만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,040만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100156740/byeonguk/20260513173648490_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100156740/byeonguk/20260513173648580_7.PDF"
+      ],
+      "addr": "전라남도 장흥군 장흥읍 건산로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100156740/hakruk/20260303095339980_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100156740/gyungruk/20260513173648978_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154096",
+      "name": "박형대",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4615/Hb100154096/gicho/thumbnail.100154096.JPG?ver=1990625",
+      "birth": "19700707",
+      "gender": "남",
+      "age": 55,
+      "job": "전라남도의회의원",
+      "edu": [
+        "전남대학교 농과대학 농생물학과 졸업"
+      ],
+      "career": [
+        "(현)전라남도의회의원",
+        "(현)농어촌기본소득전면실시전남광주운동본부 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "2억 2,206만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "439만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100154096/junkwa/20260220095207231_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100154096/byeonguk/20260513173831921_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100154096/byeonguk/20260513173832001_5.PDF"
+      ],
+      "addr": "전라남도 장흥군 장흥읍 월평4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100154096/hakruk/20260220095207445_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4615/Hb100154096/gyungruk/20260513173832322_9.PDF"
+      ]
+    }
+  ]
+}

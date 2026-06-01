@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "동구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154180",
+      "name": "이나영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100154180/gicho/thumbnail.100154180.JPG?ver=2137733",
+      "birth": "19640621",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 행정대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)제8대 전반기 동구의회 의장",
+        "(전)더불어민주당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 3,429만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,656만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 동구 가양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154180/hakruk/20260220162003055_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154180/gyungruk/20260515113135756_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161692",
+      "name": "정명국",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100161692/gicho/thumbnail.100161692.JPG?ver=2036816",
+      "birth": "19750713",
+      "gender": "남",
+      "age": 50,
+      "job": "대전광역시의회의원",
+      "edu": [
+        "대전대학교 대학원 방재학과 수료(박사과정)"
+      ],
+      "career": [
+        "(현)대전광역시의회 행정자치위원장",
+        "(현)국민의힘 대전광역시 동구당협 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 9,296만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 1,787만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161692/byeonguk/20260515114731827_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161692/byeonguk/20260515114731898_6.PDF"
+      ],
+      "addr": "대전광역시 동구 우암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161692/hakruk/20260406105941424_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161692/gyungruk/20260515114732169_10.PDF"
+      ]
+    }
+  ]
+}

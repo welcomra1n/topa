@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "칠곡군제2선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100162242",
+      "name": "박순범",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100162242/gicho/thumbnail.100162242.JPG?ver=2103104",
+      "birth": "19570930",
+      "gender": "남",
+      "age": 68,
+      "job": "경상북도의원",
+      "edu": [
+        "연세대학교 보건환경대학원 졸업(환경공학석사)"
+      ],
+      "career": [
+        "(현)경상북도의회 건설소방위원장",
+        "(전)국회의원보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 2,776만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,195만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162242/byeonguk/20260513195951785_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162242/byeonguk/20260513195951897_2.PDF"
+      ],
+      "addr": "경상북도 칠곡군 북삼읍 안산2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162242/hakruk/20260413145249138_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162242/gyungruk/20260513200057757_1.PDF"
+      ]
+    }
+  ]
+}

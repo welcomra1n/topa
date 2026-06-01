@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제12선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163234",
+      "name": "김용훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4824/Hb100163234/gicho/thumbnail.100163234.JPG?ver=2098703",
+      "birth": "19760405",
+      "gender": "남",
+      "age": 50,
+      "job": "자영업",
+      "edu": [
+        "삼천포공업고등학교 졸업"
+      ],
+      "career": [
+        "(현)창원시수영연맹 회장",
+        "(현)사단법인 동마산팔각회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 8,344만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "787만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100163234/byeonguk/20260513202753185_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100163234/byeonguk/20260513202753269_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산회원구 양덕서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100163234/hakruk/20260430143722974_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100163234/gyungruk/20260514162915898_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162261",
+      "name": "정희성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4824/Hb100162261/gicho/thumbnail.100162261.JPG?ver=2045602",
+      "birth": "19880331",
+      "gender": "남",
+      "age": 38,
+      "job": "경상남도의회의원",
+      "edu": [
+        "경남대학교 행정대학원 행정학과 수료"
+      ],
+      "career": [
+        "(현)경상남도의회의원",
+        "(전)국회의원윤한홍 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,763만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "198만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100162261/byeonguk/20260513194044979_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100162261/byeonguk/20260513194045085_2.PDF"
+      ],
+      "addr": "경상남도 창원시 마산회원구 합성서1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100162261/hakruk/20260413165520381_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100162261/gyungruk/20260514162942601_1.PDF"
+      ]
+    }
+  ]
+}

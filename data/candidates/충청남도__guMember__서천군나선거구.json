@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서천군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159632",
+      "name": "김재민",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "20000812",
+      "gender": "남",
+      "age": 25,
+      "job": "정당인",
+      "edu": [
+        "건양대학교 국방경찰행정학부 수료"
+      ],
+      "career": [
+        "(전)황명선 국회의원 비서관",
+        "(현)더불어민주당 충남도당 자치분권위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서천군 서천읍 서문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100159632/hakruk/20260322140808306_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100159632/gyungruk/20260515143117500_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164366",
+      "name": "이강선",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19641128",
+      "gender": "남",
+      "age": 61,
+      "job": "정치인",
+      "edu": [
+        "공주대학교 문화유산대학원 졸업(문화유산학 석사)"
+      ],
+      "career": [
+        "(현)서천군의회 입법정책위원장",
+        "(전)문헌서원운영사업단장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서천군 서천읍 군사길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100164366/hakruk/20260515144311989_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100164366/gyungruk/20260515144312089_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160269",
+      "name": "송혜연",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19910127",
+      "gender": "여",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 법무대학원 경영법무학전공 석사과정 재학 중"
+      ],
+      "career": [
+        "(현) 국민의힘 중앙 차세대여성위원회 부위원장",
+        "(현) 국민의힘 충청남도당 차세대여성위원회 보령·서천 지회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서천군 서천읍 충절로81번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100160269/hakruk/20260324111719998_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100160269/gyungruk/20260515152916357_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159571",
+      "name": "강신두",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19580305",
+      "gender": "남",
+      "age": 68,
+      "job": "농업인",
+      "edu": [
+        "학력인정 남일고등학교 졸업"
+      ],
+      "career": [
+        "(전)제8대 서천군의회 부의장",
+        "(현)서천군 시니어지원협회 이사장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서천군 서면 선합장길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100159571/hakruk/20260322122631683_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100159571/gyungruk/20260515151131797_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163675",
+      "name": "한경석",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19570226",
+      "gender": "남",
+      "age": 69,
+      "job": "서천군의회의원",
+      "edu": [
+        "연세대학교 행정대학원 정치행정리더십전공 석사과정 졸업(정치학석사)"
+      ],
+      "career": [
+        "(전)서천고등학교 총동문회장",
+        "(현)서천군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서천군 서천읍 산내길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100163675/hakruk/20260508165126613_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100163675/gyungruk/20260515153758597_9.PDF"
+      ]
+    }
+  ]
+}

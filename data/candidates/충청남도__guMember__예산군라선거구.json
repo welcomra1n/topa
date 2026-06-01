@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "예산군라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159551",
+      "name": "임애민",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19560124",
+      "gender": "여",
+      "age": 70,
+      "job": "애민사랑방문요양센터 센터장",
+      "edu": [
+        "혜전대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(전) 8대 예산군의회의원",
+        "(전) 예산군여성단체협의회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 덕산면 대동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159551/hakruk/20260322112510159_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159551/gyungruk/20260513202050542_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160389",
+      "name": "김영진",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19720519",
+      "gender": "남",
+      "age": 54,
+      "job": "예산군의회의원",
+      "edu": [
+        "한국폴리텍IV대학 전기계측제어과 졸업"
+      ],
+      "career": [
+        "(전)덕산자율방범대장",
+        "(현)예산군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 덕산면 광천중앙길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100160389/hakruk/20260324161049177_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100160389/gyungruk/20260513202827673_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161123",
+      "name": "박종국",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19641210",
+      "gender": "남",
+      "age": 61,
+      "job": "행정사",
+      "edu": [
+        "한중대학교 일반대학원 졸업(행정학박사)"
+      ],
+      "career": [
+        "(전)덕산초등학교총동문기별체육대회 대회장",
+        "(현)법무부 법무보호위원 예산군위원회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 덕산면 도토성2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100161123/hakruk/20260330162922293_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100161123/gyungruk/20260513203224373_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159274",
+      "name": "장동진",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19621227",
+      "gender": "남",
+      "age": 63,
+      "job": "농업",
+      "edu": [
+        "중경공업전문대학 기계과 공업전문학사 졸업"
+      ],
+      "career": [
+        "(전) 예산군농민회 회장",
+        "(현)진보당 예산홍성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 신암면 조곡예림안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159274/hakruk/20260322104423605_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159274/gyungruk/20260513203624682_10.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100159243",
+      "name": "홍원표",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19830924",
+      "gender": "남",
+      "age": 42,
+      "job": "정치인",
+      "edu": [
+        "공주대학교 산업과학대학 생물산업공학부 졸업(생물산업기계공학전공)"
+      ],
+      "career": [
+        "(전)제8대·9대 예산군의회의원",
+        "(전)예산군학교운영위원회협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 신암면 추사로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159243/hakruk/20260322104307315_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159243/gyungruk/20260514142022959_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "여수시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156472",
+      "name": "민덕희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100156472/gicho/thumbnail.100156472.JPG?ver=2009194",
+      "birth": "19701003",
+      "gender": "여",
+      "age": 55,
+      "job": "여수시의회의원",
+      "edu": [
+        "전주우석대학교(현 우석대학교) 보건복지대학 아동복지학과 졸업"
+      ],
+      "career": [
+        "(현)여수시의회의원",
+        "(전)제8대 여수시의회 전반기 환경복지위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,392만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,078만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 여수시 여서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156472/hakruk/20260226165606546_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156472/gyungruk/20260515000709301_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165474",
+      "name": "서범룡",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100165474/gicho/thumbnail.100165474.JPG?ver=2120683",
+      "birth": "19891206",
+      "gender": "남",
+      "age": 36,
+      "job": "자영업",
+      "edu": [
+        "경희대학교 골프경영학과 1학년 제적 (2008.3.~2008.7.)"
+      ],
+      "career": [
+        "(현)2026 여수안심초등학교 운영위원장",
+        "(현)전라남도골프협회 전무이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 4,280만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,396만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165474/junkwa/20260515003322096_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165474/byeonguk/20260515001024243_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165474/byeonguk/20260515001024350_4.PDF"
+      ],
+      "addr": "전라남도 여수시 웅천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165474/hakruk/20260515001024899_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165474/gyungruk/20260515001025015_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100162813",
+      "name": "권석환",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100162813/gicho/thumbnail.100162813.JPG?ver=2073576",
+      "birth": "19751025",
+      "gender": "남",
+      "age": 50,
+      "job": "행정사(권석환행정사사무소 대표)",
+      "edu": [
+        "전남대학교 교육대학원 교육학과 상담심리전공 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)제7대 여수시의회의원",
+        "(전)여수경찰서 경찰공무원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,157만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,990만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162813/byeonguk/20260514234337667_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162813/byeonguk/20260514234337781_5.PDF"
+      ],
+      "addr": "전라남도 여수시 여서동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162813/hakruk/20260423133350646_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162813/gyungruk/20260514234338293_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156275",
+      "name": "남동관",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100156275/gicho/thumbnail.100156275.JPG?ver=2000412",
+      "birth": "19851027",
+      "gender": "남",
+      "age": 40,
+      "job": "자영업",
+      "edu": [
+        "일본 유통과학대학 경제학부 경제학과 졸업 (2017.4.~2021.3.)"
+      ],
+      "career": [
+        "(전)광림동 주민자치위원",
+        "(현)이재명대통령 민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,460만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "781만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156275/byeonguk/20260515001424750_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156275/byeonguk/20260515001424860_4.PDF"
+      ],
+      "addr": "전라남도 여수시 광무4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156275/hakruk/20260225173157202_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156275/gyungruk/20260515001425310_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100158077",
+      "name": "이미경",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100158077/gicho/thumbnail.100158077.JPG?ver=2032818",
+      "birth": "19600802",
+      "gender": "여",
+      "age": 65,
+      "job": "여수시의회의원",
+      "edu": [
+        "서강실업전문대학(현 서영대학교) 가정과 졸업"
+      ],
+      "career": [
+        "(현)여수시의회의원",
+        "(전)더불어민주당여성지방의원협의회부대표(전남기초대표)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,164만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,758만원",
+        "체납": "10만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 여수시 여서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100158077/hakruk/20260511161519605_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100158077/gyungruk/20260515001615560_9.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100162666",
+      "name": "김준영",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100162666/gicho/thumbnail.100162666.JPG?ver=2064745",
+      "birth": "19760130",
+      "gender": "남",
+      "age": 50,
+      "job": "전라좌수영무예연구회 대표",
+      "edu": [
+        "한국방송통신대학교 교육학과 졸업"
+      ],
+      "career": [
+        "(현)대한특공무술중앙회 심판위원장",
+        "(현)전남특공무술중앙회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "770만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162666/byeonguk/20260515001200891_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162666/byeonguk/20260515001200992_4.PDF"
+      ],
+      "addr": "전라남도 여수시 오림3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162666/hakruk/20260421131753941_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162666/gyungruk/20260515001201430_8.PDF"
+      ]
+    }
+  ]
+}

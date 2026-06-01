@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "진천군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157303",
+      "name": "김기복",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19560212",
+      "gender": "여",
+      "age": 70,
+      "job": "정당인",
+      "edu": [
+        "미국 덴버대학교 국제연구대학원 졸업(문학석사, 1996.9~1998.8)"
+      ],
+      "career": [
+        "(현)제9대 진천군의회의원",
+        "(전)웨슬리어학원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 진천읍 문화5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100157303/hakruk/20260322140223892_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100157303/gyungruk/20260513100011024_5.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157949",
+      "name": "임정구",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19670320",
+      "gender": "남",
+      "age": 59,
+      "job": "(주)진천고속관광 대표이사",
+      "edu": [
+        "충청대학 행정학부(복지행정전공) 졸업"
+      ],
+      "career": [
+        "(전)제8대 진천군의회의원",
+        "(현)(주)진천고속관광 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 진천읍 덕금로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100157949/hakruk/20260322140421381_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100157949/gyungruk/20260513112035008_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160312",
+      "name": "윤대영",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19670729",
+      "gender": "남",
+      "age": 58,
+      "job": "진천군의회의원",
+      "edu": [
+        "청주대학교 무역학과 졸업"
+      ],
+      "career": [
+        "(전)진천군축구협회 회장",
+        "(현)진천군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 진천읍 중앙동6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100160312/hakruk/20260324150132532_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100160312/gyungruk/20260513093839311_3.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158814",
+      "name": "홍승의",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19720525",
+      "gender": "남",
+      "age": 54,
+      "job": "태권도 우주체육관장",
+      "edu": [
+        "호서대학교 스포츠과학대학원 졸업 (체육학석사)"
+      ],
+      "career": [
+        "(전)진천군 자율방범연합대장",
+        "(현)태권도 우주체육관장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 진천읍 가산1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100158814/hakruk/20260322140519032_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100158814/gyungruk/20260513155708122_1.PDF"
+      ]
+    }
+  ]
+}

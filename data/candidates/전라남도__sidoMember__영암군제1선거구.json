@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "영암군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155823",
+      "name": "이행도",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4620/Hb100155823/gicho/thumbnail.100155823.JPG?ver=1997827",
+      "birth": "19820528",
+      "gender": "남",
+      "age": 44,
+      "job": "농·축산업",
+      "edu": [
+        "한국농수산대학 대가축학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 전남도당 청년위원장",
+        "(전) 한국 4-H중앙연합회 33·34대 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "245만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100155823/byeonguk/20260514164807592_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100155823/byeonguk/20260514164807700_6.PDF"
+      ],
+      "addr": "전라남도 영암군 영암읍 천황사로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100155823/hakruk/20260224173441346_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100155823/gyungruk/20260513194559111_7.PDF"
+      ]
+    }
+  ]
+}

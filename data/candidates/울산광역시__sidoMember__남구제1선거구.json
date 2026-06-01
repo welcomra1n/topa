@@ -1,0 +1,119 @@
+{
+  "electionType": "시·도의원",
+  "district": "남구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162064",
+      "name": "안창률",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100162064/gicho/thumbnail.100162064.JPG?ver=2041081",
+      "birth": "19721108",
+      "gender": "남",
+      "age": 53,
+      "job": "무룡행정사사무소 대표행정사",
+      "edu": [
+        "한국방송통신대학교 농학과 졸업"
+      ],
+      "career": [
+        "(전)이상헌국회의원실 선임비서관(사무국장)",
+        "(현)공익법률행정상담소 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 3,190만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,498만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162064/byeonguk/20260513112722332_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162064/byeonguk/20260513112722431_5.PDF"
+      ],
+      "addr": "울산광역시 남구 남산로348번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162064/hakruk/20260409150235392_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100162064/gyungruk/20260513112722821_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161182",
+      "name": "박용걸",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100161182/gicho/thumbnail.100161182.JPG?ver=2030760",
+      "birth": "19570418",
+      "gender": "남",
+      "age": 69,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)울산광역시 시정홍보위원회 회장",
+        "(전)국민의힘 울산광역시당 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "120억 6,644만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "23억 9,089만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161182/byeonguk/20260513112406660_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161182/byeonguk/20260513112406753_8.PDF"
+      ],
+      "addr": "울산광역시 남구 문수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161182/hakruk/20260331104300606_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161182/gyungruk/20260513112407146_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160478",
+      "name": "양수경",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100160478/gicho/thumbnail.100160478.JPG?ver=2025501",
+      "birth": "19720908",
+      "gender": "여",
+      "age": 53,
+      "job": "노동자",
+      "edu": [
+        "울산여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(전)사단법인 울산여성회 부설 천곡지역아동센터장",
+        "(현)화섬식품노조 울산지부 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,854만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,119만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 남구 신정로148번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100160478/hakruk/20260325100315710_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100160478/gyungruk/20260512102439831_9.PDF"
+      ]
+    }
+  ]
+}

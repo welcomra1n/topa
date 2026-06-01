@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "공주시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158561",
+      "name": "김필중",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19730326",
+      "gender": "남",
+      "age": 53,
+      "job": "농업",
+      "edu": [
+        "공주대학교(현 국립공주대학교) 경영행정대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)반포면 이장단협의회장",
+        "(현)박수현 국회의원 정책특보"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 반포면 동학사2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100158561/hakruk/20260317141558649_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100158561/gyungruk/20260514154902510_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158777",
+      "name": "서승열",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630426",
+      "gender": "남",
+      "age": 63,
+      "job": "공주시의회의원",
+      "edu": [
+        "삼척대학교(현 강원대학교) 산업대학원 지역경제학과 졸업 (경제학석사)"
+      ],
+      "career": [
+        "(전) 공주시농민회 회장",
+        "(현) 공주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 탄천면 송학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100158777/hakruk/20260318165934585_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100158777/gyungruk/20260514182357850_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161317",
+      "name": "박미옥",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19650520",
+      "gender": "여",
+      "age": 61,
+      "job": "충청남도의회의원",
+      "edu": [
+        "공주대학교 문화유산대학원 졸업"
+      ],
+      "career": [
+        "(현)충청남도의회의원",
+        "(현)충청광역연합의회 예산결산특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 반포면 금벽로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100161317/hakruk/20260401103459823_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100161317/gyungruk/20260514182937151_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157556",
+      "name": "김경수",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19650228",
+      "gender": "남",
+      "age": 61,
+      "job": "농업",
+      "edu": [
+        "공주농업고등학교(현 공주생명과학고등학교) 졸업"
+      ],
+      "career": [
+        "(전)제8대 공주시의회의원",
+        "(현)공주시사회복지협의회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 무령로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100157556/hakruk/20260309145951634_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100157556/gyungruk/20260515140141239_9.PDF"
+      ]
+    }
+  ]
+}

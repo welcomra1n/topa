@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "보령시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154356",
+      "name": "조성철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4403/Hb100154356/gicho/thumbnail.100154356.JPG?ver=1992863",
+      "birth": "19770702",
+      "gender": "남",
+      "age": 48,
+      "job": "우리공인중개사사무소 대표",
+      "edu": [
+        "한국방송통신대학교 영어영문학과졸업"
+      ],
+      "career": [
+        "(전)보령시의회의원",
+        "(전)보령시 민주평통기획홍보분과위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,935만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "762만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100154356/byeonguk/20260512212244571_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100154356/byeonguk/20260512212244682_5.PDF"
+      ],
+      "addr": "충청남도 보령시 화현2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100154356/hakruk/20260220154416828_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100154356/gyungruk/20260515175034020_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159979",
+      "name": "최은순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4403/Hb100159979/gicho/thumbnail.100159979.JPG?ver=2020165",
+      "birth": "19600220",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "국립공주대학교 산업과학대학원 지역사회개발학전공 석사과정 재학중"
+      ],
+      "career": [
+        "(현)보령시의회 의장",
+        "(전)대천여자고등학교 총동창회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 7,979만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,033만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 명천중앙길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100159979/hakruk/20260323133726573_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100159979/gyungruk/20260515175113930_1.PDF"
+      ]
+    }
+  ]
+}

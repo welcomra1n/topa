@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "양산시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160040",
+      "name": "강명구",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100160040/gicho/thumbnail.100160040.JPG?ver=2020503",
+      "birth": "19660525",
+      "gender": "남",
+      "age": 60,
+      "job": "회사원",
+      "edu": [
+        "동아대학교 대학원 교육학과 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전) 동원과학기술대학교 겸임교수",
+        "(전) 성균관대학교 법과대학 졸업"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 5,244만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "8,586만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100160040/junkwa/20260323144729558_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100160040/byeonguk/20260515140321106_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100160040/byeonguk/20260515140321171_7.PDF"
+      ],
+      "addr": "경상남도 양산시 양주로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100160040/hakruk/20260323144729633_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100160040/gyungruk/20260515140321405_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161426",
+      "name": "최영호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100161426/gicho/thumbnail.100161426.JPG?ver=2112831",
+      "birth": "19610522",
+      "gender": "남",
+      "age": 65,
+      "job": "경상남도의회의원",
+      "edu": [
+        "한국해양대학교 경제산업학부 경제학전공 졸업"
+      ],
+      "career": [
+        "(현) 경상남도의회의원",
+        "(전) 양산시의회 4,5대 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,330만원",
+        "체납": "94만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161426/byeonguk/20260513221255898_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161426/byeonguk/20260513221256003_5.PDF"
+      ],
+      "addr": "경상남도 양산시 상북면 삼계2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161426/hakruk/20260401173505779_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100161426/gyungruk/20260513221256462_9.PDF"
+      ]
+    }
+  ]
+}

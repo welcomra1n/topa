@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서산시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154862",
+      "name": "기양순",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19660919",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "세계사이버대학 환경조경원예학과 졸업"
+      ],
+      "career": [
+        "(전) 한국생활개선 충청남도연합회장",
+        "(현) 더불어민주당 서산.태안여성위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 인지면 장자터길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100154862/hakruk/20260220143707958_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100154862/gyungruk/20260512102013436_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158237",
+      "name": "최동묵",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19720923",
+      "gender": "남",
+      "age": 53,
+      "job": "서산시의원",
+      "edu": [
+        "공주대학교 공과대학 기계자동차공학부 졸업"
+      ],
+      "career": [
+        "(현) 서산시의원",
+        "(전) 서산시 봉사왕"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 인지면 인정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100158237/hakruk/20260313165634193_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100158237/gyungruk/20260512102421486_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160660",
+      "name": "가충순",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19650302",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "한서대학교 노인복지학과 졸업"
+      ],
+      "career": [
+        "(전) 제8대서산시의회의원",
+        "(전) 충청남도정책특별보좌관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 부석면 검은여1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100160660/hakruk/20260325174316599_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100160660/gyungruk/20260512111552775_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162264",
+      "name": "안동석",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19540907",
+      "gender": "남",
+      "age": 71,
+      "job": "서산시의회의원",
+      "edu": [
+        "팔봉고등공민학교(현 팔봉중학교) 졸업"
+      ],
+      "career": [
+        "(현)서산시의회 의원",
+        "(현)학교법인 계훈학원 법인 이사(팔봉중학교)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 팔봉면 한월당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100162264/hakruk/20260413151102359_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100162264/gyungruk/20260514174231288_8.PDF"
+      ]
+    }
+  ]
+}

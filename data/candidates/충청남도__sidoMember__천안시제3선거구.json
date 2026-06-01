@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "천안시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154324",
+      "name": "정병기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4418/Hb100154324/gicho/thumbnail.100154324.JPG?ver=1991187",
+      "birth": "19660210",
+      "gender": "남",
+      "age": 60,
+      "job": "(사)충청남도척수장애인협회 회장",
+      "edu": [
+        "나사렛대학교 대학원 졸업(M.R. 재활학석사)"
+      ],
+      "career": [
+        "(전)충청남도의회의원",
+        "(현)더불어민주당 전국장애인위원회 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 1,400만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "120만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154324/junkwa/20260220181400140_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154324/byeonguk/20260514202306677_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154324/byeonguk/20260514202306766_4.PDF"
+      ],
+      "addr": "충청남도 천안시 서북구 도원2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154324/hakruk/20260220181400415_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100154324/gyungruk/20260514202307107_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157586",
+      "name": "이재현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4418/Hb100157586/gicho/thumbnail.100157586.JPG?ver=2007841",
+      "birth": "19891124",
+      "gender": "남",
+      "age": 36,
+      "job": "변호사",
+      "edu": [
+        "동아대학교 법학전문대학원 법학과 졸업(법학 석사)"
+      ],
+      "career": [
+        "(전)국민의힘 제21대 대통령선거 선거대책위원회 충남본부특보",
+        "(현)국민의힘 충청남도당 정책개발위원회 인권법률분과위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,265만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "223만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157586/byeonguk/20260514202812619_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157586/byeonguk/20260514202812708_4.PDF"
+      ],
+      "addr": "충청남도 천안시 동남구 서부대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157586/hakruk/20260309154241881_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157586/gyungruk/20260514202813027_7.PDF"
+      ]
+    }
+  ]
+}

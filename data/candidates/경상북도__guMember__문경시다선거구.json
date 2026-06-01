@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "문경시다선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100162760",
+      "name": "고상범",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4711/Hb100162760/gicho/thumbnail.100162760.JPG?ver=2069461",
+      "birth": "19740401",
+      "gender": "남",
+      "age": 52,
+      "job": "문경시의회의원",
+      "edu": [
+        "경도대학 자동차과 졸업"
+      ],
+      "career": [
+        "(현)문경시의회의원",
+        "(전)문경시4H연합회회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 145만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,348만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100162760/byeonguk/20260514181812556_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100162760/byeonguk/20260514181812641_11.PDF"
+      ],
+      "addr": "경상북도 문경시 산양면 덕암안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100162760/hakruk/20260422152410788_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100162760/gyungruk/20260514181813016_15.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163974",
+      "name": "남기호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4711/Hb100163974/gicho/thumbnail.100163974.JPG?ver=2110241",
+      "birth": "19690122",
+      "gender": "남",
+      "age": 57,
+      "job": "문경시의회의원",
+      "edu": [
+        "대구공업전문대학 건축과 졸업"
+      ],
+      "career": [
+        "(현)제9대 문경시의회의원",
+        "(전)문경경찰서자율방범연합대장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,115만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100163974/byeonguk/20260514181338251_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100163974/byeonguk/20260514181338339_5.PDF"
+      ],
+      "addr": "경상북도 문경시 영순면 금림길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100163974/hakruk/20260514181338686_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100163974/gyungruk/20260514181338776_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161958",
+      "name": "김대순",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4711/Hb100161958/gicho/thumbnail.100161958.JPG?ver=2039641",
+      "birth": "19680915",
+      "gender": "남",
+      "age": 57,
+      "job": "농산물 가공",
+      "edu": [
+        "경북대학교 생태환경대학 생태환경시스템학부 졸업"
+      ],
+      "career": [
+        "(현)대하정미소 대표",
+        "(전)제6대 문경시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "6건",
+        "재산": "3,801만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "819만원",
+        "체납": "44만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100161958/junkwa/20260408115306790_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100161958/byeonguk/20260514163549445_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100161958/byeonguk/20260514163549539_5.PDF"
+      ],
+      "addr": "경상북도 문경시 산북면 윗한두리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100161958/hakruk/20260408115306896_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100161958/gyungruk/20260514163549859_9.PDF"
+      ]
+    }
+  ]
+}

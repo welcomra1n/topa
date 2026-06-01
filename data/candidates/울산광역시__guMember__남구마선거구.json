@@ -1,0 +1,202 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157221",
+      "name": "류왕도",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100157221/gicho/thumbnail.100157221.JPG?ver=2105607",
+      "birth": "19770426",
+      "gender": "남",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "인제대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 부대변인",
+        "(전)울산남구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,654만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "151만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100157221/byeonguk/20260512111500325_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100157221/byeonguk/20260512111500455_5.PDF"
+      ],
+      "addr": "울산광역시 남구 수암로129번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100157221/hakruk/20260305143226752_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100157221/gyungruk/20260515203829564_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161611",
+      "name": "이양임",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100161611/gicho/thumbnail.100161611.JPG?ver=2035753",
+      "birth": "19641126",
+      "gender": "여",
+      "age": 61,
+      "job": "울산광역시남구의회의원",
+      "edu": [
+        "양산대학 아동미술복지보육 졸업"
+      ],
+      "career": [
+        "(현)울산광역시남구의회 부의장",
+        "(전)울산광역시남구 자원봉사센터이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 4,173만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "784만원",
+        "체납": "14만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161611/junkwa/20260403150832588_1.PDF"
+      ],
+      "addr": "울산광역시 남구 번영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161611/hakruk/20260403150832683_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161611/gyungruk/20260513103709206_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161605",
+      "name": "김영석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100161605/gicho/thumbnail.100161605.JPEG?ver=2035751",
+      "birth": "19930811",
+      "gender": "남",
+      "age": 32,
+      "job": "LEO company 대표",
+      "edu": [
+        "울산과학대학교 디지털기계학부 공업전문학사 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 울산광역시당 부대변인",
+        "(전)2016년 울산과학대학교 총학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3,181만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "85만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161605/junkwa/20260403145631699_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161605/byeonguk/20260513103955464_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161605/byeonguk/20260513103955558_4.PDF"
+      ],
+      "addr": "울산광역시 남구 신정로17번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161605/hakruk/20260403145631733_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161605/gyungruk/20260513103955860_7.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163055",
+      "name": "정일경",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100163055/gicho/thumbnail.100163055.JPG?ver=2087979",
+      "birth": "19950807",
+      "gender": "남",
+      "age": 30,
+      "job": "회사원",
+      "edu": [
+        "울산과학대학교 기계공학부 졸업"
+      ],
+      "career": [
+        "(현)한국자유총연맹 울산남구지회 달동위원회 회원",
+        "(전)울산과학대학교 총학생회 기획부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "848만원",
+        "체납": "75만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100163055/byeonguk/20260512111819432_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100163055/byeonguk/20260512111819471_4.PDF"
+      ],
+      "addr": "울산광역시 남구 월평로59번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100163055/hakruk/20260427175733252_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100163055/gyungruk/20260512111819739_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154818",
+      "name": "정기순",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100154818/gicho/thumbnail.100154818.JPG?ver=1994460",
+      "birth": "19850919",
+      "gender": "여",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "대구대학교 사범대학 유아특수교육과 졸업"
+      ],
+      "career": [
+        "(현)진보당울산시당 남구지역위 교육·돌봄위원장",
+        "(현)사단법인울산민예총 극위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 9,640만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "365만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100154818/junkwa/20260220155433580_1.PDF"
+      ],
+      "addr": "울산광역시 남구 신선로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100154818/hakruk/20260220155433732_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100154818/gyungruk/20260513104224259_8.PDF"
+      ]
+    }
+  ]
+}

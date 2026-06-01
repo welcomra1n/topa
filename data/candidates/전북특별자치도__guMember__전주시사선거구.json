@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "전주시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155632",
+      "name": "이성국",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19931205",
+      "gender": "남",
+      "age": 32,
+      "job": "전주시의회의원",
+      "edu": [
+        "전북대학교 행정학과 석사과정 휴학"
+      ],
+      "career": [
+        "(현)전주시의회의원",
+        "(전)더불어민주당 전북특별자치도당 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 서곡3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100155632/hakruk/20260223152649714_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100155632/gyungruk/20260511194149141_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156217",
+      "name": "박용욱",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19650920",
+      "gender": "남",
+      "age": 60,
+      "job": "자영업",
+      "edu": [
+        "전북대학교 보건대학원 산업위생관리학과 졸업(보건학석사)"
+      ],
+      "career": [
+        "(현)효자5동 주민자치위원회 위원",
+        "(전)21대대통령선거 더불어민주당 지역균형발전특보단 전북특보단장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 홍산1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100156217/hakruk/20260226171811601_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100156217/gyungruk/20260514173225760_7.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100163040",
+      "name": "홍대규",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19711011",
+      "gender": "남",
+      "age": 54,
+      "job": "전북인권협의회 사무총장",
+      "edu": [
+        "한일장신대학교 신학대학원 교역학과 졸업(석사과정)"
+      ],
+      "career": [
+        "(현)전북인권협의회 사무총장",
+        "(현)국민재생에너지협동조합 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 신봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100163040/hakruk/20260427170148684_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100163040/gyungruk/20260512122205405_10.PDF"
+      ]
+    }
+  ]
+}

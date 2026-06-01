@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "해운대구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163998",
+      "name": "이태희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100163998/gicho/thumbnail.100163998.JPG?ver=2110095",
+      "birth": "19910221",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "국립부경대학교 대학원 박사과정 재학중(경영컨설팅협동과정)"
+      ],
+      "career": [
+        "(전)제8회 부산시의회의원선거 후보",
+        "(전)더불어민주당 해운대구갑 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,980만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "573만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163998/byeonguk/20260513183346636_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163998/byeonguk/20260513183346747_4.PDF"
+      ],
+      "addr": "부산광역시 해운대구 구남로24번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163998/hakruk/20260513183347144_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163998/gyungruk/20260513183347246_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163098",
+      "name": "심윤정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100163098/gicho/thumbnail.100163098.JPG?ver=2096213",
+      "birth": "19681225",
+      "gender": "여",
+      "age": 57,
+      "job": "해운대구의원",
+      "edu": [
+        "부경대학교 국제대학원 정치언론학과 석사 졸업"
+      ],
+      "career": [
+        "(현)해운대구의원(전반기의장)",
+        "(현)국민의힘 중앙위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,449만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,125만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 해운대구 달맞이길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163098/hakruk/20260514095003129_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163098/gyungruk/20260514095003230_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163536",
+      "name": "박현군",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100163536/gicho/thumbnail.100163536.JPG?ver=2102375",
+      "birth": "19701230",
+      "gender": "남",
+      "age": 55,
+      "job": "부산시 장애인 탁구협회 수석부회장",
+      "edu": [
+        "부산전문대학 자동차과 졸업(현. 부산과학기술대학교)"
+      ],
+      "career": [
+        "(전)해운대구 구정 정책자문위원",
+        "(현)해운대구 우2동 바르게살기운동 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "4,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163536/junkwa/20260514152127922_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163536/byeonguk/20260514152127545_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163536/byeonguk/20260514152127630_4.PDF"
+      ],
+      "addr": "부산광역시 해운대구 재반로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163536/hakruk/20260514152128026_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163536/gyungruk/20260514152128121_9.PDF"
+      ]
+    }
+  ]
+}

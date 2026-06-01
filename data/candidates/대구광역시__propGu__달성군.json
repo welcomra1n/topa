@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "달성군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164791",
+      "name": "김성화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2708/Hb100164791/gicho/thumbnail.100164791.JPG?ver=2117163",
+      "birth": "19591202",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "러시아국립사회대학교 사회교육학과 졸업(2002.01.~2006.01.)"
+      ],
+      "career": [
+        "(전)민주평화통일자문회의 달성군협의회 회장",
+        "(전)꿈그린지역아동센터 센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,600만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,965만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달성군 논공읍 논공로9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100164791/hakruk/20260515130201627_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100164791/gyungruk/20260515130201729_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164851",
+      "name": "전순애",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2708/Hb100164851/gicho/thumbnail.100164851.JPEG?ver=2150799",
+      "birth": "19630815",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "대구공업대학교 사회복지경영계열 재학중"
+      ],
+      "career": [
+        "(전) 달성군 새마을부녀회 군회장",
+        "(전) 달성군 다사읍 새마을부녀회 읍회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 5,452만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,294만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달성군 다사읍 서재로14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100164851/hakruk/20260515132036916_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2708/Hb100164851/gyungruk/20260515132037017_9.PDF"
+      ]
+    }
+  ]
+}

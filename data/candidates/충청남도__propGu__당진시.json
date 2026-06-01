@@ -1,0 +1,117 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "당진시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165592",
+      "name": "박수규",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19700528",
+      "gender": "여",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "국립군산대학교 대학원 컴퓨터정보공학과 박사과정 수료(컴퓨터정보공학전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 충남도당 당진여성위원장",
+        "(전)신성대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 송악읍 송악로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100165592/hakruk/20260515132118906_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100165592/gyungruk/20260515132119007_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165593",
+      "name": "임희정",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19810513",
+      "gender": "여",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "대전대학교 융합컨설팅학과 박사과정 3학기 재학중(기술경영전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 당진시지역위원회 사회적경제위원장",
+        "(현)제22기 민주평화통일자문회 당진시협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 북문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100165593/hakruk/20260515132534387_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100165593/gyungruk/20260515132534496_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164819",
+      "name": "최재인",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19780326",
+      "gender": "여",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "호서대학교 문화복지상담대학원 5학기 재학중"
+      ],
+      "career": [
+        "(전)당진시학부모회장협의회 회장",
+        "(현)국민의힘 중앙여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 대호만로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100164819/hakruk/20260515102346105_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100164819/gyungruk/20260515102346195_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164882",
+      "name": "한은경",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19671030",
+      "gender": "여",
+      "age": 58,
+      "job": "농민",
+      "edu": [
+        "건국대학교 사학과 졸업"
+      ],
+      "career": [
+        "(현)당진시여성농민회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 남부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100164882/hakruk/20260514220626280_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100164882/gyungruk/20260514220626392_10.PDF"
+      ]
+    }
+  ]
+}

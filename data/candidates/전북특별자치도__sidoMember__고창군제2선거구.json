@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "고창군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154144",
+      "name": "김정강",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19640128",
+      "gender": "남",
+      "age": 62,
+      "job": "무직",
+      "edu": [
+        "원광대학교 행정대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 정읍고창지역 직능위원장",
+        "(전)희망샘학교 원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 고창군 무장면 학천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100154144/hakruk/20260515102008848_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100154144/gyungruk/20260515102008963_11.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "부안군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165567",
+      "name": "임정숙",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19671203",
+      "gender": "여",
+      "age": 58,
+      "job": "농업인",
+      "edu": [
+        "한국방송통신대학교 농학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 군산시김제시부안군을 농어촌여성정책 특별위원장",
+        "(전)더불어민주당 김제시부안군지역위원회 부안발전여성특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 부안군 부안읍 봉신길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100165567/hakruk/20260515130713432_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100165567/gyungruk/20260515130713544_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100165567/gyungruk/20260515130713631_4.PDF"
+      ]
+    }
+  ]
+}

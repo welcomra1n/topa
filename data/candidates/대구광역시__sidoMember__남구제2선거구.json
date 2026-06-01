@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "남구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163226",
+      "name": "이도겸",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2704/Hb100163226/gicho/thumbnail.100163226.JPG?ver=2099243",
+      "birth": "19920611",
+      "gender": "남",
+      "age": 33,
+      "job": "정당인",
+      "edu": [
+        "대구대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)장애인지역공동체 부설 여기서함께센터 사회재활교사",
+        "(전)민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,035만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100163226/byeonguk/20260515091433718_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100163226/byeonguk/20260515091433777_4.PDF"
+      ],
+      "addr": "대구광역시 동구 율하동로15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100163226/hakruk/20260430132323584_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100163226/gyungruk/20260515091433984_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157334",
+      "name": "고병수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2704/Hb100157334/gicho/thumbnail.100157334.JPG?ver=2100667",
+      "birth": "19700515",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "영남대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)대구시 남구청 정책보좌관",
+        "(전)국제라이온스협회 356-A(대구)지구 지역부총재"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 8,898만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 319만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100157334/byeonguk/20260515091647668_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100157334/byeonguk/20260515091647765_8.PDF"
+      ],
+      "addr": "대구광역시 남구 대명로14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100157334/hakruk/20260306113600777_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2704/Hb100157334/gyungruk/20260515091647987_11.PDF"
+      ]
+    }
+  ]
+}

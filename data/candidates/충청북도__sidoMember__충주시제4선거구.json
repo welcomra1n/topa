@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "충주시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155239",
+      "name": "서동학",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19720426",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 정경대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당중앙당부대변인",
+        "(전)충청북도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 동량면 용대문화1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100155239/hakruk/20260223131225718_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100155239/gyungruk/20260514113743614_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158150",
+      "name": "김종필",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19771206",
+      "gender": "남",
+      "age": 48,
+      "job": "충청북도의회의원",
+      "edu": [
+        "건국대학교 상담심리학과 석사과정 휴학중"
+      ],
+      "career": [
+        "(현)충청북도의회 예산결산특별위원장",
+        "(현)국민의힘 중앙위원회 사회복지분과 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 국원초1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100158150/hakruk/20260313132939793_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100158150/gyungruk/20260514114402765_9.PDF"
+      ]
+    }
+  ]
+}

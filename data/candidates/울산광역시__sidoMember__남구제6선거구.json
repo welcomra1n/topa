@@ -1,0 +1,150 @@
+{
+  "electionType": "시·도의원",
+  "district": "남구제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156968",
+      "name": "임우철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100156968/gicho/thumbnail.100156968.JPEG?ver=2004057",
+      "birth": "19880324",
+      "gender": "남",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "대경대학교 스포츠과학학부 졸업(체육전문학사)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(전)제4기 울산광역시 도시재생위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,553만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "490만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100156968/byeonguk/20260513105037211_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100156968/byeonguk/20260513105037312_5.PDF"
+      ],
+      "addr": "울산광역시 남구 대암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100156968/hakruk/20260303180633450_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100156968/gyungruk/20260513105037608_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161365",
+      "name": "이영해",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100161365/gicho/thumbnail.100161365.JPEG?ver=2032941",
+      "birth": "19630713",
+      "gender": "여",
+      "age": 62,
+      "job": "울산광역시의회의원",
+      "edu": [
+        "동국대학교 대학원 사회복지학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)울산광역시 여성가족개발원 초대원장",
+        "(현)울산광역시 제8대 시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,955만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "406만원",
+        "체납": "18만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 남구 번영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161365/hakruk/20260401143120449_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161365/gyungruk/20260512104545768_8.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163058",
+      "name": "김소라",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100163058/gicho/thumbnail.100163058.JPG?ver=2087896",
+      "birth": "19740215",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "백제예술전문대학 음악과 졸업(현, 백제예술대학교)"
+      ],
+      "career": [
+        "(현)대현동 체육회 회장",
+        "(전)대현동 주민자치위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,049만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,912만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 남구 야음로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100163058/hakruk/20260427181137539_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100163058/gyungruk/20260512104638660_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157476",
+      "name": "손상희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100157476/gicho/thumbnail.100157476.JPG?ver=2007671",
+      "birth": "19690605",
+      "gender": "여",
+      "age": 56,
+      "job": "노동자",
+      "edu": [
+        "언양여자상업고등학교 졸업(현, 울산산업고등학교)"
+      ],
+      "career": [
+        "(현)마트산업노동조합 울산본부 본부장",
+        "(전)민주노총 서비스연맹 울산본부 본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,504만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "985만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 울주군 청량읍 율리영해2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100157476/hakruk/20260309140530234_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100157476/gyungruk/20260514162518095_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "김해시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154971",
+      "name": "신영욱",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100154971/gicho/thumbnail.100154971.JPG?ver=1992410",
+      "birth": "19690515",
+      "gender": "남",
+      "age": 57,
+      "job": "건설업",
+      "edu": [
+        "부산대학교 산업대학원 조경학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)삼계초등학교 운영위원회 운영위원장",
+        "(전)제11대 경상남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "10억 6,780만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "995만원",
+        "체납": "174만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154971/junkwa/20260220152655115_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154971/byeonguk/20260514131924862_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154971/byeonguk/20260514131924932_5.PDF"
+      ],
+      "addr": "경상남도 김해시 가야로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154971/hakruk/20260514163112567_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154971/gyungruk/20260514131925322_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156374",
+      "name": "엄정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100156374/gicho/thumbnail.100156374.JPEG?ver=2001002",
+      "birth": "19670812",
+      "gender": "남",
+      "age": 58,
+      "job": "김해발전연구원장",
+      "edu": [
+        "동아대학교 무역학과 졸업"
+      ],
+      "career": [
+        "(전)김해시의회의원 제7대,제8대",
+        "(현)김해발전연구원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 4,806만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,001만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100156374/junkwa/20260226134532481_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100156374/byeonguk/20260514144337662_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100156374/byeonguk/20260514144337778_6.PDF"
+      ],
+      "addr": "경상남도 김해시 김해대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100156374/hakruk/20260226134532785_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100156374/gyungruk/20260514144338171_10.PDF"
+      ]
+    }
+  ]
+}

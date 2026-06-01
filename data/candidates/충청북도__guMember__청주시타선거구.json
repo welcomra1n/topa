@@ -1,0 +1,173 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "청주시타선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156974",
+      "name": "허희",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19730502",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "광양여자고등학교 졸업"
+      ],
+      "career": [
+        "(전)오창읍 이장단협의회 사무국장",
+        "(현)더불어민주당 전략기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 오창읍 오창중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100156974/hakruk/20260513115609662_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100156974/gyungruk/20260513125943544_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158017",
+      "name": "이예숙",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630103",
+      "gender": "여",
+      "age": 63,
+      "job": "청주시의회의원",
+      "edu": [
+        "국립청주전문대학(현 국립한국교통대학교) 간호과 졸업"
+      ],
+      "career": [
+        "(전)충청북도 보건진료소장회 회장",
+        "(현)청주시의회 복지교육위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 오창읍 2산단로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100158017/hakruk/20260312153716049_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100158017/gyungruk/20260512110056280_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157309",
+      "name": "송병호",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19720423",
+      "gender": "여",
+      "age": 54,
+      "job": "청주시의회의원",
+      "edu": [
+        "청주대학교 일어일문학과 졸업"
+      ],
+      "career": [
+        "(현)청주시의회의원",
+        "(현)양청고등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 오창읍 오창중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100157309/hakruk/20260306104457054_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100157309/gyungruk/20260512105635450_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155292",
+      "name": "김성수",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19850228",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "서원대학교 정치행정학과 졸업"
+      ],
+      "career": [
+        "(전)오창산업단지관리공단 차장",
+        "(전)국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 오창읍 오창중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100155292/hakruk/20260220174754424_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100155292/gyungruk/20260513130212608_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162670",
+      "name": "이상용",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19751013",
+      "gender": "남",
+      "age": 50,
+      "job": "회사원",
+      "edu": [
+        "충북대학교 행정.정치외교.경제학과군 경제학과 졸업"
+      ],
+      "career": [
+        "(현)신도림테크노마트(주) 부장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 오창읍 양청1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100162670/hakruk/20260421110405319_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100162670/gyungruk/20260512112653100_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100160567",
+      "name": "상병남",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19731201",
+      "gender": "남",
+      "age": 52,
+      "job": "주식회사 우성참미트 대표",
+      "edu": [
+        "장항공업고등학교 졸업"
+      ],
+      "career": [
+        "(전)오창읍 소각장반대대책위원회 위원장",
+        "(전)오창읍 주민자치위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 오창읍 오창중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100160567/hakruk/20260325145113443_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100160567/gyungruk/20260512112113112_10.PDF"
+      ]
+    }
+  ]
+}

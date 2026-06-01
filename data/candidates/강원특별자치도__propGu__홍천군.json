@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "홍천군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164212",
+      "name": "장수정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5212/Hb100164212/gicho/thumbnail.100164212.JPG?ver=2114769",
+      "birth": "19790129",
+      "gender": "여",
+      "age": 47,
+      "job": "자영업",
+      "edu": [
+        "원주전문대학 유아교육과(현 강원대학교) 졸업"
+      ],
+      "career": [
+        "(현) 홍천문화재단 이사",
+        "(현) 민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,973만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "889만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 홍천군 홍천읍 마지기로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100164212/hakruk/20260515200459388_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100164212/gyungruk/20260515200459463_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164177",
+      "name": "박순복",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5212/Hb100164177/gicho/thumbnail.100164177.JPG?ver=2114774",
+      "birth": "19670727",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "춘천교육대학교 초등교육학과 졸업"
+      ],
+      "career": [
+        "(전) 초등학교 교사",
+        "(현) 국제로타리 3730지구 홍천 진달래로타리클럽 회원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 2,125만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,485만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 홍천군 홍천읍 연봉중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100164177/hakruk/20260516103639761_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100164177/gyungruk/20260516103639832_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164179",
+      "name": "박근호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5212/Hb100164179/gicho/thumbnail.100164179.JPG?ver=2114776",
+      "birth": "19870215",
+      "gender": "남",
+      "age": 39,
+      "job": "농업",
+      "edu": [
+        "한림성심대학교 관광외식조리과 졸업"
+      ],
+      "career": [
+        "(전) 국민의힘 강원특별자치도당 청년부위원장",
+        "(전) 국민의힘 홍천군 당협청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 9,949만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,336만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 홍천군 홍천읍 소옥개로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100164179/hakruk/20260516104241152_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100164179/gyungruk/20260516104241230_11.PDF"
+      ]
+    }
+  ]
+}

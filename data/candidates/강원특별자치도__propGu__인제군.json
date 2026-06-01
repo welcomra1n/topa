@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "인제군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164156",
+      "name": "정옥수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5211/Hb100164156/gicho/thumbnail.100164156.JPG?ver=2110694",
+      "birth": "19670408",
+      "gender": "여",
+      "age": 59,
+      "job": "자영업",
+      "edu": [
+        "디지털서울문화예술대학교 조리학과 졸업"
+      ],
+      "career": [
+        "(전)한국외식업중앙회 인제군지부장",
+        "(전)북면새마을부녀회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,627만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,226만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 인제군 북면 원통로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5211/Hb100164156/hakruk/20260515155113686_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5211/Hb100164156/gyungruk/20260515155113791_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164204",
+      "name": "최현순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5211/Hb100164204/gicho/thumbnail.100164204.JPG?ver=2118051",
+      "birth": "19740620",
+      "gender": "여",
+      "age": 51,
+      "job": "자영업",
+      "edu": [
+        "한양사이버대 사회복지학과 재학"
+      ],
+      "career": [
+        "(현) 이양수국회의원 인제사무소 사무국장",
+        "(전) 한기호국회의원 인제사무소 간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,630만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "787만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 인제군 인제읍 인제로103번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5211/Hb100164204/hakruk/20260515155611257_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5211/Hb100164204/gyungruk/20260515155611346_11.PDF"
+      ]
+    }
+  ]
+}

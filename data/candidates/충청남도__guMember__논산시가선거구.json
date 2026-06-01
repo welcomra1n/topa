@@ -1,0 +1,258 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "논산시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155981",
+      "name": "박노진",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19900611",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "건양사이버대학교 사회복지학과 재학"
+      ],
+      "career": [
+        "(전)논산시장 비서(6,7기)",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 연무읍 죽평길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100155981/hakruk/20260414162351430_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100155981/gyungruk/20260513194049752_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157371",
+      "name": "성유자",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630210",
+      "gender": "여",
+      "age": 63,
+      "job": "농업",
+      "edu": [
+        "연산상업고등학교 졸업"
+      ],
+      "career": [
+        "(전)사단법인 한국여성농업인 논산시연합회 회장",
+        "(현)논산계룡농협 비상임감사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 연산면 연산사계4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100157371/hakruk/20260306142837125_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100157371/gyungruk/20260514152444351_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158393",
+      "name": "서승필",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19660328",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "건양사이버대학 보건의료복지학과 졸업"
+      ],
+      "career": [
+        "(현)논산시의회의원",
+        "(현)새순상사 대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 가야곡면 덕은로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100158393/hakruk/20260316151936740_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100158393/gyungruk/20260514141955949_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161460",
+      "name": "조용훈",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19640506",
+      "gender": "남",
+      "age": 62,
+      "job": "자영업",
+      "edu": [
+        "건양사이버대학교 보건의료학과 2학년 제적(2018.2.~2019.3.)"
+      ],
+      "career": [
+        "(전)8대 논산시의회의원",
+        "(현)9대 논산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 강경읍 계백로139번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100161460/hakruk/20260514144915549_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100161460/gyungruk/20260514144915603_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158404",
+      "name": "윤금숙",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19591030",
+      "gender": "여",
+      "age": 66,
+      "job": "논산시의회의원",
+      "edu": [
+        "부여여자고등학교 졸업"
+      ],
+      "career": [
+        "(현)논산시의회의원",
+        "(전)논산시 강경읍 새마을 부녀회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 강경읍 골뜸1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100158404/hakruk/20260316152831310_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100158404/gyungruk/20260514195834413_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154992",
+      "name": "최정숙",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19571025",
+      "gender": "여",
+      "age": 68,
+      "job": "농업",
+      "edu": [
+        "건양사이버대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)제8대 논산시의회의원",
+        "(전)논산계룡농협이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 가야곡면 원앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100154992/hakruk/20260220152809310_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100154992/gyungruk/20260514131027687_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161444",
+      "name": "이상구",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19620822",
+      "gender": "남",
+      "age": 63,
+      "job": "논산시의회의원",
+      "edu": [
+        "동국대학교 인도철학과 졸업"
+      ],
+      "career": [
+        "(현)제9대 논산시의회의원",
+        "(전)제6대 후반기 논산시의회의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 연산면 선비로720번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100161444/hakruk/20260402104815588_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100161444/gyungruk/20260513143439527_14.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156716",
+      "name": "김재광",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19680311",
+      "gender": "남",
+      "age": 58,
+      "job": "농업회사법인(주)논산딸기빵 대표이사",
+      "edu": [
+        "건양사이버대학교 보건의료복지학과 졸업"
+      ],
+      "career": [
+        "(전)연무중학교 운영위원장",
+        "(현)연무읍새마을지도자 총무"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 연무읍 노루목길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100156716/hakruk/20260227174624073_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100156716/gyungruk/20260513182318539_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157658",
+      "name": "윤기암",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19660715",
+      "gender": "남",
+      "age": 59,
+      "job": "무직",
+      "edu": [
+        "대전산업대학교(현국립한밭대학교)산업대학원 토목공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)논산시청도로과장",
+        "(전)논산시 연무읍장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 연무읍 득안대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100157658/hakruk/20260309173553061_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100157658/gyungruk/20260513145648996_9.PDF"
+      ]
+    }
+  ]
+}

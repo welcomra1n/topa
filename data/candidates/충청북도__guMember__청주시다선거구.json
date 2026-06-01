@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "청주시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155444",
+      "name": "곽현희",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19650924",
+      "gender": "여",
+      "age": 60,
+      "job": "새봄노인복지센터 대표",
+      "edu": [
+        "한양대학교 공공정책대학원 사회복지정책전공(석사)"
+      ],
+      "career": [
+        "(전)더불어민주당 상당지역위원회 민생정책지원단장",
+        "(현)더불어민주당 전략기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 상당구 중흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100155444/hakruk/20260225172516776_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100155444/gyungruk/20260514191612937_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157137",
+      "name": "안광수",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19680720",
+      "gender": "남",
+      "age": 57,
+      "job": "자영업",
+      "edu": [
+        "목도고등학교 졸업"
+      ],
+      "career": [
+        "(현)용암1동 지역사회보장협의체 민간위원장",
+        "(현)더불어민주당 상당구지역위원회 소상공인위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 상당구 호미로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100157137/hakruk/20260306112148862_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100157137/gyungruk/20260514193254862_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161850",
+      "name": "김완식",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19600413",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "충북대학교 법무대학원(석사) 법학과 졸업"
+      ],
+      "career": [
+        "(전)청주시 상당구 주민복지과장",
+        "(현)청주시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 상당구 단재로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100161850/hakruk/20260407114420793_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100161850/gyungruk/20260514192624055_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156334",
+      "name": "김미자",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19590415",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "우석대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)제2대 청주시의회의원",
+        "(현)국민의힘 청주시상당구 당원협의회 보건환경특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 송화로214번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100156334/hakruk/20260226144215959_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100156334/gyungruk/20260514195104012_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100156334/gyungruk/20260514195104102_11.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "상주시제2선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100155517",
+      "name": "김진욱",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100155517/gicho/thumbnail.100155517.JPG?ver=1996232",
+      "birth": "19600816",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 산업대학원 토목공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)제11대 경상북도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 2,223만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,551만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100155517/byeonguk/20260514141154075_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100155517/byeonguk/20260514141154171_5.PDF"
+      ],
+      "addr": "경상북도 상주시 상산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100155517/hakruk/20260223130415421_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100155517/gyungruk/20260514141154481_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155253",
+      "name": "김홍구",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100155253/gicho/thumbnail.100155253.JPG?ver=1994291",
+      "birth": "19610801",
+      "gender": "남",
+      "age": 64,
+      "job": "경상북도의회 의원",
+      "edu": [
+        "상주대학교 산업대학원 건설공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)상주시의회의원",
+        "(현)경상북도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 4,466만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,536만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100155253/byeonguk/20260514141533042_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100155253/byeonguk/20260514141533156_6.PDF"
+      ],
+      "addr": "경상북도 상주시 상서문1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100155253/hakruk/20260430183506834_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100155253/gyungruk/20260514211420389_1.PDF"
+      ]
+    }
+  ]
+}

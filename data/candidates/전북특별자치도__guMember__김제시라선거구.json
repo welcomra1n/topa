@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김제시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154872",
+      "name": "김진수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100154872/gicho/thumbnail.100154872.JPG?ver=1993513",
+      "birth": "19660930",
+      "gender": "남",
+      "age": 59,
+      "job": "행정사 김진수사무소 대표",
+      "edu": [
+        "원광대학교 사회과학대학 행정학과 졸업"
+      ],
+      "career": [
+        "(전)김제시 자치행정국장",
+        "(전)김제시 진봉면장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "12억 1,050만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5,491만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100154872/junkwa/20260430195121063_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100154872/byeonguk/20260515113159496_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100154872/byeonguk/20260515113159586_4.PDF"
+      ],
+      "addr": "전북특별자치도 김제시 금구면 선암2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100154872/hakruk/20260430195121169_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100154872/gyungruk/20260515113159976_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157339",
+      "name": "김승일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100157339/gicho/thumbnail.100157339.JPG?ver=2006943",
+      "birth": "19830203",
+      "gender": "남",
+      "age": 43,
+      "job": "김제시의회의원",
+      "edu": [
+        "전북대학교 대학원 행정학과 박사과정 재학"
+      ],
+      "career": [
+        "(현)김제시의회의원",
+        "(현)더불어민주당 전국 장애인위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,908만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "103만원",
+        "체납": "103만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100157339/byeonguk/20260515111946776_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100157339/byeonguk/20260515111946886_5.PDF"
+      ],
+      "addr": "전북특별자치도 김제시 요촌동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100157339/hakruk/20260430194945991_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100157339/gyungruk/20260515111947117_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157002",
+      "name": "문순자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100157002/gicho/thumbnail.100157002.JPG?ver=2004589",
+      "birth": "19580822",
+      "gender": "여",
+      "age": 67,
+      "job": "김제시의회의원",
+      "edu": [
+        "원광대학교 경영대학 경영학부(경영학사) 졸업"
+      ],
+      "career": [
+        "(현)김제시의회의원",
+        "(전)김제시여성단체협의회회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 2,431만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "533만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 김제시 용지면 용수2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100157002/hakruk/20260430195202931_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100157002/gyungruk/20260515113602075_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162295",
+      "name": "최훈",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100162295/gicho/thumbnail.100162295.JPG?ver=2046302",
+      "birth": "19681128",
+      "gender": "남",
+      "age": 57,
+      "job": "자영업",
+      "edu": [
+        "벽성대학 사무자동화과(사무전산전문학사) 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 전북도당 청소년대책 특별위원회 국장",
+        "(전)더불어민주당 전북도당 김제·부안 정책개발 특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 2,190만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,624만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100162295/junkwa/20260430195534413_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100162295/byeonguk/20260515131521533_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100162295/byeonguk/20260515131521644_5.PDF"
+      ],
+      "addr": "전북특별자치도 김제시 검산택지1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100162295/hakruk/20260430195534520_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100162295/gyungruk/20260515131522015_9.PDF"
+      ]
+    }
+  ]
+}

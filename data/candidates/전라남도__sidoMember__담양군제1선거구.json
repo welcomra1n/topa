@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "담양군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158981",
+      "name": "박준엽",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100158981/gicho/thumbnail.100158981.JPG?ver=2015510",
+      "birth": "19851017",
+      "gender": "남",
+      "age": 40,
+      "job": "담양군의회의원",
+      "edu": [
+        "동신대학교 대학원 졸업(경영학 박사)"
+      ],
+      "career": [
+        "(전) 전남도립대학교 강사",
+        "(현) 제9대 담양군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,365만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,017만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100158981/byeonguk/20260514115253391_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100158981/byeonguk/20260514115253498_6.PDF"
+      ],
+      "addr": "전라남도 담양군 담양읍 삼거리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100158981/hakruk/20260319171928807_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100158981/gyungruk/20260514115253798_10.PDF"
+      ]
+    }
+  ]
+}

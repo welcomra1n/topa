@@ -1,0 +1,34 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "순창군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164279",
+      "name": "한소용",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19680319",
+      "gender": "여",
+      "age": 58,
+      "job": "무직",
+      "edu": [
+        "광주대학교 보건복지교육대학 사회복지학부 졸업"
+      ],
+      "career": [
+        "(전)순창군 체육회 이사",
+        "(현)더불어민주당 남원장수임실순창지역위원회순창군여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 순창군 순창읍 경천1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100164279/hakruk/20260515152951770_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100164279/gyungruk/20260515152951861_10.PDF"
+      ]
+    }
+  ]
+}

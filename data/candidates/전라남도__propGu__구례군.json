@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "구례군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164852",
+      "name": "서연희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4611/Hb100164852/gicho/thumbnail.100164852.JPG?ver=2118280",
+      "birth": "19610908",
+      "gender": "여",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "광주대학교 대학원 유아교육학과 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 여성위원회 부위원장",
+        "(전)국공립 구례어린이집원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 6,840만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,677만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 구례군 구례읍 북교뒷길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100164852/hakruk/20260514173344377_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100164852/gyungruk/20260514173544929_1.PDF"
+      ]
+    }
+  ]
+}

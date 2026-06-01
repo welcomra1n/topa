@@ -1,0 +1,158 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161207",
+      "name": "정능호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100161207/gicho/thumbnail.100161207.JPG?ver=2030859",
+      "birth": "19541205",
+      "gender": "남",
+      "age": 71,
+      "job": "이삭부동산중개사무소 대표",
+      "edu": [
+        "대전대학교 군사ㆍ산업정보대학원 졸업(상담학석사)"
+      ],
+      "career": [
+        "(전)대전서구의회 도시건설 위원장",
+        "(현)더불어민주당 대전시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "60억 3,789만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 9,932만원",
+        "체납": "318만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161207/byeonguk/20260514124923404_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161207/byeonguk/20260514124923495_7.PDF"
+      ],
+      "addr": "대전광역시 서구 계룡로320번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161207/hakruk/20260331132033584_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161207/gyungruk/20260514124923855_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161189",
+      "name": "양유환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100161189/gicho/thumbnail.100161189.JPG?ver=2030697",
+      "birth": "19851226",
+      "gender": "남",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "배재대학교 심리철학과 졸업"
+      ],
+      "career": [
+        "(현)박범계 국회의원 청년 특별보좌관",
+        "(현)더불어민주당 서구을 청년위원회 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,790만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "666만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161189/byeonguk/20260514183051218_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161189/byeonguk/20260514183051307_6.PDF"
+      ],
+      "addr": "대전광역시 서구 신갈마로211번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161189/hakruk/20260331111743448_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161189/gyungruk/20260514182839152_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162048",
+      "name": "설재영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100162048/gicho/thumbnail.100162048.JPG?ver=2040807",
+      "birth": "19940520",
+      "gender": "남",
+      "age": 32,
+      "job": "서구의회의원",
+      "edu": [
+        "충남대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)대전광역시 서구의회 경제복지부위원장",
+        "(전)대전광역시 서구의회 도시건설부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,167만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "16만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162048/byeonguk/20260514182435042_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162048/byeonguk/20260514182435111_2.PDF"
+      ],
+      "addr": "대전광역시 서구 문정로2번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162048/hakruk/20260409122319069_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162048/gyungruk/20260514182408509_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162488",
+      "name": "서지원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100162488/gicho/thumbnail.100162488.JPG?ver=2054478",
+      "birth": "19710507",
+      "gender": "여",
+      "age": 55,
+      "job": "서구의회의원",
+      "edu": [
+        "배재대학교 대학원 졸업(문학박사)"
+      ],
+      "career": [
+        "(현)충남여자고등학교 총동창회 부회장",
+        "(전)배재대학교 유아교육과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,300만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,697만원",
+        "체납": "38만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 대덕대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162488/hakruk/20260416160026062_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162488/gyungruk/20260514130036597_11.PDF"
+      ]
+    }
+  ]
+}

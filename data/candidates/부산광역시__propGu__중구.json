@@ -1,0 +1,75 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "중구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165582",
+      "name": "김성경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2601/Hb100165582/gicho/thumbnail.100165582.JPG?ver=2125394",
+      "birth": "19630320",
+      "gender": "여",
+      "age": 63,
+      "job": "공감어린이집 원장",
+      "edu": [
+        "신라대학교 대학원 사회복지학과(사회복지학석사) 졸업"
+      ],
+      "career": [
+        "(전)동주대학교 특수아동과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "34억 5,520만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 6,269만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 중구 법수길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100165582/hakruk/20260515122334239_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100165582/gyungruk/20260515122334329_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165307",
+      "name": "윤보영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2601/Hb100165307/gicho/thumbnail.100165307.JPG?ver=2120177",
+      "birth": "19851223",
+      "gender": "여",
+      "age": 40,
+      "job": "(주)샤콘느 CEO 및 바이올리니스트",
+      "edu": [
+        "서울대학교 대학원 음악과 음악학 석사 졸업"
+      ],
+      "career": [
+        "(현)샤콘느 CEO 바이올리니스트",
+        "(전)한양대학교 미래인재교육원 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,138만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,924만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 중구 초량상로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100165307/hakruk/20260514190039536_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2601/Hb100165307/gyungruk/20260514190039615_13.PDF"
+      ]
+    }
+  ]
+}

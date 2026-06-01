@@ -1,0 +1,86 @@
+{
+  "electionType": "시·도의원",
+  "district": "대덕구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160286",
+      "name": "김기흥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100160286/gicho/thumbnail.100160286.JPG?ver=2022348",
+      "birth": "19701115",
+      "gender": "남",
+      "age": 55,
+      "job": "대덕구의원",
+      "edu": [
+        "충남대학교 국가정책대학원(석사) 국가정책학과 재학중"
+      ],
+      "career": [
+        "(현)제9대 대덕구의회 경제도시위원장",
+        "(현)대전 대덕구의회 원내대표(더불어민주당)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,237만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "355만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100160286/byeonguk/20260514141509966_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100160286/byeonguk/20260514141510042_4.PDF"
+      ],
+      "addr": "대전광역시 대덕구 동춘당로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100160286/hakruk/20260324173152013_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100160286/gyungruk/20260514141510285_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157841",
+      "name": "이효성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100157841/gicho/thumbnail.100157841.JPG?ver=2009588",
+      "birth": "19661119",
+      "gender": "남",
+      "age": 59,
+      "job": "대전광역시의회의원",
+      "edu": [
+        "배재대학교 대학원 졸업(이학석사)"
+      ],
+      "career": [
+        "(현)대전광역시의회 의원(복지환경위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 5,670만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "786만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100157841/junkwa/20260311105610858_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100157841/byeonguk/20260513170324007_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100157841/byeonguk/20260513170324099_5.PDF"
+      ],
+      "addr": "대전광역시 대덕구 계족산로43번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100157841/hakruk/20260311105610996_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100157841/gyungruk/20260513170324310_8.PDF"
+      ]
+    }
+  ]
+}

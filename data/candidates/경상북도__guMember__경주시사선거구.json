@@ -1,0 +1,129 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "경주시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158623",
+      "name": "한영태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100158623/gicho/thumbnail.100158623.JPG?ver=2013880",
+      "birth": "19640324",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "경주고등학교 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당경주시지역위원장",
+        "(전)경주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3,493만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "12만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158623/junkwa/20260504205123196_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158623/byeonguk/20260514212411135_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158623/byeonguk/20260514212411234_4.PDF"
+      ],
+      "addr": "경상북도 경주시 양정로216번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158623/hakruk/20260504205123304_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158623/gyungruk/20260514212411444_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154268",
+      "name": "김동수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100154268/gicho/thumbnail.100154268.JPG?ver=1993679",
+      "birth": "19700105",
+      "gender": "남",
+      "age": 56,
+      "job": "하나정보 대표(자영업)",
+      "edu": [
+        "서라벌대학교사회복지과 졸업(현 신경주대학교)"
+      ],
+      "career": [
+        "(전)동천동 주민자치위원장",
+        "(현)경북장애인자립생활센터 경주시 후원회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 2,361만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 4,996만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154268/byeonguk/20260515155112660_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154268/byeonguk/20260515155112732_6.PDF"
+      ],
+      "addr": "경상북도 경주시 초당길51번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154268/hakruk/20260504160441962_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100154268/gyungruk/20260515155113000_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160570",
+      "name": "임활",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100160570/gicho/thumbnail.100160570.JPG?ver=2027520",
+      "birth": "19661106",
+      "gender": "남",
+      "age": 59,
+      "job": "경주시의회의원",
+      "edu": [
+        "경남대학교 경영학과(2년) 중퇴(1986.03~1987.11)"
+      ],
+      "career": [
+        "(전)경주시의회 행정복지위원장",
+        "(현)경주시의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 138만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "411만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160570/junkwa/20260504205208308_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160570/byeonguk/20260515091639361_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160570/byeonguk/20260515091639451_6.PDF"
+      ],
+      "addr": "경상북도 경주시 초당길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160570/hakruk/20260504205208424_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100160570/gyungruk/20260515091639831_10.PDF"
+      ]
+    }
+  ]
+}

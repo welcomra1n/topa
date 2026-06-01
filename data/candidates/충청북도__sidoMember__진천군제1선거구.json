@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "진천군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157294",
+      "name": "안치영",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19700222",
+      "gender": "남",
+      "age": 56,
+      "job": "충청북도의회의원",
+      "edu": [
+        "우석대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)충청북도의회의원",
+        "(현)충청북도장애인골프협회 진천군지부장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 진천읍 문화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100157294/hakruk/20260310135417899_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100157294/gyungruk/20260513090007067_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160115",
+      "name": "이재명",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19631206",
+      "gender": "남",
+      "age": 62,
+      "job": "진천군의회의원",
+      "edu": [
+        "충북대학교 농공학과 졸업"
+      ],
+      "career": [
+        "(현)제9대 진천군의회의원 (의장)",
+        "(전)우석대학교 객원교수"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 진천읍 대학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100160115/hakruk/20260324142934559_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100160115/gyungruk/20260512171038834_5.PDF"
+      ]
+    }
+  ]
+}

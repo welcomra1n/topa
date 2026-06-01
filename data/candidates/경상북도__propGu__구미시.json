@@ -1,0 +1,233 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "구미시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165352",
+      "name": "전희정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100165352/gicho/thumbnail.100165352.JPG?ver=2119847",
+      "birth": "19710728",
+      "gender": "여",
+      "age": 54,
+      "job": "대건정보통신 직원",
+      "edu": [
+        "구미대학교 사회복지과 1학년 재학중"
+      ],
+      "career": [
+        "(전)더불어민주당 경북도당 홍보소통위원장 ",
+        "(현)더불어민주당 경북도당 직능위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "248만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 구미시 개화길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165352/hakruk/20260514180602746_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165352/gyungruk/20260514180602833_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165358",
+      "name": "이원희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100165358/gicho/thumbnail.100165358.JPG?ver=2119851",
+      "birth": "19810816",
+      "gender": "남",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "성균관대학교 사회과학부 정치외교학전공 졸업"
+      ],
+      "career": [
+        "(현)민주평통 구미시협의회 자문의원",
+        "(현)더불어민주당 경북도당 청년위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165358/byeonguk/20260514180825139_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165358/byeonguk/20260514180825259_4.PDF"
+      ],
+      "addr": "경상북도 구미시 형곡동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165358/hakruk/20260514180825648_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165358/gyungruk/20260514180825737_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165359",
+      "name": "오경숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100165359/gicho/thumbnail.100165359.JPEG?ver=2119856",
+      "birth": "19661008",
+      "gender": "여",
+      "age": 59,
+      "job": "프리랜서",
+      "edu": [
+        "홍익대학교 미술대학원 동양화전공 졸업(미술학석사)"
+      ],
+      "career": [
+        "(전)대구예술대겸임교수",
+        "(현)더불어민주당 구미갑지역위원회 여성위원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 191만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "540만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165359/junkwa/20260514181218279_4.PDF"
+      ],
+      "addr": "경상북도 구미시 송동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165359/hakruk/20260514181218380_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165359/gyungruk/20260514181218450_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165084",
+      "name": "박윤경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100165084/gicho/thumbnail.100165084.JPEG?ver=2118071",
+      "birth": "19830411",
+      "gender": "여",
+      "age": 43,
+      "job": "프리랜서 아나운서",
+      "edu": [
+        "경희대학교 언론정보대학원 저널리즘학과 졸업(저널리즘학석사)"
+      ],
+      "career": [
+        "(전)국회의원 선임비서관",
+        "(현)국민의힘 중앙여성위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,846만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "567만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 구미시 옥계북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165084/hakruk/20260514174506454_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165084/gyungruk/20260514174506504_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165096",
+      "name": "임명섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100165096/gicho/thumbnail.100165096.JPG?ver=2118303",
+      "birth": "19660316",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 보건대학원 보건관리학과 졸업(보건학석사)"
+      ],
+      "career": [
+        "(전)구미보건소장",
+        "(전)도량동장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 3,887만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,866만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165096/junkwa/20260514174732733_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165096/byeonguk/20260514174732255_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165096/byeonguk/20260514174732366_5.PDF"
+      ],
+      "addr": "경상북도 구미시 선기로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165096/hakruk/20260514174732825_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165096/gyungruk/20260514174732915_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165097",
+      "name": "김서정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100165097/gicho/thumbnail.100165097.JPG?ver=2118487",
+      "birth": "19660305",
+      "gender": "여",
+      "age": 60,
+      "job": "르네셀 꽃 대표",
+      "edu": [
+        "금오공과대학교 컨설팅대학원 컨설팅학과 졸업(컨설팅학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 구미을당원협의회 여성위원장",
+        "(현)한국걸스카우트 경북연맹 구미지구연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 7,558만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,626만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165097/junkwa/20260514174948357_9.PDF"
+      ],
+      "addr": "경상북도 구미시 고아읍 문장로26길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165097/hakruk/20260514174948404_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165097/gyungruk/20260514174948485_11.PDF"
+      ]
+    }
+  ]
+}

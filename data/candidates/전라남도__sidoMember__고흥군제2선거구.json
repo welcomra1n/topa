@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "고흥군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164485",
+      "name": "박선준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4612/Hb100164485/gicho/thumbnail.100164485.JPG?ver=2112439",
+      "birth": "19780628",
+      "gender": "남",
+      "age": 47,
+      "job": "전라남도의회의원",
+      "edu": [
+        "전남대학교 정책대학원 일반행정전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전) 더불어민주당 고흥보성장흥강진군 지역위원회 청년위원장",
+        "(현) 전라남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 7,842만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,190만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100164485/byeonguk/20260513215505884_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100164485/byeonguk/20260513215505996_8.PDF"
+      ],
+      "addr": "전라남도 고흥군 도양읍 명동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100164485/hakruk/20260513215506562_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100164485/gyungruk/20260513215506672_14.PDF"
+      ]
+    }
+  ]
+}

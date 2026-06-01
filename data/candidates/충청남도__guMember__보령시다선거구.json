@@ -1,0 +1,145 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "보령시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154361",
+      "name": "문석주",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19651212",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "한남대학교 지역개발학과 졸업"
+      ],
+      "career": [
+        "(전)보령시의회의원",
+        "(전)더불어민주당 충남도당 상무위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 주교면 은포길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100154361/hakruk/20260512211429203_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100154361/gyungruk/20260515175537400_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154360",
+      "name": "김정명",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19690302",
+      "gender": "남",
+      "age": 57,
+      "job": "농업",
+      "edu": [
+        "천북중학교 졸업"
+      ],
+      "career": [
+        "(전)천북면 하만2리 이장",
+        "(전)천북면 주민자치위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 천북면 동산동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100154360/hakruk/20260220153555876_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100154360/gyungruk/20260515175518369_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155825",
+      "name": "조장현",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19711016",
+      "gender": "남",
+      "age": 54,
+      "job": "보령시의회의원",
+      "edu": [
+        "동신대학교 토목환경공학과 졸업"
+      ],
+      "career": [
+        "(전)주포면 의용소방대 대장",
+        "(전)주포면체육회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 주포면 칡머리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100155825/hakruk/20260223181111316_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100155825/gyungruk/20260515175600888_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157649",
+      "name": "최경운",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19720410",
+      "gender": "남",
+      "age": 54,
+      "job": "농축업",
+      "edu": [
+        "공주대학교 식물자원학과 졸업"
+      ],
+      "career": [
+        "(전)보령시 이통장 협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 천북면 세편길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100157649/hakruk/20260309172522978_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100157649/gyungruk/20260515175640781_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157561",
+      "name": "백성현",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19581110",
+      "gender": "남",
+      "age": 67,
+      "job": "보령시의회의원",
+      "edu": [
+        "군산대학교 대학원 수산과학과 졸업(수산학박사)"
+      ],
+      "career": [
+        "(전)보령시체육회 바둑협회장",
+        "(현)제9대 보령시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 오천면 오천해안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100157561/hakruk/20260504141910422_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100157561/gyungruk/20260515175620464_1.PDF"
+      ]
+    }
+  ]
+}

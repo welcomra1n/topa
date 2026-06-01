@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "예산군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158887",
+      "name": "김영춘",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4415/Hb100158887/gicho/thumbnail.100158887.JPG?ver=2015142",
+      "birth": "19620718",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "호서대학교 체육학사(체육학전공) 졸업"
+      ],
+      "career": [
+        "(전)충청남도정책특별보좌관",
+        "(현)민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "6억 7,182만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,599만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100158887/junkwa/20260319134959908_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100158887/byeonguk/20260513142010760_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100158887/byeonguk/20260513142010869_5.PDF"
+      ],
+      "addr": "충청남도 예산군 덕산면 덕산향교길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100158887/hakruk/20260319134959948_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100158887/gyungruk/20260513142011290_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156490",
+      "name": "전달수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4415/Hb100156490/gicho/thumbnail.100156490.JPG?ver=2001532",
+      "birth": "19620825",
+      "gender": "남",
+      "age": 63,
+      "job": "자영업",
+      "edu": [
+        "공주대학교 산업과학대학원 석사과정(5학기) 수료"
+      ],
+      "career": [
+        "(전) 예산군농업기술센터 소장",
+        "(현) 매헌윤봉길월진회이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,858만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "98만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100156490/byeonguk/20260515131440027_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100156490/byeonguk/20260515131440126_6.PDF"
+      ],
+      "addr": "충청남도 예산군 봉산면 화전1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100156490/hakruk/20260305173522933_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100156490/gyungruk/20260515131440496_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "동해시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160341",
+      "name": "이동호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5204/Hb100160341/gicho/thumbnail.100160341.JPG?ver=2022898",
+      "birth": "19660810",
+      "gender": "남",
+      "age": 59,
+      "job": "동해시의회의원",
+      "edu": [
+        "강원대학교 산업대학원 식품영양학과 졸업"
+      ],
+      "career": [
+        "(전)동해시의회 9대 전반기 의장",
+        "(현)동해시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 4,868만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "615만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 동해시 송정시장길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5204/Hb100160341/hakruk/20260324145013383_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5204/Hb100160341/gyungruk/20260514191639372_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160082",
+      "name": "안성준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5204/Hb100160082/gicho/thumbnail.100160082.JPG?ver=2020671",
+      "birth": "19681203",
+      "gender": "남",
+      "age": 57,
+      "job": "정치인",
+      "edu": [
+        "청주대학교 중어중문학과 졸업"
+      ],
+      "career": [
+        "(전)동해광희중학교 운영위원장",
+        "(현)동해시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 3,328만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "97만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 동해시 청운1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5204/Hb100160082/hakruk/20260323154137894_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5204/Hb100160082/gyungruk/20260514174940823_9.PDF"
+      ]
+    }
+  ]
+}

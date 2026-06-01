@@ -1,0 +1,145 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "진천군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160316",
+      "name": "임정열",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630514",
+      "gender": "남",
+      "age": 63,
+      "job": "진천군의회의원",
+      "edu": [
+        "인천전문대학 (현 인천대학교) 무도과 졸업"
+      ],
+      "career": [
+        "(현)진천군의회의원",
+        "(현)진천군교육행정협의회 위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 초평면 초평로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100160316/hakruk/20260325133300862_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100160316/gyungruk/20260512135123519_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158532",
+      "name": "신갑수",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19771219",
+      "gender": "남",
+      "age": 48,
+      "job": "회사원",
+      "edu": [
+        "극동대학교 경영학부 졸업(부동산경영학 전공)"
+      ],
+      "career": [
+        "(전)덕산읍 주민자치회 회장",
+        "(전)진천군 주민참여예산위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 덕산읍 대월로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100158532/hakruk/20260322140656492_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100158532/gyungruk/20260512105707878_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159315",
+      "name": "유후재",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19780905",
+      "gender": "남",
+      "age": 47,
+      "job": "자영업",
+      "edu": [
+        "강동대학교 졸업"
+      ],
+      "career": [
+        "(전)제8대 진천군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 덕산읍 용석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100159315/hakruk/20260323131849476_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100159315/gyungruk/20260513171916237_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158503",
+      "name": "박선진",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19790827",
+      "gender": "남",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "우석대학교 산림조경원예학과 재학중"
+      ],
+      "career": [
+        "(전)국민의힘 충북도당 대변인",
+        "(현)국민의힘 충북도당 청년특보"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 덕산읍 도장길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100158503/hakruk/20260322140728450_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100158503/gyungruk/20260512104454481_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160120",
+      "name": "이강선",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19580616",
+      "gender": "남",
+      "age": 67,
+      "job": "진천군의회의원",
+      "edu": [
+        "우석대학교 창업컨설팅학과 재학중"
+      ],
+      "career": [
+        "(현)승인당건강원대표",
+        "(현)진천군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 이월면 도산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100160120/hakruk/20260324115030516_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100160120/gyungruk/20260513175400606_9.PDF"
+      ]
+    }
+  ]
+}

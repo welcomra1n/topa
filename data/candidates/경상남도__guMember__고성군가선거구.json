@@ -1,0 +1,311 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고성군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159139",
+      "name": "김원순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100159139/gicho/thumbnail.100159139.JPEG?ver=2017385",
+      "birth": "19670325",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "영진사이버대학교 사회복지계열 졸업"
+      ],
+      "career": [
+        "(전)제8대 고성군의회의원",
+        "(현)제9대 고성군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,796만원",
+        "체납": "592만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 고성군 고성읍 죽계1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159139/hakruk/20260322114038183_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159139/gyungruk/20260512181854255_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161824",
+      "name": "이정숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100161824/gicho/thumbnail.100161824.JPG?ver=2117774",
+      "birth": "19670915",
+      "gender": "여",
+      "age": 58,
+      "job": "고성군의회의원",
+      "edu": [
+        "경남대학교 대학원 경영학과 박사과정 수료"
+      ],
+      "career": [
+        "(현) 제9대 고성군의회의원",
+        "(전) 대성초등학교 학부모회장(운영위원)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,053만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "564만원",
+        "체납": "16만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 고성군 고성읍 동외로164번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100161824/hakruk/20260406174831877_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100161824/gyungruk/20260514162959320_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162387",
+      "name": "김향숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100162387/gicho/thumbnail.100162387.JPG?ver=2051819",
+      "birth": "19610516",
+      "gender": "여",
+      "age": 65,
+      "job": "고성군의회의원",
+      "edu": [
+        "부산여자대학 국사교육과 졸업(현, 신라대학교)"
+      ],
+      "career": [
+        "(현)제9대 고성군의회 전반기 부의장",
+        "(전)상록공업고등학교 교사(현,대광고등학교)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,782만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,059만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 고성군 고성읍 중앙로15번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162387/hakruk/20260415130008575_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162387/gyungruk/20260512213447589_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162081",
+      "name": "김석한",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100162081/gicho/thumbnail.100162081.JPG?ver=2045338",
+      "birth": "19660217",
+      "gender": "남",
+      "age": 60,
+      "job": "고성군의회의원",
+      "edu": [
+        "철성고등학교 졸업"
+      ],
+      "career": [
+        "(전)고성청년회의소 회장",
+        "(현)고성군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 8,307만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "341만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162081/junkwa/20260410104537286_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162081/byeonguk/20260512162029950_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162081/byeonguk/20260512162030039_6.PDF"
+      ],
+      "addr": "경상남도 고성군 고성읍 성내로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162081/hakruk/20260410104537325_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162081/gyungruk/20260512162030399_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159093",
+      "name": "서문식",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100159093/gicho/thumbnail.100159093.JPG?ver=2017594",
+      "birth": "19710226",
+      "gender": "남",
+      "age": 55,
+      "job": "상업",
+      "edu": [
+        "대한유도학교 제적 (1989.3.5~1990.9.28.) (현 용인대학교)"
+      ],
+      "career": [
+        "(전)국회의원 비서관",
+        "(현)고성읍 체육회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,158만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,370만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159093/byeonguk/20260512192846093_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159093/byeonguk/20260512192846204_5.PDF"
+      ],
+      "addr": "경상남도 고성군 고성읍 동외로164번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159093/hakruk/20260322113725712_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159093/gyungruk/20260512192846643_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100161755",
+      "name": "이쌍자",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100161755/gicho/thumbnail.100161755.JPG?ver=2037518",
+      "birth": "19680315",
+      "gender": "여",
+      "age": 58,
+      "job": "고성군의회의원",
+      "edu": [
+        "창원대학 수학과졸업(현 국립창원대학교)"
+      ],
+      "career": [
+        "(전)제7대,8대고성군의회의원",
+        "(현)제9대고성군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,972만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,622만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 고성군 고성읍 성내로76번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100161755/hakruk/20260406161135216_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100161755/gyungruk/20260512162923379_9.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100159122",
+      "name": "김인근",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100159122/gicho/thumbnail.100159122.JPG?ver=2017606",
+      "birth": "19690120",
+      "gender": "남",
+      "age": 57,
+      "job": "회사원",
+      "edu": [
+        "철성고등학교 졸업"
+      ],
+      "career": [
+        "(현)(사)경남환경연합고성지부지부장",
+        "(현)메리츠화재 고성지점장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "4억 1,878만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,354만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159122/junkwa/20260322135711568_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159122/byeonguk/20260512182213636_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159122/byeonguk/20260512182213754_4.PDF"
+      ],
+      "addr": "경상남도 고성군 고성읍 동외로168번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159122/hakruk/20260322135711682_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159122/gyungruk/20260512182214195_8.PDF"
+      ]
+    },
+    {
+      "num": 8,
+      "cnddtId": "100159104",
+      "name": "이우영",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100159104/gicho/thumbnail.100159104.JPEG?ver=2017415",
+      "birth": "19590401",
+      "gender": "남",
+      "age": 67,
+      "job": "무직",
+      "edu": [
+        "진주농림전문학교 축산과 졸업 (현 경상국립대학교)"
+      ],
+      "career": [
+        "(전)농협근무 35년",
+        "(전)조선소 발판공"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 4,257만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "595만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159104/junkwa/20260322113954076_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159104/byeonguk/20260512182508455_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159104/byeonguk/20260512182508565_6.PDF"
+      ],
+      "addr": "경상남도 고성군 고성읍 남포로105번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159104/hakruk/20260322113954182_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159104/gyungruk/20260512182508925_10.PDF"
+      ]
+    }
+  ]
+}

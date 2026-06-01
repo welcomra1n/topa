@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "달서구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158145",
+      "name": "구백림",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100158145/gicho/thumbnail.100158145.JPG?ver=2011427",
+      "birth": "19640801",
+      "gender": "남",
+      "age": 61,
+      "job": "회사원",
+      "edu": [
+        "대구대학교 간호보건학부 보건행정학사"
+      ],
+      "career": [
+        "(현)영남이공대학교 보건의료행정학과 겸임교수",
+        "(현)사단법인 대한병원행정관리자 협회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,263만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,532만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158145/byeonguk/20260511192619759_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158145/byeonguk/20260511192619852_5.PDF"
+      ],
+      "addr": "대구광역시 달서구 용산로12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158145/hakruk/20260510164325937_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100158145/gyungruk/20260511192620248_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157736",
+      "name": "황국주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100157736/gicho/thumbnail.100157736.JPEG?ver=2008894",
+      "birth": "19670417",
+      "gender": "남",
+      "age": 59,
+      "job": "달서구의원",
+      "edu": [
+        "대구가톨릭대학교 복지서비스학과 졸업"
+      ],
+      "career": [
+        "(현)달서구의원",
+        "(현)국제로타리3700지구 와룡RC회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,059만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,294만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100157736/byeonguk/20260511192845022_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100157736/byeonguk/20260511192845115_6.PDF"
+      ],
+      "addr": "대구광역시 달서구 달구벌대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100157736/hakruk/20260510162510578_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100157736/gyungruk/20260511192845475_10.PDF"
+      ]
+    }
+  ]
+}

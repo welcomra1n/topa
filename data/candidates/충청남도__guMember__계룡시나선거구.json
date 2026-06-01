@@ -1,0 +1,202 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "계룡시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154264",
+      "name": "황정호",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19960514",
+      "gender": "남",
+      "age": 30,
+      "job": "정당인",
+      "edu": [
+        "한남대학교 아동복지학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 논산계룡금산 지역위원회 청년부위원장",
+        "(전)국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 계룡시 엄사면 번영3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100154264/hakruk/20260220152833973_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100154264/gyungruk/20260513170639078_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100153960",
+      "name": "이미옥",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19681210",
+      "gender": "여",
+      "age": 57,
+      "job": "농업경영인",
+      "edu": [
+        "충남전문대학(현 대덕대학교) 전자계산과 졸업"
+      ],
+      "career": [
+        "(전)엄사면주민자치위원회 위원",
+        "(현)향한1리부녀회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 계룡시 엄사면 향적산2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100153960/hakruk/20260220125735111_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100153960/gyungruk/20260514121836450_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100153882",
+      "name": "강흥식",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19520517",
+      "gender": "남",
+      "age": 74,
+      "job": "회사원",
+      "edu": [
+        "공주영상대학(현 한국영상대학교) 공무원양성과 졸업"
+      ],
+      "career": [
+        "(전)계룡시의회의원 제4대 부의장 역임",
+        "(전)계룡시의회의원 초대의원 역임"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 계룡시 엄사면 엄사중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100153882/hakruk/20260220125814313_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100153882/gyungruk/20260515134110192_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161115",
+      "name": "김미정",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19680620",
+      "gender": "여",
+      "age": 57,
+      "job": "계룡시의회의원",
+      "edu": [
+        "대전여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(현)계룡시의회의원",
+        "(전)소상공인진흥공단 금암동상인회 매니저"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 계룡시 엄사면 엄사중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100161115/hakruk/20260330162958829_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100161115/gyungruk/20260515142542318_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100161697",
+      "name": "최헌묵",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19661120",
+      "gender": "남",
+      "age": 59,
+      "job": "(주)서광그린엠 대표이사",
+      "edu": [
+        "한남대학교 대학원 정치 및 지역발전학과 졸업(정치학박사)"
+      ],
+      "career": [
+        "(전) 한남대학교 겸임교수",
+        "(현) (주)서광그린엠 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 계룡시 엄사면 번영3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100161697/hakruk/20260406162714321_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100161697/gyungruk/20260513171605748_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100161802",
+      "name": "한민희",
+      "party": "개혁신당",
+      "photo": "",
+      "birth": "19650904",
+      "gender": "남",
+      "age": 60,
+      "job": "자영업",
+      "edu": [
+        "건양사이버대학교 졸업"
+      ],
+      "career": [
+        "(전)국토교통사통발달특별위원회본부장",
+        "(현)광역철도엄사역신설(구신도역)양정파라디아간철도복개추진위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 계룡시 엄사면 번영3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100161802/hakruk/20260406170545760_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100161802/gyungruk/20260514131642973_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163920",
+      "name": "이정훈",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19671231",
+      "gender": "남",
+      "age": 58,
+      "job": "사회환원 행동실천 연대대표",
+      "edu": [
+        "환일고등학교 졸업"
+      ],
+      "career": [
+        "(전)해군군무사무관",
+        "(현)사회환원 행동실천 연대대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 계룡시 엄사면 번영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100163920/hakruk/20260515131244619_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4410/Hb100163920/gyungruk/20260514132411968_1.PDF"
+      ]
+    }
+  ]
+}

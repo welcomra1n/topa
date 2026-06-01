@@ -1,0 +1,199 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "순천시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154514",
+      "name": "정수진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100154514/gicho/thumbnail.100154514.JPG?ver=1992379",
+      "birth": "19720403",
+      "gender": "여",
+      "age": 54,
+      "job": "수진샘의 수학의 진실 대표",
+      "edu": [
+        "순천대학교 수학교육과 졸업(현 국립순천대학교)"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 교육연수위원회 부위원장",
+        "(전)순천남산중학교 수학 기간제 교사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 8,796만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,708만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 순천시 팔마1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154514/hakruk/20260220205616509_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154514/gyungruk/20260514113643068_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154404",
+      "name": "정미옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100154404/gicho/thumbnail.100154404.JPG?ver=2114099",
+      "birth": "19670222",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "순천청암대학 노인요양복지과 졸업(현 청암대학교)"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 여성위원회 부위원장",
+        "(전)순천문화재단 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 40만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "703만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154404/junkwa/20260220101036290_1.PDF"
+      ],
+      "addr": "전라남도 순천시 구암4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154404/hakruk/20260220101036473_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154404/gyungruk/20260514113343378_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158287",
+      "name": "이향기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100158287/gicho/thumbnail.100158287.JPG?ver=2012348",
+      "birth": "19660406",
+      "gender": "남",
+      "age": 60,
+      "job": "순천시의회의원",
+      "edu": [
+        "국립부산기계공업고등학교 졸업"
+      ],
+      "career": [
+        "(현)순천시의회 도시건설위원장",
+        "(전)덕연동 주민자치회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "35억 1,345만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 4,424만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100158287/byeonguk/20260514203430292_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100158287/byeonguk/20260514203430392_5.PDF"
+      ],
+      "addr": "전라남도 순천시 연향중앙상가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100158287/hakruk/20260316112326941_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100158287/gyungruk/20260514203430833_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156213",
+      "name": "남연우",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100156213/gicho/thumbnail.100156213.JPG?ver=2000395",
+      "birth": "19700527",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "여수대학교 영어영문학과 졸업(현, 전남대학교)"
+      ],
+      "career": [
+        "(전)국립순천대학교 행정사무관 명퇴",
+        "(현)조국혁신당 순천지역위원회 정치혁신위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,891만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,646만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100156213/byeonguk/20260514112123408_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100156213/byeonguk/20260514112123447_5.PDF"
+      ],
+      "addr": "전라남도 순천시 용당삼산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100156213/hakruk/20260225160522354_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100156213/gyungruk/20260514112123838_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154527",
+      "name": "김재진",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100154527/gicho/thumbnail.100154527.JPG?ver=1992384",
+      "birth": "19770622",
+      "gender": "남",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "순천대학교 고분자공학과 졸업(현 국립순천대학교)"
+      ],
+      "career": [
+        "(현) 진보당 순천지역위원장",
+        "(전) 조곡동 주민자치회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "1억 7,034만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "306만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154527/junkwa/20260316135100294_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154527/byeonguk/20260514105334753_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154527/byeonguk/20260514105334835_5.PDF"
+      ],
+      "addr": "전라남도 순천시 둑실5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154527/hakruk/20260220205918544_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154527/gyungruk/20260514105335154_9.PDF"
+      ]
+    }
+  ]
+}

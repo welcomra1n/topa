@@ -1,0 +1,117 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "청양군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160543",
+      "name": "김평수",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19570217",
+      "gender": "남",
+      "age": 69,
+      "job": "정산미당장례식장 전무",
+      "edu": [
+        "예산농업전문학교(현 국립공주대학교) 임업학과 졸업"
+      ],
+      "career": [
+        "(전)정산농협 차장",
+        "(현)한국 4-H 충청남도본부 정책부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 청양군 청남면 금강변로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100160543/hakruk/20260325160110085_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100160543/gyungruk/20260515094408214_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158815",
+      "name": "최광석",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19600121",
+      "gender": "남",
+      "age": 66,
+      "job": "농업",
+      "edu": [
+        "정산중학교 졸업"
+      ],
+      "career": [
+        "(현)청양고추영농조합법인 대표",
+        "(현)청양군산림조합 감사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 청양군 정산면 용두1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100158815/hakruk/20260323172028206_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100158815/gyungruk/20260515094557165_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159144",
+      "name": "이장우",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19601214",
+      "gender": "남",
+      "age": 65,
+      "job": "무직",
+      "edu": [
+        "정산고등학교 1학년 제적(1975.03. ~ 1975.09.)"
+      ],
+      "career": [
+        "(전)정산119안전센터장",
+        "(전)장평면새마을협의회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 청양군 장평면 도림로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100159144/hakruk/20260322172023652_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100159144/gyungruk/20260515093407288_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158469",
+      "name": "윤일묵",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19601213",
+      "gender": "남",
+      "age": 65,
+      "job": "청양군의회의원",
+      "edu": [
+        "우석대학교 창업컨설팅학과 2학년 재학중"
+      ],
+      "career": [
+        "(현)청양군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 청양군 목면 오살뫼길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100158469/hakruk/20260323172137537_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100158469/gyungruk/20260515094804174_9.PDF"
+      ]
+    }
+  ]
+}

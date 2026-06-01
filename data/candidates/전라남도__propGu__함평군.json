@@ -1,0 +1,40 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "함평군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165680",
+      "name": "김농선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4623/Hb100165680/gicho/thumbnail.100165680.JPG?ver=2126817",
+      "birth": "19661113",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "초당대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 3,648만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,940만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 함평군 학교면 중천포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100165680/hakruk/20260515152016626_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100165680/gyungruk/20260515152016724_14.PDF"
+      ]
+    }
+  ]
+}

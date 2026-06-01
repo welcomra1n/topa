@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "청주시제13선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157711",
+      "name": "신민정",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19680109",
+      "gender": "여",
+      "age": 58,
+      "job": "고마운주간보호센터 대표",
+      "edu": [
+        "서원대학교 비전학부 졸업(사회복지학전공)"
+      ],
+      "career": [
+        "(전)우암동 주민자치위원회 위원장",
+        "(현)민주평화통일자문회의 청주시협의회 한반도평화 분과위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 내덕로61번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100157711/hakruk/20260310114945957_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100157711/gyungruk/20260512133526347_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100153984",
+      "name": "황영호",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19600427",
+      "gender": "남",
+      "age": 66,
+      "job": "충청북도의회의원",
+      "edu": [
+        "충북대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)제1대 통합청주시의회 후반기 의장",
+        "(현)제12대 충청북도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 율봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100153984/hakruk/20260220140600564_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100153984/gyungruk/20260512133821836_8.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100162890",
+      "name": "류근윤",
+      "party": "개혁신당",
+      "photo": "",
+      "birth": "19621222",
+      "gender": "남",
+      "age": 63,
+      "job": "자영업",
+      "edu": [
+        "한국교통대학교 대학원 노인복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)바르게살기운동 청주시협의회장",
+        "(현)MG우암새마을금고 이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 대성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100162890/hakruk/20260424150119401_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100162890/gyungruk/20260512134141826_10.PDF"
+      ]
+    }
+  ]
+}

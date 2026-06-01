@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남해군라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162206",
+      "name": "김진실",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4816/Hb100162206/gicho/thumbnail.100162206.JPG?ver=2043457",
+      "birth": "19870112",
+      "gender": "여",
+      "age": 39,
+      "job": "미조인어스 대표",
+      "edu": [
+        "아주대학교 경영학부 졸업(경영학 전공)"
+      ],
+      "career": [
+        "(현)민주평화통일 남해군협의회 간사",
+        "(전)남해청년센터 팀장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,439만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "527만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 남해군 미조면 미조로318번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100162206/hakruk/20260410180540671_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100162206/gyungruk/20260514172244364_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163501",
+      "name": "정홍찬",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4816/Hb100163501/gicho/thumbnail.100163501.JPG?ver=2102226",
+      "birth": "19530630",
+      "gender": "남",
+      "age": 72,
+      "job": "농업",
+      "edu": [
+        "경남도립남해전문대학 인터넷비즈니스정보과(산)졸업"
+      ],
+      "career": [
+        "(전)남해군의회5대의원",
+        "(전)남해군의회7대의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 2,480만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "42만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100163501/junkwa/20260506153618695_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100163501/byeonguk/20260514144721070_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100163501/byeonguk/20260514144721132_4.PDF"
+      ],
+      "addr": "경상남도 남해군 창선면 연곡로11번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100163501/hakruk/20260506153618790_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100163501/gyungruk/20260514144721513_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164980",
+      "name": "임태식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4816/Hb100164980/gicho/thumbnail.100164980.JPG?ver=2116651",
+      "birth": "19551220",
+      "gender": "남",
+      "age": 70,
+      "job": "남해군의회의원",
+      "edu": [
+        "제주대학 원예학과 졸업"
+      ],
+      "career": [
+        "(전)남해축협 상무",
+        "(전)남해군의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 5,741만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,300만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100164980/junkwa/20260514163023282_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100164980/byeonguk/20260514163022836_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100164980/byeonguk/20260514163022912_4.PDF"
+      ],
+      "addr": "경상남도 남해군 창선면 서부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100164980/hakruk/20260514163023382_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100164980/gyungruk/20260514163023497_10.PDF"
+      ]
+    }
+  ]
+}

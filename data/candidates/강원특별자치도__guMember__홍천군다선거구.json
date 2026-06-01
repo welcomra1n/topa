@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "홍천군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159884",
+      "name": "차학준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5212/Hb100159884/gicho/thumbnail.100159884.JPG?ver=2029714",
+      "birth": "19720305",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "한림성심대학교 정보통신네트워크학과 졸업"
+      ],
+      "career": [
+        "(전) 민주평화통일자문위원회 자문위원",
+        "(현) 더불어민주당 강원특별자치도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 1,759만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "116만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 홍천군 내면 창촌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100159884/hakruk/20260323133213037_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100159884/gyungruk/20260515172556961_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159328",
+      "name": "이영복",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5212/Hb100159328/gicho/thumbnail.100159328.JPG?ver=2016781",
+      "birth": "19650228",
+      "gender": "여",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "춘천농업고등학교(현 강원생명과학고등학교) 졸업"
+      ],
+      "career": [
+        "(전) 홍천군 여성단체협의회장",
+        "(전) 홍천군 여성의용소방대 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 7,542만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "363만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 홍천군 내면 창촌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100159328/hakruk/20260322155322204_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100159328/gyungruk/20260515144653942_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161390",
+      "name": "박영록",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5212/Hb100161390/gicho/thumbnail.100161390.JPG?ver=2033087",
+      "birth": "19620422",
+      "gender": "남",
+      "age": 64,
+      "job": "홍천군의회의원",
+      "edu": [
+        "송호대학교 복지행정과 졸업"
+      ],
+      "career": [
+        "(전) 홍천군 평화통일 자문위원",
+        "(현) 홍천군의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,704만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,246만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 홍천군 서석면 청량로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100161390/hakruk/20260401172935255_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100161390/gyungruk/20260515144530454_8.PDF"
+      ]
+    }
+  ]
+}

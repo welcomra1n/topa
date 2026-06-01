@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "봉화군선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100154425",
+      "name": "권영만",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4723/Hb100154425/gicho/thumbnail.100154425.JPG?ver=1990997",
+      "birth": "19590228",
+      "gender": "남",
+      "age": 67,
+      "job": "봉화풀마트 대표",
+      "edu": [
+        "삼육대학교 보건복지대학원 사회복지학과 사회복지학전공(석사)"
+      ],
+      "career": [
+        "(전)경상북도의회 의원",
+        "(현)봉화풀마트 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "18억 4,277만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 2,906만원",
+        "체납": "없음",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100154425/junkwa/20260513104115968_10.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100154425/byeonguk/20260513104115550_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100154425/byeonguk/20260513104115659_6.PDF"
+      ],
+      "addr": "경상북도 봉화군 춘양면 의양로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100154425/hakruk/20260513104116026_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100154425/gyungruk/20260513104116128_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159012",
+      "name": "김상희",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4723/Hb100159012/gicho/thumbnail.100159012.JPG?ver=2015824",
+      "birth": "19671027",
+      "gender": "여",
+      "age": 58,
+      "job": "봉화군의회 의원",
+      "edu": [
+        "영남대학교 교육학석사 (물리교육전공)"
+      ],
+      "career": [
+        "(전)제9대 봉화군의회 전반기 의장",
+        "(전)전국여성지방의원 네트워크 공동대표(국민의힘)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 4,056만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 4,734만원",
+        "체납": "21만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 봉화군 봉화읍 교촌길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100159012/hakruk/20260512171047162_14.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4723/Hb100159012/gyungruk/20260512171047261_15.PDF"
+      ]
+    }
+  ]
+}

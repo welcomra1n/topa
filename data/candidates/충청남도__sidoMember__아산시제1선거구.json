@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "아산시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155149",
+      "name": "김영권",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4404/Hb100155149/gicho/thumbnail.100155149.JPG?ver=1993312",
+      "birth": "19621208",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "호서대학교 벤처기술창업대학원 벤처기술창업학과 재학"
+      ],
+      "career": [
+        "(전)충청남도의회 의원(농수산해양위원회 위원장)",
+        "(전)더불어민주당 아산갑지역위원회 위원장 직무대행"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 3,049만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,020만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100155149/junkwa/20260220165512964_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100155149/byeonguk/20260514212144159_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100155149/byeonguk/20260514212144220_5.PDF"
+      ],
+      "addr": "충청남도 아산시 온천대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100155149/hakruk/20260220165513082_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100155149/gyungruk/20260514212144491_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158063",
+      "name": "박정식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4404/Hb100158063/gicho/thumbnail.100158063.JPG?ver=2011159",
+      "birth": "19741030",
+      "gender": "남",
+      "age": 51,
+      "job": "충청남도의회의원",
+      "edu": [
+        "호서대학교 경영대학원 재학중(석사과정)"
+      ],
+      "career": [
+        "(전)이명수국회의원 정책특별보좌관",
+        "(현)충청남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "264만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158063/junkwa/20260312170739329_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158063/byeonguk/20260514170950535_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158063/byeonguk/20260514170950634_4.PDF"
+      ],
+      "addr": "충청남도 아산시 아산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158063/hakruk/20260312170739481_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158063/gyungruk/20260514170950924_7.PDF"
+      ]
+    }
+  ]
+}

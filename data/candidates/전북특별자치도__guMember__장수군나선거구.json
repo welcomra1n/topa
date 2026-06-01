@@ -1,0 +1,204 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "장수군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160162",
+      "name": "문재표",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5313/Hb100160162/gicho/thumbnail.100160162.JPG?ver=2021091",
+      "birth": "19621210",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "전주비전대학교 사회복지경영과 졸업"
+      ],
+      "career": [
+        "(전) 더불어민주당 장계면 협의회장(갑구)",
+        "(전) 더불어민주당 완진무장 상무위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,213만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,175만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100160162/byeonguk/20260513214827001_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100160162/byeonguk/20260513214827110_2.PDF"
+      ],
+      "addr": "전북특별자치도 장수군 계남면 백화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100160162/hakruk/20260323173026176_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100160162/gyungruk/20260513214851936_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159880",
+      "name": "채수권",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5313/Hb100159880/gicho/thumbnail.100159880.JPG?ver=2019663",
+      "birth": "19620814",
+      "gender": "남",
+      "age": 63,
+      "job": "농.축산업",
+      "edu": [
+        "벽성대학 토목환경과 졸업"
+      ],
+      "career": [
+        "(전) 전국한우협회 장수군지부장",
+        "(현) 천천면 애향회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 4,570만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "536만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100159880/byeonguk/20260513213701377_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100159880/byeonguk/20260513213701471_2.PDF"
+      ],
+      "addr": "전북특별자치도 장수군 천천면 춘송신촌길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100159880/hakruk/20260323173104360_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100159880/gyungruk/20260513213819814_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159674",
+      "name": "김남수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5313/Hb100159674/gicho/thumbnail.100159674.JPG?ver=2017633",
+      "birth": "19641106",
+      "gender": "남",
+      "age": 61,
+      "job": "농업",
+      "edu": [
+        "군장대학(현, 군장대학교) 산업경영계열 품질관리전공 졸업"
+      ],
+      "career": [
+        "(현) 제9대 장수군의회의원",
+        "(전) 사단법인 한국후계농업경영인 장수군연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 2,552만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,522만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100159674/byeonguk/20260513213403823_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100159674/byeonguk/20260513213403934_2.PDF"
+      ],
+      "addr": "전북특별자치도 장수군 천천면 춘송길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100159674/hakruk/20260322180635094_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100159674/gyungruk/20260513213517661_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160483",
+      "name": "임재성",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5313/Hb100160483/gicho/thumbnail.100160483.JPG?ver=2025024",
+      "birth": "19550521",
+      "gender": "남",
+      "age": 71,
+      "job": "자영업",
+      "edu": [
+        "전주상업고등학교 (현, 전주제일고등학교) 졸업"
+      ],
+      "career": [
+        "(현)장수군사회복지협의회이사",
+        "(현)장계면 지역사회보장협의체 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 268만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "39만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100160483/junkwa/20260325142556356_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100160483/byeonguk/20260513214437857_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100160483/byeonguk/20260513214437971_2.PDF"
+      ],
+      "addr": "전북특별자치도 장수군 장계면 장계중동2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100160483/hakruk/20260325142556399_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100160483/gyungruk/20260513214545566_1.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163843",
+      "name": "곽한옥",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5313/Hb100163843/gicho/thumbnail.100163843.JPG?ver=2106623",
+      "birth": "19740820",
+      "gender": "남",
+      "age": 51,
+      "job": "자영업",
+      "edu": [
+        "장계공업고등학교(현, 전북유니텍고등학교) 졸업"
+      ],
+      "career": [
+        "(현)장계자율방범대 대장",
+        "(현)계남면 지역사회보장협의체 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,563만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,672만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100163843/byeonguk/20260513214043128_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100163843/byeonguk/20260513214043183_2.PDF"
+      ],
+      "addr": "전북특별자치도 장수군 계남면 침령길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100163843/hakruk/20260511135751572_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100163843/gyungruk/20260513214210495_1.PDF"
+      ]
+    }
+  ]
+}

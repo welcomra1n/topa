@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "보은군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157961",
+      "name": "이형석",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19740527",
+      "gender": "남",
+      "age": 52,
+      "job": "농업",
+      "edu": [
+        "농협대학교 협동조합산업과 졸업"
+      ],
+      "career": [
+        "(전) (사)한국농업경영인보은군연합회장",
+        "(전) 보은군농업인단체협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 마로면 갈평길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100157961/hakruk/20260322150955754_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100157961/gyungruk/20260513141024339_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158748",
+      "name": "김창식",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19720820",
+      "gender": "남",
+      "age": 53,
+      "job": "KG모빌리티 대리점 운영",
+      "edu": [
+        "충청대학 토목공학과(2년제, 현 충청대학교) 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 보은군 소상공인특별위원회 위원장",
+        "(현) 보은군 새마을회 이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 탄부면 고승1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100158748/hakruk/20260319094515545_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100158748/gyungruk/20260513140726470_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159187",
+      "name": "성제홍",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19761020",
+      "gender": "남",
+      "age": 49,
+      "job": "보은군의회의원",
+      "edu": [
+        "상주대학교 이공대학 응용화학공학과(현 경북대학교) 졸업"
+      ],
+      "career": [
+        "(현) 보은군의회 산업경제위원회 위원장",
+        "(전) 상주대학교 총학생회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 탄부면 덕동고승로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159187/hakruk/20260320154526789_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159187/gyungruk/20260513141420260_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159262",
+      "name": "우종원",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19651010",
+      "gender": "남",
+      "age": 60,
+      "job": "미기재",
+      "edu": [
+        "한국방송통신대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전) 수정초등학교운영위원장",
+        "(현) 국회의원박덕흠정책특보(보은군당협)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 속리산면 사내3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159262/hakruk/20260320162808717_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159262/gyungruk/20260513192658884_6.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158970",
+      "name": "김응철",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19500115",
+      "gender": "남",
+      "age": 76,
+      "job": "농업",
+      "edu": [
+        "속리고등공민학교(현 속리산중학교) 졸업"
+      ],
+      "career": [
+        "(전) 제8대 보은군의회의원",
+        "(현) 제9대 보은군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 속리산면 문화마을길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100158970/hakruk/20260319164851799_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100158970/gyungruk/20260513141627450_9.PDF"
+      ]
+    }
+  ]
+}

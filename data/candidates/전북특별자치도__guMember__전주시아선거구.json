@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "전주시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154995",
+      "name": "김윤수",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19830510",
+      "gender": "남",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "전주비전대학 경영정보과 졸업"
+      ],
+      "career": [
+        "(전)완주청년회의소 51대 회장",
+        "(현)전주시 병 지역위원회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 가리내4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100154995/hakruk/20260220184952765_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100154995/gyungruk/20260513171744910_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157700",
+      "name": "최서연",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19961203",
+      "gender": "여",
+      "age": 29,
+      "job": "전주시의회의원",
+      "edu": [
+        "전북대학교 신소재공학부 졸업(전자재료공학 전공)"
+      ],
+      "career": [
+        "(현)전주시의회의원",
+        "(전)전주시의회 예산결산위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 거북바우3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100157700/hakruk/20260310163951050_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100157700/gyungruk/20260513135115853_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159039",
+      "name": "윤선호",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19610501",
+      "gender": "남",
+      "age": 65,
+      "job": "무직",
+      "edu": [
+        "전주고등학교 부설 방송통신고등학교 졸업"
+      ],
+      "career": [
+        "(전)국제 와이즈멘 전주지역 백제클럽 초대회장",
+        "(현)전주시 자원봉사자"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 숲정이3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100159039/hakruk/20260320161121711_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100159039/gyungruk/20260515162826601_7.PDF"
+      ]
+    }
+  ]
+}

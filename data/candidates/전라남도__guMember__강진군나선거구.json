@@ -1,0 +1,200 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강진군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159587",
+      "name": "이나겸",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4616/Hb100159587/gicho/thumbnail.100159587.JPG?ver=2017305",
+      "birth": "19720827",
+      "gender": "여",
+      "age": 53,
+      "job": "한국외식업중앙회 강진군지부 사무국장",
+      "edu": [
+        "세한대학교 대학원 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전) 강진군의용소방대연합회 여성회장",
+        "(현) 강진군소상공인연합회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 1,547만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "518만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 강진군 군동면 백금포길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159587/hakruk/20260322115313057_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159587/gyungruk/20260514112636908_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160455",
+      "name": "윤영상",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4616/Hb100160455/gicho/thumbnail.100160455.JPG?ver=2024116",
+      "birth": "19750220",
+      "gender": "남",
+      "age": 51,
+      "job": "영농조합법인 대표",
+      "edu": [
+        "중국중의과학원 중의내과학전공 졸업(의학석사)(2007.09.~2011.07.)"
+      ],
+      "career": [
+        "(전) 더불어민주당 전남도당 부대변인 ",
+        "(현) 강진군 민원소통위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,689만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "44만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100160455/byeonguk/20260514193329841_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100160455/byeonguk/20260514193329933_5.PDF"
+      ],
+      "addr": "전라남도 강진군 대구면 청자촌길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100160455/hakruk/20260324180205919_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100160455/gyungruk/20260514193330241_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159501",
+      "name": "김상은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4616/Hb100159501/gicho/thumbnail.100159501.JPG?ver=2017226",
+      "birth": "19611229",
+      "gender": "남",
+      "age": 64,
+      "job": "농업",
+      "edu": [
+        "명지대학교 기계공학과 졸업"
+      ],
+      "career": [
+        "(전)강진군 군동면 부면장",
+        "(전)강진군산악연맹 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 430만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,532만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159501/byeonguk/20260514114620830_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159501/byeonguk/20260515120306833_1.PDF"
+      ],
+      "addr": "전라남도 강진군 군동면 문화마을길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159501/hakruk/20260322105327669_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159501/gyungruk/20260514114621279_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159479",
+      "name": "김강민",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4616/Hb100159479/gicho/thumbnail.100159479.JPG?ver=2017326",
+      "birth": "19710613",
+      "gender": "남",
+      "age": 54,
+      "job": "농업",
+      "edu": [
+        "광주대학교 건축공학과 졸업"
+      ],
+      "career": [
+        "(전) (사) 전국한우협회 강진군 지부장",
+        "(전) (사) 한국후계농업경영인 강진군 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 8,634만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "298만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159479/byeonguk/20260514162437470_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159479/byeonguk/20260514162437559_2.PDF"
+      ],
+      "addr": "전라남도 강진군 군동면 생동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159479/hakruk/20260322110129397_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159479/gyungruk/20260514162437907_6.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100159994",
+      "name": "이명식",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4616/Hb100159994/gicho/thumbnail.100159994.JPG?ver=2020244",
+      "birth": "19650727",
+      "gender": "남",
+      "age": 60,
+      "job": "무직",
+      "edu": [
+        "송원실업전문대학 토목과(현 송원대학교) 졸업"
+      ],
+      "career": [
+        "(전) 칠량면장",
+        "(전) 강진군청 35년 공직자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 3,290만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,565만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159994/junkwa/20260323142930220_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159994/byeonguk/20260514155024554_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159994/byeonguk/20260514155024664_5.PDF"
+      ],
+      "addr": "전라남도 강진군 군동면 백금포길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159994/hakruk/20260323142930263_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100159994/gyungruk/20260514155024934_9.PDF"
+      ]
+    }
+  ]
+}

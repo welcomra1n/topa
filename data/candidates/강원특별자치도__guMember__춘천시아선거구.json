@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "춘천시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157485",
+      "name": "이희자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100157485/gicho/thumbnail.100157485.JPG?ver=2007403",
+      "birth": "19640910",
+      "gender": "여",
+      "age": 61,
+      "job": "춘천시의회의원",
+      "edu": [
+        "한국방송통신대학교 교육학과 졸업"
+      ],
+      "career": [
+        "(현)춘천시의회의원",
+        "(전)제11대 춘천시의회 복지환경위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,569만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "439만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 동내면 거두택지길4번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100157485/hakruk/20260504131640090_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100157485/gyungruk/20260513174219355_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100153962",
+      "name": "권준혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100153962/gicho/thumbnail.100153962.JPG?ver=2106375",
+      "birth": "19970505",
+      "gender": "남",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 동물생명과학대학 동물산업융합학과 졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 춘천철원화천양구(갑) 당원협의회 홍보미디어지회장",
+        "(현) 국민의힘 강원특별자치도당 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,553만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "52만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 우두1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100153962/hakruk/20260506113650802_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100153962/gyungruk/20260513174338498_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158992",
+      "name": "지승민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100158992/gicho/thumbnail.100158992.JPEG?ver=2015499",
+      "birth": "19640705",
+      "gender": "여",
+      "age": 61,
+      "job": "춘천시의회의원",
+      "edu": [
+        "강원대학교 자연과학대학 수학과 졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 강원특별자치도당 장애인위원회 위원장",
+        "(전) 강원도지체장애인협회 춘천시지회 지회장 역임"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,065만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "321만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 서부대성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100158992/hakruk/20260504134901966_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100158992/gyungruk/20260513174423797_7.PDF"
+      ]
+    }
+  ]
+}

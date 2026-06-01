@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "영덕군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156532",
+      "name": "임민혁",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4722/Hb100156532/gicho/thumbnail.100156532.JPG?ver=2001965",
+      "birth": "19940305",
+      "gender": "남",
+      "age": 32,
+      "job": "한국프로스포츠협회 강사",
+      "edu": [
+        "고려대학교 체육교육과 수료"
+      ],
+      "career": [
+        "(전)프로축구선수",
+        "(현)영덕군 축구협회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,498만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "184만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100156532/byeonguk/20260512112908273_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100156532/byeonguk/20260512112908387_4.PDF"
+      ],
+      "addr": "경상북도 영덕군 영덕읍 읍사무소1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100156532/hakruk/20260514143308352_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100156532/gyungruk/20260512112908909_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154133",
+      "name": "황재철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4722/Hb100154133/gicho/thumbnail.100154133.JPG?ver=1990557",
+      "birth": "19720804",
+      "gender": "남",
+      "age": 53,
+      "job": "경상북도의회의원",
+      "edu": [
+        "경북대학교 대학원 행정학과 석사과정 수료"
+      ],
+      "career": [
+        "(현)경상북도의회 국민의힘 정책위원장",
+        "(전)경상북도의회 예산결산특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 3,870만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "176만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100154133/junkwa/20260511161446292_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100154133/byeonguk/20260511160802810_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100154133/byeonguk/20260511160802912_5.PDF"
+      ],
+      "addr": "경상북도 영덕군 영덕읍 덕곡2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100154133/hakruk/20260511161446350_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100154133/gyungruk/20260512110657962_1.PDF"
+      ]
+    }
+  ]
+}

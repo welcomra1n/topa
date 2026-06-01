@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "보은군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158626",
+      "name": "박헌주",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19601220",
+      "gender": "남",
+      "age": 65,
+      "job": "농업",
+      "edu": [
+        "미원고등학교(현 충북에너지고등학교) 졸업"
+      ],
+      "career": [
+        "(전) 보은농업협동조합 비상임이사",
+        "(전) 사단법인 한국한봉협회 충북도지회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 내북면 산척상궁로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100158626/hakruk/20260322130726217_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100158626/gyungruk/20260513160514498_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160839",
+      "name": "윤석영",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19591023",
+      "gender": "남",
+      "age": 66,
+      "job": "보은군의회의원",
+      "edu": [
+        "회인중학교 졸업"
+      ],
+      "career": [
+        "(현) 제9대 보은군의회 윤리특별위원회 위원장",
+        "(전) 제8대 보은군의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 회인면 회인로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100160839/hakruk/20260327145308438_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100160839/gyungruk/20260513165030368_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159908",
+      "name": "김낙경",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19621228",
+      "gender": "남",
+      "age": 63,
+      "job": "무직",
+      "edu": [
+        "서원대학 사범대학 중국어교육과(현 서원대학교) 졸업"
+      ],
+      "career": [
+        "(현) 내북초등학교 총동문회장",
+        "(현) 보은군 민간사회단체연합회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 내북면 봉황길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159908/hakruk/20260323105337000_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159908/gyungruk/20260513142842270_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159028",
+      "name": "조위필",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19660724",
+      "gender": "남",
+      "age": 59,
+      "job": "농업",
+      "edu": [
+        "보은농업고등학교(현 충북생명산업고등학교) 졸업"
+      ],
+      "career": [
+        "(전) (사)한국민속소싸움협회 연합회장",
+        "(현) 산외면 장갑1리 이장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 보은군 산외면 남악3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159028/hakruk/20260322101428198_3.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4308/Hb100159028/gyungruk/20260513143022060_8.PDF"
+      ]
+    }
+  ]
+}

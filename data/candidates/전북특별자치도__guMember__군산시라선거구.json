@@ -1,0 +1,231 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "군산시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162485",
+      "name": "최유정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100162485/gicho/thumbnail.100162485.JPG?ver=2057081",
+      "birth": "19830629",
+      "gender": "여",
+      "age": 42,
+      "job": "군산벨톤보청기원장",
+      "edu": [
+        "우송대학교 보건복지대학원 언어청각재활학 석사졸업"
+      ],
+      "career": [
+        "(현)민주평화통일 자문회의 군산시협의회 국민소통과위원장",
+        "(현)더불어민주당 군산김제부안갑 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 7,147만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "468만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 내정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100162485/hakruk/20260417152456977_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100162485/gyungruk/20260514212730981_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155060",
+      "name": "정도원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100155060/gicho/thumbnail.100155060.JPG?ver=1992809",
+      "birth": "19820802",
+      "gender": "남",
+      "age": 43,
+      "job": "더불어민주당 군산시 지역위원회교육연수위원장",
+      "edu": [
+        "용인대학교 무도대학 유도학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 전북특별도당 교육위 부위원장",
+        "(전)군산시 학부모회 협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 1,996만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,413만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155060/junkwa/20260220183706982_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155060/byeonguk/20260514212511002_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155060/byeonguk/20260514212511102_5.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 궁포2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155060/hakruk/20260220183707047_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155060/gyungruk/20260514212511372_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155310",
+      "name": "김영란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100155310/gicho/thumbnail.100155310.JPG?ver=1994112",
+      "birth": "19630514",
+      "gender": "여",
+      "age": 63,
+      "job": "제9대 군산시의회의원",
+      "edu": [
+        "군장대학교 스포츠복지과 졸업"
+      ],
+      "career": [
+        "(현)제9대 군산시의회의원",
+        "(전)군산시청 지방행정사무관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,506만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,840만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 궁포2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155310/hakruk/20260220191511338_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155310/gyungruk/20260514211656532_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158899",
+      "name": "노영진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100158899/gicho/thumbnail.100158899.JPG?ver=2015441",
+      "birth": "19931206",
+      "gender": "남",
+      "age": 32,
+      "job": "군산산업단지 'P'회사 현장사원 재직",
+      "edu": [
+        "군장대학교 신재생에너지화공계열 졸업"
+      ],
+      "career": [
+        "(현)평화행동청년연대 대표",
+        "(현)국민의힘 청년당원협의회 전북지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,150만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,870만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100158899/byeonguk/20260514213732232_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100158899/byeonguk/20260514213732322_4.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 경촌안2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100158899/hakruk/20260319170052235_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100158899/gyungruk/20260514213732582_7.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156705",
+      "name": "박욱규",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100156705/gicho/thumbnail.100156705.JPG?ver=2002766",
+      "birth": "19700419",
+      "gender": "남",
+      "age": 56,
+      "job": "명광전력 주식회사 이사",
+      "edu": [
+        "호원대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)군산발전시민연대 대표",
+        "(현)조국혁신당 군산지역위원회 동군산지역발전 특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,205만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100156705/byeonguk/20260515173041607_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100156705/byeonguk/20260515173041717_4.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 신촌1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100156705/hakruk/20260227173631277_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100156705/gyungruk/20260515173041997_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154121",
+      "name": "김영자",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100154121/gicho/thumbnail.100154121.JPEG?ver=1994735",
+      "birth": "19561226",
+      "gender": "여",
+      "age": 69,
+      "job": "군산시의회의원",
+      "edu": [
+        "한일장신대학교 사회복지대학원 가족복지상담학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)제9대 군산시의회의원",
+        "(현)군장대학교객원교수(사회복지)전공과목"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 2,008만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,525만원",
+        "체납": "58만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 서당길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154121/hakruk/20260407143535552_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154121/gyungruk/20260514214224133_9.PDF"
+      ]
+    }
+  ]
+}

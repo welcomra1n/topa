@@ -94,7 +94,7 @@ function render() {
 
 // ===== 목록 단계 =====
 function renderSido() {
-  setTitle('지방선거 규격화 뷰어');
+  setTitle('후보 톺아보기');
   app.innerHTML = `<div class="list">${
     Object.keys(regions).map((s) => `<button class="list-item" data-go="${s}">${s}</button>`).join('')
   }</div>`;
@@ -779,6 +779,7 @@ function bindGo(prefix) {
 }
 function notFound() { app.innerHTML = '<p class="loading">데이터가 없습니다.</p>'; }
 
+titleEl.addEventListener('click', () => go([]));
 backBtn.addEventListener('click', () => {
   const path = parseHash();
   path.pop();

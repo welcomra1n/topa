@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "북구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154834",
+      "name": "안경완",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100154834/gicho/thumbnail.100154834.JPG?ver=1992900",
+      "birth": "19730829",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 행정대학원 정책, 도시전공(석사) 졸업"
+      ],
+      "career": [
+        "(전)제8대 대구광역시 북구의회 의원",
+        "(전)더불어민주당 대구광역시당 자치분권위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,518만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "72만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100154834/byeonguk/20260514134130745_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100154834/byeonguk/20260514134130841_4.PDF"
+      ],
+      "addr": "대구광역시 북구 고성북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100154834/hakruk/20260220143241951_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100154834/gyungruk/20260514134131064_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162055",
+      "name": "임수환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100162055/gicho/thumbnail.100162055.JPG?ver=2040917",
+      "birth": "19720409",
+      "gender": "남",
+      "age": 54,
+      "job": "(주)기아 오토큐 고성점 대표",
+      "edu": [
+        "영남전문대학(현 영남이공대학교)자동차과 졸업"
+      ],
+      "career": [
+        "(현)북구의회 복지보건위원장",
+        "(전)칠성고등학교운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "36억 7,005만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 53만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162055/junkwa/20260409141120011_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162055/byeonguk/20260515113251339_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162055/byeonguk/20260515113251429_2.PDF"
+      ],
+      "addr": "대구광역시 북구 옥산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162055/hakruk/20260409141120097_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162055/gyungruk/20260514141322018_12.PDF"
+      ]
+    }
+  ]
+}

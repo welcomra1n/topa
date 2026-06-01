@@ -1,0 +1,105 @@
+{
+  "electionType": "시·도의원",
+  "district": "동구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157289",
+      "name": "김형근",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19631016",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(전) 울산시 사회일자리에너지정책특별보좌관",
+        "(현) 더불어민주당 전략기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156326",
+      "name": "이현준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3103/Hb100156326/gicho/thumbnail.100156326.JPG?ver=2000808",
+      "birth": "19800818",
+      "gender": "남",
+      "age": 45,
+      "job": "사협)울산리빙랩네트워크 이사",
+      "edu": [
+        "부산대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(전)사회적기업연구원 협동조합 담당 연구원",
+        "(전)울산테크노파크 이차전지기술지원본부 연구원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,249만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "419만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100156326/byeonguk/20260514163403747_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100156326/byeonguk/20260514163403852_4.PDF"
+      ],
+      "addr": "울산광역시 동구 남목12길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100156326/hakruk/20260514163404198_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100156326/gyungruk/20260514163404307_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155434",
+      "name": "이은주",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3103/Hb100155434/gicho/thumbnail.100155434.JPG?ver=2128415",
+      "birth": "19641023",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "이화여자대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(전) 울산광역시의회 의원",
+        "(현) 진보당 울산동구지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 8,685만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "215만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155434/junkwa/20260515113800657_1.PDF"
+      ],
+      "addr": "울산광역시 동구 안산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155434/hakruk/20260515113829715_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155434/gyungruk/20260515113942526_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155434/gyungruk/20260515113942571_2.PDF"
+      ]
+    }
+  ]
+}

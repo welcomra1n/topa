@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "중구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153974",
+      "name": "조성칠",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3002/Hb100153974/gicho/thumbnail.100153974.JPG?ver=2110378",
+      "birth": "19620921",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 중어중문학과 졸업"
+      ],
+      "career": [
+        "(전)대전광역시의회 부의장",
+        "(현)홍범도장군기념사업회 대전모임상임대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,757만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "669만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100153974/junkwa/20260514135806928_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100153974/byeonguk/20260514135806557_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100153974/byeonguk/20260514135806646_5.PDF"
+      ],
+      "addr": "대전광역시 중구 부용로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100153974/hakruk/20260514135807008_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100153974/gyungruk/20260514135807095_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161800",
+      "name": "박주화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3002/Hb100161800/gicho/thumbnail.100161800.JPG?ver=2037590",
+      "birth": "19600806",
+      "gender": "여",
+      "age": 65,
+      "job": "대전광역시의원",
+      "edu": [
+        "한남대학교대학원 졸업(경영학박사)"
+      ],
+      "career": [
+        "(전)대전광역시의회 교육위원장",
+        "(현)대전광역시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 676만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,141만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 중구 대전천서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100161800/hakruk/20260406164633725_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3002/Hb100161800/gyungruk/20260514140658237_9.PDF"
+      ]
+    }
+  ]
+}

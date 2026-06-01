@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "진안군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159539",
+      "name": "이미옥",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630224",
+      "gender": "여",
+      "age": 63,
+      "job": "진안군의회의원",
+      "edu": [
+        "고등학교 졸업학력 검정고시 합격"
+      ],
+      "career": [
+        "(현) 진안군의회 운영행정위원장",
+        "(전) 진안군의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 진안군 정천면 용정길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100159539/hakruk/20260322143932867_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100159539/gyungruk/20260514163127401_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159623",
+      "name": "김명갑",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19620129",
+      "gender": "남",
+      "age": 64,
+      "job": "진안군의회의원",
+      "edu": [
+        "서해대학 사회복지과(야간) 졸업"
+      ],
+      "career": [
+        "(현)제9대 진안군의회의원",
+        "(전)진안군농업인단체협의회 회장 "
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 진안군 주천면 대촌안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100159623/hakruk/20260322142744140_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100159623/gyungruk/20260514161158091_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159523",
+      "name": "박관순",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19591208",
+      "gender": "남",
+      "age": 66,
+      "job": "농업인",
+      "edu": [
+        "전주고등학교부설 방송통신고등학교 졸업"
+      ],
+      "career": [
+        "(전)제8대 진안군의회의원(후반기산업건설위원장)",
+        "(전)더불어민주당 진안지역위원회 정책위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 진안군 동향면 내금2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100159523/hakruk/20260322150149151_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100159523/gyungruk/20260514165402148_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159789",
+      "name": "이명진",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19610625",
+      "gender": "남",
+      "age": 64,
+      "job": "정치인",
+      "edu": [
+        "전주신흥고등학교 졸업"
+      ],
+      "career": [
+        "(전)진안군 부귀면장",
+        "(현)진안군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 진안군 부귀면 전진로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100159789/hakruk/20260322160738542_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5311/Hb100159789/gyungruk/20260514164241272_1.PDF"
+      ]
+    }
+  ]
+}

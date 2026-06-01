@@ -1,0 +1,115 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "서구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164386",
+      "name": "박은희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100164386/gicho/thumbnail.100164386.JPG?ver=2121400",
+      "birth": "19610101",
+      "gender": "여",
+      "age": 65,
+      "job": "보험설계사",
+      "edu": [
+        "계명실업전문대학(현 계명문화대학교)원예과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 대구광역시당 사회적경제위원장",
+        "(전)더불어민주당 대구광역시당 여성위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 769만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "294만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 서구 북비산로57길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100164386/hakruk/20260514171135408_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100164386/gyungruk/20260514171135459_3.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164403",
+      "name": "김옥련",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100164403/gicho/thumbnail.100164403.JPG?ver=2112198",
+      "birth": "19660105",
+      "gender": "여",
+      "age": 60,
+      "job": "서경기획인쇄 대표",
+      "edu": [
+        "한국복지사이버대학교 사회복지학과 재학중"
+      ],
+      "career": [
+        "(전)민주평통 21기 대구지역회의 간사",
+        "(현)대구서구당협 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,559만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,695만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 서구 국채보상로50길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100164403/hakruk/20260514183651142_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100164403/gyungruk/20260514183651236_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164439",
+      "name": "손주형",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100164439/gicho/thumbnail.100164439.JPG?ver=2112146",
+      "birth": "19940419",
+      "gender": "남",
+      "age": 32,
+      "job": "공항렌트카 만평점 소장",
+      "edu": [
+        "경상공업고등학교 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 대구시당 서구당원협의회 청년위원회 총무",
+        "(현)민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,705만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "558만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100164439/byeonguk/20260514184252393_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100164439/byeonguk/20260514184252481_4.PDF"
+      ],
+      "addr": "대구광역시 서구 서대구로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100164439/hakruk/20260514184252826_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100164439/gyungruk/20260514184252921_10.PDF"
+      ]
+    }
+  ]
+}

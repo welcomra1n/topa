@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "구미시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162230",
+      "name": "김득환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162230/gicho/thumbnail.100162230.JPG?ver=2046104",
+      "birth": "19710116",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "금오공과대학교 기계공학과 졸업 "
+      ],
+      "career": [
+        "(전)경상북도의회의원 ",
+        "(현)오상 동문 장학회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 8,434만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,886만원",
+        "체납": "355만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162230/junkwa/20260413120709017_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162230/byeonguk/20260514165444552_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162230/byeonguk/20260514165444677_2.PDF"
+      ],
+      "addr": "경상북도 구미시 산동읍 신당4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162230/hakruk/20260413120709131_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162230/gyungruk/20260514165445115_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162547",
+      "name": "윤종호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162547/gicho/thumbnail.100162547.JPG?ver=2057215",
+      "birth": "19660413",
+      "gender": "남",
+      "age": 60,
+      "job": "경상북도의회의원",
+      "edu": [
+        "금오공과대학교 대학원 경영학과 졸업(경영학박사)"
+      ],
+      "career": [
+        "(현)구미대학교 부교수",
+        "(전)구미시의회의원(6,7,8대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,428만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "983만원",
+        "체납": "350만원",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162547/byeonguk/20260514165301844_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162547/byeonguk/20260514165301973_2.PDF"
+      ],
+      "addr": "경상북도 구미시 산동읍 신당인덕3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162547/hakruk/20260417155840050_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162547/gyungruk/20260514165302282_5.PDF"
+      ]
+    }
+  ]
+}

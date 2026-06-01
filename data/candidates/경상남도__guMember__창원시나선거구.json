@@ -1,0 +1,156 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "창원시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157225",
+      "name": "하경석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100157225/gicho/thumbnail.100157225.JPEG?ver=2005656",
+      "birth": "19690115",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "국립창원대학교 스마트헬스케어학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 경남도당 조직국장",
+        "(현)더불어민주당 의창구 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7,920만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "767만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100157225/junkwa/20260305155133185_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100157225/byeonguk/20260512170629287_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100157225/byeonguk/20260512170629388_4.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 읍성로117번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100157225/hakruk/20260305155133353_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100157225/gyungruk/20260512170743794_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161075",
+      "name": "구점득",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100161075/gicho/thumbnail.100161075.JPG?ver=2029847",
+      "birth": "19660402",
+      "gender": "여",
+      "age": 60,
+      "job": "창원시의원",
+      "edu": [
+        "국립창원대학교 빅데이터창업비즈니스학과 졸업"
+      ],
+      "career": [
+        "(현)창원시의회의원",
+        "(전)창원대성학원 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 3,101만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,002만원",
+        "체납": "52만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 의창구 평산로171번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100161075/hakruk/20260330153539270_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100161075/gyungruk/20260512171203193_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161260",
+      "name": "김혜란",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100161260/gicho/thumbnail.100161260.JPG?ver=2031462",
+      "birth": "19721109",
+      "gender": "여",
+      "age": 53,
+      "job": "창원특례시의회 의원",
+      "edu": [
+        "국립창원대학교 대학원 경영학과 박사과정 수료"
+      ],
+      "career": [
+        "(현) 창원특례시의회 의원",
+        "(현) 국민의힘 경남여성지방의원협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 412만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4억 9,190만원",
+        "체납": "6,242만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100161260/junkwa/20260331160857387_1.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 중동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100161260/hakruk/20260331160857478_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100161260/gyungruk/20260512174125140_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154211",
+      "name": "김인애",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100154211/gicho/thumbnail.100154211.JPG?ver=1992080",
+      "birth": "19901208",
+      "gender": "여",
+      "age": 35,
+      "job": "정치인",
+      "edu": [
+        "부산대학교 공과대학 기계공학부 졸업"
+      ],
+      "career": [
+        "(전) 부산대학교 44대 총학생회장",
+        "(현) 정혜경 국회의원실 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,661만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 의창구 팔용로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154211/hakruk/20260220154457935_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154211/gyungruk/20260513163209784_8.PDF"
+      ]
+    }
+  ]
+}

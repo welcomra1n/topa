@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김천시마선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100161872",
+      "name": "김세호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100161872/gicho/thumbnail.100161872.JPG?ver=2038437",
+      "birth": "19680730",
+      "gender": "남",
+      "age": 57,
+      "job": "김천시의회의원",
+      "edu": [
+        "김천대학 컴퓨터멀티미디어계열(사무인터넷전공) 졸업"
+      ],
+      "career": [
+        "(현) 김천시의회 의회운영위원장",
+        "(전) 김천라이온스 클럽 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 6,794만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "787만원",
+        "체납": "135만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161872/byeonguk/20260511141104670_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161872/byeonguk/20260511141104773_5.PDF"
+      ],
+      "addr": "경상북도 김천시 김천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161872/hakruk/20260407134002187_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161872/gyungruk/20260511141105153_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161889",
+      "name": "김석조",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100161889/gicho/thumbnail.100161889.JPG?ver=2038440",
+      "birth": "19590215",
+      "gender": "남",
+      "age": 67,
+      "job": "김천시의회의원",
+      "edu": [
+        "영남대학교 산업기술대학원 건설공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)김천시의회의원",
+        "(전)김천 황악라이온스 클럽 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 5,859만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,158만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161889/byeonguk/20260511153306801_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161889/byeonguk/20260511153306908_6.PDF"
+      ],
+      "addr": "경상북도 김천시 김천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161889/hakruk/20260407144916604_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161889/gyungruk/20260512150736519_8.PDF"
+      ]
+    }
+  ]
+}

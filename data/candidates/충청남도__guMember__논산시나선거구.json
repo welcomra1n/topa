@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "논산시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157141",
+      "name": "이건창",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19620119",
+      "gender": "남",
+      "age": 64,
+      "job": "농업",
+      "edu": [
+        "충남대학교 농공학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 최고위원 황명선 정책특보",
+        "(전)노성농업협동조합 전무"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 노성면 호월로337번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100157141/hakruk/20260305093514053_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100157141/gyungruk/20260513141118619_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163895",
+      "name": "김형준",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19750303",
+      "gender": "남",
+      "age": 51,
+      "job": "자영업",
+      "edu": [
+        "중앙대학교 예술대학원 예술경영학과 졸업(예술경영학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 논산 국방클러스터조성 특별위원회 공동위원장",
+        "(현)충남대학교 행정대학원 행정학과 석사과정 재학중"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 계백로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100163895/hakruk/20260511145430102_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100163895/gyungruk/20260513190155261_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161568",
+      "name": "장진호",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19670520",
+      "gender": "남",
+      "age": 59,
+      "job": "논산시의회의원",
+      "edu": [
+        "대전실업전문대학 경영과 졸업"
+      ],
+      "career": [
+        "(전)성동농협 근무",
+        "(현)논산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 성동면 원봉1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100161568/hakruk/20260403114000312_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100161568/gyungruk/20260513171209791_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161760",
+      "name": "홍태의",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19570720",
+      "gender": "남",
+      "age": 68,
+      "job": "논산시의회의원",
+      "edu": [
+        "인천전문대학 경기과 졸업"
+      ],
+      "career": [
+        "(현)제9대 논산시의회의원",
+        "(전)후계농업경영인논산시연합회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 광석면 항월2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100161760/hakruk/20260406152809308_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100161760/gyungruk/20260513150541502_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158136",
+      "name": "조배식",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19610128",
+      "gender": "남",
+      "age": 65,
+      "job": "논산시의회의원",
+      "edu": [
+        "서해공업전문대학(현 호원대학교)공업화학과 졸업"
+      ],
+      "career": [
+        "(현)논산시의회의원",
+        "(전)제9대 논산시의회후반기 예산결산특별위원회위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 광석면 이사길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100158136/hakruk/20260313112607278_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100158136/gyungruk/20260513113130021_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "유성구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158569",
+      "name": "구본환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100158569/gicho/thumbnail.100158569.JPG?ver=2013671",
+      "birth": "19650505",
+      "gender": "남",
+      "age": 61,
+      "job": "회사원",
+      "edu": [
+        "대전공업대학(현 국립한밭대학교) 전자계산학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 대전시당 상무위원 겸 운영위원",
+        "(전)8대 대전시의회 교육위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,896만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "375만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158569/byeonguk/20260513140410723_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158569/byeonguk/20260513140410803_4.PDF"
+      ],
+      "addr": "대전광역시 유성구 와룡로136번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158569/hakruk/20260317144331165_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100158569/gyungruk/20260513140411178_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161511",
+      "name": "이금선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100161511/gicho/thumbnail.100161511.JPG?ver=2034629",
+      "birth": "19710925",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인(대전광역시의회의원)",
+      "edu": [
+        "충남대학교 교육대학원 교육학과 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현) 제9대 대전광역시의원",
+        "(전) 제7대, 8대 유성구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,693만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,064만원",
+        "체납": "52만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 유성구 배울2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161511/hakruk/20260402164212286_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161511/gyungruk/20260515105308826_10.PDF"
+      ]
+    }
+  ]
+}

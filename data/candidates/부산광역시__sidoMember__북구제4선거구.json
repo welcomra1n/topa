@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "북구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160005",
+      "name": "김태희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100160005/gicho/thumbnail.100160005.JPG?ver=2020261",
+      "birth": "19631221",
+      "gender": "여",
+      "age": 62,
+      "job": "북구의회의원",
+      "edu": [
+        "부산대학교 환경대학원 환경과학과 졸업(이학석사)"
+      ],
+      "career": [
+        "(현)부산광역시 북구의원",
+        "(현)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,569만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "462만원",
+        "체납": "94만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 북구 화명대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160005/hakruk/20260323140956563_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160005/gyungruk/20260514172552480_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161457",
+      "name": "박종율",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100161457/gicho/thumbnail.100161457.JPG?ver=2034074",
+      "birth": "19580901",
+      "gender": "남",
+      "age": 67,
+      "job": "부산광역시의회의원",
+      "edu": [
+        "동국대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(현)제9대 부산광역시의회의원",
+        "(전)제5대 북구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "1억 6,341만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,303만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161457/junkwa/20260402114758048_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161457/byeonguk/20260513214515627_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161457/byeonguk/20260513214515706_5.PDF"
+      ],
+      "addr": "부산광역시 북구 금곡대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161457/hakruk/20260402114758156_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161457/gyungruk/20260513214516105_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157572",
+      "name": "김수민",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100157572/gicho/thumbnail.100157572.JPG?ver=2128393",
+      "birth": "20030625",
+      "gender": "남",
+      "age": 22,
+      "job": "대학생",
+      "edu": [
+        "경북대학교 인문대학 철학과 재학 중"
+      ],
+      "career": [
+        "(현) 흑색공포단 단장",
+        "(전) 2018학년도 용수중학교 학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100157572/byeonguk/20260515110332094_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100157572/byeonguk/20260515110332167_4.PDF"
+      ],
+      "addr": "부산광역시 북구 화명신도시로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100157572/hakruk/20260309153142531_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100157572/gyungruk/20260515110332499_8.PDF"
+      ]
+    }
+  ]
+}

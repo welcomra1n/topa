@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "증평군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162232",
+      "name": "박병천",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19640427",
+      "gender": "남",
+      "age": 62,
+      "job": "충청북도의회의원",
+      "edu": [
+        "호서대학교 문화복지상담대학원 청소년문화 · 상담학과 졸업(문학석사)"
+      ],
+      "career": [
+        "(현)제12대 충청북도의회 더불어민주당 원내대표",
+        "(현)제12대 충청북도의회 교육위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 증평군 증평읍 안자산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100162232/hakruk/20260413143920016_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100162232/gyungruk/20260513160120037_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162095",
+      "name": "이동령",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19650428",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "극동정보대학(현 강동대학교) 사회복지비서행정과 졸업"
+      ],
+      "career": [
+        "(전)한국여성소비자연합 증평지부 회장",
+        "(현)증평군의원(제6대)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 증평군 증평읍 삼일로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100162095/hakruk/20260409172702877_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100162095/gyungruk/20260515145230996_1.PDF"
+      ]
+    }
+  ]
+}

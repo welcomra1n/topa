@@ -1,0 +1,126 @@
+{
+  "electionType": "시·도의원",
+  "district": "완도군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158415",
+      "name": "조인호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100158415/gicho/thumbnail.100158415.JPG?ver=2012912",
+      "birth": "19640929",
+      "gender": "남",
+      "age": 61,
+      "job": "완도군의회의원",
+      "edu": [
+        "광주대학교 일반대학원 세무경영학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)제8대 완도군의회의원",
+        "(현)제9대 완도군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "872만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100158415/byeonguk/20260514220809729_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100158415/byeonguk/20260514220809830_2.PDF"
+      ],
+      "addr": "전라남도 완도군 금일읍 도장길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100158415/hakruk/20260319162337843_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100158415/gyungruk/20260514220858820_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161092",
+      "name": "김양훈",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100161092/gicho/thumbnail.100161092.JPG?ver=2030076",
+      "birth": "19690721",
+      "gender": "남",
+      "age": 56,
+      "job": "완도군의회의원",
+      "edu": [
+        "국립목포대학교 일반대학원 레저스포츠학과 석사과정 휴학중"
+      ],
+      "career": [
+        "(전) 고금면 청년회장",
+        "(현) 제9대 완도군의회 후반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "30억 4,989만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,021만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161092/junkwa/20260330165127769_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161092/byeonguk/20260514221455158_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161092/byeonguk/20260514221455259_2.PDF"
+      ],
+      "addr": "전라남도 완도군 고금면 가교길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161092/hakruk/20260330165127822_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161092/gyungruk/20260514221536890_1.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100158660",
+      "name": "김윤성",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100158660/gicho/thumbnail.100158660.JPG?ver=2014268",
+      "birth": "19701008",
+      "gender": "남",
+      "age": 55,
+      "job": "자영업",
+      "edu": [
+        "서울산업대학교 매체공학과(현 서울과학기술대학교) 졸업"
+      ],
+      "career": [
+        "(전) MBC C&I 프로듀서",
+        "(전) (재)전남정보문화산업진흥원 평가위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,201만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,825만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100158660/byeonguk/20260514221849775_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100158660/byeonguk/20260514221849876_2.PDF"
+      ],
+      "addr": "전라남도 완도군 청산면 대모도길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100158660/hakruk/20260318114447146_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100158660/gyungruk/20260514221915091_1.PDF"
+      ]
+    }
+  ]
+}

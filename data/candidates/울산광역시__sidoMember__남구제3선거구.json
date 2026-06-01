@@ -1,0 +1,150 @@
+{
+  "electionType": "시·도의원",
+  "district": "남구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155638",
+      "name": "강정덕",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100155638/gicho/thumbnail.100155638.JPG?ver=2076389",
+      "birth": "19751001",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 산업대학원 석사졸업(체육학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 당대표 특별보좌역",
+        "(현)더불어민주당 울산광역시당 을지키는 민생실천위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 4,133만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,626만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100155638/byeonguk/20260512102713768_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100155638/byeonguk/20260512102713870_5.PDF"
+      ],
+      "addr": "울산광역시 남구 대학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100155638/hakruk/20260223154147739_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100155638/gyungruk/20260512102714247_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161678",
+      "name": "안대룡",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100161678/gicho/thumbnail.100161678.JPG?ver=2036099",
+      "birth": "19780508",
+      "gender": "남",
+      "age": 48,
+      "job": "울산광역시의회의원",
+      "edu": [
+        "동국대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)제7대 울산광역시 남구의회 (전반기)부의장",
+        "(현)제8대 울산광역시의회 교육위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 9,269만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "310만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161678/junkwa/20260403175412737_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161678/byeonguk/20260514163248979_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161678/byeonguk/20260514163249061_6.PDF"
+      ],
+      "addr": "울산광역시 남구 굴화4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161678/hakruk/20260403175412778_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100161678/gyungruk/20260514163249380_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156916",
+      "name": "한겨레",
+      "party": "진보당",
+      "photo": "",
+      "birth": "20060127",
+      "gender": "여",
+      "age": 20,
+      "job": "대학생",
+      "edu": [
+        "울산대학교 인문예술대학 글로벌인문학부 휴학"
+      ],
+      "career": [
+        "(전)울산대학교 인문예술대학생회 체육차장",
+        "(현)울산대학교 중앙동아리 평화너머 '모둠' 집행부"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 6,
+      "cnddtId": "100155095",
+      "name": "권수찬",
+      "party": "새미래민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3102/Hb100155095/gicho/thumbnail.100155095.JPG?ver=1992934",
+      "birth": "19630826",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "영산대학교 신문방송학과 졸업"
+      ],
+      "career": [
+        "(현)새미래민주당 울산시당 새미래발전 특별위원회 위원장",
+        "(현)새미래민주당 남구 갑 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 1,500만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,040만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100155095/junkwa/20260220173303538_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100155095/byeonguk/20260513111102033_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100155095/byeonguk/20260513111102122_4.PDF"
+      ],
+      "addr": "울산광역시 남구 옥현로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100155095/hakruk/20260220173303669_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3102/Hb100155095/gyungruk/20260513111102482_8.PDF"
+      ]
+    }
+  ]
+}

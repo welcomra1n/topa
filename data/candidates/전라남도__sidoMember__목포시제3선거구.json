@@ -1,0 +1,46 @@
+{
+  "electionType": "시·도의원",
+  "district": "목포시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161090",
+      "name": "박문옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100161090/gicho/thumbnail.100161090.JPG?ver=2029840",
+      "birth": "19760826",
+      "gender": "남",
+      "age": 49,
+      "job": "전라남도의회의원",
+      "edu": [
+        "목포대학교 일반대학원 석사과정 정치외교학과 수료"
+      ],
+      "career": [
+        "(현) 전라남도의회 의회운영위원회 위원장",
+        "(현) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,934만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "199만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100161090/byeonguk/20260515151510321_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100161090/byeonguk/20260515151510413_5.PDF"
+      ],
+      "addr": "전라남도 목포시 연산백련로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100161090/hakruk/20260330154125653_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100161090/gyungruk/20260515151510691_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100161090/gyungruk/20260515151510791_10.PDF"
+      ]
+    }
+  ]
+}

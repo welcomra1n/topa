@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "전주시제10선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162042",
+      "name": "이명연",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19650813",
+      "gender": "남",
+      "age": 60,
+      "job": "전북특별자치도의회의원",
+      "edu": [
+        "전북대학교 행정대학원 지방자치학과 졸업"
+      ],
+      "career": [
+        "(현)전북특별자치도의회 부의장",
+        "(현)사)자치분권포럼 이사장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 삼천공덕길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100162042/hakruk/20260410103909204_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100162042/gyungruk/20260514131158696_9.PDF"
+      ]
+    }
+  ]
+}

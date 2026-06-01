@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "장성군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159498",
+      "name": "유태영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4609/Hb100159498/gicho/thumbnail.100159498.JPG?ver=2027751",
+      "birth": "19710709",
+      "gender": "남",
+      "age": 54,
+      "job": "(유)신기건설 대표",
+      "edu": [
+        "송원전문대학 토목과 졸업"
+      ],
+      "career": [
+        "(현)(유)신기건설대표",
+        "(현)더불어민주당 장성지역위원회 남성협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 9,575만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "560만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100159498/byeonguk/20260514184221570_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100159498/byeonguk/20260514184221670_5.PDF"
+      ],
+      "addr": "전라남도 장성군 삼계면 신정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100159498/hakruk/20260322132953056_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100159498/gyungruk/20260514184221950_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160095",
+      "name": "박현숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4609/Hb100160095/gicho/thumbnail.100160095.JPG?ver=2020708",
+      "birth": "19630825",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "광주대학교 사회복지전문대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현) 전라남도의회의원",
+        "(현) 더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,343만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "814만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 장성군 삼계면 사창로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100160095/hakruk/20260323155200980_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100160095/gyungruk/20260514184831133_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165504",
+      "name": "봉맹구",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4609/Hb100165504/gicho/thumbnail.100165504.JPG?ver=2123619",
+      "birth": "19581005",
+      "gender": "남",
+      "age": 67,
+      "job": "농업회사법인 (주)삼봉농산대표",
+      "edu": [
+        "조선대학교병설공업고등전문학교 기계과 졸업(현 조선이공대학교)"
+      ],
+      "career": [
+        "(전) 서울 제16지구 의료보험조합 근무",
+        "(현) 농업회사법인 (주) 삼봉농산 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "5,172만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,247만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100165504/junkwa/20260515095908421_6.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100165504/byeonguk/20260515095907967_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100165504/byeonguk/20260515095908067_2.PDF"
+      ],
+      "addr": "전라남도 장성군 삼서면 생동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100165504/hakruk/20260515095908521_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4609/Hb100165504/gyungruk/20260515095908628_8.PDF"
+      ]
+    }
+  ]
+}

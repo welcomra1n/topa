@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "여수시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154213",
+      "name": "문상엽",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100154213/gicho/thumbnail.100154213.JPG?ver=1993235",
+      "birth": "19671222",
+      "gender": "여",
+      "age": 58,
+      "job": "무직",
+      "edu": [
+        "한영대학(현 한영대학교) 노인복지전공 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전국장애인위원회 부위원장",
+        "(전)여천동 주민자치회 분과위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,795만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,234만원",
+        "체납": "42만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 여수시 무선5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100154213/hakruk/20260512180504308_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100154213/gyungruk/20260515001331242_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156259",
+      "name": "나현수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100156259/gicho/thumbnail.100156259.JPG?ver=2000398",
+      "birth": "19630826",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "순천대학(현 국립순천대학교) 축산학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 여수을 지역위원회 부위원장",
+        "(전)여수시의회 제7대 해양도시건설위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 6,963만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,677만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156259/byeonguk/20260515150215118_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156259/byeonguk/20260515150215235_6.PDF"
+      ],
+      "addr": "전라남도 여수시 시청로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156259/hakruk/20260512180408243_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100156259/gyungruk/20260515150325429_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160498",
+      "name": "강재헌",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100160498/gicho/thumbnail.100160498.JPG?ver=2025326",
+      "birth": "19630915",
+      "gender": "남",
+      "age": 62,
+      "job": "여수시의회의원",
+      "edu": [
+        "여수대학교(현 전남대학교) 산업대학원 산업공학과 졸업(환경공학석사)"
+      ],
+      "career": [
+        "(현)여수시의회의원",
+        "(전)롯데케미칼 총무차장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7억 1,453만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,907만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160498/junkwa/20260512180913328_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160498/byeonguk/20260515001523891_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160498/byeonguk/20260515001524001_7.PDF"
+      ],
+      "addr": "전라남도 여수시 시청서3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160498/hakruk/20260512180913428_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100160498/gyungruk/20260515001524444_11.PDF"
+      ]
+    }
+  ]
+}

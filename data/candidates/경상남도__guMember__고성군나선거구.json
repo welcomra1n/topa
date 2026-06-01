@@ -1,0 +1,123 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고성군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162193",
+      "name": "오태호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100162193/gicho/thumbnail.100162193.JPG?ver=2045008",
+      "birth": "19681220",
+      "gender": "남",
+      "age": 57,
+      "job": "농업",
+      "edu": [
+        "경남과학기술대학교 식품과학과 졸업 (현 경상국립대학교)"
+      ],
+      "career": [
+        "(현)(사)한국후계농업경영인고성군연합회 회장",
+        "(현)고성군농업인단체협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 3,973만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "209만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162193/byeonguk/20260512173059448_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162193/byeonguk/20260512173059553_6.PDF"
+      ],
+      "addr": "경상남도 고성군 하일면 수양안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162193/hakruk/20260413105044053_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162193/gyungruk/20260512173059973_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159118",
+      "name": "이은호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100159118/gicho/thumbnail.100159118.JPG?ver=2020124",
+      "birth": "19800129",
+      "gender": "남",
+      "age": 46,
+      "job": "무직",
+      "edu": [
+        "고신대학교 생명과학과 졸업"
+      ],
+      "career": [
+        "(전)하이면 주민자치회 회장",
+        "(전)하이면 신덕마을 이장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,069만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "299만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159118/byeonguk/20260512103405919_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159118/byeonguk/20260512103406028_6.PDF"
+      ],
+      "addr": "경상남도 고성군 하이면 하이로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159118/hakruk/20260323133347843_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100159118/gyungruk/20260512103406422_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162647",
+      "name": "정영환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4806/Hb100162647/gicho/thumbnail.100162647.JPG?ver=2062631",
+      "birth": "19650410",
+      "gender": "남",
+      "age": 61,
+      "job": "고성군의회의원",
+      "edu": [
+        "동아대학교 농업경제학과 졸업"
+      ],
+      "career": [
+        "(현)고성군의회의원",
+        "(현)창원지방법원통영지원 민사가사조정위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,252만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "717만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162647/byeonguk/20260512195555500_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162647/byeonguk/20260512195555600_8.PDF"
+      ],
+      "addr": "경상남도 고성군 상리면 오산안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162647/hakruk/20260420174959532_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4806/Hb100162647/gyungruk/20260512195555990_12.PDF"
+      ]
+    }
+  ]
+}

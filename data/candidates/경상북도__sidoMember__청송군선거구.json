@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "청송군선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100156646",
+      "name": "신효광",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4720/Hb100156646/gicho/thumbnail.100156646.JPG?ver=2002598",
+      "birth": "19610119",
+      "gender": "남",
+      "age": 65,
+      "job": "경상북도의회의원",
+      "edu": [
+        "가톨릭상지대학교 경영과 졸업"
+      ],
+      "career": [
+        "(전)청송군의회의원(부의장)",
+        "(현)경상북도의회의원(농수산위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 8,889만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,348만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100156646/junkwa/20260227163037918_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100156646/byeonguk/20260515102758457_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100156646/byeonguk/20260515102758566_5.PDF"
+      ],
+      "addr": "경상북도 청송군 청송읍 강변로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100156646/hakruk/20260304132504019_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4720/Hb100156646/gyungruk/20260515102758935_9.PDF"
+      ]
+    }
+  ]
+}

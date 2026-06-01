@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "영월군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164060",
+      "name": "김미희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5214/Hb100164060/gicho/thumbnail.100164060.JPG?ver=2110328",
+      "birth": "19600331",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "경북전문대학교 경영과 졸업"
+      ],
+      "career": [
+        "(전)국민건강보험공단 서울강원지역본부 차장",
+        "(전)근로복지공단 영월지사 과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,798만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "367만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 영월군 영월읍 하송로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100164060/hakruk/20260515115201442_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100164060/gyungruk/20260515115201522_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164063",
+      "name": "최상미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5214/Hb100164063/gicho/thumbnail.100164063.JPG?ver=2110336",
+      "birth": "19690701",
+      "gender": "여",
+      "age": 56,
+      "job": "강사(노인인지활동 책놀이)",
+      "edu": [
+        "한국방송통신대학교 청소년교육과 졸업"
+      ],
+      "career": [
+        "(전)영월군 자율방범연합대장",
+        "(현)바르게살기운동 영월군협의회 여성회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 7,144만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,196만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 영월군 영월읍 중리1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100164063/hakruk/20260515070029508_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100164063/gyungruk/20260515070029609_14.PDF"
+      ]
+    }
+  ]
+}

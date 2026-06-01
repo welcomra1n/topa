@@ -1,0 +1,77 @@
+{
+  "electionType": "시·도의원",
+  "district": "경산시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163425",
+      "name": "장말선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100163425/gicho/thumbnail.100163425.JPG?ver=2100753",
+      "birth": "19670813",
+      "gender": "여",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "대신대학교 사회복지학과 졸업(문학석사)"
+      ],
+      "career": [
+        "(전)경산 수정라이온스 클럽 회장",
+        "(전)자인초등학교 녹색어머니 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 37만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,075만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 경산시 자인면 동부길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163425/hakruk/20260504165351647_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163425/gyungruk/20260515165148043_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163094",
+      "name": "박채아",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4713/Hb100163094/gicho/thumbnail.100163094.JPG?ver=2096307",
+      "birth": "19861013",
+      "gender": "여",
+      "age": 39,
+      "job": "세무사",
+      "edu": [
+        "영남대학교 경영학전공 졸업"
+      ],
+      "career": [
+        "(현)경상북도의회 교육위원장",
+        "(현)박채아세무사사무소 대표세무사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,340만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,120만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 경산시 청운1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163094/hakruk/20260428152126868_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163094/gyungruk/20260514141327553_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4713/Hb100163094/gyungruk/20260514141327662_8.PDF"
+      ]
+    }
+  ]
+}

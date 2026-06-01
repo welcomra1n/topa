@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "청주시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160177",
+      "name": "신민수",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19890724",
+      "gender": "남",
+      "age": 36,
+      "job": "청주시의회의원",
+      "edu": [
+        "충북대학교 국제경영학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 중앙당 부대변인",
+        "(현) 성화초등학교 운영위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 서원구 경신로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100160177/hakruk/20260323171535325_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100160177/gyungruk/20260512211041225_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157633",
+      "name": "박대용",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19820413",
+      "gender": "남",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "충북대학교 대학원(통합) 정부재정회계협동과정(석사, 박사 통합과정) 수료"
+      ],
+      "career": [
+        "(현) 더불어민주당 문화예술특별위원회 부위원장",
+        "(현) 청주서부소방서 의용소방대 전문교관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 서원구 성봉로169번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100157633/hakruk/20260309174956898_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100157633/gyungruk/20260514200251494_14.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158817",
+      "name": "최영중",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19910705",
+      "gender": "남",
+      "age": 34,
+      "job": "회사원",
+      "edu": [
+        "배재대학교 한국어문학과 졸업"
+      ],
+      "career": [
+        "(현) 국민의힘 충북도당 부위원장",
+        "(현) 국민의힘 청주시서원구당원협의회 사무차장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 서원구 사운로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100158817/hakruk/20260318184714956_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100158817/gyungruk/20260514202215613_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156632",
+      "name": "홍성각",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19581128",
+      "gender": "남",
+      "age": 67,
+      "job": "청주시의회의원",
+      "edu": [
+        "청주대학교대학원 법학과 졸업(법학박사)"
+      ],
+      "career": [
+        "(현) 청주시의회의원",
+        "(전) 충청대학교 초빙교수"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 서원구 경신로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100156632/hakruk/20260227185717236_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100156632/gyungruk/20260514210344927_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155688",
+      "name": "이복규",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19691106",
+      "gender": "남",
+      "age": 56,
+      "job": "택배노동자",
+      "edu": [
+        "울산전문대학(현 울산과학대학교) 공업경영과 졸업"
+      ],
+      "career": [
+        "(현) 진보당 서원구지역위원회 위원장",
+        "(현) 전국택배노동조합 충청지부 칼갈이봉사단장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 서원구 서부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100155688/hakruk/20260223170505110_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100155688/gyungruk/20260512143532386_8.PDF"
+      ]
+    }
+  ]
+}

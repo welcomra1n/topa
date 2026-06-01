@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강릉시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162301",
+      "name": "김용남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100162301/gicho/thumbnail.100162301.JPG?ver=2046504",
+      "birth": "19621010",
+      "gender": "남",
+      "age": 63,
+      "job": "강릉시의회의원",
+      "edu": [
+        "국민대학교 일반대학원 금속공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)강릉시의회의원",
+        "(전)강릉 영동대학 시간강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 6,625만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "783만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 성산면 괴일길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100162301/hakruk/20260504191652382_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100162301/gyungruk/20260513143405197_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161200",
+      "name": "허병관",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100161200/gicho/thumbnail.100161200.JPG?ver=2030814",
+      "birth": "19611130",
+      "gender": "남",
+      "age": 64,
+      "job": "강릉시의회의원",
+      "edu": [
+        "가톨릭관동대학교 일반대학원 호텔조리.외식경영학과 석사 졸업"
+      ],
+      "career": [
+        "(현)강릉시의회의원",
+        "(전)명륜고등학교 총동문회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "56억 1,237만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,980만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 해안로406번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100161200/hakruk/20260331130458028_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100161200/gyungruk/20260513143529825_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157248",
+      "name": "정규민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100157248/gicho/thumbnail.100157248.JPG?ver=2007419",
+      "birth": "19580501",
+      "gender": "남",
+      "age": 68,
+      "job": "자영업",
+      "edu": [
+        "삼척공업전문대학 화공과 졸업"
+      ],
+      "career": [
+        "(전)강릉시의회의원",
+        "(전)강원특별자치도 무형유산 제10호 사천하평답교놀이 보존회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "16억 5,289만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 592만원",
+        "체납": "10만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 사천면 해안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100157248/hakruk/20260309102017773_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100157248/gyungruk/20260513143313981_5.PDF"
+      ]
+    }
+  ]
+}

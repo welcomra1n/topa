@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "청주시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160240",
+      "name": "이윤재",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19930217",
+      "gender": "여",
+      "age": 33,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 행정대학원 정치행정리더십전공 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(전)국회의원 이연희 선임비서관",
+        "(전)더불어민주당 청년대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 오송읍 오송생명8로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100160240/hakruk/20260424110340146_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100160240/gyungruk/20260515101343395_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156498",
+      "name": "임병운",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19601007",
+      "gender": "남",
+      "age": 65,
+      "job": "충청북도의회의원",
+      "edu": [
+        "충북대학교 농업생명환경대학 지역건설공학과 졸업"
+      ],
+      "career": [
+        "(현)충청북도의회의원",
+        "(현)충북 청주 프로야구창단 민간추진위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 오송읍 오송생명1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100156498/hakruk/20260429091153717_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100156498/gyungruk/20260514185137405_13.PDF"
+      ]
+    }
+  ]
+}

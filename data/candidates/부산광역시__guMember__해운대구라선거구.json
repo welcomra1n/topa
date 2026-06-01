@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "해운대구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160029",
+      "name": "김미희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100160029/gicho/thumbnail.100160029.JPG?ver=2020385",
+      "birth": "19710310",
+      "gender": "여",
+      "age": 55,
+      "job": "해운대구의원",
+      "edu": [
+        "부경대학교 글로벌정책대학원 졸업(국제지역학석사)"
+      ],
+      "career": [
+        "(현)해운대구의회 더불어민주당 원내대표",
+        "(현)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 8,151만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 7,438만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 해운대구 대천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160029/hakruk/20260323143758131_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160029/gyungruk/20260513171412660_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163008",
+      "name": "서창우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100163008/gicho/thumbnail.100163008.JPG?ver=2084323",
+      "birth": "19620624",
+      "gender": "남",
+      "age": 63,
+      "job": "해운대구의회의원",
+      "edu": [
+        "영산대학교 법무경영대학원 법학석사(일반법무) 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 부산시당 부대변인",
+        "(현)해운대구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 4,806만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "667만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163008/byeonguk/20260513181144142_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163008/byeonguk/20260513181144247_7.PDF"
+      ],
+      "addr": "부산광역시 해운대구 대천로103번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163008/hakruk/20260427145715947_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163008/gyungruk/20260513181144642_11.PDF"
+      ]
+    }
+  ]
+}

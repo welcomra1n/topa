@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "합천군선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100154225",
+      "name": "이필호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100154225/gicho/thumbnail.100154225.JPG?ver=2127482",
+      "birth": "19670720",
+      "gender": "남",
+      "age": 58,
+      "job": "무직",
+      "edu": [
+        "진주산업대학교(현 경상국립대학교) 졸업"
+      ],
+      "career": [
+        "(전) 합천군 면장 (가야,청덕,가회,적중,초계)",
+        "(전) 합천군청 과장 (농업정책과,환경위생과)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 3,176만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,920만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100154225/byeonguk/20260515114215479_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100154225/byeonguk/20260515114215591_9.PDF"
+      ],
+      "addr": "경상남도 합천군 합천읍 옥산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100154225/hakruk/20260514171759580_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100154225/gyungruk/20260515114215974_13.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163195",
+      "name": "이만우",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100163195/gicho/thumbnail.100163195.JPG?ver=2105158",
+      "birth": "19701113",
+      "gender": "남",
+      "age": 55,
+      "job": "건설회사 대표",
+      "edu": [
+        "낙동고등학교 졸업"
+      ],
+      "career": [
+        "(전) 한국자유총연맹 합천군지회 부회장",
+        "(전) 합천군 청년연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 2,219만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "316만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100163195/junkwa/20260430141036691_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100163195/byeonguk/20260514180153140_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100163195/byeonguk/20260514180153201_5.PDF"
+      ],
+      "addr": "경상남도 합천군 대병면 상천길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100163195/hakruk/20260430141036780_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100163195/gyungruk/20260514180153562_9.PDF"
+      ]
+    }
+  ]
+}

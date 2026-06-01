@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "청주시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160987",
+      "name": "한동순",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19650501",
+      "gender": "여",
+      "age": 61,
+      "job": "청주시의회의원",
+      "edu": [
+        "청주대학교 사회복지·공공정책대학원 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)청주시의회 복지교육위원회 부위원장",
+        "(현)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 사운로359번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100160987/hakruk/20260330112040464_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100160987/gyungruk/20260514171803742_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154160",
+      "name": "허선",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19660110",
+      "gender": "남",
+      "age": 60,
+      "job": "공인중개사",
+      "edu": [
+        "충북대학교 지리교육과 졸업"
+      ],
+      "career": [
+        "(현)민주평화통일 자문회의 자문위원",
+        "(현)흥덕지역위원회 소상공인 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 옥산면 가락길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100154160/hakruk/20260220144126934_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100154160/gyungruk/20260514171032421_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163533",
+      "name": "최서진",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19890505",
+      "gender": "남",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "주성대학(현 충북보건과학대학교) 스포츠복지과 졸업"
+      ],
+      "career": [
+        "(전)경대수 국회의원 비서",
+        "(현)국민의힘 흥덕구당원협의회청년지회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 사운로236번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100163533/hakruk/20260506173920052_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100163533/gyungruk/20260515112229998_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161330",
+      "name": "이우균",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19630428",
+      "gender": "남",
+      "age": 63,
+      "job": "청주시의회의원",
+      "edu": [
+        "사이버한국외국어대학교 지방 행정·의회 학부(현 경영학부) 졸업"
+      ],
+      "career": [
+        "(현)청주시의회의원",
+        "(현)국민의힘 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 옥산면 가락길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100161330/hakruk/20260401130640406_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100161330/gyungruk/20260514183434797_8.PDF"
+      ]
+    }
+  ]
+}

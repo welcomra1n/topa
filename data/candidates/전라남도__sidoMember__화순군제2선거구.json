@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "화순군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156799",
+      "name": "류기준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4614/Hb100156799/gicho/thumbnail.100156799.JPG?ver=2003352",
+      "birth": "19681109",
+      "gender": "남",
+      "age": 57,
+      "job": "제12대 전라남도의회의원",
+      "edu": [
+        "전남대학교 정책대학원(사회문화복지정책학 석사) 졸업"
+      ],
+      "career": [
+        "(전)화순군 직소민원실장",
+        "(현)전라남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,633만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "466만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100156799/byeonguk/20260514201231183_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100156799/byeonguk/20260514201231284_5.PDF"
+      ],
+      "addr": "전라남도 화순군 동면 동운산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100156799/hakruk/20260303134238871_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100156799/gyungruk/20260514201231645_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "사천시제2선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100156440",
+      "name": "최갑현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100156440/gicho/thumbnail.100156440.JPG?ver=2110542",
+      "birth": "19590114",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "진주산업대학교 회계정보학과 졸업 (현 : 경상국립대학교)"
+      ],
+      "career": [
+        "(전)사천시의회 4·5·6·7대 의원",
+        "(전)사천시의회 6대 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 9,266만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,546만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156440/byeonguk/20260513165006829_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156440/byeonguk/20260513165006920_8.PDF"
+      ],
+      "addr": "경상남도 사천시 나무전길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156440/hakruk/20260226154431821_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156440/gyungruk/20260513165007310_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162906",
+      "name": "이상헌",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100162906/gicho/thumbnail.100162906.JPG?ver=2076714",
+      "birth": "19740829",
+      "gender": "남",
+      "age": 51,
+      "job": "자영업",
+      "edu": [
+        "경상대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전)사천진보연합 집행위원장",
+        "(현)진보당사천시위원회 삼천포분회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 6,938만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "44만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100162906/junkwa/20260424154509668_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100162906/byeonguk/20260513194820508_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100162906/byeonguk/20260513194820581_4.PDF"
+      ],
+      "addr": "경상남도 사천시 주공로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100162906/hakruk/20260424154509781_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100162906/gyungruk/20260513194820900_8.PDF"
+      ]
+    }
+  ]
+}

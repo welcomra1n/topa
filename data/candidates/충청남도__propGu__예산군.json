@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "예산군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164969",
+      "name": "김옥자",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19600110",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "국립공주대학교 국가사회안전대학원 석사과정 재학중(2025. 3. 1. ~ 현재)"
+      ],
+      "career": [
+        "(전) 더불어민주당 충남도당 자치분권위원회 부위원장",
+        "(현) 더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 덕산면 봉운로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100164969/hakruk/20260514165717687_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100164969/gyungruk/20260514165717799_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165045",
+      "name": "김외숙",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19690906",
+      "gender": "여",
+      "age": 56,
+      "job": "자영업(임대업)",
+      "edu": [
+        "밀양농잠전문대학 농가정과 졸업"
+      ],
+      "career": [
+        "(전) 예산종합병원 장례식장 대표",
+        "(전) 국제라이온스협회 356-F지구 2023-2025 여성라이온스 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 예산읍 벚꽃로155번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100165045/hakruk/20260514214812710_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100165045/gyungruk/20260514170111771_16.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165050",
+      "name": "김성호",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19760306",
+      "gender": "남",
+      "age": 50,
+      "job": "메리트ENG 대표",
+      "edu": [
+        "서산농공업 고등학교 졸업(농업기계과)"
+      ],
+      "career": [
+        "(전) 삽교JC회장",
+        "(전) 민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 삽교읍 삽교로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100165050/hakruk/20260514170850051_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100165050/gyungruk/20260514170850161_10.PDF"
+      ]
+    }
+  ]
+}

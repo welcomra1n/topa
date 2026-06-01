@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제16선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159053",
+      "name": "심영석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4825/Hb100159053/gicho/thumbnail.100159053.JPG?ver=2015866",
+      "birth": "19670701",
+      "gender": "남",
+      "age": 58,
+      "job": "창원시의회의원",
+      "edu": [
+        "서울사이버대학교 휴먼서비스대학원 사회복지전공 3차수 휴학"
+      ],
+      "career": [
+        "(현)창원시의회의원",
+        "(현)민주평화통일자문회의자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 1,717만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "118만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100159053/junkwa/20260320103112408_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100159053/byeonguk/20260514203147210_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100159053/byeonguk/20260514203147296_2.PDF"
+      ],
+      "addr": "경상남도 창원시 진해구 안청북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100159053/hakruk/20260320103112513_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100159053/gyungruk/20260514203235800_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158826",
+      "name": "김화영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4825/Hb100158826/gicho/thumbnail.100158826.JPG?ver=2014975",
+      "birth": "19650315",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "경상대학교 생물학과 졸업"
+      ],
+      "career": [
+        "(전)이종욱국회의원보좌관",
+        "(전)창원시마산회원구청장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 3,951만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "9,277만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100158826/byeonguk/20260515175233553_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100158826/byeonguk/20260515175233660_6.PDF"
+      ],
+      "addr": "경상남도 창원시 진해구 제덕로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100158826/hakruk/20260319103244888_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100158826/gyungruk/20260515175234030_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "electionType": "시·도의원",
+  "district": "수성구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160497",
+      "name": "황혜진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100160497/gicho/thumbnail.100160497.JPG?ver=2057106",
+      "birth": "19600810",
+      "gender": "여",
+      "age": 65,
+      "job": "JS소아청소년과의원 부원장",
+      "edu": [
+        "계명대학교 대학원 한국문화학과 졸업(문학석사)"
+      ],
+      "career": [
+        "(현) 수성구의회 의원",
+        "(현) 수성구의회 행정기획위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "24억 4,192만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 2,910만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160497/junkwa/20260325113312958_1.PDF"
+      ],
+      "addr": "대구광역시 수성구 천을로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160497/hakruk/20260516134900151_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160497/gyungruk/20260516094733032_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160497/gyungruk/20260516094733139_2.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160915",
+      "name": "이성오",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100160915/gicho/thumbnail.100160915.JPG?ver=2028588",
+      "birth": "19670410",
+      "gender": "남",
+      "age": 59,
+      "job": "대구광역시의회의원",
+      "edu": [
+        "경북대학교 행정대학원졸업(행정학석사)"
+      ],
+      "career": [
+        "(전) 수성구의회의원",
+        "(현) 대구광역시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 1,144만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,646만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160915/byeonguk/20260515111031984_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160915/byeonguk/20260515111032085_5.PDF"
+      ],
+      "addr": "대구광역시 수성구 달구벌대로641길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160915/hakruk/20260516135851068_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160915/gyungruk/20260515111032393_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100155639",
+      "name": "서운교",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100155639/gicho/thumbnail.100155639.JPG?ver=1996846",
+      "birth": "19921005",
+      "gender": "남",
+      "age": 33,
+      "job": "공인노무사",
+      "edu": [
+        "영남대학교 경영학사"
+      ],
+      "career": [
+        "(현) 더클래스 노무사 대표 노무사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,196만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "168만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155639/byeonguk/20260515111420234_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155639/byeonguk/20260515111420284_4.PDF"
+      ],
+      "addr": "대구광역시 수성구 달구벌대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155639/hakruk/20260516140759336_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155639/gyungruk/20260515111420503_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165420",
+      "name": "김삼조",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100165420/gicho/thumbnail.100165420.JPG?ver=2156915",
+      "birth": "19670708",
+      "gender": "남",
+      "age": 58,
+      "job": "시지동서공인중개사사무소 소장",
+      "edu": [
+        "경북대학교 행정대학원 지방자치전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)수성구의회 6,7대의원",
+        "(현)공인중개사사무소 소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 6,511만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,181만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100165420/junkwa/20260515161930730_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100165420/byeonguk/20260515161930272_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100165420/byeonguk/20260515161930368_5.PDF"
+      ],
+      "addr": "대구광역시 수성구 신매로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100165420/hakruk/20260516140858606_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100165420/gyungruk/20260515161930838_11.PDF"
+      ]
+    }
+  ]
+}

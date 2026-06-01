@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "북구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157372",
+      "name": "조석호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100157372/gicho/thumbnail.100157372.JPG?ver=2006684",
+      "birth": "19601124",
+      "gender": "남",
+      "age": 65,
+      "job": "광주광역시의회의원",
+      "edu": [
+        "광주숭일고등학교 졸업"
+      ],
+      "career": [
+        "(현)광주광역시의회 예산결산특별위원장",
+        "(현)더불어민주당 중앙당 정책위 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 891만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "502만원",
+        "체납": "없음",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157372/junkwa/20260424154942492_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157372/byeonguk/20260515092920961_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157372/byeonguk/20260515092921041_5.PDF"
+      ],
+      "addr": "광주광역시 북구 매곡로69번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157372/hakruk/20260424154942525_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157372/gyungruk/20260515092921121_6.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154791",
+      "name": "소재섭",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100154791/gicho/thumbnail.100154791.JPEG?ver=1991831",
+      "birth": "19731130",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 정책대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)진보당 광주시당 북구을지역위원회 위원장",
+        "(전)광주 북구의회 의원(6,7,8대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 2,772만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "597만원",
+        "체납": "11만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100154791/byeonguk/20260511201526583_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100154791/byeonguk/20260511201526689_6.PDF"
+      ],
+      "addr": "광주광역시 북구 반룡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100154791/hakruk/20260429100140594_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100154791/gyungruk/20260511201527068_10.PDF"
+      ]
+    }
+  ]
+}

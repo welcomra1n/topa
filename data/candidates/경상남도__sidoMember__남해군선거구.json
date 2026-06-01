@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "남해군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162023",
+      "name": "정현옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4816/Hb100162023/gicho/thumbnail.100162023.JPG?ver=2039989",
+      "birth": "19671220",
+      "gender": "남",
+      "age": 58,
+      "job": "남해군의회의원",
+      "edu": [
+        "순천제일대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)남해군의회의원(8대)",
+        "(현)남해군의회의원(9대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 2,397만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,859만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100162023/junkwa/20260408174610245_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100162023/byeonguk/20260514150506338_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100162023/byeonguk/20260514150506408_6.PDF"
+      ],
+      "addr": "경상남도 남해군 고현면 남치로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100162023/hakruk/20260408174610281_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100162023/gyungruk/20260515110301421_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155590",
+      "name": "김창우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4816/Hb100155590/gicho/thumbnail.100155590.JPG?ver=1996675",
+      "birth": "19680811",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "경상국립대학교 행정대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)남해군사회복지협의회 대표",
+        "(전)남해군의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 5,300만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,127만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100155590/junkwa/20260223145251071_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100155590/byeonguk/20260515110715712_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100155590/byeonguk/20260515110715822_5.PDF"
+      ],
+      "addr": "경상남도 남해군 남해읍 선소로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100155590/hakruk/20260223145251528_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4816/Hb100155590/gyungruk/20260515110716202_9.PDF"
+      ]
+    }
+  ]
+}

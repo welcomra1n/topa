@@ -1,0 +1,126 @@
+{
+  "electionType": "시·도의원",
+  "district": "사하구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158651",
+      "name": "전원석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100158651/gicho/thumbnail.100158651.JPG?ver=2014607",
+      "birth": "19691126",
+      "gender": "남",
+      "age": 56,
+      "job": "부산시의회의원",
+      "edu": [
+        "동아대학교 국제전문대학원 국제학과 졸업(국제학 박사)"
+      ],
+      "career": [
+        "(전)최인호국회의원4급보좌관",
+        "(전)사하구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 112만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,354만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100158651/byeonguk/20260515153621882_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100158651/byeonguk/20260515153621979_8.PDF"
+      ],
+      "addr": "부산광역시 사하구 하신번영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100158651/hakruk/20260317175746802_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100158651/gyungruk/20260515153622309_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154667",
+      "name": "최종원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100154667/gicho/thumbnail.100154667.JPG?ver=2122025",
+      "birth": "19940504",
+      "gender": "남",
+      "age": 32,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 금융대학원 파생금융전공 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전)국회 5급 선임비서관",
+        "(전)건국중·고등학교 법인 기획관리실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 5,145만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "651만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100154667/byeonguk/20260515153816640_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100154667/byeonguk/20260515153816710_5.PDF"
+      ],
+      "addr": "부산광역시 사하구 하신중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100154667/hakruk/20260220160342946_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100154667/gyungruk/20260515153817109_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164972",
+      "name": "김장성",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100164972/gicho/thumbnail.100164972.JPG?ver=2122143",
+      "birth": "19570120",
+      "gender": "남",
+      "age": 69,
+      "job": "해외 플랜트기자재제조 공사관리감독자(계약직)",
+      "edu": [
+        "영남대학교 공과대학 박용기계공학과 졸업"
+      ],
+      "career": [
+        "(전)조선기자재제조 (대,중소기업체) 기술 및 생산관리자",
+        "(전)해외 플랜트기자재제조 공사관리감독자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 2,258만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "760만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100164972/junkwa/20260515093800534_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100164972/byeonguk/20260515153915210_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100164972/byeonguk/20260515153915314_4.PDF"
+      ],
+      "addr": "부산광역시 사하구 동매로92번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100164972/hakruk/20260515093800627_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100164972/gyungruk/20260515153915620_7.PDF"
+      ]
+    }
+  ]
+}

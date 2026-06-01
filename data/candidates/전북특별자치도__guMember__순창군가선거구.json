@@ -1,0 +1,199 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "순창군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159873",
+      "name": "이성용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5315/Hb100159873/gicho/thumbnail.100159873.JPG?ver=2019553",
+      "birth": "19720706",
+      "gender": "남",
+      "age": 53,
+      "job": "제9대 순창군의회 후반기 부의장",
+      "edu": [
+        "전남과학대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)순창군 학교운영위원장 협의회장",
+        "(현)제9대 순창군의회 후반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,363만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,032만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159873/byeonguk/20260513143055340_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159873/byeonguk/20260513143055441_7.PDF"
+      ],
+      "addr": "전북특별자치도 순창군 순창읍 교성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159873/hakruk/20260323095104973_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159873/gyungruk/20260513143055862_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160913",
+      "name": "김정숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5315/Hb100160913/gicho/thumbnail.100160913.JPG?ver=2110275",
+      "birth": "19681122",
+      "gender": "여",
+      "age": 57,
+      "job": "제9대 순창군의회 행정복지위원장(후반기)",
+      "edu": [
+        "전주대학교 상담심리대학원 아동·청소년 상담심리학과 졸업(상담심리학석사)"
+      ],
+      "career": [
+        "(현)제9대 순창군의회 행정복지위원장(후반기)",
+        "(전)순창교육지원청 Wee센터 사회복지사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,996만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,507만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 순창군 순창읍 옥천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100160913/hakruk/20260327154318232_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100160913/gyungruk/20260513145243531_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163589",
+      "name": "신정이",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5315/Hb100163589/gicho/thumbnail.100163589.JPG?ver=2117885",
+      "birth": "19670207",
+      "gender": "여",
+      "age": 59,
+      "job": "축산업",
+      "edu": [
+        "전북대학교 행정대학원 행정학석사"
+      ],
+      "career": [
+        "(전)제9대 순창군의회 전반기 의장",
+        "(전)제7대,8대 순창군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,210만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "290만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 순창군 순창읍 곡순로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100163589/hakruk/20260507173425859_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100163589/gyungruk/20260513161034390_3.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100159146",
+      "name": "김문소",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5315/Hb100159146/gicho/thumbnail.100159146.JPG?ver=2016031",
+      "birth": "19590402",
+      "gender": "남",
+      "age": 67,
+      "job": "순창심리상담연구원장",
+      "edu": [
+        "조선대학교 대학원 체육학과 졸업(이학박사)"
+      ],
+      "career": [
+        "(전)전남과학대학교 겸임 교수",
+        "(현)순창인권심리개발원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 6,483만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,538만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159146/junkwa/20260323161056966_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159146/byeonguk/20260513152448162_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159146/byeonguk/20260513152448250_4.PDF"
+      ],
+      "addr": "전북특별자치도 순창군 순창읍 옥천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159146/hakruk/20260323161057007_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159146/gyungruk/20260513152448519_7.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100159161",
+      "name": "임양호",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5315/Hb100159161/gicho/thumbnail.100159161.JPG?ver=2016038",
+      "birth": "19540815",
+      "gender": "남",
+      "age": 71,
+      "job": "농업",
+      "edu": [
+        "순창고등학교 졸업"
+      ],
+      "career": [
+        "(전)열린순창신문 발행ㆍ편집인",
+        "(전)순창민주연대 상임의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 5,226만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "157만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159161/junkwa/20260320171944147_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159161/byeonguk/20260513154535412_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159161/byeonguk/20260513154535522_6.PDF"
+      ],
+      "addr": "전북특별자치도 순창군 순창읍 경천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159161/hakruk/20260320171944261_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5315/Hb100159161/gyungruk/20260513154535889_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "익산시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154153",
+      "name": "김대중",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19731220",
+      "gender": "남",
+      "age": 52,
+      "job": "전북특별자치도의회 의원",
+      "edu": [
+        "전북대학교 행정대학원 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(전)제10대 전라북도의회 의원",
+        "(현)제12대 전북특별자치도의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 선화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154153/hakruk/20260424181940726_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100154153/gyungruk/20260514214103734_8.PDF"
+      ]
+    }
+  ]
+}

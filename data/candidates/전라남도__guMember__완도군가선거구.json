@@ -1,0 +1,329 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "완도군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160253",
+      "name": "최정욱",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100160253/gicho/thumbnail.100160253.JPG?ver=2022604",
+      "birth": "19581026",
+      "gender": "남",
+      "age": 67,
+      "job": "완도군의회의원",
+      "edu": [
+        "광주대학교 경영대학 세무경영학과 졸업"
+      ],
+      "career": [
+        "(전) 완도농협이사",
+        "(현) 완도군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 8,652만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,772만원",
+        "체납": "39만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160253/junkwa/20260324104539634_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160253/byeonguk/20260515094542807_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160253/byeonguk/20260515094542854_2.PDF"
+      ],
+      "addr": "전라남도 완도군 완도읍 군내길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160253/hakruk/20260324104539745_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160253/gyungruk/20260515094646224_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161474",
+      "name": "지민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100161474/gicho/thumbnail.100161474.JPG?ver=2034533",
+      "birth": "19700104",
+      "gender": "여",
+      "age": 56,
+      "job": "완도군의회의원",
+      "edu": [
+        "고구려대학교 항공관광학부(현 나주대학교) 졸업"
+      ],
+      "career": [
+        "(전) 완도소방서 완도읍 여성의용소방대 대장",
+        "(현) 완도군의회 의회운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 130만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "940만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 완도군 완도읍 해변공원로125번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161474/hakruk/20260402160004309_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161474/gyungruk/20260514221638067_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161224",
+      "name": "조원선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100161224/gicho/thumbnail.100161224.JPG?ver=2031300",
+      "birth": "19771201",
+      "gender": "남",
+      "age": 48,
+      "job": "수산업",
+      "edu": [
+        "세계사이버대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(전) 사단법인한국수산업경영인 보길면협의회 회장",
+        "(전) 더불어민주당 해남완도진도지역위원회 보길면협의회 청년회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "501만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161224/byeonguk/20260514222023449_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161224/byeonguk/20260514222023584_2.PDF"
+      ],
+      "addr": "전라남도 완도군 보길면 보길로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161224/hakruk/20260331143619846_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161224/gyungruk/20260514222054709_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159291",
+      "name": "이현희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100159291/gicho/thumbnail.100159291.JPG?ver=2016948",
+      "birth": "19810311",
+      "gender": "남",
+      "age": 45,
+      "job": "수산업",
+      "edu": [
+        "완도고등학교 졸업"
+      ],
+      "career": [
+        "(전) 완도군 청년연합회장",
+        "(현) 더불어민주당 해남완도진도 지역위원회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,527만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "244만원",
+        "체납": "11만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159291/byeonguk/20260514220815421_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159291/byeonguk/20260514220815463_2.PDF"
+      ],
+      "addr": "전라남도 완도군 완도읍 해변공원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159291/hakruk/20260322114443947_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100159291/gyungruk/20260514220855566_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164480",
+      "name": "김재현",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100164480/gicho/thumbnail.100164480.JPG?ver=2124411",
+      "birth": "19560103",
+      "gender": "남",
+      "age": 70,
+      "job": "(주)하나건설대표",
+      "edu": [
+        "조선대학교대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현) 조선대학교대외협력외래교수",
+        "(현) 광주전남 김대중재단완도지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 8,876만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "86만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100164480/junkwa/20260515094756052_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100164480/byeonguk/20260515100100108_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100164480/byeonguk/20260515100100183_2.PDF"
+      ],
+      "addr": "전라남도 완도군 노화읍 북고1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100164480/hakruk/20260515094806513_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100164480/gyungruk/20260515100131681_1.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100160616",
+      "name": "박성규",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100160616/gicho/thumbnail.100160616.JPG?ver=2031304",
+      "birth": "19621215",
+      "gender": "남",
+      "age": 63,
+      "job": "완도군의회의원",
+      "edu": [
+        "성화대학 관광경영계열 복지경영 졸업"
+      ],
+      "career": [
+        "(전) (사)한국수산업경영인 완도군연합회장",
+        "(현) 제9대 후반기 완도군의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 7,903만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "135만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160616/junkwa/20260331150856382_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160616/byeonguk/20260514141033868_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160616/byeonguk/20260514141033969_5.PDF"
+      ],
+      "addr": "전라남도 완도군 노화읍 이포등산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160616/hakruk/20260331150856494_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160616/gyungruk/20260514141034321_9.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100161683",
+      "name": "조영식",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100161683/gicho/thumbnail.100161683.JPG?ver=2036132",
+      "birth": "19650803",
+      "gender": "남",
+      "age": 60,
+      "job": "KT 완도대리점 대표",
+      "edu": [
+        "동의대학교 상경대학 회계학과 졸업(상학사)"
+      ],
+      "career": [
+        "(전) (사)한국청년회의소 완도JC회장",
+        "(현) 완도군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "10억 5,546만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "361만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161683/junkwa/20260403181412515_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161683/byeonguk/20260515101219185_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161683/byeonguk/20260515101219270_2.PDF"
+      ],
+      "addr": "전라남도 완도군 완도읍 청해진서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161683/hakruk/20260403181412621_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100161683/gyungruk/20260515101254101_1.PDF"
+      ]
+    },
+    {
+      "num": 8,
+      "cnddtId": "100160384",
+      "name": "유전종",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4617/Hb100160384/gicho/thumbnail.100160384.JPG?ver=2025370",
+      "birth": "19541230",
+      "gender": "남",
+      "age": 71,
+      "job": "무직",
+      "edu": [
+        "광주농업고등학교(현 광주자연과학고등학교) 졸업"
+      ],
+      "career": [
+        "(전) 완도군청 근무",
+        "(전) 하이엔드푸드 전무이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,377만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160384/junkwa/20260325130536151_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160384/byeonguk/20260515100813546_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160384/byeonguk/20260515100813656_2.PDF"
+      ],
+      "addr": "전라남도 완도군 완도읍 청해진동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160384/hakruk/20260325130536253_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4617/Hb100160384/gyungruk/20260515100849793_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "음성군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158865",
+      "name": "오영훈",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19850131",
+      "gender": "남",
+      "age": 41,
+      "job": "농업",
+      "edu": [
+        "충북대학교 대학원 경영학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)국회의원 김종대의원실 비서관(5급상당)",
+        "(전)음성군청 신활력플러스사업 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 음성군 삼성면 덕정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100158865/hakruk/20260322094842308_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100158865/gyungruk/20260511174555041_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159743",
+      "name": "허재영",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19601217",
+      "gender": "남",
+      "age": 65,
+      "job": "농업인",
+      "edu": [
+        "한국방송통신대학교 경영학과 졸업(경영학사)"
+      ],
+      "career": [
+        "(전)사단법인 한국쌀전업농 충청북도연합회장",
+        "(현)더불어민주당 전국농어민위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 음성군 대소읍 대금로511번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100159743/hakruk/20260322150526181_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100159743/gyungruk/20260511174747312_14.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159441",
+      "name": "서대석",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19650211",
+      "gender": "남",
+      "age": 61,
+      "job": "농업인",
+      "edu": [
+        "연암축산원예전문대학 (현 연암대학교) 원예과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 충북도당 환경대책 특별위원장",
+        "(현)음성군 배구협회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 음성군 삼성면 삼문길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100159441/hakruk/20260322092533168_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100159441/gyungruk/20260511174930052_10.PDF"
+      ]
+    }
+  ]
+}

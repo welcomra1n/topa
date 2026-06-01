@@ -1,0 +1,199 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김해시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158277",
+      "name": "이혜영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100158277/gicho/thumbnail.100158277.JPG?ver=2012140",
+      "birth": "19730403",
+      "gender": "여",
+      "age": 53,
+      "job": "김해시의회의원",
+      "edu": [
+        "동래여자전문대학 전자계산과 졸업"
+      ],
+      "career": [
+        "(현)김해시의회 의원",
+        "(전)김해시의회 예산결산특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 6,529만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,158만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 김해시 율하2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158277/hakruk/20260313182002163_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100158277/gyungruk/20260516110758986_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156031",
+      "name": "정혜정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100156031/gicho/thumbnail.100156031.JPG?ver=1999038",
+      "birth": "19741002",
+      "gender": "여",
+      "age": 51,
+      "job": "김해시테니스스포츠클럽 사무국장",
+      "edu": [
+        "국립창원대학교 대학원 경영학과 박사과정 재학중"
+      ],
+      "career": [
+        "(현)대통령직속 자문기구 민주평통 자문위원",
+        "(전)더불어 민주당 경남도당 상무위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,359만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "350만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 김해시 율하2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100156031/hakruk/20260224164712902_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100156031/gyungruk/20260516110846649_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160342",
+      "name": "김진일",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100160342/gicho/thumbnail.100160342.JPG?ver=2022885",
+      "birth": "19831218",
+      "gender": "남",
+      "age": 42,
+      "job": "김해시의원",
+      "edu": [
+        "인제대학교 경영학부 졸업(경영학사)"
+      ],
+      "career": [
+        "(현)김해시의회 의원",
+        "(현)김해시의회 윤리특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 8,031만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,870만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100160342/junkwa/20260324145431291_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100160342/byeonguk/20260515152431168_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100160342/byeonguk/20260515152431278_6.PDF"
+      ],
+      "addr": "경상남도 김해시 율하3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100160342/hakruk/20260324145431361_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100160342/gyungruk/20260516111031603_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160525",
+      "name": "강민수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100160525/gicho/thumbnail.100160525.JPG?ver=2025362",
+      "birth": "19770116",
+      "gender": "남",
+      "age": 49,
+      "job": "직장인",
+      "edu": [
+        "인제대학교 첨단산업기술대학원 산업경영과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)경남 좋은 교육감 후보추대 시민회의 공동대표",
+        "(전)코센 노동조합 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,275만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "744만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100160525/byeonguk/20260515151725177_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100160525/byeonguk/20260515151725292_7.PDF"
+      ],
+      "addr": "경상남도 김해시 계동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100160525/hakruk/20260325132332195_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100160525/gyungruk/20260516110927158_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154957",
+      "name": "김태복",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4808/Hb100154957/gicho/thumbnail.100154957.JPG?ver=1992300",
+      "birth": "19850610",
+      "gender": "남",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "가야대학교 초등특수교육과 졸업"
+      ],
+      "career": [
+        "(현)율하주민공간 복이랑 대표",
+        "(현)김해주민대회 조직위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 9,010만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "14만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154957/junkwa/20260220152207298_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154957/byeonguk/20260515145728120_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154957/byeonguk/20260515145728175_4.PDF"
+      ],
+      "addr": "경상남도 김해시 율하3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154957/hakruk/20260220152207630_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4808/Hb100154957/gyungruk/20260516111106218_1.PDF"
+      ]
+    }
+  ]
+}

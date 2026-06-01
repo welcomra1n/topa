@@ -1,0 +1,63 @@
+{
+  "electionType": "시·도의원",
+  "district": "청주시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156905",
+      "name": "최충진",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19590515",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "청주대학교 대학원 경영학과 졸업(경영학 박사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 충북도당 부위원장",
+        "(전) 제2대 통합청주시의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 상당구 월평로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100156905/hakruk/20260303171546593_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100156905/gyungruk/20260514193315194_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100156905/gyungruk/20260514193315289_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154518",
+      "name": "이성용",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19660415",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "청주대학교 교육대학원 교육학과 졸업 (교육학석사)"
+      ],
+      "career": [
+        "(전)서원대학교 총무처장",
+        "(현)국민의힘 충북도당 대외협력위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 상당구 단재로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100154518/hakruk/20260220113731192_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4301/Hb100154518/gyungruk/20260514193429755_11.PDF"
+      ]
+    }
+  ]
+}

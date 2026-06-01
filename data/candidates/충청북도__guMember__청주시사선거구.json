@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "청주시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154497",
+      "name": "김은교",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630123",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "충북대학교 중어중문학과 졸업"
+      ],
+      "career": [
+        "(현)충북대학교 총동문회 부회장",
+        "(전)충청북도 장애인체육회 부장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 오송읍 오송생명1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100154497/hakruk/20260220143905174_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100154497/gyungruk/20260514115720049_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155413",
+      "name": "김병년",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19740208",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "충청대학 건설환경시스템과 졸업"
+      ],
+      "career": [
+        "(전)청주시 공무원",
+        "(현)흥덕구 지역위원회 소상공인부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 오송읍 쌍청길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100155413/hakruk/20260223155806024_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100155413/gyungruk/20260514170829751_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156576",
+      "name": "최동식",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19750303",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "중국 동북사범대학 교육경제관리학 박사 졸업(2007.9-2012.12)"
+      ],
+      "career": [
+        "(전)중국 장춘공업대학 인문정보학원 교수",
+        "(전)통합 제2대 청주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 오송읍 오송생명7로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100156576/hakruk/20260227141423678_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100156576/gyungruk/20260513220723933_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162910",
+      "name": "김종식",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19910923",
+      "gender": "남",
+      "age": 34,
+      "job": "정당인",
+      "edu": [
+        "오하이오대학교 문리대학 문학사 졸업(2012.09.~2016.08.)"
+      ],
+      "career": [
+        "(현)국민의힘 청주시 흥덕구 당원협의회 사무국장",
+        "(현)국민의힘 충청북도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 천석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100162910/hakruk/20260427152128741_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100162910/gyungruk/20260514123132872_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162699",
+      "name": "박노학",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19680509",
+      "gender": "남",
+      "age": 58,
+      "job": "청주시의회의원",
+      "edu": [
+        "충북대학교 농생물학과 졸업"
+      ],
+      "career": [
+        "(현)청주시의회의원(농업정책위원회 위원장)",
+        "(현)국민의힘 충청북도당 수석대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 오송읍 오송생명3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100162699/hakruk/20260421162733945_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100162699/gyungruk/20260513220938580_12.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "춘천시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164044",
+      "name": "박인옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100164044/gicho/thumbnail.100164044.JPG?ver=2110769",
+      "birth": "19860928",
+      "gender": "여",
+      "age": 39,
+      "job": "협동조합퍼니타운대표",
+      "edu": [
+        "한림대학교 사회과학대학 방송통신(문학사) 졸업"
+      ],
+      "career": [
+        "(현)사단법인오늘이사장",
+        "(전)더불어민주당 춘천철원화천양구갑지역위원회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,275만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "984만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 스포츠타운길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100164044/hakruk/20260513174016441_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100164044/gyungruk/20260513174016623_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164051",
+      "name": "변용대",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100164051/gicho/thumbnail.100164051.JPG?ver=2110772",
+      "birth": "19990827",
+      "gender": "남",
+      "age": 26,
+      "job": "해솔직업사관학교강사",
+      "edu": [
+        "인천대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 강원특별자치도당 청년대변인",
+        "(전)더불어민주당 춘천철원화천양구(갑) 대학생위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,269만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "21만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 후석로326번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100164051/hakruk/20260513175157922_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100164051/gyungruk/20260513175158067_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164023",
+      "name": "신선미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100164023/gicho/thumbnail.100164023.JPG?ver=2110773",
+      "birth": "19670716",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 건축공학과 졸업"
+      ],
+      "career": [
+        "(전)한국공인중개사협회 강원특별자치도회 회장",
+        "(현)국민의힘 강원특별자치도당 여성위원회 춘천시을 지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 191만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,698만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 신북읍 맥국2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100164023/hakruk/20260513191739890_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100164023/gyungruk/20260513173238937_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164026",
+      "name": "최은지",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100164026/gicho/thumbnail.100164026.JPG?ver=2110774",
+      "birth": "19880805",
+      "gender": "여",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "백제예술대학 방송연예과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 춘천철원화천양구(갑) 차세대여성위원회 지회장",
+        "(현)후평초등학교 학부모회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,875만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "798만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 후석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100164026/hakruk/20260513173508489_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100164026/gyungruk/20260513173508678_12.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "속초시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165024",
+      "name": "지수아",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100165024/gicho/thumbnail.100165024.JPG?ver=2119580",
+      "birth": "19781003",
+      "gender": "여",
+      "age": 47,
+      "job": "학원장",
+      "edu": [
+        "연세대학교 정경·창업대학원 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 강원특별자치도당 여성위원회 부위원장",
+        "(전) 속초시학원연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 3,776만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,805만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 만천4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100165024/hakruk/20260514190002106_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100165024/gyungruk/20260514190002176_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164925",
+      "name": "황양미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100164925/gicho/thumbnail.100164925.JPG?ver=2119627",
+      "birth": "19620123",
+      "gender": "여",
+      "age": 64,
+      "job": "심리상담사",
+      "edu": [
+        "관동대학교(현, 가톨릭관동대학교) 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전) 중등교사",
+        "(현) 한국상담심리지원센타 상담사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 2,784만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 2,511만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 조양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100164925/hakruk/20260514190450557_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100164925/gyungruk/20260514190450642_9.PDF"
+      ]
+    }
+  ]
+}

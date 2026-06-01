@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "당진시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163256",
+      "name": "홍기후",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4416/Hb100163256/gicho/thumbnail.100163256.JPG?ver=2099023",
+      "birth": "19740224",
+      "gender": "남",
+      "age": 52,
+      "job": "충청남도의회의원",
+      "edu": [
+        "연세대학교 공학대학원 공학경영전공(공학석사)"
+      ],
+      "career": [
+        "(전)제11대 충청남도의회의원(운영위원장)",
+        "(현)제12대 충청남도의회의원(건설소방위원회 부위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 7,282만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,561만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100163256/byeonguk/20260514215534178_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100163256/byeonguk/20260514215534290_6.PDF"
+      ],
+      "addr": "충청남도 당진시 밤절로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100163256/hakruk/20260430155507022_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100163256/gyungruk/20260514215534691_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163083",
+      "name": "고아라",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4416/Hb100163083/gicho/thumbnail.100163083.JPG?ver=2095690",
+      "birth": "19870325",
+      "gender": "여",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 행정대학원 안보.북한학과 석사과정 1학기 재학"
+      ],
+      "career": [
+        "(현)충청남도 정책특별보좌관",
+        "(전)국민의힘 중앙위원회 청년분과 수석부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,053만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "281만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 고대면 해창길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100163083/hakruk/20260428130328182_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100163083/gyungruk/20260514215957870_7.PDF"
+      ]
+    }
+  ]
+}

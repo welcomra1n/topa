@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "아산시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162114",
+      "name": "이지윤",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4404/Hb100162114/gicho/thumbnail.100162114.JPG?ver=2043337",
+      "birth": "19890310",
+      "gender": "여",
+      "age": 37,
+      "job": "충청남도의회의원",
+      "edu": [
+        "성신여자대학교 졸업"
+      ],
+      "career": [
+        "(현)충청남도의회 의원",
+        "(현)더불어민주당 충남도당 수석대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,591만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,005만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 배방읍 모산로126번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162114/hakruk/20260410111424708_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162114/gyungruk/20260514183321717_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155538",
+      "name": "김기창",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4404/Hb100155538/gicho/thumbnail.100155538.JPG?ver=2065948",
+      "birth": "19740313",
+      "gender": "남",
+      "age": 52,
+      "job": "김기창복지컨설팅센터 센터장",
+      "edu": [
+        "단국대학교 대학원 졸업(보건복지학박사)"
+      ],
+      "career": [
+        "(전)아산시자원봉사센터장",
+        "(현)김기창복지컨설팅센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,663만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "704만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100155538/byeonguk/20260514170033372_2.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100155538/byeonguk/20260514170033426_3.PDF"
+      ],
+      "addr": "충청남도 아산시 배방읍 배방로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100155538/hakruk/20260223134346892_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100155538/gyungruk/20260514170746191_1.PDF"
+      ]
+    }
+  ]
+}

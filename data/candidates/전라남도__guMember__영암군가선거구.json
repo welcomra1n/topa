@@ -1,0 +1,239 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영암군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164278",
+      "name": "정운갑",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4620/Hb100164278/gicho/thumbnail.100164278.JPG?ver=2115375",
+      "birth": "19640801",
+      "gender": "남",
+      "age": 61,
+      "job": "영암군의회 의원",
+      "edu": [
+        "광주 사레지오 고등학교 졸업 (현 살레시오 고등학교)"
+      ],
+      "career": [
+        "(현) 영암군의회 부의장 ",
+        "(전) 영암군농민회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,946만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "28만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100164278/byeonguk/20260514145319079_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100164278/byeonguk/20260514145319162_4.PDF"
+      ],
+      "addr": "전라남도 영암군 시종면 고분로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100164278/hakruk/20260513192727213_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100164278/gyungruk/20260514145319386_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159513",
+      "name": "이봉영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4620/Hb100159513/gicho/thumbnail.100159513.JPG?ver=2017002",
+      "birth": "19601109",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "세한대학교 휴먼서비스학과 졸업"
+      ],
+      "career": [
+        "(전)광주매일신문 지역특집부 국장",
+        "(전)민선 영암군체육회장(1,2기)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,284만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "827만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100159513/byeonguk/20260514164356874_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100159513/byeonguk/20260514164356961_5.PDF"
+      ],
+      "addr": "전라남도 영암군 영암읍 남문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100159513/hakruk/20260322114342094_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100159513/gyungruk/20260514164357294_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159802",
+      "name": "정선희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4620/Hb100159802/gicho/thumbnail.100159802.JPG?ver=2038304",
+      "birth": "19570209",
+      "gender": "여",
+      "age": 69,
+      "job": "영암군의회의원",
+      "edu": [
+        "영암종합고등학교졸업(현 영암고등학교)"
+      ],
+      "career": [
+        "(현)영암군의회의원",
+        "(전)더불어민주당 전남도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 207만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,317만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 영암군 영암읍 백년동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100159802/hakruk/20260322162425971_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100159802/gyungruk/20260513204508993_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160211",
+      "name": "최흥섭",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4620/Hb100160211/gicho/thumbnail.100160211.JPG?ver=2021363",
+      "birth": "19660919",
+      "gender": "남",
+      "age": 59,
+      "job": "무직",
+      "edu": [
+        "전남대학교 일반대학원 토목공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)영암군청 농업경제건설국장",
+        "(전)영암군 신북면장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 1,218만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,797만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100160211/byeonguk/20260518170350360_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100160211/byeonguk/20260518170350399_6.PDF"
+      ],
+      "addr": "전라남도 영암군 신북면 박망동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100160211/hakruk/20260420123053297_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100160211/gyungruk/20260514112131931_10.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163543",
+      "name": "신영국",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4620/Hb100163543/gicho/thumbnail.100163543.JPG?ver=2102476",
+      "birth": "19541005",
+      "gender": "남",
+      "age": 71,
+      "job": "자동차 검사소 소장",
+      "edu": [
+        "조선대학교 공과대학 기계공학과 졸업"
+      ],
+      "career": [
+        "(현)덕진자동차 공업사 검사소장",
+        "(전)교통안전공단 성능연구소 연구원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "9건",
+        "재산": "8억 5,093만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,122만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100163543/junkwa/20260506171542404_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100163543/byeonguk/20260515134709712_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100163543/byeonguk/20260515134709819_6.PDF"
+      ],
+      "addr": "전라남도 영암군 덕진면 예향로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100163543/hakruk/20260506171542505_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100163543/gyungruk/20260515134710210_10.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100160380",
+      "name": "박영배",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4620/Hb100160380/gicho/thumbnail.100160380.JPG?ver=2023175",
+      "birth": "19481215",
+      "gender": "남",
+      "age": 77,
+      "job": "정치인",
+      "edu": [
+        "영암중학교 2학년 제적(1961.4.6~1962.9.3)"
+      ],
+      "career": [
+        "(전)전기공사업",
+        "(현)영암군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 1,935만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "821만원",
+        "체납": "없음",
+        "입후보": "8회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100160380/byeonguk/20260513211128309_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100160380/byeonguk/20260513211128388_7.PDF"
+      ],
+      "addr": "전라남도 영암군 영암읍 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100160380/hakruk/20260324154911086_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4620/Hb100160380/gyungruk/20260513211128790_11.PDF"
+      ]
+    }
+  ]
+}

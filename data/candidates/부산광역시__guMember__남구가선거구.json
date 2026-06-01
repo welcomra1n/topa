@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160052",
+      "name": "박강민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2607/Hb100160052/gicho/thumbnail.100160052.JPG?ver=2020663",
+      "birth": "19990117",
+      "gender": "남",
+      "age": 27,
+      "job": "정당인",
+      "edu": [
+        "동아대학교 정치·사회학부 휴학"
+      ],
+      "career": [
+        "(현)더불어민주당 부산 남구 대학생위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100160052/byeonguk/20260513135223215_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100160052/byeonguk/20260513135223313_4.PDF"
+      ],
+      "addr": "부산광역시 남구 못골번영로71번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100160052/hakruk/20260323154408054_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100160052/gyungruk/20260513135223625_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155567",
+      "name": "이준희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2607/Hb100155567/gicho/thumbnail.100155567.JPG?ver=1996509",
+      "birth": "19910814",
+      "gender": "남",
+      "age": 34,
+      "job": "국민의힘 부산시당 부대변인",
+      "edu": [
+        "미국 University of California, Berkeley 정치학 학사(2016.08~2018.05)"
+      ],
+      "career": [
+        "(전) 박수영 국회의원 선임비서관",
+        "(전) 박진 국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,970만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "117만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100155567/byeonguk/20260513094808782_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100155567/byeonguk/20260513094808879_5.PDF"
+      ],
+      "addr": "부산광역시 남구 유엔로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100155567/hakruk/20260223142104068_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100155567/gyungruk/20260513094809140_8.PDF"
+      ]
+    }
+  ]
+}

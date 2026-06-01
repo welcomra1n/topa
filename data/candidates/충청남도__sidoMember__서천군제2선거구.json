@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "서천군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157562",
+      "name": "조동준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4412/Hb100157562/gicho/thumbnail.100157562.JPG?ver=2007891",
+      "birth": "19740428",
+      "gender": "남",
+      "age": 52,
+      "job": "정치인",
+      "edu": [
+        "공주대학교 경영행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 부대변인",
+        "(전)서천군의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,402만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,147만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100157562/byeonguk/20260515173020017_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100157562/byeonguk/20260515173020096_5.PDF"
+      ],
+      "addr": "충청남도 서천군 서천읍 사곡로75번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100157562/hakruk/20260309170404532_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100157562/gyungruk/20260515173020247_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158217",
+      "name": "나주하",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4412/Hb100158217/gicho/thumbnail.100158217.JPG?ver=2022080",
+      "birth": "19641125",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "군산대학 화학과 졸업(현 국립군산대학교)"
+      ],
+      "career": [
+        "(전)서천군 장항읍장",
+        "(전)서천군청 교육체육과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 3,003만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,273만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100158217/junkwa/20260516105421319_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100158217/byeonguk/20260515174216936_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100158217/byeonguk/20260515174217056_6.PDF"
+      ],
+      "addr": "충청남도 서천군 서천읍 화금동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100158217/hakruk/20260313180249511_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4412/Hb100158217/gyungruk/20260515174217455_10.PDF"
+      ]
+    }
+  ]
+}

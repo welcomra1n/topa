@@ -1,0 +1,200 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "연제구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156699",
+      "name": "변준호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100156699/gicho/thumbnail.100156699.JPG?ver=2002807",
+      "birth": "19790620",
+      "gender": "남",
+      "age": 46,
+      "job": "연제구의회 의원",
+      "edu": [
+        "영산대학교 법경대학 졸업 (유통물류전공)"
+      ],
+      "career": [
+        "(현) 연제구의회 의원",
+        "(전) 바르게살기운동 연제구협의회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 3,142만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "540만원",
+        "체납": "26만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100156699/byeonguk/20260512201510428_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100156699/byeonguk/20260512201510526_5.PDF"
+      ],
+      "addr": "부산광역시 연제구 고분로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100156699/hakruk/20260331171158417_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100156699/gyungruk/20260512201510804_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160923",
+      "name": "이미소",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100160923/gicho/thumbnail.100160923.JPG?ver=2028621",
+      "birth": "19881226",
+      "gender": "여",
+      "age": 37,
+      "job": "미소아동발달센터 대표",
+      "edu": [
+        "대구대학교 대학원 재활과학과 졸업 (이학 박사)"
+      ],
+      "career": [
+        "(현) 국민의힘 연제구 당원협의회 미래비전특별위원회 위원장",
+        "(현) 국민의힘 맘(mom)편한특별위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,333만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,881만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 연제구 과정로343번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100160923/hakruk/20260327155351525_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100160923/gyungruk/20260515173923759_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163247",
+      "name": "권종헌",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100163247/gicho/thumbnail.100163247.JPG?ver=2098879",
+      "birth": "19620304",
+      "gender": "남",
+      "age": 64,
+      "job": "연제구의회의원",
+      "edu": [
+        "부산대학교 산업대학원 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)제9대 연제구의회의원(후반기의장)",
+        "(전)제8대 연제구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "3억 4,682만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,072만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100163247/junkwa/20260430151133057_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100163247/byeonguk/20260513220217865_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100163247/byeonguk/20260513220217945_6.PDF"
+      ],
+      "addr": "부산광역시 연제구 과정로344번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100163247/hakruk/20260430151133165_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100163247/gyungruk/20260513220218332_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154685",
+      "name": "김문노",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100154685/gicho/thumbnail.100154685.JPG?ver=1991526",
+      "birth": "19910625",
+      "gender": "남",
+      "age": 34,
+      "job": "정당인",
+      "edu": [
+        "부산교육대학교 졸업 (초등교육전공)"
+      ],
+      "career": [
+        "(전) 제22대 총선 노정현 후보 민생팀장",
+        "(현) 진보당 연제구위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,407만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100154685/byeonguk/20260515173903807_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100154685/byeonguk/20260515173903916_4.PDF"
+      ],
+      "addr": "부산광역시 연제구 거제대로214번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100154685/hakruk/20260220132847541_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100154685/gyungruk/20260515173904172_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100162403",
+      "name": "박성우",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2614/Hb100162403/gicho/thumbnail.100162403.JPG?ver=2051963",
+      "birth": "19720506",
+      "gender": "남",
+      "age": 54,
+      "job": "자동차 영업인",
+      "edu": [
+        "영산대학교 호텔관광 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전) 현대자동차 전국판매왕 1위",
+        "(전) 무소속 구의원 5회 출마, 여섯번째 도전, ( 31세 부터 54세 까지 )"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 679만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "291만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100162403/byeonguk/20260514210020525_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100162403/byeonguk/20260514210020560_5.PDF"
+      ],
+      "addr": "부산광역시 연제구 과정로343번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100162403/hakruk/20260415141156125_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2614/Hb100162403/gyungruk/20260514210020864_8.PDF"
+      ]
+    }
+  ]
+}

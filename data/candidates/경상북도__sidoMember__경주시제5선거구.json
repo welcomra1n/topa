@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "경주시제5선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100158823",
+      "name": "박승직",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100158823/gicho/thumbnail.100158823.JPG?ver=2014948",
+      "birth": "19570515",
+      "gender": "남",
+      "age": 69,
+      "job": "경상북도의회의원",
+      "edu": [
+        "동국대학교 관광경영학(관광경영학사) 졸업"
+      ],
+      "career": [
+        "(전)제5,6,7대 경주시의회의원 및 제7대 경주시의회 후반기 의장",
+        "(현)제12대 경상북도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 5,697만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,749만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158823/junkwa/20260427181202113_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158823/byeonguk/20260514203910380_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158823/byeonguk/20260514203910490_4.PDF"
+      ],
+      "addr": "경상북도 경주시 충효1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158823/hakruk/20260427181202193_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100158823/gyungruk/20260514203910848_8.PDF"
+      ]
+    }
+  ]
+}

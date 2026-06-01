@@ -1,0 +1,79 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "북구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164734",
+      "name": "안현진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100164734/gicho/thumbnail.100164734.JPG?ver=2114185",
+      "birth": "19770302",
+      "gender": "여",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "원광대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(현) 울산시당 북구 지역위원회 도시특별위원회 위원장",
+        "(현) 울산시당 소상공인 위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,554만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "92만원",
+        "체납": "17만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 북구 매산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100164734/hakruk/20260514162436599_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100164734/gyungruk/20260514162436687_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164747",
+      "name": "김여진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3104/Hb100164747/gicho/thumbnail.100164747.JPG?ver=2114209",
+      "birth": "19810717",
+      "gender": "여",
+      "age": 44,
+      "job": "자영업자",
+      "edu": [
+        "울산대학교 수송시스템공학부 졸업(공학사)[조선공학]"
+      ],
+      "career": [
+        "(현)국민의힘 울산북구당원협의회 차세대위원장",
+        "(전)농서초등학교 학부모 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 4,114만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "612만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100164747/junkwa/20260514162832867_9.PDF"
+      ],
+      "addr": "울산광역시 북구 달천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100164747/hakruk/20260514162832974_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3104/Hb100164747/gyungruk/20260514162833087_11.PDF"
+      ]
+    }
+  ]
+}

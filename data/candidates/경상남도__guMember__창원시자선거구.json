@@ -1,0 +1,238 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "창원시자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160666",
+      "name": "이원주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100160666/gicho/thumbnail.100160666.JPG?ver=2026315",
+      "birth": "19880114",
+      "gender": "여",
+      "age": 38,
+      "job": "창원시의회의원",
+      "edu": [
+        "경남대학교 대학원 사회기반시스템공학과 박사과정 수료(환경공학전공)"
+      ],
+      "career": [
+        "(현)창원시의회의원",
+        "(현)더불어민주당 중앙당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 220만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,740만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 마산합포구 제2부두로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100160666/hakruk/20260325175439904_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100160666/gyungruk/20260514202619762_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161524",
+      "name": "박종서",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100161524/gicho/thumbnail.100161524.JPG?ver=2035918",
+      "birth": "19870811",
+      "gender": "남",
+      "age": 38,
+      "job": "회사원",
+      "edu": [
+        "경상대학교 (현: 경상국립대학교) 법학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 창원시 마산합포구 청년위원장",
+        "(현)대통령 직속 민주평화통일자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,173만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "65만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100161524/byeonguk/20260515165324015_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100161524/byeonguk/20260515165324115_4.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 창동거리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100161524/hakruk/20260515165324432_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100161524/gyungruk/20260515165324510_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156523",
+      "name": "차중현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100156523/gicho/thumbnail.100156523.JPG?ver=2001939",
+      "birth": "19610816",
+      "gender": "남",
+      "age": 64,
+      "job": "자영업",
+      "edu": [
+        "창원대학교 경영대학원 금융정보학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)창원시 주민자치협의회 회장",
+        "(현)국민의힘 마산합포구당협 상권활성화위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 977만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "369만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156523/byeonguk/20260514203725388_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156523/byeonguk/20260514203725498_2.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 동서동3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156523/hakruk/20260227105222540_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156523/gyungruk/20260514203703015_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162686",
+      "name": "홍용채",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100162686/gicho/thumbnail.100162686.JPG?ver=2066427",
+      "birth": "19660510",
+      "gender": "남",
+      "age": 60,
+      "job": "창원시의회시의원",
+      "edu": [
+        "경남대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)창원시의회의원",
+        "(현)마산중학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 4,209만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,046만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162686/junkwa/20260421165547187_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162686/byeonguk/20260514202814989_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162686/byeonguk/20260514202815093_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 산호남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162686/hakruk/20260421165547301_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162686/gyungruk/20260514202815498_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157311",
+      "name": "전병호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100157311/gicho/thumbnail.100157311.JPG?ver=2006483",
+      "birth": "19741114",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "경남대학교 행정대학원 졸업(경찰학석사)"
+      ],
+      "career": [
+        "(전) 창원시의회 의원 / 부의장 역임",
+        "(전) 마산합포구 오동동 통합 초대 통장협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 4,331만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "749만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157311/junkwa/20260306164046938_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157311/byeonguk/20260515151518662_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157311/byeonguk/20260515151518742_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 동서동4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157311/hakruk/20260306164047218_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157311/gyungruk/20260515151519050_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157014",
+      "name": "이영희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100157014/gicho/thumbnail.100157014.JPG?ver=2004436",
+      "birth": "19690326",
+      "gender": "여",
+      "age": 57,
+      "job": "사회복지사",
+      "edu": [
+        "한국방송통신대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)진보당 마산위원회 위원장",
+        "(현)우리사회적협동조합 행복한지역아동센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,722만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "347만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 마산합포구 완월남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157014/hakruk/20260304120047379_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157014/gyungruk/20260514203540854_9.PDF"
+      ]
+    }
+  ]
+}

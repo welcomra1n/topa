@@ -1,0 +1,77 @@
+{
+  "electionType": "시·도의원",
+  "district": "중구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157543",
+      "name": "손명희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100157543/gicho/thumbnail.100157543.JPG?ver=2007776",
+      "birth": "19670325",
+      "gender": "여",
+      "age": 59,
+      "job": "울산광역시의원",
+      "edu": [
+        "부산가톨릭대학교 일반대학원 간호학과 박사수료"
+      ],
+      "career": [
+        "(현)울산광역시의회 광역의원",
+        "(전)경주동국대학교 간호학과 초빙교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,051만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "537만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 번영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100157543/hakruk/20260309143318091_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100157543/gyungruk/20260511134829531_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100157543/gyungruk/20260511134829631_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160124",
+      "name": "강혜순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100160124/gicho/thumbnail.100160124.JPG?ver=2149951",
+      "birth": "19600405",
+      "gender": "여",
+      "age": 66,
+      "job": "울산광역시 중구의회 의원",
+      "edu": [
+        "계명대학교 대학원 박사과정 음악학 수료"
+      ],
+      "career": [
+        "(전) 울산광역시의회의원",
+        "(전) 울산광역시 중구의회 전반기의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1,726만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5억 7만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 중구 약사로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100160124/hakruk/20260323161203215_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100160124/gyungruk/20260513115923332_9.PDF"
+      ]
+    }
+  ]
+}

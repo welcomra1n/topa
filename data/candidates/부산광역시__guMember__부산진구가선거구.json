@@ -1,0 +1,199 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부산진구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159259",
+      "name": "손재호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100159259/gicho/thumbnail.100159259.JPG?ver=2103920",
+      "birth": "19660313",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "동아대학교 경영대학원 경영학과(마케팅) 졸업"
+      ],
+      "career": [
+        "(현)부산진구의회 행정문화위원장",
+        "(전)더불어민주당 부산시당 사무국장단 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,540만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,981만원",
+        "체납": "459만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100159259/byeonguk/20260515114055286_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100159259/byeonguk/20260515114055385_6.PDF"
+      ],
+      "addr": "부산광역시 부산진구 성지로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100159259/hakruk/20260320160759002_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100159259/gyungruk/20260515114055766_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163439",
+      "name": "이민규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100163439/gicho/thumbnail.100163439.JPEG?ver=2100966",
+      "birth": "19820301",
+      "gender": "남",
+      "age": 44,
+      "job": "자영업",
+      "edu": [
+        "동의대학교 영화영상 · 멀티미디어공학부 4학년 제적 (2002.3.4.~2010.3.31.)"
+      ],
+      "career": [
+        "(전)피크원 휘트니스 대표",
+        "(현)래미안 어반파크 입주자 대표회의 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "343만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163439/byeonguk/20260515145117846_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163439/byeonguk/20260515145117948_4.PDF"
+      ],
+      "addr": "부산광역시 부산진구 성지로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163439/hakruk/20260504175551365_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163439/gyungruk/20260515145118275_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163220",
+      "name": "이도경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100163220/gicho/thumbnail.100163220.JPG?ver=2098606",
+      "birth": "19800830",
+      "gender": "남",
+      "age": 45,
+      "job": "대월기획대표",
+      "edu": [
+        "동서대학교 미래커리어대학 사회복지상담학과 재학"
+      ],
+      "career": [
+        "(현)부산진구청년새마을연대회원",
+        "(전)국회의원정성국청년부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,874만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "518만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163220/byeonguk/20260514115751059_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163220/byeonguk/20260514115751158_4.PDF"
+      ],
+      "addr": "부산광역시 부산진구 성지로62번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163220/hakruk/20260430114446712_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163220/gyungruk/20260514115751419_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163480",
+      "name": "오우택",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100163480/gicho/thumbnail.100163480.JPG?ver=2102456",
+      "birth": "19680420",
+      "gender": "남",
+      "age": 58,
+      "job": "부산진구의회의원",
+      "edu": [
+        "동의대학교 경영대학원 경영·회계학전공 석사졸업"
+      ],
+      "career": [
+        "(현)부산진구의회 안전복지 위원장",
+        "(현)초록 봉사단 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 3,309만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,954만원",
+        "체납": "429만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163480/junkwa/20260506170120998_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163480/byeonguk/20260515114849616_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163480/byeonguk/20260515114849696_6.PDF"
+      ],
+      "addr": "부산광역시 부산진구 새싹로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163480/hakruk/20260506170121100_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163480/gyungruk/20260515114849907_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163971",
+      "name": "신유림",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100163971/gicho/thumbnail.100163971.JPEG?ver=2108765",
+      "birth": "20010719",
+      "gender": "여",
+      "age": 24,
+      "job": "무직",
+      "edu": [
+        "부산가톨릭대학교 유통마케팅학과 졸업"
+      ],
+      "career": [
+        "미기재"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 부산진구 중앙대로666번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163971/hakruk/20260512175652862_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163971/gyungruk/20260514185237211_7.PDF"
+      ]
+    }
+  ]
+}

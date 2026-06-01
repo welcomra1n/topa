@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "춘천시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157327",
+      "name": "권희영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100157327/gicho/thumbnail.100157327.JPG?ver=2006507",
+      "birth": "19740807",
+      "gender": "여",
+      "age": 51,
+      "job": "춘천시의회의원",
+      "edu": [
+        "강원대학교 법학전문대학원 법학과 졸업(법학석사)"
+      ],
+      "career": [
+        "(현) 춘천시의회의원",
+        "(전) 재단법인 춘천시민장학복지재단 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 5만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,734만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 충열로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100157327/hakruk/20260306113012020_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100157327/gyungruk/20260513174021857_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155764",
+      "name": "김용갑",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100155764/gicho/thumbnail.100155764.JPG?ver=1997420",
+      "birth": "19670205",
+      "gender": "남",
+      "age": 59,
+      "job": "춘천시의회의원",
+      "edu": [
+        "강원대학교 자연과학대학 지질학과 4학년 제적"
+      ],
+      "career": [
+        "(전)춘천시 신사우동 새마을지도자 회장,총무역임",
+        "(전)신사우동 자율방범대 제1팀장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 3,264만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "573만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 충열로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100155764/hakruk/20260223175918664_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100155764/gyungruk/20260513174120186_10.PDF"
+      ]
+    }
+  ]
+}

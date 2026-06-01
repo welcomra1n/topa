@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "보령시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155071",
+      "name": "권승현",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19770110",
+      "gender": "여",
+      "age": 49,
+      "job": "사회적협동조합지구로운 이사",
+      "edu": [
+        "한신대학교 문예창작학과 졸업"
+      ],
+      "career": [
+        "(전) 보령시의회 의원",
+        "(전) 더불어민주당 보령서천지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 원동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100155071/hakruk/20260220160104575_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100155071/gyungruk/20260515175658925_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158049",
+      "name": "이정근",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19641215",
+      "gender": "남",
+      "age": 61,
+      "job": "보령시의회의원",
+      "edu": [
+        "한남대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현) 제9대 보령시의회의원",
+        "(전) 더불어민주당 보령서천지역위원회 지역위원장 직무대행"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 보령북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100158049/hakruk/20260312154019582_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100158049/gyungruk/20260515175721172_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156380",
+      "name": "유병효",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19860417",
+      "gender": "남",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 경영학부 졸업(경영학전공)"
+      ],
+      "career": [
+        "(전)국회의원 장동혁 비서관",
+        "(전)국회의원 김태흠 비서"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 지장골길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100156380/hakruk/20260226142157995_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100156380/gyungruk/20260515175736845_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158893",
+      "name": "전진석",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19680303",
+      "gender": "남",
+      "age": 58,
+      "job": "한국중부발전(주) 발전과장",
+      "edu": [
+        "대천대학(현 아주자동차대학교) 기계과 졸업"
+      ],
+      "career": [
+        "(현) 보령시 시정정책 자문단 위원(에너지 분야)",
+        "(현) 보령시 출자 출연기관 운영심의 위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 봉황로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100158893/hakruk/20260430115657735_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100158893/gyungruk/20260515175755157_1.PDF"
+      ]
+    }
+  ]
+}

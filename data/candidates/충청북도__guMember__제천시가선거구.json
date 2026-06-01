@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "제천시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156107",
+      "name": "안병기",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19660225",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "세경대학교 호텔관광레저과 졸업"
+      ],
+      "career": [
+        "(전) 전국사무금융서비스노동조합 충북본부회계감사",
+        "(전) 봉양농협 근무"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 봉양읍 제원로6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100156107/hakruk/20260226171919685_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100156107/gyungruk/20260514185907825_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157191",
+      "name": "이성진",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19590324",
+      "gender": "남",
+      "age": 67,
+      "job": "농·축산업",
+      "edu": [
+        "충주공업전문학교 (현 국립한국교통대학교) 기계과 졸업"
+      ],
+      "career": [
+        "(전) 제천시의회 제7대 후반기 의장",
+        "(전) 제천시의회 제8대 전반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 송학면 도화로9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100157191/hakruk/20260309130429133_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100157191/gyungruk/20260514181651031_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157086",
+      "name": "함동완",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19691027",
+      "gender": "남",
+      "age": 56,
+      "job": "농업",
+      "edu": [
+        "제천농업고등학교 (현 제천제일고등학교) 졸업"
+      ],
+      "career": [
+        "(현) 송학면 주민자치위원장",
+        "(전) 제천시 이·통장협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 송학면 시곡3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100157086/hakruk/20260305134308569_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100157086/gyungruk/20260514185836123_9.PDF"
+      ]
+    }
+  ]
+}

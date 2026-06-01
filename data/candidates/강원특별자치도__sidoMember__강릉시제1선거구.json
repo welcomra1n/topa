@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "강릉시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153931",
+      "name": "박갑용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100153931/gicho/thumbnail.100153931.JPG?ver=1990362",
+      "birth": "19740514",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "강릉원주대학교 일반대학원 법학과 박사과정 졸업(법학박사)"
+      ],
+      "career": [
+        "(전)더불어민주당 강원특별자치도당 부위원장",
+        "(현)더불어민주당 강릉지역위 다문화위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,680만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "371만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 남부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100153931/hakruk/20260220181608504_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100153931/gyungruk/20260513203009590_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161677",
+      "name": "박호균",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100161677/gicho/thumbnail.100161677.JPG?ver=2036095",
+      "birth": "19700311",
+      "gender": "남",
+      "age": 56,
+      "job": "강원특별자치도의회 의원",
+      "edu": [
+        "가톨릭관동대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)강원특별자치도의회 의원(의회운영위원회 부위원장)",
+        "(현)강릉해람중학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 3,202만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 764만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 동해대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100161677/hakruk/20260403180203821_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100161677/gyungruk/20260513211922570_9.PDF"
+      ]
+    }
+  ]
+}

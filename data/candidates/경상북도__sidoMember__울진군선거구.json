@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "울진군선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100160178",
+      "name": "김재준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4724/Hb100160178/gicho/thumbnail.100160178.JPG?ver=2029886",
+      "birth": "19631012",
+      "gender": "남",
+      "age": 62,
+      "job": "경상북도의회의원",
+      "edu": [
+        "대구대학교 행정대학원 졸업(지역사회개발학석사)"
+      ],
+      "career": [
+        "(전)울진군 부군수",
+        "(현)경상북도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,883만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,259만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100160178/byeonguk/20260515101951289_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100160178/byeonguk/20260515101951339_5.PDF"
+      ],
+      "addr": "경상북도 울진군 죽변면 성내길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100160178/hakruk/20260330151435305_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100160178/gyungruk/20260515101951698_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156888",
+      "name": "조수호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2602/Hb100156888/gicho/thumbnail.100156888.JPG?ver=2003606",
+      "birth": "19710417",
+      "gender": "남",
+      "age": 55,
+      "job": "주식회사 비에스마린 대표이사",
+      "edu": [
+        "한국해양대학교 전자통신공학과 졸업"
+      ],
+      "career": [
+        "(현) 주식회사 비에스마린 대표이사",
+        "(현) 민주평화통일자문회의 서구협의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 1,104만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,386만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100156888/byeonguk/20260514114723929_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100156888/byeonguk/20260514114724010_4.PDF"
+      ],
+      "addr": "부산광역시 서구 천마로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100156888/hakruk/20260303160316538_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100156888/gyungruk/20260514114724330_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161145",
+      "name": "이용운",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2602/Hb100161145/gicho/thumbnail.100161145.JPG?ver=2030165",
+      "birth": "19760215",
+      "gender": "남",
+      "age": 50,
+      "job": "곽규택 국회의원 선임비서관",
+      "edu": [
+        "영산대학교 일반대학원 호텔외식관광학과 경영학박사"
+      ],
+      "career": [
+        "(현)곽규택 국회의원 선임비서관",
+        "(전)부산서구문화원 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,657만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "354만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100161145/junkwa/20260330170938241_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100161145/byeonguk/20260514115404254_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100161145/byeonguk/20260514115404321_5.PDF"
+      ],
+      "addr": "부산광역시 서구 충무대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100161145/hakruk/20260330170938347_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100161145/gyungruk/20260514115404810_9.PDF"
+      ]
+    }
+  ]
+}

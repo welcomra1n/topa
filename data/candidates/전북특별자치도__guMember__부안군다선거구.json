@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부안군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159627",
+      "name": "송희복",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5317/Hb100159627/gicho/thumbnail.100159627.JPG?ver=2017404",
+      "birth": "19671101",
+      "gender": "남",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "전북대학교 에코농산업벤처시스템학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 해양수산특별위원회 부위원장",
+        "(현)부안군 지속가능발전협의회 상임대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 5,987만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "156만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159627/junkwa/20260322132826624_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159627/byeonguk/20260515100345780_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159627/byeonguk/20260515100345870_5.PDF"
+      ],
+      "addr": "전북특별자치도 부안군 변산면 격하안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159627/hakruk/20260322132826731_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159627/gyungruk/20260514173848337_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159938",
+      "name": "조병숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5317/Hb100159938/gicho/thumbnail.100159938.JPG?ver=2020027",
+      "birth": "19640920",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "덕성여자대학교 심리학과 졸업"
+      ],
+      "career": [
+        "(전)13, 14대 국회의원 이희천 비서",
+        "(현)더불어민주당 부안지역 농어촌 소득증대특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,784만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "198만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 부안군 계화면 간재로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159938/hakruk/20260323114157043_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159938/gyungruk/20260514174226966_5.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100159673",
+      "name": "김정군",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5317/Hb100159673/gicho/thumbnail.100159673.JPG?ver=2017628",
+      "birth": "19691219",
+      "gender": "남",
+      "age": 56,
+      "job": "효병원장례식장 대표",
+      "edu": [
+        "부안고등학교 졸업"
+      ],
+      "career": [
+        "(전)계화면의용소방대장",
+        "(현)계화면체육진흥회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 7,946만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "458만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159673/junkwa/20260322140328611_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159673/byeonguk/20260515091158989_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159673/byeonguk/20260515091159096_4.PDF"
+      ],
+      "addr": "전북특별자치도 부안군 계화면 창북안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159673/hakruk/20260322140328729_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159673/gyungruk/20260514174406800_5.PDF"
+      ]
+    }
+  ]
+}

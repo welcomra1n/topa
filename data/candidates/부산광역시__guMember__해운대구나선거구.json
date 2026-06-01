@@ -1,0 +1,192 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "해운대구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160382",
+      "name": "원영숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100160382/gicho/thumbnail.100160382.JPG?ver=2023187",
+      "birth": "19630510",
+      "gender": "여",
+      "age": 63,
+      "job": "해운대구의회의원",
+      "edu": [
+        "동아대학교 사학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 참좋은지방정부위원회 정책자문위원",
+        "(현)해운대신문 편집위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 1,927만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,408만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 해운대구 대천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160382/hakruk/20260511164340699_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160382/gyungruk/20260513195713027_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162738",
+      "name": "오기정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100162738/gicho/thumbnail.100162738.JPG?ver=2068925",
+      "birth": "19690819",
+      "gender": "여",
+      "age": 56,
+      "job": "글로벌이커머스 소상공인",
+      "edu": [
+        "마산간호보건전문대학(현.마산대학교) 간호과 졸업"
+      ],
+      "career": [
+        "(전)더불어 민주당 부산시당 골목상권 활성화 특위 위원장",
+        "(전)코로나19 6개소 현장 방역 완수 간호사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "40만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "148만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 해운대구 좌동순환로433번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162738/hakruk/20260422115407950_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162738/gyungruk/20260513173038790_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162470",
+      "name": "박대진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100162470/gicho/thumbnail.100162470.JPEG?ver=2054166",
+      "birth": "19831023",
+      "gender": "남",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 기술창업대학원 창업학석사"
+      ],
+      "career": [
+        "(전)국민의힘 중앙연수원 교수",
+        "(전)국민의힘 부산시당 콘텐츠산업특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,704만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 1,261만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162470/byeonguk/20260514103855224_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162470/byeonguk/20260514103855323_7.PDF"
+      ],
+      "addr": "부산광역시 해운대구 마린시티2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162470/hakruk/20260416134334922_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100162470/gyungruk/20260514103855562_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160623",
+      "name": "최소영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100160623/gicho/thumbnail.100160623.JPG?ver=2025907",
+      "birth": "19750918",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "신라대학교(구. 부산여대) 사범대학 일어교육과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 해운대갑 차세대여성위원장",
+        "(현)국민의힘 부산광역시당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 9,634만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 1,726만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160623/junkwa/20260325162340992_1.PDF"
+      ],
+      "addr": "부산광역시 해운대구 중동2로34번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160623/hakruk/20260512141929142_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100160623/gyungruk/20260513194331603_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163295",
+      "name": "우경진",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100163295/gicho/thumbnail.100163295.JPG?ver=2099283",
+      "birth": "19810416",
+      "gender": "남",
+      "age": 45,
+      "job": "자영업(시장 상인)",
+      "edu": [
+        "해운대고등학교 졸업"
+      ],
+      "career": [
+        "(현)우2동 종합상가시장 상인회장",
+        "(현)해운대구 전통시장 회장단연합회 사무장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 2,290만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "142만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163295/byeonguk/20260513214522817_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163295/byeonguk/20260513214522928_5.PDF"
+      ],
+      "addr": "부산광역시 해운대구 해운대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163295/hakruk/20260430172753695_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100163295/gyungruk/20260513214523316_9.PDF"
+      ]
+    }
+  ]
+}

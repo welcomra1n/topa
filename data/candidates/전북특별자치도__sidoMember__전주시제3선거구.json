@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "전주시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164396",
+      "name": "정종복",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19641203",
+      "gender": "남",
+      "age": 61,
+      "job": "전북특별자치도의회의원",
+      "edu": [
+        "전주대학교 경영행정대학원 경영학 석사"
+      ],
+      "career": [
+        "(전)전라북도서울장학숙 원장",
+        "(현)전북특별자치도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 구이로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100164396/hakruk/20260513205647061_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100164396/gyungruk/20260513205647154_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100161205",
+      "name": "배정현",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19741130",
+      "gender": "남",
+      "age": 51,
+      "job": "물리치료사",
+      "edu": [
+        "한일장신대학교 생명과학부 졸업"
+      ],
+      "career": [
+        "(현) 조국혁신당 전북특별자치도당 보건복지특별위원장",
+        "(전) 대한물리치료사협회 전라북도 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 평화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100161205/hakruk/20260331131151804_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100161205/gyungruk/20260514173809941_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161084",
+      "name": "손도선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100161084/gicho/thumbnail.100161084.JPG?ver=2029856",
+      "birth": "19650410",
+      "gender": "여",
+      "age": 61,
+      "job": "대전광역시서구의회의원",
+      "edu": [
+        "충남대학교 사학과 졸업"
+      ],
+      "career": [
+        "(현)대전광역시서구의회의원(8,9대)",
+        "(전)새마을문고 대전광역시 서구 문고회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 2,109만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,618만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 계룡로264번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161084/hakruk/20260330153308665_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161084/gyungruk/20260514161005765_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160486",
+      "name": "이한영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100160486/gicho/thumbnail.100160486.JPG?ver=2025048",
+      "birth": "19620828",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "배제대학교 대학원 행정학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)대전광역시의회 의원",
+        "(전)대전광역시 서구의회 의원(3선)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 3,903만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "249만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100160486/byeonguk/20260514164028646_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100160486/byeonguk/20260514164028693_2.PDF"
+      ],
+      "addr": "대전광역시 서구 청사로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100160486/hakruk/20260325104415267_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100160486/gyungruk/20260514163959943_1.PDF"
+      ]
+    }
+  ]
+}

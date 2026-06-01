@@ -1,0 +1,86 @@
+{
+  "electionType": "시·도의원",
+  "district": "중구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156535",
+      "name": "김혜진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2701/Hb100156535/gicho/thumbnail.100156535.JPEG?ver=2002157",
+      "birth": "19851212",
+      "gender": "여",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 농업생명과학대학 임학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(현)대구광역시 지방시대위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 3,656만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "232만원",
+        "체납": "146만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100156535/junkwa/20260227103720251_1.PDF"
+      ],
+      "addr": "대구광역시 중구 국채보상로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100156535/hakruk/20260227103720467_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100156535/gyungruk/20260514144946199_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156026",
+      "name": "이형원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2701/Hb100156026/gicho/thumbnail.100156026.JPG?ver=1999055",
+      "birth": "19650107",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "대구한의대학교 재학"
+      ],
+      "career": [
+        "(전)대구 중구 새마을지회장",
+        "(현)국민의힘 대구시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "99억 5,713만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 9,546만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100156026/junkwa/20260224174700479_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100156026/byeonguk/20260514152958362_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100156026/byeonguk/20260514152958466_2.PDF"
+      ],
+      "addr": "대구광역시 중구 달구벌대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100156026/hakruk/20260224165137782_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100156026/gyungruk/20260514153150210_1.PDF"
+      ]
+    }
+  ]
+}

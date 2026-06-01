@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "동해시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157409",
+      "name": "김형원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5204/Hb100157409/gicho/thumbnail.100157409.JPG?ver=2006866",
+      "birth": "19621226",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 사회학과 졸업"
+      ],
+      "career": [
+        "(전)강원도의회의원",
+        "(현)더불어민주당 강원특별자치도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2,307만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "115만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 동해시 발한로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5204/Hb100157409/hakruk/20260306154456853_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5204/Hb100157409/gyungruk/20260514193021321_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159958",
+      "name": "정동수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5204/Hb100159958/gicho/thumbnail.100159958.JPG?ver=2020388",
+      "birth": "19700917",
+      "gender": "남",
+      "age": 55,
+      "job": "정치인",
+      "edu": [
+        "강원대학교 공과대학 화학공학과 졸업"
+      ],
+      "career": [
+        "(전)동해시주민자치위원협의회 회장",
+        "(현)동해시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,543만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "290만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 동해시 부곡2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5204/Hb100159958/hakruk/20260323132526471_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5204/Hb100159958/gyungruk/20260514193222420_1.PDF"
+      ]
+    }
+  ]
+}

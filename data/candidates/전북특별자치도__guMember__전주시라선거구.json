@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "전주시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156278",
+      "name": "최명철",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19560913",
+      "gender": "남",
+      "age": 69,
+      "job": "전주시의회의원",
+      "edu": [
+        "전주대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(현)전주시의회의원",
+        "(현)예산결산특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 여울로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100156278/hakruk/20260225172622868_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100156278/gyungruk/20260515191357430_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154948",
+      "name": "심진철",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19790123",
+      "gender": "남",
+      "age": 47,
+      "job": "개인사업자",
+      "edu": [
+        "전주공업고등학교(전기과)졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위 부의장",
+        "(현)전주공업고등학교 동문회 이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 화산천변로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100154948/hakruk/20260220174314379_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100154948/gyungruk/20260513204246344_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156711",
+      "name": "최인호",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19660703",
+      "gender": "남",
+      "age": 59,
+      "job": "기업인",
+      "edu": [
+        "한국방송통신대학교 대학원 정보과학과 석사학위과정 3학기 제적"
+      ],
+      "career": [
+        "(현)서신동마을신문 편집인",
+        "(현)기업경영원 대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 서신천변11길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100156711/hakruk/20260227173756005_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100156711/gyungruk/20260515143431968_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165323",
+      "name": "최영심",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19691003",
+      "gender": "여",
+      "age": 56,
+      "job": "교육공무직원",
+      "edu": [
+        "우석대학교 교육대학원 교육학 석사"
+      ],
+      "career": [
+        "(전)11대 전라북도의회의원",
+        "(현)민주평화통일자문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 완산구 당산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165323/hakruk/20260514180408872_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5301/Hb100165323/gyungruk/20260514180241296_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "증평군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161859",
+      "name": "장천배",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19590825",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "충주공업전문대학 (현 국립한국교통대학교) 화학공업과 졸업"
+      ],
+      "career": [
+        "(전) 증평군의원 (제3대, 제4대, 제5대)",
+        "(전) 증평군자율방재단 단장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 증평군 증평읍 장뜰로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100161859/hakruk/20260407115253446_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100161859/gyungruk/20260513160837558_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161969",
+      "name": "조윤성",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19760804",
+      "gender": "남",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "충주대학교 재료공학과 졸업"
+      ],
+      "career": [
+        "(전)증평군체육회족구협회 회장",
+        "(현)증평군의원(제6대)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 증평군 증평읍 북부두름길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100161969/hakruk/20260408143228082_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100161969/gyungruk/20260513161142367_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158709",
+      "name": "윤해명",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19661225",
+      "gender": "남",
+      "age": 59,
+      "job": "농업회사법인(주)수화 대표",
+      "edu": [
+        "국제사이버대학교 복지행정학과 졸업"
+      ],
+      "career": [
+        "(현)증평사랑나눔후원회장",
+        "(현)증평군재향군인회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 증평군 증평읍 삼보로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100158709/hakruk/20260319171126248_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100158709/gyungruk/20260513161357518_9.PDF"
+      ]
+    }
+  ]
+}

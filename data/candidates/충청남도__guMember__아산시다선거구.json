@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "아산시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164808",
+      "name": "천철호",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19690205",
+      "gender": "남",
+      "age": 57,
+      "job": "아산시의회의원",
+      "edu": [
+        "호서대학교 경영대학원 경영학과 재학중(석사과정)"
+      ],
+      "career": [
+        "(전)법무부청소년범죄예방위원회천안아산지역협의회 위원",
+        "(현)아산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 용화고길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100164808/hakruk/20260514135555228_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100164808/gyungruk/20260514135555309_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164671",
+      "name": "윤원준",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19700123",
+      "gender": "남",
+      "age": 56,
+      "job": "아산시의회의원",
+      "edu": [
+        "순천향대학교 미래융합대학원 졸업(석사)"
+      ],
+      "career": [
+        "(전)제8대 아산시의회의원",
+        "(현)아산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 어의정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100164671/hakruk/20260514111940265_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100164671/gyungruk/20260514111940364_11.PDF"
+      ]
+    }
+  ]
+}

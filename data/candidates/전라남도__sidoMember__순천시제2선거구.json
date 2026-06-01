@@ -1,0 +1,41 @@
+{
+  "electionType": "시·도의원",
+  "district": "순천시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157397",
+      "name": "한춘옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100157397/gicho/thumbnail.100157397.JPG?ver=2006829",
+      "birth": "19641112",
+      "gender": "여",
+      "age": 61,
+      "job": "전라남도의회의원",
+      "edu": [
+        "순천여자상업고등학교 졸업(현 순천청암고등학교)"
+      ],
+      "career": [
+        "(현)제12대 전라남도의회의원",
+        "(현)더불어민주당 보육특별위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "32억 5,945만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,544만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 순천시 봉화1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100157397/hakruk/20260306151859463_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100157397/gyungruk/20260513234355313_13.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "삼척시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154248",
+      "name": "김지영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5205/Hb100154248/gicho/thumbnail.100154248.JPG?ver=2042557",
+      "birth": "19721119",
+      "gender": "여",
+      "age": 53,
+      "job": "지역사회연구소 대표",
+      "edu": [
+        "미국 하버드대학교 사회학 박사(1999.9. ~ 2008.6.)"
+      ],
+      "career": [
+        "(현)지역사회연구소 대표",
+        "(전)홍콩중문대학교 사회학과 조교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 366만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "149만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 삼척시 정상로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100154248/hakruk/20260220182848644_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100154248/gyungruk/20260514185805390_5.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154212",
+      "name": "서종협",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5205/Hb100154212/gicho/thumbnail.100154212.JPG?ver=1992778",
+      "birth": "19770103",
+      "gender": "남",
+      "age": 49,
+      "job": "자영업",
+      "edu": [
+        "강원대학교 레저스포츠학과 졸업"
+      ],
+      "career": [
+        "(전) 더불어민주당 동해,태백,삼척,정선 지역위원회 삼척연락소장",
+        "(현) 삼척시 소상공인연합회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 2,890만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "292만원",
+        "체납": "165만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 삼척시 오십천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100154212/hakruk/20260220182811475_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100154212/gyungruk/20260514191142725_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160635",
+      "name": "김창수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5205/Hb100160635/gicho/thumbnail.100160635.JPEG?ver=2026044",
+      "birth": "19761014",
+      "gender": "남",
+      "age": 49,
+      "job": "자영업",
+      "edu": [
+        "세경대학(현 세경대학교) 태권도과 졸업"
+      ],
+      "career": [
+        "(현)삼척시태권도협회 전무이사",
+        "(현)정라초등학교 총동문회 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 5,586만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,639만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 삼척시 새천년도로1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100160635/hakruk/20260326143957290_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100160635/gyungruk/20260514144046616_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154203",
+      "name": "김원학",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5205/Hb100154203/gicho/thumbnail.100154203.JPG?ver=1991533",
+      "birth": "19701003",
+      "gender": "남",
+      "age": 55,
+      "job": "삼척시의회의원",
+      "edu": [
+        "삼척산업대학교(현 강원대학교) 전자공학과 졸업"
+      ],
+      "career": [
+        "(전) 삼척여자고등학교 운영위원장",
+        "(현) 삼척시의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 1,368만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "987만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 삼척시 중앙시장길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100154203/hakruk/20260220182549147_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100154203/gyungruk/20260514183624741_6.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100157636",
+      "name": "김광수",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5205/Hb100157636/gicho/thumbnail.100157636.JPEG?ver=2008129",
+      "birth": "19660719",
+      "gender": "남",
+      "age": 59,
+      "job": "자영업",
+      "edu": [
+        "고려사이버대학교 상담심리학과 졸업"
+      ],
+      "career": [
+        "(전) 조국혁신당 강원특별자치도당 운영위원",
+        "(현) 조국혁신당 강원특별자치도당 농어민 경제활성화 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "1억 1,791만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "536만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 삼척시 원덕읍 노경2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100157636/hakruk/20260309173624184_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100157636/gyungruk/20260514200339225_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157984",
+      "name": "이태진",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5205/Hb100157984/gicho/thumbnail.100157984.JPG?ver=2010594",
+      "birth": "19560619",
+      "gender": "남",
+      "age": 69,
+      "job": "삼원주식회사 삼척지사장",
+      "edu": [
+        "삼척산업대학교(현 강원대학교) 전자계산학과 졸업"
+      ],
+      "career": [
+        "(현) 삼척시 교동 20통 통장",
+        "(현) 강원특별자치도교육청 주민참여예산위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 6,435만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "731만원",
+        "체납": "없음",
+        "입후보": "9회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 삼척시 교동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100157984/hakruk/20260312151654362_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100157984/gyungruk/20260514143211359_1.PDF"
+      ]
+    }
+  ]
+}

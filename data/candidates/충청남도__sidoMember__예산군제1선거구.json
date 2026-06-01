@@ -1,0 +1,126 @@
+{
+  "electionType": "시·도의원",
+  "district": "예산군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162515",
+      "name": "이용도",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4415/Hb100162515/gicho/thumbnail.100162515.JPG?ver=2056492",
+      "birth": "19670820",
+      "gender": "남",
+      "age": 58,
+      "job": "문화 콘텐츠 기획자",
+      "edu": [
+        "동국대학교 영상대학원 공연예술학과 석사과정 4학기 수료"
+      ],
+      "career": [
+        "(전) 충남관광문화재단 신나는예술여행 사업단장",
+        "(현) 더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,431만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,430만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100162515/junkwa/20260417103219936_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100162515/byeonguk/20260513201153453_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100162515/byeonguk/20260513201153564_5.PDF"
+      ],
+      "addr": "충청남도 예산군 고덕면 황금뜰로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100162515/hakruk/20260417103220045_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100162515/gyungruk/20260513201153882_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156020",
+      "name": "최광선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4415/Hb100156020/gicho/thumbnail.100156020.JPG?ver=1999032",
+      "birth": "19601021",
+      "gender": "남",
+      "age": 65,
+      "job": "자영업(예산지물상사 대표)",
+      "edu": [
+        "예산고등학교 졸업"
+      ],
+      "career": [
+        "(전) 예산중앙초등학교총동창회회장",
+        "(전) 예산군체육회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,378만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,939만원",
+        "체납": "2,591만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100156020/byeonguk/20260513195221419_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100156020/byeonguk/20260513195221510_5.PDF"
+      ],
+      "addr": "충청남도 예산군 예산읍 형제고개로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100156020/hakruk/20260224182444748_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100156020/gyungruk/20260513195221859_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162461",
+      "name": "방한일",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4415/Hb100162461/gicho/thumbnail.100162461.JPG?ver=2054048",
+      "birth": "19580421",
+      "gender": "남",
+      "age": 68,
+      "job": "충청남도의회 의원",
+      "edu": [
+        "공주대학교 산업과학대학원 농학석사(산림자원학및조경학전공) 졸업"
+      ],
+      "career": [
+        "(전) 예산읍장",
+        "(현) 충청남도의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 8,617만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "821만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100162461/byeonguk/20260514141259379_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100162461/byeonguk/20260514141259469_6.PDF"
+      ],
+      "addr": "충청남도 예산군 예산읍 아리랑로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100162461/hakruk/20260416131307075_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100162461/gyungruk/20260514141259750_9.PDF"
+      ]
+    }
+  ]
+}

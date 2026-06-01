@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "유성구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160572",
+      "name": "인미동",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100160572/gicho/thumbnail.100160572.JPG?ver=2147627",
+      "birth": "19751207",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 대학원 일어일문학과 졸업 (문학박사)"
+      ],
+      "career": [
+        "(현) 제9대 유성구의원 (3선)",
+        "(현) 더불어민주당 대전시당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 5,018만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,398만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 유성구 왕가봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100160572/hakruk/20260325145815622_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100160572/gyungruk/20260514105520087_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155654",
+      "name": "여황현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100155654/gicho/thumbnail.100155654.JPG?ver=1997072",
+      "birth": "19580707",
+      "gender": "남",
+      "age": 67,
+      "job": "농업",
+      "edu": [
+        "원광대학교 영어영문학과 졸업"
+      ],
+      "career": [
+        "(전) 제8회 대전광역시의회의원선거 후보",
+        "(전) 대전광역시 공무원 33년(지방4급)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 4,972만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,343만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100155654/junkwa/20260223160511655_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100155654/byeonguk/20260515105409910_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100155654/byeonguk/20260515105409977_5.PDF"
+      ],
+      "addr": "대전광역시 유성구 월드컵대로253번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100155654/hakruk/20260223160447729_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100155654/gyungruk/20260515105410198_8.PDF"
+      ]
+    }
+  ]
+}

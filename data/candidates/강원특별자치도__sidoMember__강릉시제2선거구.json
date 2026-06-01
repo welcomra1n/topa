@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "강릉시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154025",
+      "name": "김남희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100154025/gicho/thumbnail.100154025.JPG?ver=1990587",
+      "birth": "19680401",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "한국외국어대학교 노어과(부전공:영어) 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 강릉시지역위원회 사무국장 ",
+        "(전)유천초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 9,652만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "374만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 종합운동장길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100154025/hakruk/20260220170530748_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100154025/gyungruk/20260513214258818_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156444",
+      "name": "심오섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100156444/gicho/thumbnail.100156444.JPG?ver=2009277",
+      "birth": "19670714",
+      "gender": "남",
+      "age": 58,
+      "job": "강원특별자치도의회 의원",
+      "edu": [
+        "한양대학교 대학원 문화콘텐츠학과 박사과정 수료"
+      ],
+      "career": [
+        "(현) 강원특별자치도의회 의원",
+        "(전)가톨릭관동대학교 미디어콘텐츠학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 3,917만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,157만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 홍제로71번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100156444/hakruk/20260310173725380_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100156444/gyungruk/20260514174820267_9.PDF"
+      ]
+    }
+  ]
+}

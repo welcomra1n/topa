@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "양산시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157461",
+      "name": "장성호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100157461/gicho/thumbnail.100157461.JPG?ver=2007118",
+      "birth": "19761023",
+      "gender": "남",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "부산정보대학 안전관리전공 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 경상남도당 대변인",
+        "(전) 더불어민주당 양산시갑 지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "59만원",
+        "체납": "18만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100157461/junkwa/20260306173208084_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100157461/byeonguk/20260514143157079_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100157461/byeonguk/20260514143157178_4.PDF"
+      ],
+      "addr": "경상남도 양산시 고향의봄10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100157461/hakruk/20260306173208240_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100157461/gyungruk/20260514143157365_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162807",
+      "name": "정성훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100162807/gicho/thumbnail.100162807.JPG?ver=2072618",
+      "birth": "19990906",
+      "gender": "남",
+      "age": 26,
+      "job": "양산시의원",
+      "edu": [
+        "국립부경대학교 정치외교학과 3학년 제적(2018.3.~2025.6.)"
+      ],
+      "career": [
+        "(현) 양산시의회 윤리특별위원장",
+        "(전) 양산시의회 아카데미아폴리스특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,455만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,000원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162807/byeonguk/20260514084552821_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162807/byeonguk/20260514084552909_4.PDF"
+      ],
+      "addr": "경상남도 양산시 물금읍 오봉5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162807/hakruk/20260423130502551_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162807/gyungruk/20260514084553172_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163346",
+      "name": "김효진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100163346/gicho/thumbnail.100163346.JPG?ver=2100181",
+      "birth": "19670511",
+      "gender": "남",
+      "age": 59,
+      "job": "로얄종합건축 대표",
+      "edu": [
+        "영산대학교 일반대학원 부동산학과 수료(박사과정)"
+      ],
+      "career": [
+        "(전) 양산시의회 5대, 6대, 7대 시의원(7대 상반기 부의장 역임)",
+        "(현) 양산시 희망장학회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 180만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,489만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100163346/byeonguk/20260513222825605_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100163346/byeonguk/20260513222825714_6.PDF"
+      ],
+      "addr": "경상남도 양산시 물금읍 범구로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100163346/hakruk/20260504131304854_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100163346/gyungruk/20260513222826122_10.PDF"
+      ]
+    }
+  ]
+}

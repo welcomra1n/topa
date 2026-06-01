@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "익산시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162867",
+      "name": "최종오",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19560919",
+      "gender": "남",
+      "age": 69,
+      "job": "익산시의회의원",
+      "edu": [
+        "전북대학교 경영대학원 회계학과(세무회계) 졸업"
+      ],
+      "career": [
+        "(전) 제9대 익산시의회 전반기 의장",
+        "(현) 제9대 익산시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 배산로14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100162867/hakruk/20260423181011183_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100162867/gyungruk/20260514212406305_8.PDF"
+      ]
+    }
+  ]
+}

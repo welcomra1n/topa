@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남원시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155733",
+      "name": "장병옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5308/Hb100155733/gicho/thumbnail.100155733.JPG?ver=1997265",
+      "birth": "19730511",
+      "gender": "남",
+      "age": 53,
+      "job": "농업",
+      "edu": [
+        "성원고등학교 졸업"
+      ],
+      "career": [
+        "(현)금지면농업경영인회장",
+        "(전)춘향골농협비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 1,877만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "266만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100155733/byeonguk/20260515111715846_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100155733/byeonguk/20260515111715935_6.PDF"
+      ],
+      "addr": "전북특별자치도 남원시 여수길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100155733/hakruk/20260223165243330_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100155733/gyungruk/20260515111716245_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157834",
+      "name": "이기열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5308/Hb100157834/gicho/thumbnail.100157834.JPG?ver=2009740",
+      "birth": "19640308",
+      "gender": "남",
+      "age": 62,
+      "job": "남원시의회의원",
+      "edu": [
+        "성원고등학교 졸업"
+      ],
+      "career": [
+        "(현)남원시의회의원",
+        "(전)춘향골농업협동조합 조합장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 9,152만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,072만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100157834/junkwa/20260311094332764_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100157834/byeonguk/20260513141340038_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100157834/byeonguk/20260513141340123_2.PDF"
+      ],
+      "addr": "전북특별자치도 남원시 송동면 노송로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100157834/hakruk/20260311094332885_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100157834/gyungruk/20260513141340481_6.PDF"
+      ]
+    }
+  ]
+}

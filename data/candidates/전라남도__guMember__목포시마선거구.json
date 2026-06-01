@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "목포시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156148",
+      "name": "장국진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100156148/gicho/thumbnail.100156148.JPG?ver=1999934",
+      "birth": "19920402",
+      "gender": "남",
+      "age": 34,
+      "job": "정당인",
+      "edu": [
+        "목포대학교 사범대학 교육학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 청년위원회 부위원장",
+        "(현)대통령직속기관 민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "18만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156148/byeonguk/20260515130626901_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156148/byeonguk/20260515130626983_4.PDF"
+      ],
+      "addr": "전라남도 목포시 양을마을로18번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156148/hakruk/20260226172329102_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156148/gyungruk/20260515130627249_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155465",
+      "name": "고경욱",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100155465/gicho/thumbnail.100155465.JPG?ver=1996969",
+      "birth": "19780703",
+      "gender": "남",
+      "age": 47,
+      "job": "목포시의회 의원",
+      "edu": [
+        "광주대학교 경영대학 세무경영학과 졸업"
+      ],
+      "career": [
+        "(전)한국자유총연맹 목포시지회장",
+        "(현)더불어민주당 사회복지특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "16억 1,178만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 3,155만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100155465/junkwa/20260223133837278_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100155465/byeonguk/20260515130111360_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100155465/byeonguk/20260515130111429_7.PDF"
+      ],
+      "addr": "전라남도 목포시 연산백련로21번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100155465/hakruk/20260223133837330_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100155465/gyungruk/20260515130111791_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162241",
+      "name": "조성오",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100162241/gicho/thumbnail.100162241.JPG?ver=2045367",
+      "birth": "19561016",
+      "gender": "남",
+      "age": 69,
+      "job": "목포시의회의원",
+      "edu": [
+        "초당대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)목포시의회의원",
+        "(현)더불어민주당 전남도당 상무위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "3억 5,152만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "29만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162241/junkwa/20260413133433862_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162241/byeonguk/20260515131004934_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162241/byeonguk/20260515131005030_4.PDF"
+      ],
+      "addr": "전라남도 목포시 산정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162241/hakruk/20260413133433967_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100162241/gyungruk/20260515131005290_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156443",
+      "name": "최현주",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100156443/gicho/thumbnail.100156443.JPG?ver=2001266",
+      "birth": "19690406",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "목포대학교 인문과학대학 국어국문학과 졸업"
+      ],
+      "career": [
+        "(현)목포시의원",
+        "(전)목포교육연대 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,932만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "61만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 목포시 포미로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156443/hakruk/20260226155935785_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156443/gyungruk/20260515131319014_7.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "상주시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164356",
+      "name": "이은주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100164356/gicho/thumbnail.100164356.JPG?ver=2111767",
+      "birth": "19771112",
+      "gender": "여",
+      "age": 48,
+      "job": "농업",
+      "edu": [
+        "수원대학교 생명과학부 졸업"
+      ],
+      "career": [
+        "(전) (사단법인)전국귀농운동본부 사무처장 대행"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,734만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "33만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 상주시 모동면 정양길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100164356/hakruk/20260514143414703_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100164356/gyungruk/20260514143414799_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165615",
+      "name": "고연선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100165615/gicho/thumbnail.100165615.JPG?ver=2127032",
+      "birth": "19770415",
+      "gender": "여",
+      "age": 49,
+      "job": "자영업",
+      "edu": [
+        "경북도립대학(현 국립경국대학교) 토목과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 중앙여성위원회 상임전국위원",
+        "(전)민주평화통일자문회의 16,17,19,20기 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,610만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 상주시 북상주로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100165615/hakruk/20260515133810629_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100165615/gyungruk/20260515133810713_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165618",
+      "name": "김장환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100165618/gicho/thumbnail.100165618.JPG?ver=2127759",
+      "birth": "19570403",
+      "gender": "남",
+      "age": 69,
+      "job": "상주시장애인단체연합회 회장",
+      "edu": [
+        "상주중앙초등학교 졸업"
+      ],
+      "career": [
+        "(전)사)경북시각장애인연합회장",
+        "(현)상주시장애인단체연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 8,006만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,028만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100165618/junkwa/20260515134104431_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100165618/byeonguk/20260515134103982_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100165618/byeonguk/20260515134104084_5.PDF"
+      ],
+      "addr": "경상북도 상주시 상서문3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100165618/hakruk/20260515134104514_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100165618/gyungruk/20260515134104596_11.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165624",
+      "name": "조은희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4710/Hb100165624/gicho/thumbnail.100165624.JPG?ver=2127763",
+      "birth": "19651003",
+      "gender": "여",
+      "age": 60,
+      "job": "보명건설(주)전무",
+      "edu": [
+        "상주여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 상주문경당원협의회 상주시부위원장",
+        "(전)국제로타리 356-E 경북지구 상주연화로타리 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2억 3,773만원",
+        "체납": "2,465만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 상주시 복룡3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100165624/hakruk/20260515134901251_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4710/Hb100165624/gyungruk/20260515134901331_14.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "문경시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165018",
+      "name": "신상애",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4711/Hb100165018/gicho/thumbnail.100165018.JPG?ver=2122022",
+      "birth": "19610121",
+      "gender": "여",
+      "age": 65,
+      "job": "농업인",
+      "edu": [
+        "숭실사이버대학교 사회복지학과 3학년 재학"
+      ],
+      "career": [
+        "(현)국민의힘 상주문경당원협의회 문경시여성역량강화위원장",
+        "(전)한국생활개선문경시연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 1,195만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,702만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 문경시 영신4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100165018/hakruk/20260514180048164_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100165018/gyungruk/20260514180048264_14.PDF"
+      ]
+    }
+  ]
+}

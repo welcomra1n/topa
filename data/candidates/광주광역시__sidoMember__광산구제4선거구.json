@@ -1,0 +1,41 @@
+{
+  "electionType": "시·도의원",
+  "district": "광산구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156747",
+      "name": "이귀순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2905/Hb100156747/gicho/thumbnail.100156747.JPG?ver=2003082",
+      "birth": "19790219",
+      "gender": "여",
+      "age": 47,
+      "job": "광주광역시의회의원",
+      "edu": [
+        "호남대학교 사회융합대학원 행정학과 졸업 (행정학 석사)"
+      ],
+      "career": [
+        "(현)제9대광주광역시의회 의원",
+        "(현)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,140만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,197만원",
+        "체납": "179만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 광산구 수등로123번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100156747/hakruk/20260303101231612_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100156747/gyungruk/20260514163348897_9.PDF"
+      ]
+    }
+  ]
+}

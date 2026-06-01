@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "강서구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164843",
+      "name": "신나영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2613/Hb100164843/gicho/thumbnail.100164843.JPG?ver=2117843",
+      "birth": "19800907",
+      "gender": "여",
+      "age": 45,
+      "job": "정당인",
+      "edu": [
+        "양산대학 건축과 졸업(현 동원과학기술대학교)"
+      ],
+      "career": [
+        "(현)더불어민주당 강서구지역위원회 문화예술위원장",
+        "(현)민주평화통일 자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 6,822만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,563만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 강서구 에코델타3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100164843/hakruk/20260514181513607_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100164843/gyungruk/20260514181405872_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164178",
+      "name": "남윤주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2613/Hb100164178/gicho/thumbnail.100164178.JPG?ver=2117837",
+      "birth": "19920728",
+      "gender": "여",
+      "age": 33,
+      "job": "정당인",
+      "edu": [
+        "남성여자고등학교 졸업"
+      ],
+      "career": [
+        "(현)금강3차 임차인대표회의회장",
+        "(현)강서구 본대여성대 의용소방대원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,100만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "59만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 강서구 명지국제5로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100164178/hakruk/20260515105212592_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2613/Hb100164178/gyungruk/20260515105234310_1.PDF"
+      ]
+    }
+  ]
+}

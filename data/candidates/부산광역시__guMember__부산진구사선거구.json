@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부산진구사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160522",
+      "name": "최정웅",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100160522/gicho/thumbnail.100160522.JPG?ver=2025355",
+      "birth": "19710817",
+      "gender": "남",
+      "age": 54,
+      "job": "부산진구의회의원",
+      "edu": [
+        "부산대학교 경제통상대학원 공공정책학 석사 졸업"
+      ],
+      "career": [
+        "(현)부산진구의회 의원",
+        "(현)더불어민주당 중앙당 정책위 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8,381만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "41만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100160522/junkwa/20260325131302874_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100160522/byeonguk/20260515171950562_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100160522/byeonguk/20260515171950610_4.PDF"
+      ],
+      "addr": "부산광역시 부산진구 엄광로262번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100160522/hakruk/20260325131302919_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100160522/gyungruk/20260515171950889_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161074",
+      "name": "김민경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100161074/gicho/thumbnail.100161074.JPG?ver=2029927",
+      "birth": "19780320",
+      "gender": "여",
+      "age": 48,
+      "job": "비례대표 부산진구의회 의원",
+      "edu": [
+        "인제대학교 대학원 가족소비자학과 가족상담복지분야전공 석사과정 수료"
+      ],
+      "career": [
+        "(현)부산진구의회 의원",
+        "(현)부산진구을 차세대여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 4,923만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 2,064만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 부산진구 가야대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100161074/hakruk/20260330155042958_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100161074/gyungruk/20260515173408299_10.PDF"
+      ]
+    }
+  ]
+}

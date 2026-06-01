@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "부여군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155182",
+      "name": "김의현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4411/Hb100155182/gicho/thumbnail.100155182.JPG?ver=1997350",
+      "birth": "19650101",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "호남대학교 졸업(경영학사)"
+      ],
+      "career": [
+        "(전)박수현 국회의원 보좌관",
+        "(전)부여군 임업인 단체연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 6,221만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "83만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100155182/junkwa/20260223171705590_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100155182/byeonguk/20260514184116789_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100155182/byeonguk/20260514184116892_6.PDF"
+      ],
+      "addr": "충청남도 부여군 남면 회동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100155182/hakruk/20260225163732639_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100155182/gyungruk/20260514184117181_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159981",
+      "name": "김영춘",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4411/Hb100159981/gicho/thumbnail.100159981.JPG?ver=2020258",
+      "birth": "19610722",
+      "gender": "남",
+      "age": 64,
+      "job": "부여군의회의원",
+      "edu": [
+        "서해대학 경영정보과 졸업"
+      ],
+      "career": [
+        "(전)부여축협 감사",
+        "(현)부여군의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "19억 845만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,698만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159981/junkwa/20260323133715282_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159981/byeonguk/20260514184223861_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159981/byeonguk/20260514184223985_6.PDF"
+      ],
+      "addr": "충청남도 부여군 외산면 성충로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159981/hakruk/20260323133715404_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100159981/gyungruk/20260514184224328_10.PDF"
+      ]
+    }
+  ]
+}

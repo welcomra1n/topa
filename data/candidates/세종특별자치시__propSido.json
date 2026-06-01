@@ -1,0 +1,327 @@
+{
+  "electionType": "시·도의원 비례",
+  "scope": "sido",
+  "party": true,
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164147",
+      "name": "김명숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5100/Hb100164147/gicho/thumbnail.100164147.JPG?ver=2111138",
+      "birth": "19730807",
+      "gender": "여",
+      "age": 52,
+      "job": "사회복지사",
+      "edu": [
+        "광주대학교 사회과학대학 행정학과 졸업(행정학사)"
+      ],
+      "career": [
+        "(전) 더불어민주당 세종시당 장애인위원회위원장",
+        "(현) 더불어민주당 세종갑지역여성위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 4,228만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 5,770만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164147/junkwa/20260513172739637_9.PDF"
+      ],
+      "addr": "세종특별자치시 노을3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164147/hakruk/20260513172739817_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164147/gyungruk/20260513172740006_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164149",
+      "name": "강해정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5100/Hb100164149/gicho/thumbnail.100164149.JPEG?ver=2111141",
+      "birth": "19610114",
+      "gender": "여",
+      "age": 65,
+      "job": "강해정 교육상담연구소 대표",
+      "edu": [
+        "우석대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전) 연세초등학교 교장",
+        "(현) 더불어민주당 정책위원회부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 5,831만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,972만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "세종특별자치시 해밀3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164149/hakruk/20260513174353219_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164149/gyungruk/20260513174353403_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164158",
+      "name": "곽효정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5100/Hb100164158/gicho/thumbnail.100164158.JPG?ver=2111664",
+      "birth": "19830825",
+      "gender": "여",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "국립공주대학교 경영대학원 석사과정 재학중"
+      ],
+      "career": [
+        "(전) 제21대 대통령선거 국민의힘 중앙선거대책위원회 법률지원단 사무국장",
+        "(현) 국민의힘세종시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,794만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,896만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "세종특별자치시 조치원읍 도원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164158/hakruk/20260513172755790_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164158/gyungruk/20260513172755883_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164162",
+      "name": "송동섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5100/Hb100164162/gicho/thumbnail.100164162.JPG?ver=2111145",
+      "birth": "19630313",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "숭실대학교대학원 벤처중소기업학과 박사과정 수료"
+      ],
+      "career": [
+        "(전) 제20대 대통령직인수위원회 취임준비위원회 자문위원",
+        "(현) 한국여성단체협의회 세종시협의회 감사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "23억 9,579만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,599만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "세종특별자치시 금남면 도암2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164162/hakruk/20260513173030107_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164162/gyungruk/20260513173030203_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165626",
+      "name": "김미라",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5100/Hb100165626/gicho/thumbnail.100165626.JPG?ver=2127991",
+      "birth": "19920824",
+      "gender": "여",
+      "age": 33,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 국제학대학원 졸업(국제통상경영전공 국제학석사)"
+      ],
+      "career": [
+        "(현) 조국혁신당 세종특별자치시당 청년위원장",
+        "(현) 조국혁신당 세종특별자치시지역위원회 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,500만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "653만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "세종특별자치시 도움3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100165626/hakruk/20260515165316449_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100165626/gyungruk/20260515165316469_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165634",
+      "name": "김윤기",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5100/Hb100165634/gicho/thumbnail.100165634.JPG?ver=2128038",
+      "birth": "19670701",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "상지대학교 축산학과 졸업"
+      ],
+      "career": [
+        "(현) 조국혁신당 세종특별자치시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,383만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,486만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100165634/byeonguk/20260515165728793_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100165634/byeonguk/20260515165728871_4.PDF"
+      ],
+      "addr": "세종특별자치시 만남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100165634/hakruk/20260515165729300_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100165634/gyungruk/20260515165729392_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164168",
+      "name": "강현옥",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5100/Hb100164168/gicho/thumbnail.100164168.JPG?ver=2111169",
+      "birth": "19670621",
+      "gender": "여",
+      "age": 58,
+      "job": "노동자",
+      "edu": [
+        "서울디지털대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현) 전국학교비정규직노동조합 세종지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1,268만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "564만원",
+        "체납": "13만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "세종특별자치시 만남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164168/hakruk/20260513171126679_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164168/gyungruk/20260513171126769_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164144",
+      "name": "송수미",
+      "party": "기본소득당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5100/Hb100164144/gicho/thumbnail.100164144.JPG?ver=2111170",
+      "birth": "20030323",
+      "gender": "여",
+      "age": 23,
+      "job": "학생",
+      "edu": [
+        "건국대학교 경영학과 재학"
+      ],
+      "career": [
+        "(현) 국회의원 용혜인 청년특보",
+        "(현) 기본소득당 청년대학생 위원회 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,157만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "세종특별자치시 보듬2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164144/hakruk/20260513165437552_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164144/gyungruk/20260513165437730_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164169",
+      "name": "김혜란",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5100/Hb100164169/gicho/thumbnail.100164169.JPG?ver=2111174",
+      "birth": "19710203",
+      "gender": "여",
+      "age": 55,
+      "job": "주부",
+      "edu": [
+        "한남대학교 상업교육과 졸업"
+      ],
+      "career": [
+        "(전) 정의당 대전시당 서구지역위원장",
+        "(전) 정의당 세종특별자치시당 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 895만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,073만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "세종특별자치시 금남면 용포외곽길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164169/hakruk/20260513165912224_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5100/Hb100164169/gyungruk/20260513165912313_11.PDF"
+      ]
+    }
+  ]
+}

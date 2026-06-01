@@ -1,0 +1,121 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영주시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162781",
+      "name": "장영희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4708/Hb100162781/gicho/thumbnail.100162781.JPG?ver=2070128",
+      "birth": "19640102",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "광운대학교 교육대학원 심리치료교육전공 졸업 (교육학석사)"
+      ],
+      "career": [
+        "(전)제8대 영주시의회의원",
+        "(전)영주시도시재생활동가"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,146만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,330만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 영주시 남간로25번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100162781/hakruk/20260422172659281_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100162781/gyungruk/20260515110438795_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158548",
+      "name": "이상근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4708/Hb100158548/gicho/thumbnail.100158548.JPG?ver=2013624",
+      "birth": "19681009",
+      "gender": "남",
+      "age": 57,
+      "job": "영주시의회의원",
+      "edu": [
+        "경북전문대학교 철도건설과 졸업"
+      ],
+      "career": [
+        "(전) 제8대영주시의회의원",
+        "(현) 제9대영주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 4,590만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,103만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100158548/junkwa/20260317133346493_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100158548/byeonguk/20260512211446935_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100158548/byeonguk/20260512211447044_6.PDF"
+      ],
+      "addr": "경상북도 영주시 이산면 내림로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100158548/hakruk/20260317133346530_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100158548/gyungruk/20260512211447320_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160780",
+      "name": "손성호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4708/Hb100160780/gicho/thumbnail.100160780.JPG?ver=2027410",
+      "birth": "19680206",
+      "gender": "남",
+      "age": 58,
+      "job": "정치인",
+      "edu": [
+        "상지대학교 농학과 졸업"
+      ],
+      "career": [
+        "(현) 영주시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 3,382만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,389만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100160780/byeonguk/20260515115141645_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100160780/byeonguk/20260515115141737_8.PDF"
+      ],
+      "addr": "경상북도 영주시 장수면 장수로196번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100160780/hakruk/20260326162638331_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100160780/gyungruk/20260515115142126_12.PDF"
+      ]
+    }
+  ]
+}

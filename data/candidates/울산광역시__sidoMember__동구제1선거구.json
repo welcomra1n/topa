@@ -1,0 +1,97 @@
+{
+  "electionType": "시·도의원",
+  "district": "동구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155161",
+      "name": "전영희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3103/Hb100155161/gicho/thumbnail.100155161.JPG?ver=1994012",
+      "birth": "19680213",
+      "gender": "여",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "울산과학대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(전) 민선7기 울산광역시의회 전반기 환경복지위원장",
+        "(전) 민선7기 울산광역시의회 (후반기)3년차 예산결산특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,464만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,369만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 동구 화암7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155161/hakruk/20260514162838187_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100155161/gyungruk/20260514162838287_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159966",
+      "name": "박은심",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3103/Hb100159966/gicho/thumbnail.100159966.JPG?ver=2020152",
+      "birth": "19730610",
+      "gender": "여",
+      "age": 52,
+      "job": "동구의원",
+      "edu": [
+        "경북대학교 정책정보대학원 정당및선거전공(정치학석사)"
+      ],
+      "career": [
+        "(전)제5·6대 동구의회 의원",
+        "(현)제8대 동구의회 후반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,664만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,606만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 동구 등대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100159966/hakruk/20260514144745614_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100159966/gyungruk/20260514144745652_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155430",
+      "name": "권기백",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19671120",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "울산대학교 조선및해양공학과 졸업"
+      ],
+      "career": [
+        "(전)김종훈 국회의원 지역사무소 노동팀장",
+        "(현)진보당 동구노동위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

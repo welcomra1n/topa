@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "경주시제3선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100161382",
+      "name": "최병준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100161382/gicho/thumbnail.100161382.JPEG?ver=2033036",
+      "birth": "19571121",
+      "gender": "남",
+      "age": 68,
+      "job": "경상북도의회의원",
+      "edu": [
+        "경일대학교 일반대학원 도시정보측지 지적공학과 졸업(공학박사)"
+      ],
+      "career": [
+        "(현)경상북도의회 부의장",
+        "(전)경주시의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 214만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,282만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100161382/junkwa/20260401153723587_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100161382/byeonguk/20260515151351212_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100161382/byeonguk/20260515151351315_7.PDF"
+      ],
+      "addr": "경상북도 경주시 승삼1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100161382/hakruk/20260401153723711_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100161382/gyungruk/20260515151351681_11.PDF"
+      ]
+    }
+  ]
+}

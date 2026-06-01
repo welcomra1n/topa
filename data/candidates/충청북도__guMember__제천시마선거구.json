@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "제천시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155839",
+      "name": "배동만",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19550702",
+      "gender": "남",
+      "age": 70,
+      "job": "임대업",
+      "edu": [
+        "세경대학교 토목과 졸업"
+      ],
+      "career": [
+        "(전)제천시의회 의장",
+        "(전)제천시 남현동 주민자치위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 의병대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100155839/hakruk/20260227180800370_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100155839/gyungruk/20260514185003069_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157951",
+      "name": "문교영",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19680114",
+      "gender": "여",
+      "age": 58,
+      "job": "(주)토광포장 대표",
+      "edu": [
+        "건국대학교 일반대학원 사회복지학전공 제3학기 휴학(박사과정)"
+      ],
+      "career": [
+        "(현) 제천시 주민자치위원협의회 회장",
+        "(현) 대한적십자사봉사회 제천시협의회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 의병대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100157951/hakruk/20260320171701028_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100157951/gyungruk/20260514182202459_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160479",
+      "name": "윤치국",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19720109",
+      "gender": "남",
+      "age": 54,
+      "job": "제천시의회의원",
+      "edu": [
+        "충주대학교 (현 국립한국교통대학교) 토목공학과 졸업"
+      ],
+      "career": [
+        "(현) 제천시의회의원 (자치행정위원장)",
+        "(전) 제천고등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 장락로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100160479/hakruk/20260325171859079_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100160479/gyungruk/20260514184913963_9.PDF"
+      ]
+    }
+  ]
+}

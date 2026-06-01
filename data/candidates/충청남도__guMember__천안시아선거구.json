@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "천안시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154917",
+      "name": "이한솔",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19980301",
+      "gender": "남",
+      "age": 28,
+      "job": "정당인",
+      "edu": [
+        "호서대학교 빅데이터AI학과 휴학중"
+      ],
+      "career": [
+        "(현)더불어민주당 천안을 대학생 위원장",
+        "(전)제 20대 국회의원실 인턴 비서"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 오성7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100154917/hakruk/20260220171226280_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100154917/gyungruk/20260515105917048_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162110",
+      "name": "조은석",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19750821",
+      "gender": "남",
+      "age": 50,
+      "job": "천안시의회 의원",
+      "edu": [
+        "국립한밭대학교 대학원 건축공학과 졸업(공학박사)"
+      ],
+      "career": [
+        "(현)천안시의회의원",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 청수14로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100162110/hakruk/20260410103711193_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100162110/gyungruk/20260515110749147_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160811",
+      "name": "노종관",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19660605",
+      "gender": "남",
+      "age": 59,
+      "job": "천안시의회의원",
+      "edu": [
+        "호서대학교 경영대학원졸업 (경영학석사)"
+      ],
+      "career": [
+        "(현)제9대 천안시의회 후반기 건설도시위원회 위원장",
+        "(전)국제라이온스 356-F(세종, 충남)지구 총재"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 한들3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100160811/hakruk/20260326173434051_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100160811/gyungruk/20260515111414515_10.PDF"
+      ]
+    }
+  ]
+}

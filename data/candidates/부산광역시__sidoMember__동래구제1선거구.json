@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "동래구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159126",
+      "name": "박민성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100159126/gicho/thumbnail.100159126.JPEG?ver=2015978",
+      "birth": "19741021",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "신라대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전) 제8대 부산광역시의회 의원",
+        "(전) 더불어민주당 국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,300만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,074만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100159126/byeonguk/20260513154055720_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100159126/byeonguk/20260513154055822_2.PDF"
+      ],
+      "addr": "부산광역시 동래구 시실로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100159126/hakruk/20260320132104990_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100159126/gyungruk/20260513154056217_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160932",
+      "name": "김동하",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100160932/gicho/thumbnail.100160932.JPEG?ver=2028938",
+      "birth": "19710808",
+      "gender": "남",
+      "age": 54,
+      "job": "무직",
+      "edu": [
+        "부산공업대학교 인쇄공학과 졸업 [(현) 국립부경대학교]"
+      ],
+      "career": [
+        "(전) 국제신문 노동조합 지부장",
+        "(전) 국제신문 편집국 부국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 5,098만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "651만원",
+        "체납": "76만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160932/junkwa/20260327170451786_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160932/byeonguk/20260513154358850_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160932/byeonguk/20260513154358951_4.PDF"
+      ],
+      "addr": "부산광역시 동래구 중앙대로1473번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160932/hakruk/20260327170451828_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100160932/gyungruk/20260513154359260_8.PDF"
+      ]
+    }
+  ]
+}

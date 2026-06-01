@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영동군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160023",
+      "name": "손석구",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19670117",
+      "gender": "남",
+      "age": 59,
+      "job": "농업",
+      "edu": [
+        "유원대학교 산업정보대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)영동농업협동조합 용산지점장",
+        "(현)황간고등학교 총동문회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 영동군 황간면 남성동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100160023/hakruk/20260323153001077_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100160023/gyungruk/20260515162102770_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159888",
+      "name": "김오봉",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19600622",
+      "gender": "남",
+      "age": 65,
+      "job": "황간미디어텔레콤 대표",
+      "edu": [
+        "고등학교 졸업학력 검정고시 합격"
+      ],
+      "career": [
+        "(현)영동군의회 행정위원장",
+        "(현)민주평화통일 영동군협의회 수석부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 영동군 황간면 영동황간로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100159888/hakruk/20260323102812855_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100159888/gyungruk/20260514162911009_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159509",
+      "name": "박용성",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19640923",
+      "gender": "남",
+      "age": 61,
+      "job": "땅심상사 영동대리점 대표",
+      "edu": [
+        "경북산업대학(현 경일대학교) 전기공학과 졸업"
+      ],
+      "career": [
+        "(전)영동군학교운영위원협의회 회장",
+        "(현)황간월류라이온스 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 영동군 황간면 남성중로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100159509/hakruk/20260322141119312_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100159509/gyungruk/20260516185650902_8.PDF"
+      ]
+    }
+  ]
+}

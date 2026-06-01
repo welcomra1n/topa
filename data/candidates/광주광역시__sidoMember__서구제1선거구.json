@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154835",
+      "name": "강수훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100154835/gicho/thumbnail.100154835.JPG?ver=1992024",
+      "birth": "19840227",
+      "gender": "남",
+      "age": 42,
+      "job": "광주광역시의회의원",
+      "edu": [
+        "전남대학교 법학과 석사졸업"
+      ],
+      "career": [
+        "(전) 더불어민주당 광주광역시당 대변인",
+        "(현) 광주광역시의회 AI특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,277만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,964만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100154835/byeonguk/20260512163452624_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100154835/byeonguk/20260512163452724_5.PDF"
+      ],
+      "addr": "광주광역시 서구 화정로243번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100154835/hakruk/20260220142401972_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100154835/gyungruk/20260512163453113_9.PDF"
+      ]
+    }
+  ]
+}

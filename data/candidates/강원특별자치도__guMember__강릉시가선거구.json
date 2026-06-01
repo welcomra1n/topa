@@ -1,0 +1,97 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강릉시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163693",
+      "name": "신선애",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19751222",
+      "gender": "여",
+      "age": 50,
+      "job": "공인중개사",
+      "edu": [
+        "가톨릭관동대학교 일반대학원 법학과 법학석사 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 강릉시 지역위원회 소상공인위원장",
+        "(전)더불어민주당 강릉시 지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156302",
+      "name": "최종혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100156302/gicho/thumbnail.100156302.JPG?ver=2000552",
+      "birth": "19731010",
+      "gender": "남",
+      "age": 52,
+      "job": "자영업",
+      "edu": [
+        "한국방송통신대학교 청소년교육복지상담학과 졸업"
+      ],
+      "career": [
+        "(현)강릉시레슬링협회 회장",
+        "(현)국민의힘 강릉시당원협의회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 8,348만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "679만원",
+        "체납": "65만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 회산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100156302/hakruk/20260226143827431_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100156302/gyungruk/20260513183103609_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161828",
+      "name": "김진용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100161828/gicho/thumbnail.100161828.JPG?ver=2038184",
+      "birth": "19680502",
+      "gender": "남",
+      "age": 58,
+      "job": "강릉시의회의원",
+      "edu": [
+        "관동대학교 건설환경시스템공학부 졸업(토목공학전공)"
+      ],
+      "career": [
+        "(현)제12대 강릉시의회 후반기 예산결산특별위원회 위원장",
+        "(전)제12대 강릉시의회 전반기 행정위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 8,826만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,980만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 구정면 정등로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100161828/hakruk/20260407105304705_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100161828/gyungruk/20260513182839284_14.PDF"
+      ]
+    }
+  ]
+}

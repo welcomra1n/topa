@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "천안시카선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158476",
+      "name": "유영채",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19660410",
+      "gender": "남",
+      "age": 60,
+      "job": "천안시의회 의원",
+      "edu": [
+        "호서대학교 문화복지상담대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)천안용암초등학교 학교운영위원회 위원장",
+        "(현)제9대 천안시의회 의원(전반기 행정안전위원회 위원장)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 쌍용8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100158476/hakruk/20260316171723005_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100158476/gyungruk/20260515171008768_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161157",
+      "name": "김길자",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630413",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "호서대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)제9대 천안시의회 의원",
+        "(전)제8대 천안시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 미라15길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161157/hakruk/20260330173500641_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161157/gyungruk/20260515131616522_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160290",
+      "name": "김민호",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19791028",
+      "gender": "남",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "우송정보대학 경찰행정·법무계열 졸업(법무실무전공)"
+      ],
+      "career": [
+        "(전)17,18대 국회의원 박상돈 비서(6급상당)",
+        "(전)천안시 특별보좌관(행정분야)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 봉서산1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100160290/hakruk/20260324144900888_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100160290/gyungruk/20260515134609213_8.PDF"
+      ]
+    }
+  ]
+}

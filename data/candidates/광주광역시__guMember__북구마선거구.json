@@ -1,0 +1,192 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "북구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155797",
+      "name": "윤은경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100155797/gicho/thumbnail.100155797.JPG?ver=1997602",
+      "birth": "19791015",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 정책대학원 사회문화복지정책전공 재학(휴학중)"
+      ],
+      "career": [
+        "(현)대통령 직속 민주평화통일 자문회의 위원 (북구지회)",
+        "(현)더불어민주당 대외협력위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 5,477만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,840만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 본촌마을길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155797/hakruk/20260515094901231_6.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155797/gyungruk/20260515094901271_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157320",
+      "name": "정재성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100157320/gicho/thumbnail.100157320.JPG?ver=2006412",
+      "birth": "19880805",
+      "gender": "남",
+      "age": 37,
+      "job": "광주광역시 북구의회의원",
+      "edu": [
+        "전남대학교 일반대학원 문화학과 박사과정 제1학기 재학중"
+      ],
+      "career": [
+        "(현)제9대 광주광역시 북구의회의원",
+        "(전)국회의원 이재정, 이형석의원실 비서"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,050만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "576만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157320/byeonguk/20260515094939772_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157320/byeonguk/20260515094939852_4.PDF"
+      ],
+      "addr": "광주광역시 북구 양산제로137번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157320/hakruk/20260430174859671_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157320/gyungruk/20260515094939931_5.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156014",
+      "name": "한양임",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100156014/gicho/thumbnail.100156014.JPG?ver=2118967",
+      "birth": "19610724",
+      "gender": "여",
+      "age": 64,
+      "job": "북구의회의원",
+      "edu": [
+        "송원대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(현)9대 북구의회 의원",
+        "(전)8대 북구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "78억 8,997만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 7,778만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100156014/junkwa/20260430175043253_1.PDF"
+      ],
+      "addr": "광주광역시 북구 양산택지소로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100156014/hakruk/20260430175043328_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100156014/gyungruk/20260515095038611_7.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100157611",
+      "name": "정청기",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100157611/gicho/thumbnail.100157611.JPG?ver=2149959",
+      "birth": "19800424",
+      "gender": "남",
+      "age": 46,
+      "job": "(주)지아소프트 이사",
+      "edu": [
+        "한국방송통신대학교 컴퓨터과학과 졸업"
+      ],
+      "career": [
+        "(현)조국혁신당 광주광역시당 북구 대외협력위원장",
+        "(현)조국혁신당 광주광역시당 과학기술혁신특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 5,669만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,473만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157611/byeonguk/20260511210610357_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157611/byeonguk/20260511210610448_5.PDF"
+      ],
+      "addr": "광주광역시 북구 첨단연신로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157611/hakruk/20260430175142025_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157611/gyungruk/20260511210610806_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154218",
+      "name": "최연용",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100154218/gicho/thumbnail.100154218.JPG?ver=2118651",
+      "birth": "19660123",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "서강실업전문대학(현 서영대학교) 유아교육과 졸업"
+      ],
+      "career": [
+        "(전)본촌부영사랑으로아파트 입주자대표회장",
+        "(전)북구자원봉사센터 양산동 캠프장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,550만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "233만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 양산택지소로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100154218/hakruk/20260430175241495_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100154218/gyungruk/20260511205742589_7.PDF"
+      ]
+    }
+  ]
+}

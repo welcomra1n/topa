@@ -1,0 +1,248 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "통영시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156987",
+      "name": "최미선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100156987/gicho/thumbnail.100156987.JPG?ver=2004309",
+      "birth": "19630824",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현)통영시의원",
+        "(현)민주평화통일자문회의 통영시협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,061만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,273만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 통영시 용남면 견내량로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100156987/hakruk/20260304104353949_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100156987/gyungruk/20260514163221326_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154936",
+      "name": "박용수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100154936/gicho/thumbnail.100154936.JPG?ver=1992531",
+      "birth": "19781130",
+      "gender": "남",
+      "age": 47,
+      "job": "(주)오스타정보통신 대표",
+      "edu": [
+        "경상국립대학교 정보통계학과 졸업"
+      ],
+      "career": [
+        "(전)충무라이온스 회장(24년~25년)",
+        "(전)민주당 통영고성사무국장(24년~26년)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 4,799만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "330만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100154936/junkwa/20260220152856482_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100154936/byeonguk/20260514150502228_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100154936/byeonguk/20260514150502278_5.PDF"
+      ],
+      "addr": "경상남도 통영시 광도면 안정1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100154936/hakruk/20260220152856653_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100154936/gyungruk/20260514150502616_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155710",
+      "name": "김신우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100155710/gicho/thumbnail.100155710.JPG?ver=1997363",
+      "birth": "19841229",
+      "gender": "남",
+      "age": 41,
+      "job": "수산업(굴양식)",
+      "edu": [
+        "경성대학교 체육학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 경남도당 부위원장",
+        "(현)국민의힘 통영당원협의회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "18억 2,444만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,053만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100155710/junkwa/20260223165153881_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100155710/byeonguk/20260514162258355_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100155710/byeonguk/20260514162258392_2.PDF"
+      ],
+      "addr": "경상남도 통영시 광도면 죽림3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100155710/hakruk/20260223165153981_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100155710/gyungruk/20260514162258759_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158210",
+      "name": "박상준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100158210/gicho/thumbnail.100158210.JPG?ver=2052578",
+      "birth": "19700219",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "경상국립대학교 대학원 해양식품공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)통영시의회의원",
+        "(전)통영시아동위원협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 3,343만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,727만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100158210/junkwa/20260313162447867_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100158210/byeonguk/20260514161007085_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100158210/byeonguk/20260514161007170_2.PDF"
+      ],
+      "addr": "경상남도 통영시 광도면 죽림1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100158210/hakruk/20260313162448022_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100158210/gyungruk/20260514162249872_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156382",
+      "name": "강경두",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100156382/gicho/thumbnail.100156382.JPG?ver=2001092",
+      "birth": "19651118",
+      "gender": "남",
+      "age": 60,
+      "job": "수산업(굴양식)",
+      "edu": [
+        "동원공업전문대학 조선과 졸업"
+      ],
+      "career": [
+        "(전)통영시수산업경영인회장",
+        "(전)경남수산업경영인회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 636만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,606만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100156382/byeonguk/20260514142452762_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100156382/byeonguk/20260514142452801_6.PDF"
+      ],
+      "addr": "경상남도 통영시 용남면 장문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100156382/hakruk/20260226144130468_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100156382/gyungruk/20260514142453182_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160134",
+      "name": "전병일",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100160134/gicho/thumbnail.100160134.JPG?ver=2020974",
+      "birth": "19590222",
+      "gender": "남",
+      "age": 67,
+      "job": "통영시의회의원",
+      "edu": [
+        "경산1대학(현, 호산대학교) 노인보건복지과 졸업"
+      ],
+      "career": [
+        "(전)통영경찰서 여성청소년과장",
+        "(현)통영시의회의원(제 7대, 8대, 9대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 8,329만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,910만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100160134/junkwa/20260323162805489_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100160134/byeonguk/20260514165910549_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100160134/byeonguk/20260514165910658_7.PDF"
+      ],
+      "addr": "경상남도 통영시 용남면 대곡길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100160134/hakruk/20260323162805527_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100160134/gyungruk/20260514165911030_11.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "양산시제7선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155221",
+      "name": "표병호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100155221/gicho/thumbnail.100155221.JPG?ver=1993365",
+      "birth": "19600212",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "창원대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전) 제11대 경상남도의회의원",
+        "(전) 김두관국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 9,907만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,419만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100155221/byeonguk/20260513215633982_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100155221/byeonguk/20260513215634090_4.PDF"
+      ],
+      "addr": "경상남도 양산시 동면 내송큰들로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100155221/hakruk/20260423194123604_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100155221/gyungruk/20260513215634318_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158352",
+      "name": "권혁준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100158352/gicho/thumbnail.100158352.JPG?ver=2012559",
+      "birth": "19570126",
+      "gender": "남",
+      "age": 69,
+      "job": "경상남도의회의원",
+      "edu": [
+        "영산대학교 경영대학원 경영학전공 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현) 경상남도의회 경제환경위원회 부위원장",
+        "(현) 국민의힘 경남도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,087만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,089만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100158352/byeonguk/20260514115328151_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100158352/byeonguk/20260514115328261_5.PDF"
+      ],
+      "addr": "경상남도 양산시 동면 금오13길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100158352/hakruk/20260423194224296_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100158352/gyungruk/20260514115328507_8.PDF"
+      ]
+    }
+  ]
+}

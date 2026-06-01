@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157544",
+      "name": "송용석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100157544/gicho/thumbnail.100157544.JPG?ver=2007694",
+      "birth": "19681203",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 무역학과 졸업"
+      ],
+      "career": [
+        "(전)국회의원 박범계의원실 비서관",
+        "(전)대전서구자원봉사센터 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,039만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "629만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100157544/byeonguk/20260514181753960_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100157544/byeonguk/20260514181754054_2.PDF"
+      ],
+      "addr": "대전광역시 서구 계룡로251번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100157544/hakruk/20260309153323294_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100157544/gyungruk/20260514181729507_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162108",
+      "name": "정인화",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100162108/gicho/thumbnail.100162108.JPG?ver=2042479",
+      "birth": "19650216",
+      "gender": "여",
+      "age": 61,
+      "job": "서구의회의원",
+      "edu": [
+        "한양여자고등학교(현 한양대학교사범대학부속고등학교) 졸업"
+      ],
+      "career": [
+        "(현)월평3동 복지만두레 명예회장",
+        "(전)서구 자원봉사회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,780만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "273만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 청사로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162108/hakruk/20260410101028526_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162108/gyungruk/20260514131157108_8.PDF"
+      ]
+    }
+  ]
+}

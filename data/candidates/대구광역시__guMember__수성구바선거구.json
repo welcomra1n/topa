@@ -1,0 +1,241 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "수성구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160541",
+      "name": "정경은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100160541/gicho/thumbnail.100160541.JPG?ver=2129940",
+      "birth": "19681229",
+      "gender": "여",
+      "age": 57,
+      "job": "수성구의회 의원",
+      "edu": [
+        "경북대학교 정책정보대학원 언론홍보전공 졸업(언론홍보학석사)"
+      ],
+      "career": [
+        "(현) 수성구의회 의원",
+        "(전) 대구한국일보사 기자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,649만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "301만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 수성구 지범로39길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160541/hakruk/20260516144318521_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160541/gyungruk/20260515150735329_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163292",
+      "name": "이상덕",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100163292/gicho/thumbnail.100163292.JPG?ver=2129944",
+      "birth": "19730302",
+      "gender": "남",
+      "age": 53,
+      "job": "자영업",
+      "edu": [
+        "경북대학교 사회정책대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 수성구을 조직강화 위원회 위원장",
+        "(전)국민의힘 대구시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "14억 8,148만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,394만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163292/junkwa/20260430171720460_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163292/byeonguk/20260515150241542_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163292/byeonguk/20260515150241628_4.PDF"
+      ],
+      "addr": "대구광역시 수성구 파동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163292/hakruk/20260516144614241_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163292/gyungruk/20260515150241959_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163298",
+      "name": "박새롬",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100163298/gicho/thumbnail.100163298.JPG?ver=2099274",
+      "birth": "19910726",
+      "gender": "남",
+      "age": 34,
+      "job": "수성구의회의원",
+      "edu": [
+        "고려대학교 정보보호대학원 석사과정 블록체인학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)대구경북청년회 부회장",
+        "(전)수성구의회 예산결산특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,293만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "727만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163298/byeonguk/20260515144311894_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163298/byeonguk/20260515144311970_5.PDF"
+      ],
+      "addr": "대구광역시 수성구 지범로22길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163298/hakruk/20260430172746740_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163298/gyungruk/20260515144312249_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162945",
+      "name": "황종수",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100162945/gicho/thumbnail.100162945.JPG?ver=2077634",
+      "birth": "19620514",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 수학과 졸업"
+      ],
+      "career": [
+        "(전) 경상고등학교 교사(교감)",
+        "(현) 자유와 혁신 대구시당 수성구 을 당협위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 3,536만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,379만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162945/byeonguk/20260515151206638_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162945/byeonguk/20260515151206739_4.PDF"
+      ],
+      "addr": "대구광역시 수성구 지범로21길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162945/hakruk/20260516144423166_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162945/gyungruk/20260515151207057_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100162370",
+      "name": "김재현",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100162370/gicho/thumbnail.100162370.JPG?ver=2049631",
+      "birth": "19610120",
+      "gender": "남",
+      "age": 65,
+      "job": "수성구의회의원",
+      "edu": [
+        "한사실업전문대학 토목과 졸업(현 대구대학교)"
+      ],
+      "career": [
+        "(현) 수성구의회의원",
+        "(전) 범안로 무료화특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,932만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,528만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162370/byeonguk/20260515144804885_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162370/byeonguk/20260515144804914_5.PDF"
+      ],
+      "addr": "대구광역시 수성구 지범로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162370/hakruk/20260414162301961_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100162370/gyungruk/20260515144805260_9.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100161997",
+      "name": "김영이",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100161997/gicho/thumbnail.100161997.JPG?ver=2039760",
+      "birth": "19611125",
+      "gender": "남",
+      "age": 64,
+      "job": "무직",
+      "edu": [
+        "한국복지사이버대학교 심리상담치료학과 재학중"
+      ],
+      "career": [
+        "(현) 범물 용지 장애인한사랑회 회장 재임중"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "84만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161997/junkwa/20260408160129522_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161997/byeonguk/20260515145854381_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161997/byeonguk/20260515145854480_4.PDF"
+      ],
+      "addr": "대구광역시 수성구 범안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161997/hakruk/20260414162231023_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100161997/gyungruk/20260515145854669_7.PDF"
+      ]
+    }
+  ]
+}

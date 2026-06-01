@@ -1,0 +1,157 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "순천시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156303",
+      "name": "서선란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100156303/gicho/thumbnail.100156303.JPG?ver=2000578",
+      "birth": "19700322",
+      "gender": "여",
+      "age": 56,
+      "job": "순천시의회의원",
+      "edu": [
+        "순천대학교 경영행정대학원 경영학부 졸업(현 국립순천대학교)"
+      ],
+      "career": [
+        "(현)제9대 순천시의회의원",
+        "(현)더불어민주당 순천·광양·곡성·구례(갑) 지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 4,374만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,771만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 순천시 고지3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100156303/hakruk/20260225182520741_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100156303/gyungruk/20260514104035854_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160941",
+      "name": "정광현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100160941/gicho/thumbnail.100160941.JPG?ver=2028860",
+      "birth": "19920221",
+      "gender": "남",
+      "age": 34,
+      "job": "순천시의회의원",
+      "edu": [
+        "원광대학교 토목환경공학과 졸업(정치행정언론학부 행정학 복수전공)"
+      ],
+      "career": [
+        "(현)제9대 순천시의회 의원",
+        "(전)소병철 국회의원 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,595만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "67만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100160941/byeonguk/20260514104333215_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100160941/byeonguk/20260514104333308_5.PDF"
+      ],
+      "addr": "전라남도 순천시 삼산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100160941/hakruk/20260327160728651_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100160941/gyungruk/20260514104333555_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154734",
+      "name": "한상근",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100154734/gicho/thumbnail.100154734.JPG?ver=1991651",
+      "birth": "19620622",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "순천대학 식품가공학과 졸업(현 국립순천대학교)"
+      ],
+      "career": [
+        "(전)삼산동 주민자치위원회 위원장",
+        "(전)순천용당초등학교 운영위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 5,722만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,649만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154734/junkwa/20260220205024534_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154734/byeonguk/20260514104749374_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154734/byeonguk/20260514104749424_5.PDF"
+      ],
+      "addr": "전라남도 순천시 삼산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154734/hakruk/20260220205024670_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100154734/gyungruk/20260514104749674_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100157435",
+      "name": "이복남",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100157435/gicho/thumbnail.100157435.JPEG?ver=2007128",
+      "birth": "19720505",
+      "gender": "여",
+      "age": 54,
+      "job": "순천시의회의원",
+      "edu": [
+        "국립순천대학교경영행정대학원경영학부물류학전공졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)조국혁신당 순천시지역 위원장",
+        "(전)순천시 지속가능발전협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,153만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "25만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 순천시 서문성터길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100157435/hakruk/20260306164846114_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100157435/gyungruk/20260514105030194_8.PDF"
+      ]
+    }
+  ]
+}

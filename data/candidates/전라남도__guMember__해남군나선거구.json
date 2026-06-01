@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "해남군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161509",
+      "name": "이성옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100161509/gicho/thumbnail.100161509.JPG?ver=2034620",
+      "birth": "19681206",
+      "gender": "남",
+      "age": 57,
+      "job": "해남군의회의원",
+      "edu": [
+        "성화대학 건축과 졸업"
+      ],
+      "career": [
+        "(현)제9대 해남군의회 의원(후반기 의장)",
+        "(전)제8대 해남군의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 2,022만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "39만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161509/junkwa/20260402162802610_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161509/byeonguk/20260514140147489_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161509/byeonguk/20260514140147599_6.PDF"
+      ],
+      "addr": "전라남도 해남군 화원면 화봉길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161509/hakruk/20260402162802678_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161509/gyungruk/20260514140147947_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159835",
+      "name": "김미숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100159835/gicho/thumbnail.100159835.JPEG?ver=2018759",
+      "birth": "19660416",
+      "gender": "여",
+      "age": 60,
+      "job": "무직",
+      "edu": [
+        "목포대학(현 국립목포대학교) 가정학과 졸업"
+      ],
+      "career": [
+        "(전)해남군 기획실장",
+        "(전)문내면장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,393만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 3,722만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 해남군 문내면 북문길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159835/hakruk/20260322170204039_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159835/gyungruk/20260514104300147_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100159727",
+      "name": "맹성호",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100159727/gicho/thumbnail.100159727.JPG?ver=2018147",
+      "birth": "19660306",
+      "gender": "남",
+      "age": 60,
+      "job": "건설업",
+      "edu": [
+        "고구려대학교(현 나주대학교) 건축조경문화산업과 졸업"
+      ],
+      "career": [
+        "(전) 전국이통장연합회 해남군지회 부위원장",
+        "(전) 황산면 이장단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "4억 1,054만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "749만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159727/junkwa/20260322145451777_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159727/byeonguk/20260514111306714_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159727/byeonguk/20260514111306785_4.PDF"
+      ],
+      "addr": "전라남도 해남군 황산면 기성길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159727/hakruk/20260322145451841_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100159727/gyungruk/20260514111307087_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161210",
+      "name": "박훈동",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100161210/gicho/thumbnail.100161210.JPG?ver=2030987",
+      "birth": "19581018",
+      "gender": "남",
+      "age": 67,
+      "job": "농업",
+      "edu": [
+        "고려대학교 교육대학원 체육교육학과 석사과정 중퇴(1987.3.~1990.9.)"
+      ],
+      "career": [
+        "(전) 해남군이장단협의회장",
+        "(전) 문내농협이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,669만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "329만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161210/byeonguk/20260514133543542_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161210/byeonguk/20260514133543650_4.PDF"
+      ],
+      "addr": "전라남도 해남군 문내면 우수영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161210/hakruk/20260422154015674_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100161210/gyungruk/20260514133543925_7.PDF"
+      ]
+    }
+  ]
+}

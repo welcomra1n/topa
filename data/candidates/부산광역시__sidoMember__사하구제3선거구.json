@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "사하구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158031",
+      "name": "서영준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100158031/gicho/thumbnail.100158031.JPG?ver=2010986",
+      "birth": "19670208",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(전)부산참여연대 권력감시팀장",
+        "(전)부산귀농운동본부 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,550만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "109만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100158031/byeonguk/20260515160758694_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100158031/byeonguk/20260515160758784_4.PDF"
+      ],
+      "addr": "부산광역시 사하구 감천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100158031/hakruk/20260312145451421_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100158031/gyungruk/20260515160758995_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159059",
+      "name": "채창섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100159059/gicho/thumbnail.100159059.JPG?ver=2016687",
+      "birth": "19610701",
+      "gender": "남",
+      "age": 64,
+      "job": "사하구의회의장",
+      "edu": [
+        "동아대학교 대학원 교육학과 졸업(교육학석사)"
+      ],
+      "career": [
+        "(전)사하구 청년연합회 회장",
+        "(현)제9대 사하구의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 2,409만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "540만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100159059/junkwa/20260320171039383_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100159059/byeonguk/20260513202117648_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100159059/byeonguk/20260513202117748_6.PDF"
+      ],
+      "addr": "부산광역시 사하구 신산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100159059/hakruk/20260320171039487_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100159059/gyungruk/20260513202118131_10.PDF"
+      ]
+    }
+  ]
+}

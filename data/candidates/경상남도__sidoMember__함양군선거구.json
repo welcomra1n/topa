@@ -1,0 +1,81 @@
+{
+  "electionType": "시·도의원",
+  "district": "함양군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160760",
+      "name": "한상현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4817/Hb100160760/gicho/thumbnail.100160760.JPG?ver=2027306",
+      "birth": "19800622",
+      "gender": "여",
+      "age": 45,
+      "job": "경상남도의회의원",
+      "edu": [
+        "중앙대학교 행정대학원 행정학과 석사과정 휴학중 "
+      ],
+      "career": [
+        "(현)경상남도의회의원",
+        "(전)더불어민주당 경남도당 대변인 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,414만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,468만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 함양군 함양읍 학사루3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4817/Hb100160760/hakruk/20260326155833544_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4817/Hb100160760/gyungruk/20260511161640738_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159027",
+      "name": "권대근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4817/Hb100159027/gicho/thumbnail.100159027.JPG?ver=2016059",
+      "birth": "19670801",
+      "gender": "남",
+      "age": 58,
+      "job": "함양군의회의원",
+      "edu": [
+        "함양종합고등학교 졸업"
+      ],
+      "career": [
+        "(전)함양경찰서 명예퇴직",
+        "(현)함양군의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 4,647만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,111만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4817/Hb100159027/byeonguk/20260512103802827_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4817/Hb100159027/byeonguk/20260512103802895_5.PDF"
+      ],
+      "addr": "경상남도 함양군 함양읍 함양초등길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4817/Hb100159027/hakruk/20260320142149719_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4817/Hb100159027/gyungruk/20260512103803296_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4817/Hb100159027/gyungruk/20260512103803407_10.PDF"
+      ]
+    }
+  ]
+}

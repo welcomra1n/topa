@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "김천시제2선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100161391",
+      "name": "이우청",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100161391/gicho/thumbnail.100161391.JPG?ver=2119278",
+      "birth": "19570823",
+      "gender": "남",
+      "age": 68,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 과학기술대학원 토목공학전공 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)제8대 김천시의회의장",
+        "(현)경상북도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "8억 6,869만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,207만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161391/junkwa/20260401155006682_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161391/byeonguk/20260511152759812_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161391/byeonguk/20260511152759903_5.PDF"
+      ],
+      "addr": "경상북도 김천시 시청7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161391/hakruk/20260401155006793_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100161391/gyungruk/20260511152800318_9.PDF"
+      ]
+    }
+  ]
+}

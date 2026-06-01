@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "광양시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158822",
+      "name": "서영배",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4607/Hb100158822/gicho/thumbnail.100158822.JPG?ver=2115228",
+      "birth": "19730302",
+      "gender": "남",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "원광대학교 국사교육과 졸업"
+      ],
+      "career": [
+        "(전)광양시의회 제9대 전반기의장",
+        "(현)광양시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,777만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "312만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100158822/byeonguk/20260514162827567_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100158822/byeonguk/20260514162827667_7.PDF"
+      ],
+      "addr": "전라남도 광양시 공영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100158822/hakruk/20260319095232568_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100158822/gyungruk/20260514162828037_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154901",
+      "name": "박정철",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4607/Hb100154901/gicho/thumbnail.100154901.JPG?ver=2117149",
+      "birth": "19730914",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "조선대학교병설공업전문대학 기계과 졸업"
+      ],
+      "career": [
+        "(현)진보당 광양시지역위원회 위원장",
+        "(전)민주노총전남지역본부 노동안전보건국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "5억 4,403만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "930만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100154901/junkwa/20260220154848458_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100154901/byeonguk/20260514162642711_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100154901/byeonguk/20260514162642769_2.PDF"
+      ],
+      "addr": "전라남도 광양시 광장로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100154901/hakruk/20260220154848592_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100154901/gyungruk/20260514162643117_6.PDF"
+      ]
+    }
+  ]
+}

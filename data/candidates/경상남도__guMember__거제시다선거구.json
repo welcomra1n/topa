@@ -1,0 +1,196 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "거제시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154553",
+      "name": "한은진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100154553/gicho/thumbnail.100154553.JPG?ver=1991258",
+      "birth": "19721207",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(현)거제시의회 더불어민주당 비례대표의원",
+        "(전)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,988만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,026만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 거제시 옥포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100154553/hakruk/20260220115647838_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100154553/gyungruk/20260514143350137_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155397",
+      "name": "안석봉",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100155397/gicho/thumbnail.100155397.JPG?ver=1994944",
+      "birth": "19690815",
+      "gender": "남",
+      "age": 56,
+      "job": "거제시의회의원",
+      "edu": [
+        "거제대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(현)거제시의회의원",
+        "(전)더불어민주당 거제지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,495만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,245만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100155397/byeonguk/20260514155513803_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100155397/byeonguk/20260514155513916_2.PDF"
+      ],
+      "addr": "경상남도 거제시 옥포로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100155397/hakruk/20260220184234727_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100155397/gyungruk/20260514154549895_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158528",
+      "name": "김영규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100158528/gicho/thumbnail.100158528.JPG?ver=2013477",
+      "birth": "19760113",
+      "gender": "남",
+      "age": 50,
+      "job": "거제시의회의원",
+      "edu": [
+        "서울대학교 대학원 산업공학과 졸업 (공학석사)"
+      ],
+      "career": [
+        "(현)제9대 거제시의회의원",
+        "(전)거제시 도시재생지원센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,604만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "361만원",
+        "체납": "10만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158528/byeonguk/20260514112615747_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158528/byeonguk/20260514112615850_2.PDF"
+      ],
+      "addr": "경상남도 거제시 옥포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158528/hakruk/20260317112006614_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158528/gyungruk/20260514112616308_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158535",
+      "name": "정명희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100158535/gicho/thumbnail.100158535.JPG?ver=2013494",
+      "birth": "19710225",
+      "gender": "여",
+      "age": 55,
+      "job": "거제시의회의원",
+      "edu": [
+        "경남대학교 대학원 교육학과 박사 과정수료"
+      ],
+      "career": [
+        "(전)거제대학교 유아교육과 겸임교수",
+        "(현)거제시의회 윤리특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 7,278만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,002만원",
+        "체납": "23만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 거제시 덕포2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158535/hakruk/20260317114859529_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158535/gyungruk/20260514141852624_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156420",
+      "name": "김영춘",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100156420/gicho/thumbnail.100156420.JPG?ver=2113098",
+      "birth": "19710504",
+      "gender": "남",
+      "age": 55,
+      "job": "거제에코투어 대표",
+      "edu": [
+        "거제전문대학 전자과 졸업(현 거제대학교) "
+      ],
+      "career": [
+        "(전)대통령직속 국가균형발전위원회 제4기 지역혁신가",
+        "(전)거제시 100년거제디자인 시민숙의단 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "152만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100156420/junkwa/20260226155358861_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100156420/byeonguk/20260514095732532_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100156420/byeonguk/20260514095732642_4.PDF"
+      ],
+      "addr": "경상남도 거제시 연초면 대금산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100156420/hakruk/20260226155359018_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100156420/gyungruk/20260514095733063_8.PDF"
+      ]
+    }
+  ]
+}

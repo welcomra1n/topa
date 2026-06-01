@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "충주시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156093",
+      "name": "김영웅",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19740916",
+      "gender": "남",
+      "age": 51,
+      "job": "동원대학교 반려동물과 겸임교수",
+      "edu": [
+        "온석대학원대학교 상담교육전공 졸업(교육학박사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 충주시지역위원회 교육연수위원장",
+        "(현) 장앤김심리상담센터 센터장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 중앙탑면 원앙4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100156093/hakruk/20260225112044133_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100156093/gyungruk/20260512203351485_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155498",
+      "name": "이종억",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19610320",
+      "gender": "남",
+      "age": 65,
+      "job": "농업인",
+      "edu": [
+        "여주고등학교 졸업"
+      ],
+      "career": [
+        "(전)충주시 앙성면 이장협의회장",
+        "(현)더불어민주당 충주지역위원회 농업정책특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 앙성면 서음1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100155498/hakruk/20260223114531540_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100155498/gyungruk/20260512203003052_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158137",
+      "name": "홍성억",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19550303",
+      "gender": "남",
+      "age": 71,
+      "job": "충주시의회의원",
+      "edu": [
+        "청주대학교 사회복지행정대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전)충주시지역아동센터협의회 회장",
+        "(현)충주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 앙성면 가느게길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100158137/hakruk/20260313115836873_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100158137/gyungruk/20260512201545368_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156160",
+      "name": "허인순",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19820115",
+      "gender": "여",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "우송정보대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)충주중앙탑초등학교 학부모회장(2024, 2025)",
+        "(현)국민의힘 충주당원협의회 여성의힘 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 중앙탑면 원앙9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100156160/hakruk/20260225153736646_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100156160/gyungruk/20260512202332621_9.PDF"
+      ]
+    }
+  ]
+}

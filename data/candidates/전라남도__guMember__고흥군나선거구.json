@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고흥군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160328",
+      "name": "김민열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4612/Hb100160328/gicho/thumbnail.100160328.JPEG?ver=2022730",
+      "birth": "19711105",
+      "gender": "남",
+      "age": 54,
+      "job": "고흥군의회의원",
+      "edu": [
+        "순천청암대학(현 청암대학교) 컴퓨터정보과학부(야간) 졸업"
+      ],
+      "career": [
+        "(전) 제9대 고흥군의회 부의장",
+        "(현) 제9대 고흥군의회의원 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 8,376만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "449만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160328/byeonguk/20260514140026107_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160328/byeonguk/20260514140026213_6.PDF"
+      ],
+      "addr": "전라남도 고흥군 과역면 고흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160328/hakruk/20260324144922335_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160328/gyungruk/20260514140026611_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159488",
+      "name": "홍우열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4612/Hb100159488/gicho/thumbnail.100159488.JPEG?ver=2016973",
+      "birth": "19680126",
+      "gender": "남",
+      "age": 58,
+      "job": "무직",
+      "edu": [
+        "벌교상업고등학교 졸업"
+      ],
+      "career": [
+        "(전) 고흥 동강우체국 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,101만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "960만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100159488/byeonguk/20260514091442100_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100159488/byeonguk/20260514091442188_5.PDF"
+      ],
+      "addr": "전라남도 고흥군 동강면 원유둔4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100159488/hakruk/20260322105722542_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100159488/gyungruk/20260514091442610_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162650",
+      "name": "김재열",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4612/Hb100162650/gicho/thumbnail.100162650.JPG?ver=2062456",
+      "birth": "19621205",
+      "gender": "남",
+      "age": 63,
+      "job": "고우리 법인 대표",
+      "edu": [
+        "광주대학교 인문사회대학 졸업(법학과)"
+      ],
+      "career": [
+        "(전) 제7대 고흥군의회의원",
+        "(현) 제9대 고흥군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 5,873만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "329만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100162650/junkwa/20260420175255935_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100162650/byeonguk/20260514091640300_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100162650/byeonguk/20260514091640392_4.PDF"
+      ],
+      "addr": "전라남도 고흥군 과역면 과역로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100162650/hakruk/20260420175256034_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100162650/gyungruk/20260514091640689_7.PDF"
+      ]
+    }
+  ]
+}

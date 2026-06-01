@@ -1,0 +1,121 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "거제시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164524",
+      "name": "이재순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100164524/gicho/thumbnail.100164524.JPG?ver=2112771",
+      "birth": "19670118",
+      "gender": "여",
+      "age": 59,
+      "job": "자영업(P.R.T휘트니스대표)",
+      "edu": [
+        "인제대학교 교육대학원 교육학과 체육교육전공 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 거제시지역위원회 여성위원장",
+        "(현)거제시체육회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,721만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,941만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 거제시 성산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100164524/hakruk/20260514154505451_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100164524/gyungruk/20260514155204640_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164528",
+      "name": "김광중",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100164528/gicho/thumbnail.100164528.JPG?ver=2112765",
+      "birth": "19830115",
+      "gender": "남",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "창원기능대학(현, 한국폴리텍Ⅶ대학) 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 거제지역위 청년위원장",
+        "(현)거제시체육회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 7,096만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "680만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100164528/junkwa/20260514161758828_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100164528/byeonguk/20260514162109054_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100164528/byeonguk/20260514162109106_2.PDF"
+      ],
+      "addr": "경상남도 거제시 사등면 대리2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100164528/hakruk/20260514161723111_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100164528/gyungruk/20260514161142704_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164496",
+      "name": "신수정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100164496/gicho/thumbnail.100164496.JPG?ver=2112812",
+      "birth": "19710627",
+      "gender": "여",
+      "age": 54,
+      "job": "회사원",
+      "edu": [
+        "성심외국어전문대학 비서행정과 졸업"
+      ],
+      "career": [
+        "(전)(주)대원건설 대표",
+        "(현)국민의힘 거제시 당원협의회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "38억 2,446만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 9,856만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100164496/junkwa/20260514174727422_6.PDF"
+      ],
+      "addr": "경상남도 거제시 상동7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100164496/hakruk/20260514174727461_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100164496/gyungruk/20260514174727562_8.PDF"
+      ]
+    }
+  ]
+}

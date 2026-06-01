@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158775",
+      "name": "김민숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100158775/gicho/thumbnail.100158775.JPG?ver=2014671",
+      "birth": "19780129",
+      "gender": "여",
+      "age": 48,
+      "job": "정치인",
+      "edu": [
+        "대전대학교 대학원 심리학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)대전광역시의원",
+        "(현)더불어민주당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 2,394만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 7,798만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 정림서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158775/hakruk/20260318165412503_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158775/gyungruk/20260514144644061_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162198",
+      "name": "김진오",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100162198/gicho/thumbnail.100162198.JPG?ver=2043354",
+      "birth": "19870713",
+      "gender": "남",
+      "age": 38,
+      "job": "대전광역시의회의원",
+      "edu": [
+        "용인대학교 일반대학원 경호학과 졸업(경호학박사)"
+      ],
+      "career": [
+        "(전)제9대 대전광역시의회 부의장",
+        "(전)대전과학기술대학교 경찰경호학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 9,412만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,636만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162198/byeonguk/20260514183928611_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162198/byeonguk/20260514183928651_2.PDF"
+      ],
+      "addr": "대전광역시 서구 도산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162198/hakruk/20260410172606742_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162198/gyungruk/20260514183902334_1.PDF"
+      ]
+    }
+  ]
+}

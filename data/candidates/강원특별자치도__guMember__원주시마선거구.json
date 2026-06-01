@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "원주시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161245",
+      "name": "권아름",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100161245/gicho/thumbnail.100161245.JPG?ver=2031671",
+      "birth": "19870710",
+      "gender": "여",
+      "age": 38,
+      "job": "원주시의회 의원",
+      "edu": [
+        "홍익대학교 문화예술경영대학원 문화예술경영학 석사 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)더불어민주당 강원특별자치도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,832만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,737만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 마재1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100161245/hakruk/20260506210938617_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100161245/gyungruk/20260515103249015_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155511",
+      "name": "문덕환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100155511/gicho/thumbnail.100155511.JPG?ver=1996073",
+      "birth": "19830726",
+      "gender": "남",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 정경·창업대학원 정치학전공 석사과정 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 강원특별자치도당 청년위원회 부위원장",
+        "(전)더불어민주당 원주갑 지역위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 2,775만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "687만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 봉황1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155511/hakruk/20260505135530480_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155511/gyungruk/20260515103330456_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157186",
+      "name": "박웅",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100157186/gicho/thumbnail.100157186.JPG?ver=2005391",
+      "birth": "19750111",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "한라대학교 건축학과 4학년 재적(2005.03.~2006.11.)"
+      ],
+      "career": [
+        "(전)박정하 국회의원 비서관",
+        "(전)원주을 당원협의회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 5,920만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,561만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 시청로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100157186/hakruk/20260506095836361_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100157186/gyungruk/20260515103409023_9.PDF"
+      ]
+    }
+  ]
+}

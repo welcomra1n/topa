@@ -1,0 +1,190 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "진주시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165347",
+      "name": "곽은하",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100165347/gicho/thumbnail.100165347.JPEG?ver=2119564",
+      "birth": "19720920",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "경상국립대학교 대학원 석사과정 법학과 재학중"
+      ],
+      "career": [
+        "(전)더불어민주당 진주시갑 여성위원장",
+        "(현)더불어민주당 경남도당 사회적경제위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,073만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,485만원",
+        "체납": "17만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 진주시 금산면 중장로154번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100165347/hakruk/20260514180708248_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100165347/gyungruk/20260514180708355_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165354",
+      "name": "주선미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100165354/gicho/thumbnail.100165354.JPG?ver=2119653",
+      "birth": "19740122",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "경상대학교 대학원 사회복지학과 졸업(문학석사)"
+      ],
+      "career": [
+        "(전)진주시의회 정책지원관 ",
+        "(현)진주동명고등학교 운영위원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 3,973만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,763만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100165354/junkwa/20260514181014651_8.PDF"
+      ],
+      "addr": "경상남도 진주시 초전남로65번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100165354/hakruk/20260514181014736_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100165354/gyungruk/20260514181014771_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164695",
+      "name": "강길선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100164695/gicho/thumbnail.100164695.JPG?ver=2120024",
+      "birth": "19630511",
+      "gender": "여",
+      "age": 63,
+      "job": "사회복지법인 명석원 사무장",
+      "edu": [
+        "경상대학교 대학원 박사과정 사회복지학과 졸업(사회복지학 박사)"
+      ],
+      "career": [
+        "(전)제5·6대 진주시의회 의원",
+        "(전)국민의힘 경남도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "28억 6,855만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "709만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100164695/junkwa/20260514173626957_6.PDF"
+      ],
+      "addr": "경상남도 진주시 향교로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100164695/hakruk/20260514173627046_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100164695/gyungruk/20260514173627127_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164701",
+      "name": "이순일",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100164701/gicho/thumbnail.100164701.JPG?ver=2118705",
+      "birth": "19720301",
+      "gender": "여",
+      "age": 54,
+      "job": "이화산업경남총판 대표이사",
+      "edu": [
+        "경상국립대학교 경영대학원 경영학석사(글로벌경영학) 졸업"
+      ],
+      "career": [
+        "(전)국제라이온스협회355E지구직전총재",
+        "(현)국민의힘 경남도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 3,435만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 1,958만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 진주시 문산읍 동부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100164701/hakruk/20260514173752127_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100164701/gyungruk/20260514173752215_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165278",
+      "name": "이선임",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100165278/gicho/thumbnail.100165278.JPG?ver=2118977",
+      "birth": "19710812",
+      "gender": "여",
+      "age": 54,
+      "job": "조리실무사",
+      "edu": [
+        "경상대학교 인문대학 국어국문학과 졸업 "
+      ],
+      "career": [
+        "(전)안전한노동 행복한급식 100만청원 경남운동본부 진주운영위원 ",
+        "(현)전국학교비정규직 노동조합 진주지회 정책부장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 3,721만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "396만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100165278/junkwa/20260514173043839_7.PDF"
+      ],
+      "addr": "경상남도 진주시 하대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100165278/hakruk/20260514173043937_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100165278/gyungruk/20260514173044021_9.PDF"
+      ]
+    }
+  ]
+}

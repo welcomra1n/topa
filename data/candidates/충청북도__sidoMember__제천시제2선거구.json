@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "제천시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156204",
+      "name": "양순경",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19561225",
+      "gender": "여",
+      "age": 69,
+      "job": "정당인",
+      "edu": [
+        "세명대학교 교육대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현) 제천시사회복지협의회회장",
+        "(전) 제5, 6, 7대 제천시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 의림대로17길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100156204/hakruk/20260430175829384_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100156204/gyungruk/20260514191934589_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163414",
+      "name": "이정임",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19610420",
+      "gender": "여",
+      "age": 65,
+      "job": "제천시의회의원",
+      "edu": [
+        "세명대학교 경영행정복지대학원 경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현) 제천시의회 의원",
+        "(전) 제천시의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 제천시 용두천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100163414/hakruk/20260504165050121_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4304/Hb100163414/gyungruk/20260514192107788_9.PDF"
+      ]
+    }
+  ]
+}

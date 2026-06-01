@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "청도군선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100156764",
+      "name": "이종평",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4714/Hb100156764/gicho/thumbnail.100156764.JPG?ver=2004203",
+      "birth": "19590513",
+      "gender": "남",
+      "age": 67,
+      "job": "무직",
+      "edu": [
+        "대구대학교 대학원 법학과(공법 전공) 졸업(법학박사)"
+      ],
+      "career": [
+        "(전)경상북도 새마을회 회장",
+        "(전)대경대학교 산학협력 부총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 8,325만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,331만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100156764/junkwa/20260305104418937_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100156764/byeonguk/20260515132901588_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100156764/byeonguk/20260515132901707_5.PDF"
+      ],
+      "addr": "경상북도 청도군 청도읍 고수산복길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100156764/hakruk/20260304125901751_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100156764/gyungruk/20260515132901941_8.PDF"
+      ]
+    }
+  ]
+}

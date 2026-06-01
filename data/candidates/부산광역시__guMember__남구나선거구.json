@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157622",
+      "name": "허미향",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2607/Hb100157622/gicho/thumbnail.100157622.JPG?ver=2008096",
+      "birth": "19650518",
+      "gender": "여",
+      "age": 61,
+      "job": "남구의회 의원",
+      "edu": [
+        "효성여자대학교(현 대구가톨릭대학교) 국어국문학과 졸업"
+      ],
+      "career": [
+        "(전) 남구의회 경제복지도시위원장",
+        "(현) 남구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,829만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,777만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 남구 우암로104번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100157622/hakruk/20260309170634879_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100157622/gyungruk/20260513113740626_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156896",
+      "name": "김철현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2607/Hb100156896/gicho/thumbnail.100156896.JPG?ver=2003627",
+      "birth": "19840726",
+      "gender": "남",
+      "age": 41,
+      "job": "부산 남구의회 의원",
+      "edu": [
+        "부경대학교 글로벌정책대학원 행정학부 사회복지학전공 석사과정제적(2022.3~2023.10)"
+      ],
+      "career": [
+        "(현)남구의회 의원",
+        "(전)덕천종합사회복지관 사회복지사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 2,410만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,696만원",
+        "체납": "159만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100156896/byeonguk/20260513142551144_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100156896/byeonguk/20260513142551218_2.PDF"
+      ],
+      "addr": "부산광역시 남구 우암로2번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100156896/hakruk/20260303161010796_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100156896/gyungruk/20260513142408307_7.PDF"
+      ]
+    }
+  ]
+}

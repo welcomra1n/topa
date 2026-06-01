@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "원주시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161561",
+      "name": "차은숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100161561/gicho/thumbnail.100161561.JPG?ver=2035298",
+      "birth": "19731003",
+      "gender": "여",
+      "age": 52,
+      "job": "원주시의회의원",
+      "edu": [
+        "상지대학교 대학원 지능정보융합레저학과 재학(박사과정)"
+      ],
+      "career": [
+        "(현) 제9대 원주시의회의원",
+        "(전) 강원특별자치도지사 교육특별보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,383만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,474만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 시청로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100161561/hakruk/20260506132611271_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100161561/gyungruk/20260515104343627_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155512",
+      "name": "이용철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100155512/gicho/thumbnail.100155512.JPG?ver=1996082",
+      "birth": "19670604",
+      "gender": "남",
+      "age": 59,
+      "job": "건설업",
+      "edu": [
+        "상지대학교 건설시스템공학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 도당 부위원장",
+        "(전)제8대 원주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "697만원",
+        "체납": "531만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 남원로527번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155512/hakruk/20260506100607140_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155512/gyungruk/20260515104243794_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154846",
+      "name": "이민영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100154846/gicho/thumbnail.100154846.JPG?ver=1992779",
+      "birth": "19671223",
+      "gender": "여",
+      "age": 58,
+      "job": "주식회사 라플라스시스템 회사원",
+      "edu": [
+        "한라대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 원주시 을 여성지회장",
+        "(현)명륜2동자율방범대 봉사부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,243만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "45만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 남원로469번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100154846/hakruk/20260505145035811_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100154846/gyungruk/20260515104447994_7.PDF"
+      ]
+    }
+  ]
+}

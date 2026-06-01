@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "고령군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164016",
+      "name": "김상남",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4715/Hb100164016/gicho/thumbnail.100164016.JPG?ver=2111279",
+      "birth": "19650715",
+      "gender": "여",
+      "age": 60,
+      "job": "주식회사 동국건설 대표이사",
+      "edu": [
+        "영남대학교 행정대학원 행정학과 일반행정전공 석사과정 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 고령성주칠곡당원협의회 고령군여성위원장",
+        "(전)고령군여성단체협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 8,419만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "740만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 고령군 다산면 사문나루길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100164016/hakruk/20260513151953719_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100164016/gyungruk/20260513151953798_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강릉시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153933",
+      "name": "안혁진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100153933/gicho/thumbnail.100153933.JPG?ver=1992569",
+      "birth": "19930114",
+      "gender": "남",
+      "age": 33,
+      "job": "정당인",
+      "edu": [
+        "가톨릭관동대학교 경찰법정대학 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 강릉시지역위원회 사무국장",
+        "(현)더불어민주당 중앙당 청년정책연구소 부소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,575만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 선수촌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100153933/hakruk/20260220153837116_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100153933/gyungruk/20260514105915918_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163288",
+      "name": "최현선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100163288/gicho/thumbnail.100163288.JPG?ver=2099207",
+      "birth": "19840126",
+      "gender": "남",
+      "age": 42,
+      "job": "자영업자",
+      "edu": [
+        "강원관광대학 카지노관광계열 관광전문학사 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 강원특별자치도당 청년위원회 부위원장",
+        "(현)더불어민주당 강릉시 지역위원회 청년위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3,059만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,219만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 사천면 산대월길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100163288/hakruk/20260430171215983_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100163288/gyungruk/20260514110127130_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100153924",
+      "name": "지중구",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100153924/gicho/thumbnail.100153924.JPG?ver=1992448",
+      "birth": "19950825",
+      "gender": "남",
+      "age": 30,
+      "job": "세무사",
+      "edu": [
+        "연세대학교 법무대학원 조세법전공 법학석사 졸업"
+      ],
+      "career": [
+        "(현)세무사(나움세무회계 대표)",
+        "(현)국민의힘 강원특별자치도당 MZ세대소통특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "13만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 경강로2234번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100153924/hakruk/20260224165616603_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100153924/gyungruk/20260514110556548_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159975",
+      "name": "김홍수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100159975/gicho/thumbnail.100159975.JPG?ver=2020169",
+      "birth": "19670201",
+      "gender": "남",
+      "age": 59,
+      "job": "강릉시의회 시의원",
+      "edu": [
+        "강릉대학교 지역개발학과 졸업"
+      ],
+      "career": [
+        "(전)강릉로타리클럽회장",
+        "(전)해병대강릉시전우회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "128억 455만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,918만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 입암로29번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100159975/hakruk/20260323132916038_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100159975/gyungruk/20260514110438360_9.PDF"
+      ]
+    }
+  ]
+}

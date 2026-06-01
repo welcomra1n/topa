@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "익산시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155131",
+      "name": "이중선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100155131/gicho/thumbnail.100155131.JPG?ver=1993025",
+      "birth": "19711015",
+      "gender": "여",
+      "age": 54,
+      "job": "익산시의회의원",
+      "edu": [
+        "한국방송통신대학교 교육학과 졸업"
+      ],
+      "career": [
+        "(전)익산시소상공인연합회 이사",
+        "(현)익산시의회의원 보건복지위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 612만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,883만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 번영로8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155131/hakruk/20260220162932995_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155131/gyungruk/20260514204013724_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158522",
+      "name": "김충영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100158522/gicho/thumbnail.100158522.JPG?ver=2013446",
+      "birth": "19630215",
+      "gender": "남",
+      "age": 63,
+      "job": "익산시의회의원",
+      "edu": [
+        "전북대학교 토목공학과 졸업"
+      ],
+      "career": [
+        "(전) 제9대 익산시의회 전반기 산업건설 위원장",
+        "(현) 제9대 익산시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 5,391만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,582만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158522/junkwa/20260317105508863_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158522/byeonguk/20260514203805288_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158522/byeonguk/20260514203805329_2.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 중앙로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158522/hakruk/20260317105508971_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158522/gyungruk/20260514203805725_6.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100155127",
+      "name": "박상우",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100155127/gicho/thumbnail.100155127.JPG?ver=2125646",
+      "birth": "19880519",
+      "gender": "남",
+      "age": 38,
+      "job": "농업회사법인 (유)액션하우스 대표",
+      "edu": [
+        "원광대학교 대학원 체육학과 체육학 석사 수료"
+      ],
+      "career": [
+        "(현)액션하우스 대표",
+        "(현)익산시바둑협회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 4,670만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "290만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155127/junkwa/20260220173541870_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155127/byeonguk/20260514204206595_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155127/byeonguk/20260514204206704_5.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 선화1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155127/hakruk/20260220173541947_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155127/gyungruk/20260514204207115_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "북구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157785",
+      "name": "이영란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100157785/gicho/thumbnail.100157785.JPG?ver=2009114",
+      "birth": "19650320",
+      "gender": "여",
+      "age": 61,
+      "job": "(주)보고물류 대표이사",
+      "edu": [
+        "동아대학교 경영대학원 경영학과 석사과정 재학중"
+      ],
+      "career": [
+        "(현)더불어민주당 부산시당 부대변인",
+        "(전)제8대 더불어민주당 북구 비례대표 구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 8,328만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,532만원",
+        "체납": "304만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 북구 백양대로1016번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100157785/hakruk/20260310170635072_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100157785/gyungruk/20260513213322486_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100157785/gyungruk/20260513213322586_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162816",
+      "name": "김효원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100162816/gicho/thumbnail.100162816.JPG?ver=2072764",
+      "birth": "19960320",
+      "gender": "여",
+      "age": 30,
+      "job": "법무사장창영사무소 사무장",
+      "edu": [
+        "부일외국어고등학교 졸업"
+      ],
+      "career": [
+        "(현)법무사장창영사무소 사무장",
+        "(현)더불어민주당 부산시당 당원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,560만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 북구 덕천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100162816/hakruk/20260423140223413_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100162816/gyungruk/20260513211732786_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160037",
+      "name": "김태식",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100160037/gicho/thumbnail.100160037.JPG?ver=2020425",
+      "birth": "19661018",
+      "gender": "남",
+      "age": 59,
+      "job": "북구의회의원",
+      "edu": [
+        "경성대학교 법학과 졸업"
+      ],
+      "career": [
+        "(현)북구의회의원",
+        "(현)시인수필가"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 2,237만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "182만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160037/byeonguk/20260513203937446_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160037/byeonguk/20260513203937528_6.PDF"
+      ],
+      "addr": "부산광역시 북구 백양대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160037/hakruk/20260323144503293_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100160037/gyungruk/20260513203937881_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161052",
+      "name": "김정방",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100161052/gicho/thumbnail.100161052.JPG?ver=2029715",
+      "birth": "19590303",
+      "gender": "남",
+      "age": 67,
+      "job": "북구의회의원",
+      "edu": [
+        "경남정보대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)부산광역시 북구 장애인협회 회장",
+        "(현)부민병원 대외협력 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 2,399만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4,756만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161052/junkwa/20260330142212283_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161052/byeonguk/20260515141622815_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161052/byeonguk/20260515141622890_9.PDF"
+      ],
+      "addr": "부산광역시 북구 낙동대로1780번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161052/hakruk/20260330142212392_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161052/gyungruk/20260515141623234_13.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154403",
+      "name": "강인옥",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100154403/gicho/thumbnail.100154403.JPG?ver=1990869",
+      "birth": "19421123",
+      "gender": "남",
+      "age": 83,
+      "job": "무직",
+      "edu": [
+        "경성대학교 대학원 행정학과 졸업"
+      ],
+      "career": [
+        "(전) 북구의회 사무국장",
+        "(전) 북구청 총무과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 7,340만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,043만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100154403/byeonguk/20260514171038848_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100154403/byeonguk/20260514171038888_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100154403/byeonguk/20260514171038947_5.PDF"
+      ],
+      "addr": "부산광역시 북구 백양대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100154403/hakruk/20260220153213579_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100154403/gyungruk/20260514171039210_8.PDF"
+      ]
+    }
+  ]
+}

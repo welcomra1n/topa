@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "전주시제12선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154410",
+      "name": "노경만",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19660901",
+      "gender": "남",
+      "age": 59,
+      "job": "자영업",
+      "edu": [
+        "전북대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(전) 더불어민주당 정책위원회 부의장",
+        "(현) 먹사니즘전국네트워크 전북권역 대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 두현길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100154410/hakruk/20260512113115790_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100154410/gyungruk/20260512112057285_1.PDF"
+      ]
+    }
+  ]
+}

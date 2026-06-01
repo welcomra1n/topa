@@ -1,0 +1,170 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "익산시아선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158364",
+      "name": "김순덕",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100158364/gicho/thumbnail.100158364.JPG?ver=2126234",
+      "birth": "19670920",
+      "gender": "여",
+      "age": 58,
+      "job": "익산시의회 의원",
+      "edu": [
+        "전북대학교 행정대학원 사회복지학과 졸업 (사회복지학 석사)"
+      ],
+      "career": [
+        "(현)제9대 익산시의회 의원",
+        "(전)더불어민주당 중앙당 사회복지특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 4,351만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "700만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158364/junkwa/20260316163608708_1.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 장목길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158364/hakruk/20260316163608822_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100158364/gyungruk/20260515095946969_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157044",
+      "name": "소길영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100157044/gicho/thumbnail.100157044.JPG?ver=2004537",
+      "birth": "19670203",
+      "gender": "남",
+      "age": 59,
+      "job": "익산시의회의원",
+      "edu": [
+        "전북대학교 농업경제학과 졸업"
+      ],
+      "career": [
+        "(현)익산시의회의원",
+        "(현)익산시의회 산업건설위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 3,437만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "327만원",
+        "체납": "103만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100157044/junkwa/20260304142840103_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100157044/byeonguk/20260515100548998_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100157044/byeonguk/20260515100549087_9.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 왕궁면 동촌길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100157044/hakruk/20260304142840215_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100157044/gyungruk/20260515100549369_12.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100157436",
+      "name": "조남석",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100157436/gicho/thumbnail.100157436.JPG?ver=2119520",
+      "birth": "19730709",
+      "gender": "남",
+      "age": 52,
+      "job": "익산시의회의원",
+      "edu": [
+        "원광대학교 경역학부 졸업"
+      ],
+      "career": [
+        "(전) 제7, 8대 익산시의회 의원",
+        "(현) 제9대 익산시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "2억 9,579만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "101만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100157436/junkwa/20260306173000342_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100157436/byeonguk/20260515101059420_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100157436/byeonguk/20260515101059516_7.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 용안면 중창길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100157436/hakruk/20260306173000420_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100157436/gyungruk/20260515101059877_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163863",
+      "name": "이종현",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100163863/gicho/thumbnail.100163863.JPG?ver=2106500",
+      "birth": "19670901",
+      "gender": "남",
+      "age": 58,
+      "job": "익산시의회의원",
+      "edu": [
+        "원광대학교 행정대학원 행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)익산시의회의원 기획행정위원장",
+        "(전)(유)신안건설 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "30억 356만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "7,177만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100163863/junkwa/20260511115259108_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100163863/byeonguk/20260515102044177_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100163863/byeonguk/20260515102044287_9.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 여산면 가람로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100163863/hakruk/20260511115259200_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100163863/gyungruk/20260515102044657_13.PDF"
+      ]
+    }
+  ]
+}

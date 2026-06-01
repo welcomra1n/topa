@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "익산시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155222",
+      "name": "한정수",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19711126",
+      "gender": "남",
+      "age": 54,
+      "job": "전북특별자치도의회의원",
+      "edu": [
+        "원광대학교 경상대학 경영학과 졸업"
+      ],
+      "career": [
+        "(전)원광대학교 총학생회장",
+        "(현)더불어민주당 전북특별자치도당 탄소중립위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 동서로63길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155222/hakruk/20260220171352367_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155222/gyungruk/20260514213830555_8.PDF"
+      ]
+    }
+  ]
+}

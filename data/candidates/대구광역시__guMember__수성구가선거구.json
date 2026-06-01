@@ -1,0 +1,200 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "수성구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155072",
+      "name": "박서정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100155072/gicho/thumbnail.100155072.JPG?ver=2056880",
+      "birth": "19740126",
+      "gender": "여",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "계명대학교 대학원 미술.디자인학과 졸업(미술학박사)"
+      ],
+      "career": [
+        "(전) 계명대학교 미술대학 시간강사",
+        "(현) 더불어민주당 전국여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 2,965만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,801만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 수성구 범안로60길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155072/hakruk/20260516211854994_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100155072/gyungruk/20260515095200087_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160169",
+      "name": "정대현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100160169/gicho/thumbnail.100160169.JPG?ver=2130056",
+      "birth": "19920211",
+      "gender": "남",
+      "age": 34,
+      "job": "수성구의회의원",
+      "edu": [
+        "경북대학교 행정대학원 석사과정 수료"
+      ],
+      "career": [
+        "(현) 대구시 수성구 정책자문위원",
+        "(전) 문화관광형시장 육성사업단 팀장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,045만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "12만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160169/byeonguk/20260515095752826_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160169/byeonguk/20260515095752927_4.PDF"
+      ],
+      "addr": "대구광역시 수성구 청호로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160169/hakruk/20260516142934646_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160169/gyungruk/20260515095753126_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160428",
+      "name": "박경열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100160428/gicho/thumbnail.100160428.JPG?ver=2023844",
+      "birth": "19790311",
+      "gender": "남",
+      "age": 47,
+      "job": "계명대학교 겸임교수",
+      "edu": [
+        "계명대학교 일반대학원 체육학 박사 졸업(체육학 박사)"
+      ],
+      "career": [
+        "(현) 대구맑은물 범시민추진위원회 사무국장",
+        "(전) 대구시 수성구 소상공인연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "8억 8,833만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "791만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160428/junkwa/20260324173934794_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160428/byeonguk/20260515100739803_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160428/byeonguk/20260515100739893_6.PDF"
+      ],
+      "addr": "대구광역시 수성구 동대구로59길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160428/hakruk/20260516142729987_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160428/gyungruk/20260515100740203_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163386",
+      "name": "전영태",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100163386/gicho/thumbnail.100163386.JPG?ver=2100577",
+      "birth": "19540114",
+      "gender": "남",
+      "age": 72,
+      "job": "수성구의회 의원",
+      "edu": [
+        "경북대학교 정책정보대학원 졸업 (정치학석사)"
+      ],
+      "career": [
+        "(현) 수성구의회 의원",
+        "(전) 서울경제신문 대구경북지사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 6,334만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,186만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163386/byeonguk/20260515100220101_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163386/byeonguk/20260515100220196_4.PDF"
+      ],
+      "addr": "대구광역시 수성구 동대구로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163386/hakruk/20260504161628088_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100163386/gyungruk/20260515100220420_7.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100160383",
+      "name": "서명교",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2706/Hb100160383/gicho/thumbnail.100160383.JPG?ver=2130053",
+      "birth": "19961223",
+      "gender": "남",
+      "age": 29,
+      "job": "기업인",
+      "edu": [
+        "서울과학기술대학교 졸업"
+      ],
+      "career": [
+        "(현)개혁신당 수성구 지역특별발전위원회 부위원장",
+        "(전)한국대학스키연맹 제73대 총학생위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 3,749만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,326만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160383/byeonguk/20260515101359721_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160383/byeonguk/20260515101359811_4.PDF"
+      ],
+      "addr": "대구광역시 수성구 동대구로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160383/hakruk/20260324160210165_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2706/Hb100160383/gyungruk/20260515101400167_8.PDF"
+      ]
+    }
+  ]
+}

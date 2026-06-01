@@ -1,0 +1,199 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "포항시카선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162749",
+      "name": "박칠용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100162749/gicho/thumbnail.100162749.JPG?ver=2069449",
+      "birth": "19630617",
+      "gender": "남",
+      "age": 62,
+      "job": "포항시의회의원",
+      "edu": [
+        "영남대학교 상경대학 경영학과 졸업"
+      ],
+      "career": [
+        "(전)오천청년회 회장(2002년)",
+        "(전)포항시생활쓰레기(동양에코부지내) 소각로설치 반대대책위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 3,984만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,975만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162749/junkwa/20260504154644695_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162749/byeonguk/20260515115431749_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162749/byeonguk/20260515115431801_2.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 오천읍 장기로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162749/hakruk/20260504154644750_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162749/gyungruk/20260515115432155_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158673",
+      "name": "김정엽",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100158673/gicho/thumbnail.100158673.JPG?ver=2014340",
+      "birth": "19790923",
+      "gender": "남",
+      "age": 46,
+      "job": "자영업",
+      "edu": [
+        "선린대학 건축과 1학년 제적(1998.03.04~1998.08.27)"
+      ],
+      "career": [
+        "(전)포항강남로타리클럽회장",
+        "(전)국제로타리3630지구사무차장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,716만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "173만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100158673/byeonguk/20260514164949953_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100158673/byeonguk/20260514164950044_5.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 오천읍 남원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100158673/hakruk/20260504154729845_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100158673/gyungruk/20260514164950438_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159181",
+      "name": "임주희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100159181/gicho/thumbnail.100159181.JPG?ver=2016618",
+      "birth": "19680315",
+      "gender": "여",
+      "age": 58,
+      "job": "포항시의회의원",
+      "edu": [
+        "동국대학교 사회과학대학원 사회복지학과 사회복지전공졸업(석사)"
+      ],
+      "career": [
+        "(현)포항시의회 경제산업위원장",
+        "(전)송설입시학원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 4,105만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,266만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 포항시 남구 오천읍 정몽주로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100159181/hakruk/20260504154827307_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100159181/gyungruk/20260514190141025_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161681",
+      "name": "함정호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100161681/gicho/thumbnail.100161681.JPG?ver=2037551",
+      "birth": "19721020",
+      "gender": "남",
+      "age": 53,
+      "job": "포항시의회의원",
+      "edu": [
+        "영남대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)포항시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 2,067만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,576만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161681/byeonguk/20260514190247759_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161681/byeonguk/20260514190247865_5.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 오천읍 해병로307번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161681/hakruk/20260504154911648_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161681/gyungruk/20260514190248188_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161372",
+      "name": "홍진기",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100161372/gicho/thumbnail.100161372.JPG?ver=2032923",
+      "birth": "19710115",
+      "gender": "남",
+      "age": 55,
+      "job": "자영업",
+      "edu": [
+        "동대문상업고등학교졸업"
+      ],
+      "career": [
+        "(현)힐스테이트포항 1,2기 입주자대표회장",
+        "(현)구정리.원리 악취.소음 비상대책위원장(힐스테이트포항.서희스타힐스.우방2차)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "699만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,172만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161372/byeonguk/20260514162039300_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161372/byeonguk/20260514162039384_2.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 오천읍 중원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161372/hakruk/20260504154956297_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161372/gyungruk/20260514162123907_1.PDF"
+      ]
+    }
+  ]
+}

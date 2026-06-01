@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "고성군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164428",
+      "name": "정영애",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5209/Hb100164428/gicho/thumbnail.100164428.JPG?ver=2112908",
+      "birth": "19590901",
+      "gender": "여",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "속초여자고등학교"
+      ],
+      "career": [
+        "(현)더불어민주당 속초인제고성양양지역위원회 고성군 여성위원장",
+        "(전)장애인활동지원사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "6건",
+        "재산": "2억 2,568만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 1,664만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 고성군 현내면 모정길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5209/Hb100164428/hakruk/20260514175627114_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5209/Hb100164428/gyungruk/20260514175627186_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164430",
+      "name": "이재희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5209/Hb100164430/gicho/thumbnail.100164430.JPG?ver=2117043",
+      "birth": "19901205",
+      "gender": "여",
+      "age": 35,
+      "job": "자영업",
+      "edu": [
+        "동우대학 유아교육학과 2학년 제적"
+      ],
+      "career": [
+        "(전)간성초등학교 학부모운영위원",
+        "(현)민주평통고성군협의회22기 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,546만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "428만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 고성군 거진읍 거탄진로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5209/Hb100164430/hakruk/20260514180051911_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5209/Hb100164430/gyungruk/20260514180051989_10.PDF"
+      ]
+    }
+  ]
+}

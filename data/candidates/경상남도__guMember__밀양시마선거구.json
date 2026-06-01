@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "밀양시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160699",
+      "name": "김태석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100160699/gicho/thumbnail.100160699.JPG?ver=2026818",
+      "birth": "19621008",
+      "gender": "남",
+      "age": 63,
+      "job": "농업",
+      "edu": [
+        "경북대학교 행정대학원(정책·도시전공) 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)경상남도 이통장연합회 회장",
+        "(전)하남읍 이장협회회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,149만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160699/byeonguk/20260514094147745_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160699/byeonguk/20260514094147803_5.PDF"
+      ],
+      "addr": "경상남도 밀양시 하남읍 백산5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160699/hakruk/20260326114537826_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160699/gyungruk/20260513160039374_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160464",
+      "name": "박진수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100160464/gicho/thumbnail.100160464.JPG?ver=2024198",
+      "birth": "19720410",
+      "gender": "남",
+      "age": 54,
+      "job": "밀양시의회의원",
+      "edu": [
+        "밀양대학교 동물자원학과 졸업"
+      ],
+      "career": [
+        "(전)한국농업경영인 밀양시연합회장",
+        "(현)제9대 밀양시의회 후반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "10억 3,262만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "840만원",
+        "체납": "15만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160464/junkwa/20260324180643370_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160464/byeonguk/20260514093637283_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160464/byeonguk/20260514093637383_8.PDF"
+      ],
+      "addr": "경상남도 밀양시 무안면 사명로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160464/hakruk/20260324180643461_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160464/gyungruk/20260513162633657_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155743",
+      "name": "김정필",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100155743/gicho/thumbnail.100155743.JPG?ver=1997277",
+      "birth": "19731007",
+      "gender": "남",
+      "age": 52,
+      "job": "농업",
+      "edu": [
+        "밀양대학교 환경공학과 3학년 제적(2003. 3. ~ 2007. 4.)"
+      ],
+      "career": [
+        "(현) 한국자유총연맹 경남지부 밀양시지회 하남읍 위원장",
+        "(현) 남밀양농협 비상임 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 8,946만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "456만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155743/byeonguk/20260514094828425_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155743/byeonguk/20260514094828474_5.PDF"
+      ],
+      "addr": "경상남도 밀양시 하남읍 명례1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155743/hakruk/20260223165925293_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155743/gyungruk/20260513161109146_6.PDF"
+      ]
+    }
+  ]
+}

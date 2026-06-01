@@ -1,0 +1,224 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "순천시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165172",
+      "name": "노금희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100165172/gicho/thumbnail.100165172.JPG?ver=2120649",
+      "birth": "19590114",
+      "gender": "여",
+      "age": 67,
+      "job": "자영업",
+      "edu": [
+        "순천제일대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(현)사단법인 순천시 자원봉사센터 이사",
+        "(전)민주평통 자문회의 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,803만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,375만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 순천시 조례못등길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100165172/hakruk/20260514185630094_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100165172/gyungruk/20260514185630125_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165180",
+      "name": "이재현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100165180/gicho/thumbnail.100165180.JPEG?ver=2120690",
+      "birth": "19990322",
+      "gender": "남",
+      "age": 27,
+      "job": "정당인",
+      "edu": [
+        "국립순천대학교 컴퓨터교육과 졸업"
+      ],
+      "career": [
+        "(전)21대 소병철 국회의원 인턴",
+        "(전)더불어민주당 순천광양곡성구례(갑) 대학생위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,224만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "366만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100165180/byeonguk/20260514191402819_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100165180/byeonguk/20260514191402929_6.PDF"
+      ],
+      "addr": "전라남도 순천시 오천7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100165180/hakruk/20260514191403399_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100165180/gyungruk/20260514191403488_12.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165183",
+      "name": "권애임",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100165183/gicho/thumbnail.100165183.JPG?ver=2120696",
+      "birth": "19671206",
+      "gender": "여",
+      "age": 58,
+      "job": "영어학원 원장",
+      "edu": [
+        "순천대학교 대학원 영어영문학과 졸업(문학석사)(현, 국립순천대학교)"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 여성위원회 부위원장",
+        "(전)순천시 여성친화시민참여단 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 3,971만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 3,926만원",
+        "체납": "277만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 순천시 연향번영2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100165183/hakruk/20260514192010599_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100165183/gyungruk/20260514192010680_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164549",
+      "name": "김희강",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100164549/gicho/thumbnail.100164549.JPG?ver=2120769",
+      "birth": "19851105",
+      "gender": "여",
+      "age": 40,
+      "job": "다다공인중개사사무소 대표",
+      "edu": [
+        "서울대학교 대학원 건축학과 석사 졸업"
+      ],
+      "career": [
+        "(전)미래환경플랜건축사사무소 기업부설연구소 연구원",
+        "(현)순천시 해룡여성의용소방대 대원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 7,504만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,724만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 순천시 해룡면 신대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100164549/hakruk/20260515090245771_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100164549/gyungruk/20260514204326893_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164550",
+      "name": "유정일",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100164550/gicho/thumbnail.100164550.JPG?ver=2120767",
+      "birth": "19840208",
+      "gender": "남",
+      "age": 42,
+      "job": "순천 정원워케이션 현장운영팀장",
+      "edu": [
+        "순천대학교 미래전략신소재공학과 졸업(현 국립순천대학교)"
+      ],
+      "career": [
+        "(전)(주)아이엠 대표이사",
+        "(전)순천 청년정책협의체 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 4,675만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "501만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100164550/byeonguk/20260514204608874_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100164550/byeonguk/20260514204608983_5.PDF"
+      ],
+      "addr": "전라남도 순천시 삼산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100164550/hakruk/20260514204609303_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100164550/gyungruk/20260514204609373_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165089",
+      "name": "신정화",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100165089/gicho/thumbnail.100165089.JPG?ver=2120772",
+      "birth": "19721112",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "순천대학교 법학과 졸업(현 국립순천대학교)"
+      ],
+      "career": [
+        "(현)진보당 순천시위원회 사무국장",
+        "(현)민주평화통일 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,685만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "571만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 순천시 승주읍 저동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100165089/hakruk/20260514205026312_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100165089/gyungruk/20260514205026422_13.PDF"
+      ]
+    }
+  ]
+}

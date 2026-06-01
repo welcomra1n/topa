@@ -1,0 +1,131 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고령군나선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100158749",
+      "name": "성낙철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4715/Hb100158749/gicho/thumbnail.100158749.JPEG?ver=2014705",
+      "birth": "19630513",
+      "gender": "남",
+      "age": 63,
+      "job": "(주)국신필터 대표이사",
+      "edu": [
+        "계명대학교 경영대학원 석사과정 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전)고령경찰서 보안협력위원회 위원장",
+        "(현)고령군의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "47억 6,779만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7억 9,258만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158749/junkwa/20260322131636676_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158749/byeonguk/20260512171027846_11.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158749/byeonguk/20260512171027956_12.PDF"
+      ],
+      "addr": "경상북도 고령군 성산면 성암로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158749/hakruk/20260322131636792_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100158749/gyungruk/20260512171028360_16.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160712",
+      "name": "나영완",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4715/Hb100160712/gicho/thumbnail.100160712.JPG?ver=2027325",
+      "birth": "19670407",
+      "gender": "남",
+      "age": 59,
+      "job": "농업",
+      "edu": [
+        "대성공업고등학교 졸업"
+      ],
+      "career": [
+        "(현)고령군의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 3,740만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "972만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100160712/junkwa/20260326164321764_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100160712/byeonguk/20260513175251325_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100160712/byeonguk/20260513175251403_2.PDF"
+      ],
+      "addr": "경상북도 고령군 다산면 노곡1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100160712/hakruk/20260326164321878_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100160712/gyungruk/20260513175251767_6.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160000",
+      "name": "손형순",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4715/Hb100160000/gicho/thumbnail.100160000.JPG?ver=2020464",
+      "birth": "19660826",
+      "gender": "남",
+      "age": 59,
+      "job": "농업",
+      "edu": [
+        "대구공업전문대학 건축과 졸업"
+      ],
+      "career": [
+        "(전)경북자율방범연합회 회장",
+        "(현)다산중학교 총동문 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 2,045만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "363만원",
+        "체납": "34만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100160000/junkwa/20260323160648383_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100160000/byeonguk/20260513101710846_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100160000/byeonguk/20260513101710955_5.PDF"
+      ],
+      "addr": "경상북도 고령군 다산면 노곡1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100160000/hakruk/20260323160648427_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4715/Hb100160000/gyungruk/20260513101711370_9.PDF"
+      ]
+    }
+  ]
+}

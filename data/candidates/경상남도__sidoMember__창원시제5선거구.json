@@ -1,0 +1,125 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153941",
+      "name": "이성배",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100153941/gicho/thumbnail.100153941.JPG?ver=1990781",
+      "birth": "19770415",
+      "gender": "남",
+      "age": 49,
+      "job": "두산에너빌리티 재직",
+      "edu": [
+        "한국방송통신대학교 행정학과 재학중"
+      ],
+      "career": [
+        "(전)두산에너빌리티 노조지회장(위원장) 재선",
+        "(현)허성무 국회의원실 노동정책 특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 7,056만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,184만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100153941/junkwa/20260220114111000_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100153941/byeonguk/20260514214112854_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100153941/byeonguk/20260514214112953_9.PDF"
+      ],
+      "addr": "경상남도 창원시 성산구 외동반림로80번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100153941/hakruk/20260515134415155_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100153941/gyungruk/20260514214450941_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157300",
+      "name": "이찬호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100157300/gicho/thumbnail.100157300.JPG?ver=2006165",
+      "birth": "19651205",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "경남전문대학 공업경영과 졸업"
+      ],
+      "career": [
+        "(전)창원시의회 의장",
+        "(현)경상남도의회 교육위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "6건",
+        "재산": "2억 7,226만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "359만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157300/junkwa/20260305173049774_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157300/byeonguk/20260516132313206_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157300/byeonguk/20260516132446146_1.PDF"
+      ],
+      "addr": "경상남도 창원시 성산구 원이대로522번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157300/hakruk/20260311155616259_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100157300/gyungruk/20260516132313277_2.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164451",
+      "name": "박민정",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100164451/gicho/thumbnail.100164451.JPG?ver=2112766",
+      "birth": "19890604",
+      "gender": "여",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "남원여자고등학교 졸업"
+      ],
+      "career": [
+        "(전) 윤석열즉각퇴진 사회대개혁경남비상행동 집행위원",
+        "(현) 진보당 창원시성산구위원회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,000만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 성산구 창이대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100164451/hakruk/20260515154609034_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100164451/gyungruk/20260515154609133_10.PDF"
+      ]
+    }
+  ]
+}

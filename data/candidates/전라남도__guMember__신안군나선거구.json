@@ -1,0 +1,210 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "신안군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163019",
+      "name": "이상주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4624/Hb100163019/gicho/thumbnail.100163019.JPG?ver=2085013",
+      "birth": "19640121",
+      "gender": "남",
+      "age": 62,
+      "job": "신안군의회의원",
+      "edu": [
+        "전남대학교 법과대학 행정학과 졸업"
+      ],
+      "career": [
+        "(현)전라남도 신안군의회 의장",
+        "(현)전라남도 시·군의회 의장협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 3,903만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "633만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100163019/junkwa/20260427154539062_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100163019/byeonguk/20260514174252818_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100163019/byeonguk/20260514174252922_2.PDF"
+      ],
+      "addr": "전라남도 신안군 압해읍 동서길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100163019/hakruk/20260427154539159_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100163019/gyungruk/20260514174321635_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159689",
+      "name": "문선웅",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4624/Hb100159689/gicho/thumbnail.100159689.JPG?ver=2019937",
+      "birth": "19771218",
+      "gender": "남",
+      "age": 48,
+      "job": "농업",
+      "edu": [
+        "목포대학교 건축조경토목공학부 건축공학전공 졸업"
+      ],
+      "career": [
+        "(현)(사)한국후계농업경영인 신안군연합회장",
+        "(현)더불어민주당 암태면협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "29억 841만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,257만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159689/byeonguk/20260514173827503_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159689/byeonguk/20260514173827557_2.PDF"
+      ],
+      "addr": "전라남도 신안군 암태면 중부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159689/hakruk/20260322150356826_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159689/gyungruk/20260514173901383_1.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100161222",
+      "name": "전남주",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4624/Hb100161222/gicho/thumbnail.100161222.JPG?ver=2031066",
+      "birth": "19650608",
+      "gender": "남",
+      "age": 60,
+      "job": "농업",
+      "edu": [
+        "목포대학교 경영행정대학원 석사과정 수료(행정학과 지역개발학 전공)"
+      ],
+      "career": [
+        "(전)호남매일신문사 기자 논설위원",
+        "(전)신안해양고등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 1,435만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "780만원",
+        "체납": "1,349만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100161222/junkwa/20260331140500767_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100161222/byeonguk/20260514175225747_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100161222/byeonguk/20260514175225787_2.PDF"
+      ],
+      "addr": "전라남도 신안군 압해읍 남세촌길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100161222/hakruk/20260331140500847_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100161222/gyungruk/20260514175254427_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165275",
+      "name": "김동근",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4624/Hb100165275/gicho/thumbnail.100165275.JPG?ver=2118945",
+      "birth": "19530318",
+      "gender": "남",
+      "age": 73,
+      "job": "농업",
+      "edu": [
+        "나주대학 환경과 졸업"
+      ],
+      "career": [
+        "(전)신안군의회 6대 전반기의장",
+        "(현)신안군 파크골프회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7억 5,768만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,395만원",
+        "체납": "92만원",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100165275/junkwa/20260514175652888_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100165275/byeonguk/20260514175606600_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100165275/byeonguk/20260514175606646_2.PDF"
+      ],
+      "addr": "전라남도 신안군 압해읍 월포안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100165275/hakruk/20260514175652967_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100165275/gyungruk/20260514175705055_1.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100159701",
+      "name": "박수영",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4624/Hb100159701/gicho/thumbnail.100159701.JPG?ver=2019943",
+      "birth": "19680501",
+      "gender": "남",
+      "age": 58,
+      "job": "사회복지사",
+      "edu": [
+        "숭실대학교 사회과학대학 사회사업학과 졸업"
+      ],
+      "career": [
+        "(전)전남목포지역자활센터장",
+        "(현)목포장애인자립생활센터 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 900만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "696만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159701/byeonguk/20260514180002556_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159701/byeonguk/20260514180002634_2.PDF"
+      ],
+      "addr": "전라남도 신안군 압해읍 압해효지길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159701/hakruk/20260322150609255_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159701/gyungruk/20260514180030296_1.PDF"
+      ]
+    }
+  ]
+}

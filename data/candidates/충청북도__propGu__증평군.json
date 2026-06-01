@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "증평군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164061",
+      "name": "이향숙",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19640415",
+      "gender": "여",
+      "age": 62,
+      "job": "샨티젠더폭력예방교육센터 대표",
+      "edu": [
+        "고려대학교 인문정보대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 충북도당 증평군진천군음성군지역위원회 증평읍 당원협의회장",
+        "(현)폭력예방통합 교육전문강사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 증평군 증평읍 장내길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100164061/hakruk/20260513175023122_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100164061/gyungruk/20260513173950221_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164052",
+      "name": "김은영",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19651020",
+      "gender": "여",
+      "age": 60,
+      "job": "부동산 임대업",
+      "edu": [
+        "괴산북중학교 졸업"
+      ],
+      "career": [
+        "(전)증평군 새마을회 회장",
+        "(현)증평군 자원봉사센터 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 증평군 증평읍 진지내6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100164052/hakruk/20260513175410621_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100164052/gyungruk/20260513175410711_14.PDF"
+      ]
+    }
+  ]
+}

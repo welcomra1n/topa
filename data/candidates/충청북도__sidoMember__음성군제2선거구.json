@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "음성군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154166",
+      "name": "김기창",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19680720",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "강동대학교 창업경영학과 졸업"
+      ],
+      "career": [
+        "(전)충청북도 의회의원",
+        "(전)음성군 체육회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 음성군 금왕읍 무극로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100154166/hakruk/20260220095346134_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100154166/gyungruk/20260511172705060_15.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156162",
+      "name": "노금식",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19701018",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 농학과 졸업"
+      ],
+      "career": [
+        "(현)충청광역연합의회의장",
+        "(전)충청북도의회행정문화위원회위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 음성군 대소읍 성본산단4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100156162/hakruk/20260225174202638_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4310/Hb100156162/gyungruk/20260511172958921_12.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구미시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162218",
+      "name": "김재우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162218/gicho/thumbnail.100162218.JPG?ver=2046096",
+      "birth": "19650902",
+      "gender": "남",
+      "age": 60,
+      "job": "성도산업(주)대표이사",
+      "edu": [
+        "금오공과대학교 컨설팅대학원 컨설팅학과 졸업(컨설팅학 석사)"
+      ],
+      "career": [
+        "(전)더불어민주당구미시갑지역위원장",
+        "(현)구미시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 9,228만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 183만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162218/junkwa/20260413105722488_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162218/byeonguk/20260514163954064_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162218/byeonguk/20260514163954178_6.PDF"
+      ],
+      "addr": "경상북도 구미시 형곡서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162218/hakruk/20260413170620991_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162218/gyungruk/20260514163954603_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157361",
+      "name": "김효석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100157361/gicho/thumbnail.100157361.JPG?ver=2006784",
+      "birth": "19730117",
+      "gender": "남",
+      "age": 53,
+      "job": "중앙키즈태권도체육관 관장 ",
+      "edu": [
+        "경희대학교 테크노경영대학원(석사과정) 스포츠경영학과 졸업(체육학석사)"
+      ],
+      "career": [
+        "(전)형곡1동체육회 회장 ",
+        "(현)바르게살기운동 구미시 형곡2동 위원회 위원장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 9,338만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,115만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157361/junkwa/20260306134946871_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157361/byeonguk/20260514142608990_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157361/byeonguk/20260514142609102_2.PDF"
+      ],
+      "addr": "경상북도 구미시 형곡로31길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157361/hakruk/20260306134947147_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157361/gyungruk/20260514140837400_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161219",
+      "name": "이정희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100161219/gicho/thumbnail.100161219.JPG?ver=2035702",
+      "birth": "19600730",
+      "gender": "여",
+      "age": 65,
+      "job": "구미시의회의원",
+      "edu": [
+        "경운대학교 경찰행정학과 박사과정 수료 "
+      ],
+      "career": [
+        "(전)경북과학대학교 외래교수(유아교육학과)",
+        "(현)구미시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 1,166만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,583만원",
+        "체납": "40만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 구미시 박정희로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161219/hakruk/20260331170933445_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161219/gyungruk/20260514164909930_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161553",
+      "name": "김민성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100161553/gicho/thumbnail.100161553.JPG?ver=2035319",
+      "birth": "19741114",
+      "gender": "남",
+      "age": 51,
+      "job": "구미시의회의원",
+      "edu": [
+        "금오공과대학교 산업대학원 테크노경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)구미청년연합봉사단 단장",
+        "(현)구미시의회의원 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 7,461만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161553/byeonguk/20260514151346972_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161553/byeonguk/20260514151347051_4.PDF"
+      ],
+      "addr": "경상북도 구미시 박정희로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161553/hakruk/20260413175545507_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161553/gyungruk/20260514151347309_7.PDF"
+      ]
+    }
+  ]
+}

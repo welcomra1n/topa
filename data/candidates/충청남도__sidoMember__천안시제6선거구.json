@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "천안시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155082",
+      "name": "김선홍",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4417/Hb100155082/gicho/thumbnail.100155082.JPG?ver=1993171",
+      "birth": "19740310",
+      "gender": "여",
+      "age": 52,
+      "job": "자영업",
+      "edu": [
+        "단국대학교 대학원 공공정책학과 박사과정 재학중"
+      ],
+      "career": [
+        "(전)천안시의원",
+        "(현)더불어민주당 정책연구특별위원회 총괄위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,957만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "537만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 원두정1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100155082/hakruk/20260515155904576_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100155082/gyungruk/20260515112410196_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161735",
+      "name": "이상구",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4417/Hb100161735/gicho/thumbnail.100161735.JPG?ver=2037175",
+      "birth": "19670128",
+      "gender": "남",
+      "age": 59,
+      "job": "천안시의회의원",
+      "edu": [
+        "유원대학교 반도체디스플레이학과 제적(2022. 3. ~ 2024. 4.)"
+      ],
+      "career": [
+        "(현)천안시의회의원",
+        "(전)국민의힘 충남도당 운영위원회 홍보위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "6만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161735/junkwa/20260406150721767_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161735/byeonguk/20260514200124435_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161735/byeonguk/20260514200124496_4.PDF"
+      ],
+      "addr": "충청남도 천안시 서북구 백석3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161735/hakruk/20260406150721884_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161735/gyungruk/20260514200124815_7.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "김제시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155935",
+      "name": "장민우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100155935/gicho/thumbnail.100155935.JPG?ver=1998906",
+      "birth": "19901231",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "덕암고등학교 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 김제지역위원회 청년위원장",
+        "(현)더불어민주당 전북특별자치도당 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 616만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "179만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155935/byeonguk/20260515163720010_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155935/byeonguk/20260515163720100_5.PDF"
+      ],
+      "addr": "전북특별자치도 김제시 금성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155935/hakruk/20260430194603189_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155935/gyungruk/20260515163720490_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155442",
+      "name": "오상민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100155442/gicho/thumbnail.100155442.JPG?ver=1995800",
+      "birth": "19680329",
+      "gender": "남",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "한국방송통신대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)제8대 김제시의회의원",
+        "(전)더불어민주당 전북도당 김제부안지역위원회 수석대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,152만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "82만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155442/byeonguk/20260515114423466_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155442/byeonguk/20260515114423547_4.PDF"
+      ],
+      "addr": "전북특별자치도 김제시 금산면 모악로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155442/hakruk/20260430194410719_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100155442/gyungruk/20260515114423836_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154866",
+      "name": "김민완",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5309/Hb100154866/gicho/thumbnail.100154866.JPG?ver=1993511",
+      "birth": "19590319",
+      "gender": "남",
+      "age": 67,
+      "job": "서교공인중개사대표",
+      "edu": [
+        "전북대학교 농과대학 임학과 졸업"
+      ],
+      "career": [
+        "(전)금산면장",
+        "(전)김제시의회 의정담당"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,863만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,495만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100154866/byeonguk/20260515164037111_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100154866/byeonguk/20260515164037211_5.PDF"
+      ],
+      "addr": "전북특별자치도 김제시 도작로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100154866/hakruk/20260430194316878_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100154866/gyungruk/20260515164037581_9.PDF"
+      ]
+    }
+  ]
+}

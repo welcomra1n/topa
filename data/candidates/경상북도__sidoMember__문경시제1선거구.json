@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "문경시제1선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100162543",
+      "name": "박영서",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4711/Hb100162543/gicho/thumbnail.100162543.JPG?ver=2057161",
+      "birth": "19630227",
+      "gender": "남",
+      "age": 63,
+      "job": "경상북도의회의원",
+      "edu": [
+        "경북대학교 산업대학원 토목공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(전)문경시생활체육회 회장",
+        "(현)경상북도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "243억 9,474만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "20억 4,361만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100162543/junkwa/20260417154913153_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100162543/byeonguk/20260514181336563_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100162543/byeonguk/20260514181336666_7.PDF"
+      ],
+      "addr": "경상북도 문경시 마성면 은성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100162543/hakruk/20260417154913264_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100162543/gyungruk/20260514181337042_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161959",
+      "name": "신봉식",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4711/Hb100161959/gicho/thumbnail.100161959.JPG?ver=2039518",
+      "birth": "19490211",
+      "gender": "남",
+      "age": 77,
+      "job": "(주)누리건설 이사",
+      "edu": [
+        "대구공업대학교 토목조경과 졸업"
+      ],
+      "career": [
+        "(전)민주평통자문회의 21기 상임위원",
+        "(현)자유와혁신 상주문경 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "9건",
+        "재산": "0원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,243만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100161959/junkwa/20260408131052938_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100161959/byeonguk/20260514180118798_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100161959/byeonguk/20260514180118890_4.PDF"
+      ],
+      "addr": "경상북도 문경시 신흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100161959/hakruk/20260408131053019_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4711/Hb100161959/gyungruk/20260514180119285_8.PDF"
+      ]
+    }
+  ]
+}

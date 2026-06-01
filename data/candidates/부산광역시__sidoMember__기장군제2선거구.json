@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "기장군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160045",
+      "name": "라기오",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100160045/gicho/thumbnail.100160045.JPG?ver=2026739",
+      "birth": "19750317",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "부산예술문화대학 이벤트예술과 졸업"
+      ],
+      "career": [
+        "(전)KNN 부산경남방송 PD겸 진행자"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 8,837만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,540만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160045/byeonguk/20260514162642687_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160045/byeonguk/20260514162642765_4.PDF"
+      ],
+      "addr": "부산광역시 기장군 정관읍 정관4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160045/hakruk/20260323145502473_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100160045/gyungruk/20260514162642997_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159280",
+      "name": "맹승자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100159280/gicho/thumbnail.100159280.JPG?ver=2016355",
+      "birth": "19760326",
+      "gender": "여",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "국립부경대학교대학원 행정학과 석사과정 재학중"
+      ],
+      "career": [
+        "(현)기장군의회의원(경제안전도시상임위원장)",
+        "(전)기장군의회의원(부의장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 6,177만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,962만원",
+        "체납": "622만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 기장군 정관읍 정관2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159280/hakruk/20260320161829547_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100159280/gyungruk/20260514113529519_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156121",
+      "name": "안준용",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100156121/gicho/thumbnail.100156121.JPG?ver=1999863",
+      "birth": "19690619",
+      "gender": "남",
+      "age": 56,
+      "job": "정관민생노동상담소장",
+      "edu": [
+        "부산대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현)기장군주민대회 집행위원장",
+        "(현)정관민생노동상담소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "7건",
+        "재산": "6,400만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "28만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100156121/junkwa/20260225131604285_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100156121/junkwa/20260225131604618_2.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100156121/byeonguk/20260514113007831_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100156121/byeonguk/20260514113007932_4.PDF"
+      ],
+      "addr": "부산광역시 기장군 정관읍 정관5로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100156121/hakruk/20260225131604941_3.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100156121/gyungruk/20260514113008252_8.PDF"
+      ]
+    }
+  ]
+}

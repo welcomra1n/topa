@@ -1,0 +1,203 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "포항시타선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153884",
+      "name": "김은주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100153884/gicho/thumbnail.100153884.JPG?ver=1992152",
+      "birth": "19721108",
+      "gender": "여",
+      "age": 53,
+      "job": "포항시의원",
+      "edu": [
+        "계명대학교 대학원 여성학과 졸업(문학박사)"
+      ],
+      "career": [
+        "(전)KBS 포항방송국 방송작가",
+        "(현)포항시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "68억 3,426만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,320만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 포항시 남구 효성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100153884/hakruk/20260504155143130_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100153884/gyungruk/20260514131926161_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156762",
+      "name": "이진원",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100156762/gicho/thumbnail.100156762.JPG?ver=2003165",
+      "birth": "19870325",
+      "gender": "남",
+      "age": 39,
+      "job": "회사원",
+      "edu": [
+        "경북대학교 정책정보대학원 졸업 (정치학 석사)"
+      ],
+      "career": [
+        "(현)국민의힘 포항시남구울릉군 당원협의회 청년위원회 부위원장",
+        "(현)국민의힘 중앙위원회 노동분과위 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 2,182만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,575만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156762/junkwa/20260504155435129_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156762/byeonguk/20260514160325436_2.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156762/byeonguk/20260514161013992_1.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 지곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156762/hakruk/20260504155435243_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100156762/gyungruk/20260514162408803_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161834",
+      "name": "김형철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100161834/gicho/thumbnail.100161834.JPG?ver=2038033",
+      "birth": "19660307",
+      "gender": "남",
+      "age": 60,
+      "job": "포항시의회 의원",
+      "edu": [
+        "포항전문대학 토목과 졸업"
+      ],
+      "career": [
+        "(전) 포항시의회 복지환경위원회 위원장",
+        "(현) 포항시의회 건설도시위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,007만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "458만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161834/byeonguk/20260515115537923_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161834/byeonguk/20260515115538004_5.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 대이로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161834/hakruk/20260504155225337_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100161834/gyungruk/20260515115616553_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162165",
+      "name": "이재진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100162165/gicho/thumbnail.100162165.JPEG?ver=2043129",
+      "birth": "19540824",
+      "gender": "남",
+      "age": 71,
+      "job": "포항시의회의원",
+      "edu": [
+        "위덕대학교 경영대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)포항시의회 부의장",
+        "(전)포항시의회 경제산업위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 3,657만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,819만원",
+        "체납": "없음",
+        "입후보": "8회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162165/junkwa/20260504155350256_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162165/byeonguk/20260514165110884_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162165/byeonguk/20260514165110974_6.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 효자로118번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162165/hakruk/20260504155350329_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100162165/gyungruk/20260514165111372_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165587",
+      "name": "유경락",
+      "party": "자유와혁신",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4702/Hb100165587/gicho/thumbnail.100165587.JPG?ver=2125442",
+      "birth": "19921112",
+      "gender": "남",
+      "age": 33,
+      "job": "간호사",
+      "edu": [
+        "선린대학교 간호학과 졸업"
+      ],
+      "career": [
+        "(전)에스포항병원 간호사",
+        "(현)연일요양병원 간호사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "663만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100165587/byeonguk/20260515140247973_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100165587/byeonguk/20260515140248064_4.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 대이로1번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100165587/hakruk/20260515140248462_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4702/Hb100165587/gyungruk/20260515140248565_9.PDF"
+      ]
+    }
+  ]
+}

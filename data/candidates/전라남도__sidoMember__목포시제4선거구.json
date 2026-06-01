@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "목포시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161368",
+      "name": "최정훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100161368/gicho/thumbnail.100161368.JPG?ver=2033077",
+      "birth": "19681030",
+      "gender": "남",
+      "age": 57,
+      "job": "전라남도의회의원",
+      "edu": [
+        "목포대학교 일반대학원 경제학과 박사과정 졸업"
+      ],
+      "career": [
+        "(현)전라남도의회 교육위원회 부위원장",
+        "(전)사단법인 한국섬재단 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,498만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "77만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100161368/byeonguk/20260515114620689_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100161368/byeonguk/20260515114620747_6.PDF"
+      ],
+      "addr": "전라남도 목포시 영산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100161368/hakruk/20260401144933668_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100161368/gyungruk/20260515114621026_10.PDF"
+      ]
+    }
+  ]
+}

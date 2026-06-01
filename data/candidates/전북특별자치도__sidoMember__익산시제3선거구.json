@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "익산시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157420",
+      "name": "김경진",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19610705",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "원광대학교 경영학부 졸업"
+      ],
+      "career": [
+        "(현)제9대 익산시의회 의장",
+        "(전)제8대 익산시의회 기획행정위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 선화로73길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100157420/hakruk/20260306161610719_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100157420/gyungruk/20260514213415964_10.PDF"
+      ]
+    }
+  ]
+}

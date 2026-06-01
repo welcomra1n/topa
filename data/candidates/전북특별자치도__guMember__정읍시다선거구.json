@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "정읍시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156907",
+      "name": "황혜숙",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19610203",
+      "gender": "여",
+      "age": 65,
+      "job": "정읍시의회의원",
+      "edu": [
+        "전북과학대학교 스마트정보과 1년 제적(2014.03~2014.10)"
+      ],
+      "career": [
+        "(전)(사)농가주부모임 전국연합회 전국연합회장",
+        "(현)제9대 정읍시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100156907/hakruk/20260303174336989_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100156907/gyungruk/20260514135314913_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155403",
+      "name": "한선미",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19680518",
+      "gender": "여",
+      "age": 58,
+      "job": "정읍시의회 의원",
+      "edu": [
+        "호남신학대학교 신학과 졸업(복수전공: 사회복지상담학과)"
+      ],
+      "career": [
+        "(전)정읍시어린이집연합회장 ",
+        "(현)9대 정읍시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 소성면 애당길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100155403/hakruk/20260220190449448_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100155403/gyungruk/20260514114541280_9.PDF"
+      ]
+    }
+  ]
+}

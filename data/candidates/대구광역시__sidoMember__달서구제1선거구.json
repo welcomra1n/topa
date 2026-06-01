@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "달서구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161396",
+      "name": "김민환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100161396/gicho/thumbnail.100161396.JPG?ver=2033111",
+      "birth": "19570325",
+      "gender": "남",
+      "age": 69,
+      "job": "대명환경화학 대표",
+      "edu": [
+        "대구보건전문대학(현. 대구보건대학교) 치기공과 졸업"
+      ],
+      "career": [
+        "(전)대구광역시 지체장애인협회 자문위원",
+        "(현)달서구 재향군인회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 9,574만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,918만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161396/byeonguk/20260511175146195_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161396/byeonguk/20260511175146274_4.PDF"
+      ],
+      "addr": "대구광역시 달서구 이곡공원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161396/hakruk/20260401161424843_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161396/gyungruk/20260511175146624_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161723",
+      "name": "이영애",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100161723/gicho/thumbnail.100161723.JPG?ver=2036925",
+      "birth": "19561129",
+      "gender": "여",
+      "age": 69,
+      "job": "대구광역시의회의원",
+      "edu": [
+        "대구공업대학(현 대구공업대학교)사회복지경영전공 졸업"
+      ],
+      "career": [
+        "(현)대구광역시의회의원",
+        "(전)성서농협 주부대학 총동창회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 2,693만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,226만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 와룡로49길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161723/hakruk/20260406133418263_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161723/gyungruk/20260513153332374_9.PDF"
+      ]
+    }
+  ]
+}

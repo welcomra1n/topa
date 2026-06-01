@@ -1,0 +1,160 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "의성군라선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100159420",
+      "name": "김성현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100159420/gicho/thumbnail.100159420.JPG?ver=2016811",
+      "birth": "19830207",
+      "gender": "남",
+      "age": 43,
+      "job": "(영)푸루른 대표이사",
+      "edu": [
+        "영남이공대학교 비즈니스계열(경영) 졸업"
+      ],
+      "career": [
+        "(전) 비안만세센터운영위원장",
+        "(현) 의성군마을기업협의회회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 4,308만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "390만원",
+        "체납": "51만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159420/junkwa/20260322154353032_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159420/byeonguk/20260515093351141_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159420/byeonguk/20260515093351196_5.PDF"
+      ],
+      "addr": "경상북도 의성군 비안면 현산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159420/hakruk/20260322154353134_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159420/gyungruk/20260515093351551_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159998",
+      "name": "박화자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100159998/gicho/thumbnail.100159998.JPG?ver=2112770",
+      "birth": "19610720",
+      "gender": "여",
+      "age": 64,
+      "job": "의성군의회의원",
+      "edu": [
+        "성운대학교 아동보육복지학과 졸업"
+      ],
+      "career": [
+        "(전) 제8대 의성군의회의원",
+        "(현) 제9대 의성군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,899만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,117만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 의성군 안계면 안계시장길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159998/hakruk/20260323144345508_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159998/gyungruk/20260515094931101_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160020",
+      "name": "이정현",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100160020/gicho/thumbnail.100160020.JPG?ver=2112778",
+      "birth": "19810918",
+      "gender": "남",
+      "age": 44,
+      "job": "시설원예(딸기)",
+      "edu": [
+        "대구한의대학교 국제관계·행정학부 국제관계학전공 졸업"
+      ],
+      "career": [
+        "(전)2023년 서의성청년회의소 회장",
+        "(현)민주평화통일자문회의 의성군협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 2,797만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "95만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100160020/byeonguk/20260515094803764_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100160020/byeonguk/20260515094803873_5.PDF"
+      ],
+      "addr": "경상북도 의성군 안계면 용기5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100160020/hakruk/20260504180716530_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100160020/gyungruk/20260515094804272_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100159936",
+      "name": "최정영",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100159936/gicho/thumbnail.100159936.JPG?ver=2019996",
+      "birth": "19660328",
+      "gender": "남",
+      "age": 60,
+      "job": "건설업",
+      "edu": [
+        "경산중학교 졸업"
+      ],
+      "career": [
+        "(현) (주)극동개발 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 7,765만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5,612만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159936/byeonguk/20260515095332825_13.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159936/byeonguk/20260515095332934_14.PDF"
+      ],
+      "addr": "경상북도 의성군 안계면 개천지길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159936/hakruk/20260428155904958_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159936/gyungruk/20260515095333287_18.PDF"
+      ]
+    }
+  ]
+}

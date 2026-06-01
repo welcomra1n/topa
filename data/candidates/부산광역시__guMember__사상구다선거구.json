@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "사상구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164423",
+      "name": "주성환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2616/Hb100164423/gicho/thumbnail.100164423.JPG?ver=2112153",
+      "birth": "19820801",
+      "gender": "남",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "화신사이버대학교 사회복지학과 재학"
+      ],
+      "career": [
+        "(전) 사단법인 부산광역시 사상구 청년연합회 제25·26대 회장",
+        "(현) 더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3,430만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100164423/junkwa/20260515131949851_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100164423/byeonguk/20260515131949408_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100164423/byeonguk/20260515131949523_5.PDF"
+      ],
+      "addr": "부산광역시 사상구 대동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100164423/hakruk/20260515131949960_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100164423/gyungruk/20260515131950091_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162575",
+      "name": "김윤경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2616/Hb100162575/gicho/thumbnail.100162575.JPG?ver=2112098",
+      "birth": "19830714",
+      "gender": "여",
+      "age": 42,
+      "job": "사상구의회의원",
+      "edu": [
+        "동서대학교 디자인전문대학원 디자인학과 석사 수료"
+      ],
+      "career": [
+        "(현) 국민의힘 부산시당 부대변인",
+        "(현) 사상구의회 복지도시위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,251만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,707만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 사상구 주례로139번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100162575/hakruk/20260420102118831_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100162575/gyungruk/20260515132901102_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100162575/gyungruk/20260515132901196_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165697",
+      "name": "신세영",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2616/Hb100165697/gicho/thumbnail.100165697.JPG?ver=2126998",
+      "birth": "19580422",
+      "gender": "남",
+      "age": 68,
+      "job": "회사원",
+      "edu": [
+        "성지공업전문대학 화학공업과 졸업(현 부산과학기술대학교)"
+      ],
+      "career": [
+        "(전)(주)대상인더스트리 직원",
+        "(현)(주)국제전기 부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2,528만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "204만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100165697/junkwa/20260515151138513_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100165697/byeonguk/20260515151138174_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100165697/byeonguk/20260515151138283_4.PDF"
+      ],
+      "addr": "부산광역시 사상구 냉정로6번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100165697/hakruk/20260515151138617_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100165697/gyungruk/20260515150729765_1.PDF"
+      ]
+    }
+  ]
+}

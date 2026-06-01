@@ -1,0 +1,237 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "태안군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159755",
+      "name": "김주성",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19820430",
+      "gender": "남",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "한서대학교 항공융합대학원 행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전) 태안군청년네트워크 위원장",
+        "(현) 더불어민주당 충남기본사회위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 태안군 근흥면 근흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159755/hakruk/20260322161011760_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159755/gyungruk/20260514184924430_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160833",
+      "name": "문승일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4406/Hb100160833/gicho/thumbnail.100160833.JPG?ver=2027957",
+      "birth": "19671025",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 행정대학원(행정학석사) 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 중앙당 정책위원회 부의장",
+        "(현) 더불어민주당 전략기획위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "7억 6,200만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,981만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100160833/junkwa/20260327103045931_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100160833/byeonguk/20260514180913290_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100160833/byeonguk/20260514180913390_4.PDF"
+      ],
+      "addr": "충청남도 태안군 남면 몽대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100160833/hakruk/20260327103046036_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100160833/gyungruk/20260514180913607_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161650",
+      "name": "박용성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4406/Hb100161650/gicho/thumbnail.100161650.JPG?ver=2035915",
+      "birth": "19650819",
+      "gender": "남",
+      "age": 60,
+      "job": "태안군의회 군의원",
+      "edu": [
+        "건국대학교 농과대학 농학과 졸업(농학사)"
+      ],
+      "career": [
+        "(현) 태안군의회의원(후반기 부의장)",
+        "(전) 안면읍 남성의용소방대장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 3,806만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,441만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100161650/byeonguk/20260514144856994_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100161650/byeonguk/20260514144857054_8.PDF"
+      ],
+      "addr": "충청남도 태안군 고남면 탄개길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100161650/hakruk/20260403170747015_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100161650/gyungruk/20260514144857384_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159760",
+      "name": "장영숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4406/Hb100159760/gicho/thumbnail.100159760.JPG?ver=2018110",
+      "birth": "19681220",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "공주대학교 지역개발학부 졸업(행정학사)"
+      ],
+      "career": [
+        "(현) 사단법인 여성중앙회 태안군지부회장",
+        "(현) 사단법인 세금바로쓰기 납세자운동 태안군지부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 261만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,495만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159760/junkwa/20260322161125214_1.PDF"
+      ],
+      "addr": "충청남도 태안군 남면 몽대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159760/hakruk/20260322161125308_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159760/gyungruk/20260514153622510_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160196",
+      "name": "오동원",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19670801",
+      "gender": "남",
+      "age": 58,
+      "job": "자영업(보험대리점)",
+      "edu": [
+        "홍주고등학교 졸업"
+      ],
+      "career": [
+        "(현) 태안군개발위원회위원",
+        "(전) 태안군 자율방범연합대장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 태안군 안면읍 장터로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100160196/hakruk/20260323172620107_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100160196/gyungruk/20260514150656731_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160706",
+      "name": "박선의",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19680613",
+      "gender": "여",
+      "age": 57,
+      "job": "태안군의회의원",
+      "edu": [
+        "한서대학교 대학원 평생교육학 박사"
+      ],
+      "career": [
+        "(현) 태안군의회의원",
+        "(전) 태안군여성단체협의회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 태안군 소원면 모항파도로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100160706/hakruk/20260326123301956_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100160706/gyungruk/20260514152121821_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159857",
+      "name": "국현민",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19600517",
+      "gender": "남",
+      "age": 66,
+      "job": "수산업",
+      "edu": [
+        "태안고등학교 졸업"
+      ],
+      "career": [
+        "(현) 소원면 발전협의회 회장",
+        "(전) 국립공원관리공단 근무"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 태안군 소원면 모항파도로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159857/hakruk/20260322180216416_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159857/gyungruk/20260514175241069_9.PDF"
+      ]
+    }
+  ]
+}

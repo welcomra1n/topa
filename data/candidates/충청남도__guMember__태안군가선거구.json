@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "태안군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159696",
+      "name": "홍상금",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19560819",
+      "gender": "여",
+      "age": 69,
+      "job": "자영업",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현) 더불어민주당 충남도당 직능위원회 부위원장",
+        "(전) 생활개선 태안군연합회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 태안군 원북면 원이로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159696/hakruk/20260322160520890_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159696/gyungruk/20260514020301798_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159425",
+      "name": "김정준",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19710818",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "유한전문대학(현 유한대학교) 기계과 졸업"
+      ],
+      "career": [
+        "(현) 민주평화통일 자문회의 태안군협의회 부회장",
+        "(전) 더불어민주당 충남도당 사회적경제위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 태안군 태안읍 군청10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159425/hakruk/20260322155742688_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159425/gyungruk/20260514174032877_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159709",
+      "name": "전재옥",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630722",
+      "gender": "여",
+      "age": 62,
+      "job": "태안군의회 의원",
+      "edu": [
+        "총신고등기술학교 유아교육과 졸업(현 백석예술대학교)"
+      ],
+      "career": [
+        "(현) 제9대 태안군의회 후반기 의장",
+        "(현) 더불어민주당 중앙당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 태안군 태안읍 진벌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159709/hakruk/20260322160318228_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159709/gyungruk/20260514014514299_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159424",
+      "name": "임해환",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19640308",
+      "gender": "남",
+      "age": 62,
+      "job": "자영업",
+      "edu": [
+        "공주대학교(현 국립공주대학교) 대학원 물리학과 졸업(이학박사)"
+      ],
+      "career": [
+        "(전) 새마을지도자태안군협의회장",
+        "(전) 태안종로학원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 태안군 태안읍 환동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159424/hakruk/20260322160730638_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159424/gyungruk/20260514012309741_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159427",
+      "name": "김영인",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19691030",
+      "gender": "남",
+      "age": 56,
+      "job": "태안군의회의원",
+      "edu": [
+        "충남도립청양대학(현 충남도립대학교) 자치행정학과(야) 졸업"
+      ],
+      "career": [
+        "(전) 제7대,제8대 태안군의회의원",
+        "(현) 제9대 태안군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 태안군 원북면 구례포길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159427/hakruk/20260322160845998_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4406/Hb100159427/gyungruk/20260514185453003_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157856",
+      "name": "노민석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100157856/gicho/thumbnail.100157856.JPG?ver=2009720",
+      "birth": "19590305",
+      "gender": "남",
+      "age": 67,
+      "job": "광성사 대표",
+      "edu": [
+        "초계고등학교 졸업"
+      ],
+      "career": [
+        "(전)평리3동주민자치위원장",
+        "(현)광성사 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3,863만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,884만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100157856/junkwa/20260311132631479_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100157856/byeonguk/20260514193443620_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100157856/byeonguk/20260514193443709_7.PDF"
+      ],
+      "addr": "대구광역시 서구 북비산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100157856/hakruk/20260311132631652_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100157856/gyungruk/20260514193444069_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162182",
+      "name": "우남흥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100162182/gicho/thumbnail.100162182.JPG?ver=2043244",
+      "birth": "19710914",
+      "gender": "남",
+      "age": 54,
+      "job": "자영업",
+      "edu": [
+        "계명문화대학(현 계명문화대학교) 경영과 졸업"
+      ],
+      "career": [
+        "(전)바르게살기 서구협의회 회장",
+        "(현)한국외식업중앙회 대구서구지부 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3,759만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,019만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162182/junkwa/20260410165754552_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162182/byeonguk/20260514193918247_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162182/byeonguk/20260514193918308_4.PDF"
+      ],
+      "addr": "대구광역시 서구 문화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162182/hakruk/20260410165754650_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162182/gyungruk/20260514193918669_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162778",
+      "name": "백일권",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2703/Hb100162778/gicho/thumbnail.100162778.JPG?ver=2069894",
+      "birth": "19710505",
+      "gender": "남",
+      "age": 55,
+      "job": "서구의회의원",
+      "edu": [
+        "계명대학교 사회과학대학 행정학과 재학중"
+      ],
+      "career": [
+        "(현)서구의회의원",
+        "(현)대구서구의회 예산결산특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "1억 8,538만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "873만원",
+        "체납": "420만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162778/junkwa/20260422174443009_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162778/byeonguk/20260514193707228_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162778/byeonguk/20260514193707336_6.PDF"
+      ],
+      "addr": "대구광역시 서구 국채보상로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162778/hakruk/20260422174443086_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2703/Hb100162778/gyungruk/20260514193707693_10.PDF"
+      ]
+    }
+  ]
+}

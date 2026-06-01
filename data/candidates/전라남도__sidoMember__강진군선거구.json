@@ -1,0 +1,88 @@
+{
+  "electionType": "시·도의원",
+  "district": "강진군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156267",
+      "name": "김주웅",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4616/Hb100156267/gicho/thumbnail.100156267.JPG?ver=2000360",
+      "birth": "19830517",
+      "gender": "남",
+      "age": 43,
+      "job": "비례대표 전라남도의회의원",
+      "edu": [
+        "목포대학교 경영대학 경제통상학부 무역학전공 (현 국립목포대학교) 졸업"
+      ],
+      "career": [
+        "(현) 비례대표 전라남도의회의원",
+        "(전) 더불어민주당 전국농어민위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,352만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "148만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100156267/byeonguk/20260514102813745_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100156267/byeonguk/20260514102813854_5.PDF"
+      ],
+      "addr": "전라남도 강진군 강진읍 연지길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100156267/hakruk/20260225174408770_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100156267/gyungruk/20260514102814196_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100156267/gyungruk/20260514102814305_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157743",
+      "name": "강광석",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4616/Hb100157743/gicho/thumbnail.100157743.JPG?ver=2009303",
+      "birth": "19701217",
+      "gender": "남",
+      "age": 55,
+      "job": "농업",
+      "edu": [
+        "경희대학교 국어국문학과 졸업 "
+      ],
+      "career": [
+        "(현)광주전남농민회 사무처장",
+        "(현)진보당 강진군위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "6건",
+        "재산": "1억 5,766만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "299만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100157743/junkwa/20260310174250584_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100157743/byeonguk/20260514110442514_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100157743/byeonguk/20260514110442583_5.PDF"
+      ],
+      "addr": "전라남도 강진군 성전면 영흥동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100157743/hakruk/20260310174250706_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100157743/gyungruk/20260514110442941_9.PDF"
+      ]
+    }
+  ]
+}

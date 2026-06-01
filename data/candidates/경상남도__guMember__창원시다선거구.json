@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "창원시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154224",
+      "name": "류성국",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100154224/gicho/thumbnail.100154224.JPG?ver=1992120",
+      "birth": "19991021",
+      "gender": "남",
+      "age": 26,
+      "job": "정당인",
+      "edu": [
+        "경상국립대학교 졸업(경영학사, USG융합학사(공동체혁신 복수전공))"
+      ],
+      "career": [
+        "(전)경상국립대학교 울산·경남지역혁신플랫폼 총괄운영센터 근무",
+        "(현)더불어민주당 경상남도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,546만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "18만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154224/byeonguk/20260513133909759_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154224/byeonguk/20260513133909859_4.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 소봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154224/hakruk/20260220154424245_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154224/gyungruk/20260513134047419_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155418",
+      "name": "김남수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100155418/gicho/thumbnail.100155418.JPG?ver=2113496",
+      "birth": "19720315",
+      "gender": "남",
+      "age": 54,
+      "job": "정치인",
+      "edu": [
+        "경희대학교 국제법무대학원 졸업(법학석사)"
+      ],
+      "career": [
+        "(현)창원시의회 의원",
+        "(전)창원시자원봉사센터 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 4,500만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,274만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100155418/byeonguk/20260513171344767_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100155418/byeonguk/20260513171344860_5.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 도계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100155418/hakruk/20260223165909697_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100155418/gyungruk/20260513171345238_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154209",
+      "name": "오춘근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100154209/gicho/thumbnail.100154209.JPG?ver=1992122",
+      "birth": "19680427",
+      "gender": "남",
+      "age": 58,
+      "job": "건축사",
+      "edu": [
+        "창원대학교 대학원 졸업(건축공학 석사)"
+      ],
+      "career": [
+        "(현)서림건축사사무소 대표 건축사",
+        "(현)국민의힘 의창구 당협 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 1,400만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "3,812만원",
+        "체납": "295만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154209/junkwa/20260220154350556_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154209/byeonguk/20260513114216710_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154209/byeonguk/20260513114216805_5.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 도계로18번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154209/hakruk/20260220154350829_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154209/gyungruk/20260513114217205_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154764",
+      "name": "양선미",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100154764/gicho/thumbnail.100154764.JPG?ver=1992350",
+      "birth": "19700130",
+      "gender": "여",
+      "age": 56,
+      "job": "정혜경국회의원 선임비서관",
+      "edu": [
+        "국립창원대학교 행정학과 재학중 "
+      ],
+      "career": [
+        "(현)진보당 창원시의창구 위원장",
+        "(전)사단법인 창원여성회 사무국장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "105만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 의창구 도계로50번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154764/hakruk/20260403164623061_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154764/gyungruk/20260514103652052_8.PDF"
+      ]
+    }
+  ]
+}

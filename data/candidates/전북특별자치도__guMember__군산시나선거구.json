@@ -1,0 +1,168 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "군산시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154624",
+      "name": "서은식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100154624/gicho/thumbnail.100154624.JPG?ver=1991922",
+      "birth": "19601105",
+      "gender": "남",
+      "age": 65,
+      "job": "군산시의회의원",
+      "edu": [
+        "군산대학교 경영행정대학원 부동산법학과졸업(법학석사 부동산법학)"
+      ],
+      "career": [
+        "(현)군산시의회의원",
+        "(현)풍원교회 시무장로"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 4,099만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,181만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154624/junkwa/20260220183029784_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154624/byeonguk/20260514211132328_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154624/byeonguk/20260514211132427_6.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 사전안1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154624/hakruk/20260220183029897_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154624/gyungruk/20260514211132728_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100153896",
+      "name": "조현수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100153896/gicho/thumbnail.100153896.JPG?ver=1991809",
+      "birth": "19871125",
+      "gender": "남",
+      "age": 38,
+      "job": "무직",
+      "edu": [
+        "군산기계공업고등학교졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전북특별자치도당 골목경제성장특별위원장",
+        "(현)군산기계공업고등학교 군산지역동문회 재무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "242만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "995만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100153896/byeonguk/20260514211351467_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100153896/byeonguk/20260514211351578_4.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 원산북2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100153896/hakruk/20260220183055638_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100153896/gyungruk/20260514211351937_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158649",
+      "name": "설경민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100158649/gicho/thumbnail.100158649.JPEG?ver=2014291",
+      "birth": "19790731",
+      "gender": "남",
+      "age": 46,
+      "job": "군산시의회의원",
+      "edu": [
+        "원광대학교대학원 정치외교학과 졸업 (정치학석사)"
+      ],
+      "career": [
+        "(전) 제6,7,8대 군산시의회의원",
+        "(현) 제9대 군산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,985만원",
+        "체납": "1억 904만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100158649/byeonguk/20260515173558556_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100158649/byeonguk/20260515173558667_8.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 해망로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100158649/hakruk/20260318154038798_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100158649/gyungruk/20260515173559037_12.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100160096",
+      "name": "윤요섭",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100160096/gicho/thumbnail.100160096.JPG?ver=2021539",
+      "birth": "19601022",
+      "gender": "남",
+      "age": 65,
+      "job": "농업인",
+      "edu": [
+        "군산대학교대학원 법학과 수료(석사과정)"
+      ],
+      "career": [
+        "(전)제4대,5대 군산시의회의원",
+        "(전)재단법인 군산환경사랑 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 3,649만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,517만원",
+        "체납": "99만원",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100160096/junkwa/20260323175307862_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100160096/byeonguk/20260515182741686_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100160096/byeonguk/20260515182741768_6.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 신흥길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100160096/hakruk/20260323175307974_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100160096/gyungruk/20260515182742045_9.PDF"
+      ]
+    }
+  ]
+}

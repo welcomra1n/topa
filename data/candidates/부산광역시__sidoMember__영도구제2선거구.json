@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "영도구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154884",
+      "name": "박상현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2604/Hb100154884/gicho/thumbnail.100154884.JPG?ver=1993500",
+      "birth": "19610105",
+      "gender": "남",
+      "age": 65,
+      "job": "오션통신산업 대표",
+      "edu": [
+        "한국해양대학 항해학과 졸업"
+      ],
+      "career": [
+        "(전)부산항보안공사 부사장",
+        "(전)한국해양대학교 물류시스템공학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 1,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,157만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100154884/junkwa/20260220184152097_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100154884/byeonguk/20260512132405394_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100154884/byeonguk/20260512132405493_4.PDF"
+      ],
+      "addr": "부산광역시 영도구 조내기로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100154884/hakruk/20260220184152284_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100154884/gyungruk/20260512132430127_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158278",
+      "name": "양준모",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2604/Hb100158278/gicho/thumbnail.100158278.JPG?ver=2012809",
+      "birth": "19790701",
+      "gender": "남",
+      "age": 46,
+      "job": "부산광역시의회의원",
+      "edu": [
+        "서울대학교대학원 건축학과 공학석사"
+      ],
+      "career": [
+        "(전)제8대 부산광역시 영도구의회의원",
+        "(현)제9대 부산광역시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,234만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 4,416만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100158278/byeonguk/20260514170717608_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100158278/byeonguk/20260514170717708_11.PDF"
+      ],
+      "addr": "부산광역시 영도구 태종로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100158278/hakruk/20260316164207302_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100158278/gyungruk/20260514170718098_15.PDF"
+      ]
+    }
+  ]
+}

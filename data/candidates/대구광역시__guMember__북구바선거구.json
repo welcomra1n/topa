@@ -1,0 +1,274 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "북구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158042",
+      "name": "김종련",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100158042/gicho/thumbnail.100158042.JPG?ver=2010769",
+      "birth": "19721115",
+      "gender": "여",
+      "age": 53,
+      "job": "북구의회의원",
+      "edu": [
+        "경북대학교 대학원 교육학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)북구의회 의원",
+        "(전)민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,613만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "653만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 북구 동화천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158042/hakruk/20260312151921047_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158042/gyungruk/20260514140756657_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159278",
+      "name": "박재열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100159278/gicho/thumbnail.100159278.JPG?ver=2106344",
+      "birth": "19821030",
+      "gender": "남",
+      "age": 43,
+      "job": "일성스틸 대표",
+      "edu": [
+        "고려사이버대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 대구북구을위원회 청년부위원장",
+        "(전)민주평화통일자문회의 대구북구협의회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 5,838만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,363만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100159278/byeonguk/20260514140157277_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100159278/byeonguk/20260514140157368_6.PDF"
+      ],
+      "addr": "대구광역시 북구 도남길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100159278/hakruk/20260320161229254_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100159278/gyungruk/20260514140157716_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160528",
+      "name": "이상봉",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100160528/gicho/thumbnail.100160528.JPG?ver=2025365",
+      "birth": "19900411",
+      "gender": "남",
+      "age": 36,
+      "job": "북구의회의원",
+      "edu": [
+        "계명대학교 인문국제학대학 미국학전공 졸업"
+      ],
+      "career": [
+        "(현)북구의회 행정문화위원회 위원장",
+        "(전)북구의회 신성장도시위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2,447만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,000만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100160528/junkwa/20260325134930625_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100160528/byeonguk/20260514140350637_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100160528/byeonguk/20260514140350697_5.PDF"
+      ],
+      "addr": "대구광역시 북구 구암로21길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100160528/hakruk/20260325164321594_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100160528/gyungruk/20260514140350995_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155016",
+      "name": "정유진",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100155016/gicho/thumbnail.100155016.JPEG?ver=2120478",
+      "birth": "19770727",
+      "gender": "여",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 산업공학과 졸업"
+      ],
+      "career": [
+        "(현)함지마을에너지협동조합 이사장",
+        "(현)부영7단지 입주자대표회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 5,279만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,236만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 북구 구암로49길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100155016/hakruk/20260220155217018_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100155016/gyungruk/20260514165501145_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100164414",
+      "name": "김재희",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100164414/gicho/thumbnail.100164414.JPG?ver=2121240",
+      "birth": "19780212",
+      "gender": "남",
+      "age": 48,
+      "job": "심리전문가",
+      "edu": [
+        "경북대학교 정책정보대학원 졸업(심리학석사)"
+      ],
+      "career": [
+        "(현)한국범죄심리연구소 소장",
+        "(현)대구경찰청 범죄피해평가 전문가"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,689만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "309만원",
+        "체납": "13만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100164414/byeonguk/20260513205448600_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100164414/byeonguk/20260513205448682_6.PDF"
+      ],
+      "addr": "대구광역시 북구 팔거천서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100164414/hakruk/20260513205449040_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100164414/gyungruk/20260513205449132_11.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100155089",
+      "name": "정현동",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100155089/gicho/thumbnail.100155089.JPG?ver=1992828",
+      "birth": "19881019",
+      "gender": "남",
+      "age": 37,
+      "job": "자영업 점장",
+      "edu": [
+        "한국외국어대학교 경영대학원 졸업 (경영학 석사)"
+      ],
+      "career": [
+        "(전)한국국방연구원 정책연구 수행",
+        "(현)한식음식점 점장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,250만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "438만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100155089/byeonguk/20260515135813120_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100155089/byeonguk/20260515135813160_6.PDF"
+      ],
+      "addr": "대구광역시 북구 매전로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100155089/hakruk/20260223113724590_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100155089/gyungruk/20260515135813348_9.PDF"
+      ]
+    },
+    {
+      "num": 8,
+      "cnddtId": "100154773",
+      "name": "김기조",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100154773/gicho/thumbnail.100154773.JPG?ver=1991847",
+      "birth": "19570209",
+      "gender": "남",
+      "age": 69,
+      "job": "프리랜서",
+      "edu": [
+        "경북산업대학(현 경일대학교) 공업화학과 졸업"
+      ],
+      "career": [
+        "(전)제8대 북구의회의원",
+        "(현)대구 칠곡신협이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 6,827만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "172만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100154773/byeonguk/20260514140104569_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100154773/byeonguk/20260514140104628_5.PDF"
+      ],
+      "addr": "대구광역시 북구 구암서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100154773/hakruk/20260326143817384_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100154773/gyungruk/20260514140104908_8.PDF"
+      ]
+    }
+  ]
+}

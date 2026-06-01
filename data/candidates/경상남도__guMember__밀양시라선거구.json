@@ -1,0 +1,329 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "밀양시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155284",
+      "name": "하원호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100155284/gicho/thumbnail.100155284.JPG?ver=1993843",
+      "birth": "19720926",
+      "gender": "남",
+      "age": 53,
+      "job": "자영업",
+      "edu": [
+        "경북대학교 대학원 농학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)더불어민주당 정책위원회 부의장",
+        "(현)상남종묘 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "19억 2,619만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "222만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155284/junkwa/20260220182655791_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155284/byeonguk/20260514104833060_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155284/byeonguk/20260514104833151_5.PDF"
+      ],
+      "addr": "경상남도 밀양시 상남면 밤마안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155284/hakruk/20260220182656113_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155284/gyungruk/20260513155922150_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161903",
+      "name": "허홍",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100161903/gicho/thumbnail.100161903.JPG?ver=2038725",
+      "birth": "19630610",
+      "gender": "남",
+      "age": 62,
+      "job": "밀양시의회의원",
+      "edu": [
+        "부산대학교 행정대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)제7대 밀양시의회 전반기 의장",
+        "(현)제9대 밀양시의회 후반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 3,663만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,255만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100161903/junkwa/20260407154020059_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100161903/byeonguk/20260514094046887_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100161903/byeonguk/20260514094046988_5.PDF"
+      ],
+      "addr": "경상남도 밀양시 가곡13길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100161903/hakruk/20260407154020097_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100161903/gyungruk/20260513162525724_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154693",
+      "name": "김성백",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100154693/gicho/thumbnail.100154693.JPG?ver=1991580",
+      "birth": "19671216",
+      "gender": "남",
+      "age": 58,
+      "job": "농업",
+      "edu": [
+        "국립창원대학교 미래융합대학 빅데이터창업비즈니스학과 3학년 재학중"
+      ],
+      "career": [
+        "(현)밀양시 축산연합회 회장",
+        "(전)제22대 국회의원선거 박상웅후보 밀양시 선거대책 삼랑진읍지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 3,113만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "247만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100154693/junkwa/20260220185330060_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100154693/byeonguk/20260514112447015_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100154693/byeonguk/20260514112447119_6.PDF"
+      ],
+      "addr": "경상남도 밀양시 삼랑진읍 청룡2안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100154693/hakruk/20260514165129834_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100154693/gyungruk/20260513161218593_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156206",
+      "name": "손진상",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100156206/gicho/thumbnail.100156206.JPG?ver=2001282",
+      "birth": "19820921",
+      "gender": "여",
+      "age": 43,
+      "job": "진성재가노인복지센터 대표",
+      "edu": [
+        "부경대학교 대학원 해양산업경영학과 석사과정 수료"
+      ],
+      "career": [
+        "(현)국민의힘 경남도당 차세대여성위원회 상임부위원장",
+        "(현)민주평화통일자문회의 밀양시협의회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,678만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "222만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 밀양시 상남면 예림중앙1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100156206/hakruk/20260226160759252_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100156206/gyungruk/20260513162131897_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161140",
+      "name": "박수경",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100161140/gicho/thumbnail.100161140.JPG?ver=2030169",
+      "birth": "19630917",
+      "gender": "남",
+      "age": 62,
+      "job": "무직",
+      "edu": [
+        "영남외국어대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)가곡동 주민자치회장",
+        "(현)바르게살기운동 밀양시협의회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 2,776만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,219만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100161140/junkwa/20260402155212081_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100161140/byeonguk/20260514111704051_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100161140/byeonguk/20260514111704139_4.PDF"
+      ],
+      "addr": "경상남도 밀양시 가곡중앙길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100161140/hakruk/20260402155212187_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100161140/gyungruk/20260513171906803_4.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100155094",
+      "name": "김민철",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100155094/gicho/thumbnail.100155094.JPG?ver=1993399",
+      "birth": "19740520",
+      "gender": "남",
+      "age": 52,
+      "job": "법무사김민철사무소 대표",
+      "edu": [
+        "고려사이버대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전)창원지방법원 밀양지원 법원사무관",
+        "(현)국제와이즈멘 밀양클럽 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 1,004만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 637만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155094/byeonguk/20260514092921762_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155094/byeonguk/20260514092921839_2.PDF"
+      ],
+      "addr": "경상남도 밀양시 삼랑진읍 후송안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155094/hakruk/20260420105827039_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155094/gyungruk/20260513163144795_7.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100160459",
+      "name": "조영도",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100160459/gicho/thumbnail.100160459.JPG?ver=2024136",
+      "birth": "19731003",
+      "gender": "남",
+      "age": 52,
+      "job": "밀양시의회의원",
+      "edu": [
+        "동아대학교 대학원 부동산학과(지방행정및도시정책전공) 졸업(박사과정)"
+      ],
+      "career": [
+        "(전)상남면 체육회 부회장",
+        "(현)제9대 밀양시의회 후반기 산업건설위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 7,390만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,129만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160459/byeonguk/20260514095414846_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160459/byeonguk/20260514095414908_2.PDF"
+      ],
+      "addr": "경상남도 밀양시 역앞광장로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160459/hakruk/20260420162201264_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160459/gyungruk/20260513163612658_4.PDF"
+      ]
+    },
+    {
+      "num": 8,
+      "cnddtId": "100155391",
+      "name": "박영일",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100155391/gicho/thumbnail.100155391.JPG?ver=2000034",
+      "birth": "19710305",
+      "gender": "남",
+      "age": 55,
+      "job": "농업",
+      "edu": [
+        "창원대학교 행정학과 중퇴(2019.3.~2023.3)"
+      ],
+      "career": [
+        "(전)밀양시 상남면 이장협의회 회장",
+        "(전)상남청년회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 4,918만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "335만원",
+        "체납": "34만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155391/junkwa/20260417174630156_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155391/byeonguk/20260514112222026_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155391/byeonguk/20260514112222134_6.PDF"
+      ],
+      "addr": "경상남도 밀양시 상남면 조남길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155391/hakruk/20260417174630262_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100155391/gyungruk/20260513162939962_7.PDF"
+      ]
+    }
+  ]
+}

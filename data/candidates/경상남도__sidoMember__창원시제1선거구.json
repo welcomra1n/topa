@@ -1,0 +1,129 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155864",
+      "name": "김석규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100155864/gicho/thumbnail.100155864.JPG?ver=1998420",
+      "birth": "19560718",
+      "gender": "남",
+      "age": 69,
+      "job": "정당인",
+      "edu": [
+        "경산1대학(현.호산대학교)사회복지과 졸업"
+      ],
+      "career": [
+        "(전)경남지역 고속도로휴게소 노동조합 위원장",
+        "(전)경남 도의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "2억 6,830만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,656만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100155864/junkwa/20260224133640883_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100155864/byeonguk/20260512171416543_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100155864/byeonguk/20260512171416630_5.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 서상로35번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100155864/hakruk/20260224133641046_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100155864/gyungruk/20260512171416976_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160063",
+      "name": "권성현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100160063/gicho/thumbnail.100160063.JPG?ver=2020587",
+      "birth": "19600410",
+      "gender": "남",
+      "age": 66,
+      "job": "농업인",
+      "edu": [
+        "진주산업대학교 생명과학대학 작물생명과학과 졸업"
+      ],
+      "career": [
+        "(현) 제4대 창원시의회 시의원(후반기 창원특례시의회 부의장)",
+        "(전) 제3대 창원시의회 시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 6,554만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,249만원",
+        "체납": "13만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100160063/junkwa/20260323153003041_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100160063/byeonguk/20260513152920025_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100160063/byeonguk/20260513152920130_2.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 북면 천주로769번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100160063/hakruk/20260323153003122_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100160063/gyungruk/20260513153004781_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154701",
+      "name": "이준석",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100154701/gicho/thumbnail.100154701.JPG?ver=1992866",
+      "birth": "19881008",
+      "gender": "남",
+      "age": 37,
+      "job": "택배기사",
+      "edu": [
+        "황간고등학교 졸업"
+      ],
+      "career": [
+        "(현)진보당의창구위원회 공동위원장",
+        "(현)전국택배노동조합 경남지부 정치위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,850만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154701/byeonguk/20260513162600994_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154701/byeonguk/20260513162601096_2.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 북면 무동서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154701/hakruk/20260220155222260_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154701/gyungruk/20260513162656497_1.PDF"
+      ]
+    }
+  ]
+}

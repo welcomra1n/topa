@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "삼척시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158344",
+      "name": "최병석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5205/Hb100158344/gicho/thumbnail.100158344.JPG?ver=2012549",
+      "birth": "19750128",
+      "gender": "남",
+      "age": 51,
+      "job": "자영업",
+      "edu": [
+        "동해전문대학 일본어과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 강원특별자치도당 부위원장",
+        "(현)근덕면번영회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,200만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,831만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 삼척시 근덕면 덕산해변길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100158344/hakruk/20260316161126276_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100158344/gyungruk/20260514170725512_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158882",
+      "name": "정연철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5205/Hb100158882/gicho/thumbnail.100158882.JPG?ver=2015453",
+      "birth": "19670705",
+      "gender": "남",
+      "age": 58,
+      "job": "삼척시의회의원",
+      "edu": [
+        "연세대학교 정경대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)삼척시의회의원",
+        "(전)삼척시자율방범연합대 연합대장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 154만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,065만원",
+        "체납": "167만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 삼척시 남양길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100158882/hakruk/20260319172128072_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100158882/gyungruk/20260514171011561_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "예천군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161120",
+      "name": "이동화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100161120/gicho/thumbnail.100161120.JPG?ver=2030014",
+      "birth": "19650515",
+      "gender": "남",
+      "age": 61,
+      "job": "예천군의회의원",
+      "edu": [
+        "일본 동양대학교 대학원 사회학연구과 박사전기과정수료 사회학석사(1994.4.-1996.3.)"
+      ],
+      "career": [
+        "(전)호명읍주민자치위원회 자치분과위원장",
+        "(전)예천문화원 신도청지부 지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 9,020만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,776만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161120/byeonguk/20260514132851092_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161120/byeonguk/20260514132851121_2.PDF"
+      ],
+      "addr": "경상북도 예천군 호명읍 범우리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161120/hakruk/20260330162944141_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161120/gyungruk/20260514132851394_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160805",
+      "name": "박재길",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100160805/gicho/thumbnail.100160805.JPG?ver=2027485",
+      "birth": "19680703",
+      "gender": "남",
+      "age": 57,
+      "job": "예천군의회의원",
+      "edu": [
+        "경북전문대학 관광통역과 졸업"
+      ],
+      "career": [
+        "(현)예천군의회의원 하반기 부의장",
+        "(전)예천군 자율방범대 연합대장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 2,890만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,035만원",
+        "체납": "121만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160805/junkwa/20260506094458482_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160805/byeonguk/20260514114531200_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160805/byeonguk/20260514114531283_2.PDF"
+      ],
+      "addr": "경상북도 예천군 용궁면 용궁로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160805/hakruk/20260506094458569_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160805/gyungruk/20260514114531517_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161856",
+      "name": "강경탁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100161856/gicho/thumbnail.100161856.JPG?ver=2038186",
+      "birth": "19711205",
+      "gender": "남",
+      "age": 54,
+      "job": "예천군의회의원",
+      "edu": [
+        "한국방송통신대학교 행정학과 재학중"
+      ],
+      "career": [
+        "(현)예천군의회의원",
+        "(현)풍천중학교 학교운영위원회 지역위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 1,638만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "353만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161856/junkwa/20260407115000785_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161856/byeonguk/20260515110710101_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161856/byeonguk/20260515110710181_7.PDF"
+      ],
+      "addr": "경상북도 예천군 호명읍 행복로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161856/hakruk/20260407115000891_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100161856/gyungruk/20260515110710481_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160776",
+      "name": "신현규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100160776/gicho/thumbnail.100160776.JPG?ver=2027444",
+      "birth": "19600412",
+      "gender": "남",
+      "age": 66,
+      "job": "농업",
+      "edu": [
+        "상주산업대학교 이공대학 컴퓨터공학과 졸업"
+      ],
+      "career": [
+        "(전)남예천농협 이사",
+        "(전)풍양면이장협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 2,804만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,286만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160776/byeonguk/20260515102041230_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160776/byeonguk/20260515102041302_2.PDF"
+      ],
+      "addr": "경상북도 예천군 풍양면 풍신길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160776/hakruk/20260506094545231_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100160776/gyungruk/20260515102041578_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159749",
+      "name": "권동우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100159749/gicho/thumbnail.100159749.JPG?ver=2018029",
+      "birth": "19900523",
+      "gender": "남",
+      "age": 36,
+      "job": "자영업자",
+      "edu": [
+        "중앙대학교 국악관현악과 졸업"
+      ],
+      "career": [
+        "(현) 새움로 골목형상점가 상인회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 6,056만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "312만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159749/byeonguk/20260514114422807_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159749/byeonguk/20260514114422834_2.PDF"
+      ],
+      "addr": "경상북도 예천군 호명읍 행복로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159749/hakruk/20260322152047130_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159749/gyungruk/20260514114423150_6.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159510",
+      "name": "김은수",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100159510/gicho/thumbnail.100159510.JPG?ver=2017007",
+      "birth": "19670210",
+      "gender": "여",
+      "age": 59,
+      "job": "정치인",
+      "edu": [
+        "경운대학교 사회복지대학원 문학석사 졸업(상담심리학)"
+      ],
+      "career": [
+        "(전) 제7대 예천군의회의원(예천군라선거구)",
+        "(전) 제8대 예천군의회후반기의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "343만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159510/junkwa/20260506094618532_1.PDF"
+      ],
+      "addr": "경상북도 예천군 용궁면 용궁로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159510/hakruk/20260506094618584_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159510/gyungruk/20260514115040827_6.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100159952",
+      "name": "임휘삼",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100159952/gicho/thumbnail.100159952.JPG?ver=2020073",
+      "birth": "19660501",
+      "gender": "남",
+      "age": 60,
+      "job": "한국미술협회예천지부장",
+      "edu": [
+        "안동대학교 일반대학원 사학과 한국사전공 석사과정 수료"
+      ],
+      "career": [
+        "(전) 예천군학원연합회장",
+        "(현)한국미술협회예천지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 1,923만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "191만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159952/byeonguk/20260514115141820_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159952/byeonguk/20260514115141876_2.PDF"
+      ],
+      "addr": "경상북도 예천군 호명읍 행복로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159952/hakruk/20260323153347770_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159952/gyungruk/20260514115142135_5.PDF"
+      ]
+    },
+    {
+      "num": 7,
+      "cnddtId": "100159953",
+      "name": "김동훈",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100159953/gicho/thumbnail.100159953.JPG?ver=2020074",
+      "birth": "19671125",
+      "gender": "남",
+      "age": 58,
+      "job": "법무사",
+      "edu": [
+        "영남대학교 법과대학 사법학과 졸업"
+      ],
+      "career": [
+        "(전) 경상북도인재개발원이전반대위원회 위원장",
+        "(전) 경북대구졸속행정통합반대위원회 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,448만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,907만원",
+        "체납": "83만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159953/byeonguk/20260515101651807_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159953/byeonguk/20260515101651890_2.PDF"
+      ],
+      "addr": "경상북도 예천군 호명읍 행복로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159953/hakruk/20260428090823097_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159953/gyungruk/20260515101652268_6.PDF"
+      ]
+    },
+    {
+      "num": 8,
+      "cnddtId": "100159882",
+      "name": "김주영",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100159882/gicho/thumbnail.100159882.JPG?ver=2019645",
+      "birth": "19730225",
+      "gender": "남",
+      "age": 53,
+      "job": "농업",
+      "edu": [
+        "상주대학교 이공대학 사회체육학과 졸업"
+      ],
+      "career": [
+        "(현)풍양면 자율방범대 대장",
+        "(현)예천군 태권도협회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 1,938만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,092만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159882/junkwa/20260506094702433_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159882/byeonguk/20260515093837542_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159882/byeonguk/20260515093837597_2.PDF"
+      ],
+      "addr": "경상북도 예천군 풍양면 낙상2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159882/hakruk/20260506094702541_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100159882/gyungruk/20260515093837974_6.PDF"
+      ]
+    }
+  ]
+}

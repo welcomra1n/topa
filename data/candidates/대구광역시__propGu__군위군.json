@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "군위군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164466",
+      "name": "김은주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2709/Hb100164466/gicho/thumbnail.100164466.JPG?ver=2112369",
+      "birth": "19650505",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 졸업(가정학사)"
+      ],
+      "career": [
+        "(현)국민의힘 대구 동구군위을 당원협의회 여성위원회 위원장",
+        "(전)국민의힘 경북도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 9,711만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,709만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 군위군 군위읍 동서1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100164466/hakruk/20260513213811635_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2709/Hb100164466/gyungruk/20260513213811750_11.PDF"
+      ]
+    }
+  ]
+}

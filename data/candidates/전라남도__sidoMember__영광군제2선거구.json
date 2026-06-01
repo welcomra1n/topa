@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "영광군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161554",
+      "name": "김강헌",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4622/Hb100161554/gicho/thumbnail.100161554.JPG?ver=2035261",
+      "birth": "19560505",
+      "gender": "남",
+      "age": 70,
+      "job": "영광군의회의원",
+      "edu": [
+        "조선대학교병설공업고등전문학교 통신과1학년 제적(입학:1972.3.10,제적:1991.11.20)"
+      ],
+      "career": [
+        "(현)제9대 영광군의회의원",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "2억 3,100만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,514만원",
+        "체납": "10만원",
+        "입후보": "9회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100161554/junkwa/20260513215954819_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100161554/byeonguk/20260513194706423_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100161554/byeonguk/20260513194706532_6.PDF"
+      ],
+      "addr": "전라남도 영광군 염산면 봉덕로6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100161554/hakruk/20260513215954860_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100161554/gyungruk/20260513194706903_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159886",
+      "name": "오미화",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4622/Hb100159886/gicho/thumbnail.100159886.JPG?ver=2019673",
+      "birth": "19680605",
+      "gender": "여",
+      "age": 57,
+      "job": "전라남도의회의원",
+      "edu": [
+        "덕성여자대학교 불어불문학과 졸업"
+      ],
+      "career": [
+        "(전)제10대 전라남도의회의원",
+        "(현)제12대 전라남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1,736만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,159만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 영광군 염산면 칠산로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159886/hakruk/20260513220059373_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4622/Hb100159886/gyungruk/20260513210019040_5.PDF"
+      ]
+    }
+  ]
+}

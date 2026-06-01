@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "여수시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159247",
+      "name": "문갑태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100159247/gicho/thumbnail.100159247.JPG?ver=2016273",
+      "birth": "19710411",
+      "gender": "남",
+      "age": 55,
+      "job": "여수시의회의원",
+      "edu": [
+        "전남대학교 일반대학원 문화학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)여수시의회 부의장",
+        "(전)제21대 대선 이재명 후보 기후환경특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "4억 7,945만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "150만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100159247/junkwa/20260320154533018_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100159247/byeonguk/20260514224404574_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100159247/byeonguk/20260514224404693_5.PDF"
+      ],
+      "addr": "전라남도 여수시 소호5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100159247/hakruk/20260320154533097_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100159247/gyungruk/20260514224405133_9.PDF"
+      ]
+    }
+  ]
+}

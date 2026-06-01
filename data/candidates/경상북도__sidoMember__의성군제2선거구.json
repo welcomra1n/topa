@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "의성군제2선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100156763",
+      "name": "김수문",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100156763/gicho/thumbnail.100156763.JPG?ver=2016548",
+      "birth": "19590110",
+      "gender": "남",
+      "age": 67,
+      "job": "임대업",
+      "edu": [
+        "경운대학교 건축학부 졸업"
+      ],
+      "career": [
+        "(전)제5대 의성군의회 의장",
+        "(전)제10대, 제11대 경상북도의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "138억 6,776만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "11억 64만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100156763/junkwa/20260303171605950_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100156763/byeonguk/20260515091701770_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100156763/byeonguk/20260515091701832_10.PDF"
+      ],
+      "addr": "경상북도 의성군 봉양면 도리원6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100156763/hakruk/20260303171606156_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100156763/gyungruk/20260515091702187_14.PDF"
+      ]
+    }
+  ]
+}

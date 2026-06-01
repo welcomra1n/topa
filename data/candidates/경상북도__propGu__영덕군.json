@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "영덕군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164142",
+      "name": "김미옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4722/Hb100164142/gicho/thumbnail.100164142.JPG?ver=2112912",
+      "birth": "19610125",
+      "gender": "여",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "위덕대학교 사회복지대학원 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)영덕군청 보건소장",
+        "(현)국민의힘 의성청송영덕울진당원협의회 영덕군여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 886만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,029만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 영덕군 영덕읍 창포1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100164142/hakruk/20260514083648848_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4722/Hb100164142/gyungruk/20260514083648947_11.PDF"
+      ]
+    }
+  ]
+}

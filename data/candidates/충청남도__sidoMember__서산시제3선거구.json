@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "서산시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156187",
+      "name": "김영수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4405/Hb100156187/gicho/thumbnail.100156187.JPG?ver=2109934",
+      "birth": "19650106",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 경상대학 행정학과 1학년 중퇴(1983.3.~1993.2.)"
+      ],
+      "career": [
+        "(전) 충청남도의회 의원(제11대)",
+        "(전) 더불어민주당 충남도당 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7,104만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "340만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100156187/junkwa/20260225151520767_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100156187/byeonguk/20260512171441807_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100156187/byeonguk/20260512171441915_4.PDF"
+      ],
+      "addr": "충청남도 서산시 석림4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100156187/hakruk/20260225151520957_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100156187/gyungruk/20260512171442294_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160959",
+      "name": "이연희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4405/Hb100160959/gicho/thumbnail.100160959.JPG?ver=2028857",
+      "birth": "19690928",
+      "gender": "여",
+      "age": 56,
+      "job": "충청남도의회 의원",
+      "edu": [
+        "충남대학교 행정대학원 행정학과 석사과정 수료(자치행정학 전공)"
+      ],
+      "career": [
+        "(전)서산시의회 의장(제8대 후반기)",
+        "(현)충청남도의회 의원(농수산해양위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 4,815만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "930만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 서산시 예천5로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100160959/hakruk/20260330151221814_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100160959/gyungruk/20260512174525148_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4405/Hb100160959/gyungruk/20260512174525236_2.PDF"
+      ]
+    }
+  ]
+}

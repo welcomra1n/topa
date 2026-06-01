@@ -1,0 +1,118 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163007",
+      "name": "김장하",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100163007/gicho/thumbnail.100163007.JPG?ver=2084446",
+      "birth": "19560520",
+      "gender": "남",
+      "age": 70,
+      "job": "정당인",
+      "edu": [
+        "마산고등학교부설방송통신고등학교 졸업"
+      ],
+      "career": [
+        "(전)창원시의회 부의장",
+        "(현)(사)주남생태관광협회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "8,987만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,033만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100163007/junkwa/20260427152705574_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100163007/byeonguk/20260512171443866_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100163007/byeonguk/20260512171443964_2.PDF"
+      ],
+      "addr": "경상남도 창원시 의창구 동읍 백월로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100163007/hakruk/20260427152705619_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100163007/gyungruk/20260512171609487_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154259",
+      "name": "박진현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100154259/gicho/thumbnail.100154259.JPG?ver=1991784",
+      "birth": "19731104",
+      "gender": "여",
+      "age": 52,
+      "job": "경남도의원",
+      "edu": [
+        "경남대학교 대학원 사회복지학과 박사수료"
+      ],
+      "career": [
+        "(현)경남도의원",
+        "(현)국민의힘 경남도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,258만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "554만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 의창구 반계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154259/hakruk/20260220155148289_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154259/gyungruk/20260513145326635_3.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154244",
+      "name": "김영혜",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4821/Hb100154244/gicho/thumbnail.100154244.JPG?ver=1991980",
+      "birth": "19710824",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "경상대학교 수료"
+      ],
+      "career": [
+        "(전)경상남도 비정규직 노동자지원센터 상담팀장",
+        "(현)진보당 정혜경 국회의원실 정책 특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,828만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,382만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 의창구 소계로94번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154244/hakruk/20260220155114160_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4821/Hb100154244/gyungruk/20260513162909984_9.PDF"
+      ]
+    }
+  ]
+}

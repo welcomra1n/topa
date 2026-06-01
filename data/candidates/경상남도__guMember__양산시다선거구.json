@@ -1,0 +1,207 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "양산시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162560",
+      "name": "김지원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100162560/gicho/thumbnail.100162560.JPG?ver=2057499",
+      "birth": "19770611",
+      "gender": "남",
+      "age": 48,
+      "job": "양산시의회의원",
+      "edu": [
+        "인제대학교 경영대학원 경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현) 양산시의회의원",
+        "(현) 양산시의회 더불어민주당 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 2,783만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "224만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162560/junkwa/20260417170722523_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162560/byeonguk/20260514173536909_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162560/byeonguk/20260514173536993_4.PDF"
+      ],
+      "addr": "경상남도 양산시 두전길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162560/hakruk/20260417170722660_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162560/gyungruk/20260514173537314_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157647",
+      "name": "권동억",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100157647/gicho/thumbnail.100157647.JPG?ver=2008141",
+      "birth": "19620219",
+      "gender": "남",
+      "age": 64,
+      "job": "공무원학원 소방법령 강사",
+      "edu": [
+        "영남대학교 행정대학원 석사학위과정 수료"
+      ],
+      "career": [
+        "(현) 더불어민주당 경상남도당 대변인",
+        "(현) (사) 경남시각장애인연합회 양산시지회 후원회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,929만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "433만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100157647/byeonguk/20260514002102864_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100157647/byeonguk/20260514002102968_4.PDF"
+      ],
+      "addr": "경상남도 양산시 상북면 반회서5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100157647/hakruk/20260309172534008_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100157647/gyungruk/20260514004652472_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154924",
+      "name": "김교민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100154924/gicho/thumbnail.100154924.JPG?ver=1992371",
+      "birth": "19830409",
+      "gender": "남",
+      "age": 43,
+      "job": "무직",
+      "edu": [
+        "고등학교 졸업학력 검정고시 합격"
+      ],
+      "career": [
+        "(전) 양산시시설관리공단 노동조합 초대,2대 위원장",
+        "(전) 한국노총 양산지역지부 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 7,944만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "22만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100154924/junkwa/20260220150956920_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100154924/byeonguk/20260514180517259_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100154924/byeonguk/20260514180517338_4.PDF"
+      ],
+      "addr": "경상남도 양산시 하북면 신평5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100154924/hakruk/20260220150957119_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100154924/gyungruk/20260514180517699_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160668",
+      "name": "이종희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100160668/gicho/thumbnail.100160668.JPG?ver=2026345",
+      "birth": "19590119",
+      "gender": "남",
+      "age": 67,
+      "job": "양산시의회의원",
+      "edu": [
+        "한국방송통신대학교 도시콘텐츠·관광학과 졸업"
+      ],
+      "career": [
+        "(전) 양산시의회의장",
+        "(현) 양산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 624만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "750만원",
+        "체납": "795만원",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100160668/byeonguk/20260515130805600_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100160668/byeonguk/20260515130805716_8.PDF"
+      ],
+      "addr": "경상남도 양산시 하북면 지곡길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100160668/hakruk/20260325175653304_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100160668/gyungruk/20260515130806102_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156864",
+      "name": "정영교",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100156864/gicho/thumbnail.100156864.JPG?ver=2003642",
+      "birth": "19640701",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "양산대학(현 동원과학기술대학교) 사회복지보육전공 졸업"
+      ],
+      "career": [
+        "(현) 지노헤어 대표",
+        "(전) 삼성SDI 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,210만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "951만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156864/byeonguk/20260514211641664_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156864/byeonguk/20260514211641772_4.PDF"
+      ],
+      "addr": "경상남도 양산시 상북면 석계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156864/hakruk/20260303155312854_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156864/gyungruk/20260514211642014_7.PDF"
+      ]
+    }
+  ]
+}

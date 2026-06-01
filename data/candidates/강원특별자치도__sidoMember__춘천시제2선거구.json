@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "춘천시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153893",
+      "name": "이교선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100153893/gicho/thumbnail.100153893.JPG?ver=1990541",
+      "birth": "19700513",
+      "gender": "남",
+      "age": 56,
+      "job": "정당활동가",
+      "edu": [
+        "강원대학교 일반대학원 관광경영학과 제4학기 휴학(석·박사 통합과정)"
+      ],
+      "career": [
+        "(전)제10대 춘천시의원",
+        "(전)재단법인 춘천시주민자치지원센터 센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 8,490만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "950만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 영서로2141번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100153893/hakruk/20260227155352137_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100153893/gyungruk/20260513165904773_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100153841",
+      "name": "김희철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100153841/gicho/thumbnail.100153841.JPG?ver=1990333",
+      "birth": "19601120",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "강원대학교 경영행정대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)강원특별자치도의회 교육위원회 위원",
+        "(현)강원특별자치도의회 기획행정위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 7,326만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,082만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 소양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100153841/hakruk/20260220113137456_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100153841/gyungruk/20260513170030198_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162696",
+      "name": "성용순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100162696/gicho/thumbnail.100162696.JPG?ver=2065962",
+      "birth": "19550417",
+      "gender": "여",
+      "age": 71,
+      "job": "동구의회의원",
+      "edu": [
+        "대전대학교 경영행정·사회복지대학원 사회복지학과 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전)사회복지법인 금성복지재단 이사장",
+        "(현)동구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 5,654만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,441만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 동구 산내로560번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100162696/hakruk/20260421160553992_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100162696/gyungruk/20260514184742078_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158558",
+      "name": "백승자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100158558/gicho/thumbnail.100158558.JPG?ver=2013612",
+      "birth": "19611215",
+      "gender": "여",
+      "age": 64,
+      "job": "자영업",
+      "edu": [
+        "대전과학기술대학교 보건복지학과 졸업"
+      ],
+      "career": [
+        "(전)동구새마을부녀회 회장",
+        "(전)대전광역시 동구 주민참여예산위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,924만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,379만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 동구 대전로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100158558/hakruk/20260317144027175_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100158558/gyungruk/20260514184122465_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154150",
+      "name": "우선제",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100154150/gicho/thumbnail.100154150.JPG?ver=2165576",
+      "birth": "19690514",
+      "gender": "남",
+      "age": 57,
+      "job": "자영업",
+      "edu": [
+        "우송정보대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)동구 주민자치위원장협의회 회장",
+        "(현)동구 자원봉사협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,071만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "127만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154150/byeonguk/20260514202302690_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154150/byeonguk/20260514202302779_2.PDF"
+      ],
+      "addr": "대전광역시 동구 안샘로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154150/hakruk/20260225151739384_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154150/gyungruk/20260514202404484_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161736",
+      "name": "강정규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100161736/gicho/thumbnail.100161736.JPG?ver=2037139",
+      "birth": "19650207",
+      "gender": "남",
+      "age": 61,
+      "job": "동구의회의원",
+      "edu": [
+        "유원대학교 문화복지융합학과 졸업"
+      ],
+      "career": [
+        "(현)동구의회의원",
+        "(전)법무부 대전동구지구 청소년 범죄예방위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "1억 1,233만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "130만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161736/junkwa/20260406151528168_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161736/byeonguk/20260514191429795_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161736/byeonguk/20260514191429875_2.PDF"
+      ],
+      "addr": "대전광역시 동구 대전로542번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161736/hakruk/20260406151528262_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161736/gyungruk/20260514191520177_1.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100154266",
+      "name": "박현겸",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100154266/gicho/thumbnail.100154266.JPG?ver=1990714",
+      "birth": "20011127",
+      "gender": "남",
+      "age": 24,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 응용화학공학과 재학"
+      ],
+      "career": [
+        "(전)충남대학교 나노에너지 실험실 학부연구원",
+        "(현)개혁신당 대전시당 미래희망위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,673만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "0원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154266/byeonguk/20260514202758716_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154266/byeonguk/20260514202758781_2.PDF"
+      ],
+      "addr": "대전광역시 동구 우암로277번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154266/hakruk/20260220162151500_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154266/gyungruk/20260514202719327_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154206",
+      "name": "엄기대",
+      "party": "자유통일당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100154206/gicho/thumbnail.100154206.JPG?ver=1990630",
+      "birth": "19660819",
+      "gender": "남",
+      "age": 59,
+      "job": "산호교통(주) 사업부 재직(회사원)",
+      "edu": [
+        "경북전문대학 세무회계과 졸업(현 경북전문대학교)"
+      ],
+      "career": [
+        "(전)에벤에셀종합화물(주) 대표이사 역임",
+        "(전)공인중개사무소 개설 소장 역임"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "19억 4,719만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,128만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154206/byeonguk/20260514203930867_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154206/byeonguk/20260514203930964_2.PDF"
+      ],
+      "addr": "대전광역시 동구 신기로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154206/hakruk/20260220162218507_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154206/gyungruk/20260516111233623_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "원주시자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161691",
+      "name": "문정환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100161691/gicho/thumbnail.100161691.JPG?ver=2036714",
+      "birth": "19740607",
+      "gender": "남",
+      "age": 51,
+      "job": "원주시의회의원",
+      "edu": [
+        "연세대학교 정경대학원 행정학전공 졸업(석사과정)"
+      ],
+      "career": [
+        "(현)원주시의회 행정복지위원회 위원장",
+        "(현)더불어민주당 당대표 특별보좌역 강원특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "13억 7,981만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "914만원",
+        "체납": "45만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 혁신로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100161691/hakruk/20260506211114192_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100161691/gyungruk/20260515104850222_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154922",
+      "name": "이진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100154922/gicho/thumbnail.100154922.JPG?ver=2101085",
+      "birth": "19790518",
+      "gender": "여",
+      "age": 47,
+      "job": "정당인",
+      "edu": [
+        "상지대학교 글로벌경영학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 국민소통위원회 부위원장",
+        "(현)더불어민주당 원주을지역위원회 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,476만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,982만원",
+        "체납": "385만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 관설안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100154922/hakruk/20260505135732107_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100154922/gyungruk/20260515105005494_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163612",
+      "name": "유오현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100163612/gicho/thumbnail.100163612.JPG?ver=2103526",
+      "birth": "19820705",
+      "gender": "남",
+      "age": 43,
+      "job": "원주시의회의원",
+      "edu": [
+        "서일대학교 사회체육골프과 졸업"
+      ],
+      "career": [
+        "(현)원주시의회의원",
+        "(전)국민의힘 원주 을 정당사무소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 6,361만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "478만원",
+        "체납": "23만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 무실로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100163612/hakruk/20260507173655822_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100163612/gyungruk/20260515105048302_8.PDF"
+      ]
+    }
+  ]
+}

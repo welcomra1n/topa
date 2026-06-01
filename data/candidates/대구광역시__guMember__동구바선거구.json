@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160372",
+      "name": "안평훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100160372/gicho/thumbnail.100160372.JPG?ver=2023114",
+      "birth": "19930416",
+      "gender": "남",
+      "age": 33,
+      "job": "대구광역시 동구의원",
+      "edu": [
+        "영남대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(현)동구의회의원",
+        "(현)더불어민주당 청년정책연구소 부소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 198만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "46만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100160372/byeonguk/20260514194719593_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100160372/byeonguk/20260514194719678_4.PDF"
+      ],
+      "addr": "대구광역시 동구 금강로16길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100160372/hakruk/20260514194720050_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100160372/gyungruk/20260514194720145_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162505",
+      "name": "김은옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100162505/gicho/thumbnail.100162505.JPG?ver=2055358",
+      "birth": "19740118",
+      "gender": "여",
+      "age": 52,
+      "job": "동구의회의원",
+      "edu": [
+        "대구대학교 사회복지대학원 사회복지학과 석사과정 재학"
+      ],
+      "career": [
+        "(현)동구의회의원",
+        "(현)국민의힘 대구광역시당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 1,098만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,202만원",
+        "체납": "84만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 동구 반야월로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162505/hakruk/20260514220900767_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162505/gyungruk/20260514220900850_14.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162180",
+      "name": "최호영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100162180/gicho/thumbnail.100162180.JPG?ver=2043344",
+      "birth": "19590220",
+      "gender": "남",
+      "age": 67,
+      "job": "동호인테리어 대표",
+      "edu": [
+        "경북공업전문대학(현. 경일대학교) 섬유과 졸업"
+      ],
+      "career": [
+        "(현)광역거점병원안심유치위원회 공동대표",
+        "(현)새마을지도자 안심3동협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,384만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,621만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162180/byeonguk/20260514221426662_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162180/byeonguk/20260514221426765_4.PDF"
+      ],
+      "addr": "대구광역시 동구 안심로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162180/hakruk/20260514221427164_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162180/gyungruk/20260514221427240_9.PDF"
+      ]
+    }
+  ]
+}

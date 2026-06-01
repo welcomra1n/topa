@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "정읍시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154849",
+      "name": "염영선",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19650713",
+      "gender": "남",
+      "age": 60,
+      "job": "전북특별자치도의회의원",
+      "edu": [
+        "성균관대학교 사회학과 졸업"
+      ],
+      "career": [
+        "(현)전북특별자치도의회의원",
+        "(현)더불어민주당 전북특별자치도당 수석대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 충정로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100154849/hakruk/20260220154618078_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100154849/gyungruk/20260514184335930_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156640",
+      "name": "이윤호",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19640120",
+      "gender": "남",
+      "age": 62,
+      "job": "(주)스마트나노 사외이사",
+      "edu": [
+        "전북과학대학교 사회복지과 재학"
+      ],
+      "career": [
+        "(전)더불어민주당 제20대 대통령선거 이재명후보 선대위 조직본부 미래경제단 부단장",
+        "(현)조국혁신당 전북특별자치도당 홍보위원회 홍보위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 성황산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100156640/hakruk/20260514101134652_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100156640/gyungruk/20260514101134739_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "동래구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164404",
+      "name": "노은정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100164404/gicho/thumbnail.100164404.JPG?ver=2116023",
+      "birth": "19761004",
+      "gender": "여",
+      "age": 49,
+      "job": "(주) 이지스쿨 교육사업부 이사",
+      "edu": [
+        "동아대학교 대학원 관광경영학과(관광산업경영) 박사과정 수료"
+      ],
+      "career": [
+        "(현) 동래구지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,541만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,969만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 동래구 삼어로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100164404/hakruk/20260513205928108_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100164404/gyungruk/20260513205928207_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164427",
+      "name": "안선영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2606/Hb100164427/gicho/thumbnail.100164427.JPG?ver=2112084",
+      "birth": "19820907",
+      "gender": "여",
+      "age": 43,
+      "job": "영진부동산 이사",
+      "edu": [
+        "사직여자고등학교 졸업"
+      ],
+      "career": [
+        "(현) 동래구 당원협의회 차세대여성위원장",
+        "(전) 동래교육지원청 학부모운영위협의회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 4,320만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "989만원",
+        "체납": "184만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 동래구 동래로136번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100164427/hakruk/20260513210420468_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2606/Hb100164427/gyungruk/20260513210420541_12.PDF"
+      ]
+    }
+  ]
+}

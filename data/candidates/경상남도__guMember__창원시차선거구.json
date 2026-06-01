@@ -1,0 +1,203 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "창원시차선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158485",
+      "name": "전홍표",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100158485/gicho/thumbnail.100158485.JPG?ver=2013815",
+      "birth": "19770321",
+      "gender": "남",
+      "age": 49,
+      "job": "창원시의회의원",
+      "edu": [
+        "경남대학교 대학원 환경공학과 졸업(공학박사)"
+      ],
+      "career": [
+        "(현)창원시의회의원",
+        "(전)경상남도교육연구정보원 정책연구부 정책연구위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 4,035만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "619만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100158485/byeonguk/20260515172256092_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100158485/byeonguk/20260515172256166_2.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 가포순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100158485/hakruk/20260317160839829_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100158485/gyungruk/20260515132629060_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157511",
+      "name": "조은우",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100157511/gicho/thumbnail.100157511.JPG?ver=2007573",
+      "birth": "19750101",
+      "gender": "남",
+      "age": 51,
+      "job": "직장인",
+      "edu": [
+        "경남대학교 비지니스컨설팅학과 재학중"
+      ],
+      "career": [
+        "(현)국회의원 허성무 시민사회 특별 보좌관",
+        "(현)마린애시앙 입주자대표 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 4,835만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,476만원",
+        "체납": "1,053만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157511/byeonguk/20260515144131068_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157511/byeonguk/20260515144131159_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 가포순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157511/hakruk/20260515155126100_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157511/gyungruk/20260515144131473_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156349",
+      "name": "남호준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100156349/gicho/thumbnail.100156349.JPG?ver=2001058",
+      "birth": "19920328",
+      "gender": "남",
+      "age": 34,
+      "job": "자영업",
+      "edu": [
+        "경남대학교 경영대학 경영학부 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 마산합포당협 청년위원장",
+        "(현)경상남도 지방시대위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 3,270만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,366만원",
+        "체납": "13만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156349/junkwa/20260514201840880_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156349/byeonguk/20260514201840387_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156349/byeonguk/20260514201840474_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 가포순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156349/hakruk/20260514201840930_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100156349/gyungruk/20260514201841011_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155274",
+      "name": "노정현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100155274/gicho/thumbnail.100155274.JPG?ver=1993615",
+      "birth": "19680728",
+      "gender": "남",
+      "age": 57,
+      "job": "경남대학교 경호보안학과 겸임교수",
+      "edu": [
+        "경남대학교 경영대학원 경영학 석사 졸업"
+      ],
+      "career": [
+        "(현)경남대학교 경호보안학과 겸임교수",
+        "(현)경남도당 마산합포당협 문화체육위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 974만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,332만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100155274/junkwa/20260223113235402_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100155274/byeonguk/20260514202949880_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100155274/byeonguk/20260514202949980_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 진동면 묵지길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100155274/hakruk/20260223113235607_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100155274/gyungruk/20260514202950314_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161951",
+      "name": "박선애",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100161951/gicho/thumbnail.100161951.JPG?ver=2039485",
+      "birth": "19581128",
+      "gender": "여",
+      "age": 67,
+      "job": "창원시의회의원",
+      "edu": [
+        "대구가톨릭대학교 대학원 박사과정 사회복지학전공 수료"
+      ],
+      "career": [
+        "(현) 창원시의회 기획행정위원장",
+        "(전) 창원시의회 경제복지여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "23억 9,844만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,267만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 마산합포구 완월남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100161951/hakruk/20260408111430225_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100161951/gyungruk/20260514203309290_10.PDF"
+      ]
+    }
+  ]
+}

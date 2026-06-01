@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "영동군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156515",
+      "name": "이두환",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19731026",
+      "gender": "남",
+      "age": 52,
+      "job": "농업",
+      "edu": [
+        "유원대학교 와인사이언스학과 3학년 재학중"
+      ],
+      "career": [
+        "(전)구룡초 운영위원장",
+        "(전)용산면체육회 수석부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 영동군 용산면 구촌6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100156515/hakruk/20260227153114533_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100156515/gyungruk/20260514164248122_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158858",
+      "name": "신현광",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19610401",
+      "gender": "남",
+      "age": 65,
+      "job": "영동군의회의장",
+      "edu": [
+        "유원대학교 건축공학과 졸업"
+      ],
+      "career": [
+        "(전)영동군 초대 민선 체육회장",
+        "(전)영동축제관광재단 이사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 영동군 영동읍 회동로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100158858/hakruk/20260319115040223_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4307/Hb100158858/gyungruk/20260514164339114_14.PDF"
+      ]
+    }
+  ]
+}

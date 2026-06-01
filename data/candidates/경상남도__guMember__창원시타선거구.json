@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "창원시타선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154298",
+      "name": "서명일",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4824/Hb100154298/gicho/thumbnail.100154298.JPG?ver=1990682",
+      "birth": "19711107",
+      "gender": "남",
+      "age": 54,
+      "job": "창원시의회의원",
+      "edu": [
+        "창원전문대학 산업경영과 졸업(현 창원문성대학교)"
+      ],
+      "career": [
+        "(전)더불어민주당 정책의 부의장",
+        "(현)창원시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 2,919만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "488만원",
+        "체납": "191만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154298/junkwa/20260220174307236_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154298/byeonguk/20260514140700986_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154298/byeonguk/20260514140701088_7.PDF"
+      ],
+      "addr": "경상남도 창원시 마산회원구 합성서11길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154298/hakruk/20260220174307397_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100154298/gyungruk/20260514163117989_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162967",
+      "name": "황점복",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4824/Hb100162967/gicho/thumbnail.100162967.JPG?ver=2082626",
+      "birth": "19630205",
+      "gender": "남",
+      "age": 63,
+      "job": "창원시의회의원",
+      "edu": [
+        "경남대학교 행정대학원 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)창원시의회의원",
+        "(전)한국외식업중앙회 창원시 마산회원구지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "28억 5,511만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,383만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100162967/byeonguk/20260513200258329_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100162967/byeonguk/20260513200258431_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산회원구 석전동16길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100162967/hakruk/20260427112510966_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4824/Hb100162967/gyungruk/20260514163714456_1.PDF"
+      ]
+    }
+  ]
+}

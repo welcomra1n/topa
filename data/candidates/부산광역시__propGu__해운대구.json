@@ -1,0 +1,75 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "해운대구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164151",
+      "name": "박주령",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100164151/gicho/thumbnail.100164151.JPG?ver=2110692",
+      "birth": "19720227",
+      "gender": "여",
+      "age": 54,
+      "job": "(주)코렘에듀 본부장",
+      "edu": [
+        "한국방송통신대학교 행정학과 졸업(행정학사)"
+      ],
+      "career": [
+        "(전)국회의원 5급 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,958만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "641만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 해운대구 좌동순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100164151/hakruk/20260513193506025_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100164151/gyungruk/20260513193506128_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164154",
+      "name": "김선희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100164154/gicho/thumbnail.100164154.JPG?ver=2121343",
+      "birth": "19890225",
+      "gender": "여",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "인제대학교 간호학과 졸업"
+      ],
+      "career": [
+        "(전)금샘고등학교 보건교사",
+        "(전)좋은강안병원 간호사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,152만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "783만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 해운대구 아랫반송로21번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100164154/hakruk/20260513193011147_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100164154/gyungruk/20260513193011231_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "증평군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161644",
+      "name": "이창규",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19690320",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "충북보건과학대학교 토목과 졸업"
+      ],
+      "career": [
+        "(전)괴산증평교육지원청 교육정책위원회 자문위원",
+        "(현)증평군의원(제6대)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 증평군 증평읍 송산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100161644/hakruk/20260403170434826_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100161644/gyungruk/20260513163247037_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160310",
+      "name": "현종진",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19660320",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "대전실업전문대학 전자계산과 졸업"
+      ],
+      "career": [
+        "(전)증평군청 주무관",
+        "(현)증평 희망나눔 집수리 봉사단 사무장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 증평군 증평읍 중앙로6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100160310/hakruk/20260324144259254_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100160310/gyungruk/20260513163442997_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159088",
+      "name": "안홍순",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19680208",
+      "gender": "여",
+      "age": 58,
+      "job": "엄마재가노인복지센터 대표",
+      "edu": [
+        "청주대학교사회복지·공공정책대학원졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)증평군여성단체협의회장",
+        "(전)증평군아이돌봄센터장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 증평군 증평읍 송산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100159088/hakruk/20260320113032367_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4313/Hb100159088/gyungruk/20260513163650558_9.PDF"
+      ]
+    }
+  ]
+}

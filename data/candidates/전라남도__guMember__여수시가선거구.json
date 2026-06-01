@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "여수시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158085",
+      "name": "박성미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100158085/gicho/thumbnail.100158085.JPG?ver=2029347",
+      "birth": "19691005",
+      "gender": "여",
+      "age": 56,
+      "job": "여수시의회의원",
+      "edu": [
+        "호남신학대학교 기독교상담대학원 기독교상담학과 졸업(상담학석사)"
+      ],
+      "career": [
+        "(현)제8대 여수시의회의원",
+        "(전)제7대 전반기 여수시의회 기획행정위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 578만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 879만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 여수시 돌산읍 강남6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100158085/hakruk/20260312165010543_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100158085/gyungruk/20260515163843895_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158052",
+      "name": "김철민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100158052/gicho/thumbnail.100158052.JPG?ver=2010831",
+      "birth": "19690822",
+      "gender": "남",
+      "age": 56,
+      "job": "여수시의회의원",
+      "edu": [
+        "세종대학교 산업대학원 호텔관광경영학과 석사과정 수료"
+      ],
+      "career": [
+        "(현)제8대 여수시의회 예산결산특별위원회위원장",
+        "(현)더불어민주당 여수시갑 농어민위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 7,899만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "79만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100158052/byeonguk/20260515145115635_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100158052/byeonguk/20260515145115702_7.PDF"
+      ],
+      "addr": "전라남도 여수시 남면 금오로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100158052/hakruk/20260312154514185_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100158052/gyungruk/20260515145116054_11.PDF"
+      ]
+    }
+  ]
+}

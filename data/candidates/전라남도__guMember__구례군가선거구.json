@@ -1,0 +1,202 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구례군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158693",
+      "name": "선상원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4611/Hb100158693/gicho/thumbnail.100158693.JPG?ver=2015920",
+      "birth": "19710213",
+      "gender": "남",
+      "age": 55,
+      "job": "구례군의회의원",
+      "edu": [
+        "순천대학교 경영행정대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)제8대 구례군의회의원",
+        "(현)제9대 구례군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 3,044만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "860만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100158693/junkwa/20260322110156193_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100158693/byeonguk/20260514151617440_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100158693/byeonguk/20260514151617548_7.PDF"
+      ],
+      "addr": "전라남도 구례군 구례읍 서시천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100158693/hakruk/20260322110156253_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100158693/gyungruk/20260514151617868_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159074",
+      "name": "김우정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4611/Hb100159074/gicho/thumbnail.100159074.JPG?ver=2021502",
+      "birth": "19780109",
+      "gender": "남",
+      "age": 48,
+      "job": "농업인",
+      "edu": [
+        "순천대학교 생명산업과학대학 농업경제학과 졸업(현 국립순천대학교)"
+      ],
+      "career": [
+        "(현)더불어민주당 구례지역위원회 사무차장",
+        "(현)한국농촌지도자구례군연합회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 89만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "146만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159074/byeonguk/20260514142757301_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159074/byeonguk/20260514142757401_6.PDF"
+      ],
+      "addr": "전라남도 구례군 구례읍 하유길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159074/hakruk/20260323180728806_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159074/gyungruk/20260514142757780_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159055",
+      "name": "유시문",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4611/Hb100159055/gicho/thumbnail.100159055.JPG?ver=2015921",
+      "birth": "19681215",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "금파화학공업고등학교 졸업(현 금파공업고등학교)"
+      ],
+      "career": [
+        "(전)제9대 구례군의회 전반기 의장",
+        "(현)제9대 구례군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 7,862만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "736만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159055/byeonguk/20260514162133221_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159055/byeonguk/20260514162133309_7.PDF"
+      ],
+      "addr": "전라남도 구례군 간전면 용지동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159055/hakruk/20260323111315395_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159055/gyungruk/20260514162133690_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159034",
+      "name": "박형출",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4611/Hb100159034/gicho/thumbnail.100159034.JPG?ver=2017018",
+      "birth": "19521007",
+      "gender": "남",
+      "age": 73,
+      "job": "축산업(정원농장 대표)",
+      "edu": [
+        "전남전문대학 사무자동화과 졸업(현 전남과학대학교)"
+      ],
+      "career": [
+        "(전)제8대 구례축협조합장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "40억 4,974만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4억 1,541만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159034/junkwa/20260322130328904_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159034/byeonguk/20260515165453852_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159034/byeonguk/20260515165453961_2.PDF"
+      ],
+      "addr": "전라남도 구례군 구례읍 샘골길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159034/hakruk/20260322130328994_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100159034/gyungruk/20260515165336129_1.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163262",
+      "name": "김미애",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4611/Hb100163262/gicho/thumbnail.100163262.JPG?ver=2099026",
+      "birth": "19650116",
+      "gender": "여",
+      "age": 61,
+      "job": "구례군소상공인연합회 직원",
+      "edu": [
+        "구례여자고등학교 졸업(현 구례고등학교)"
+      ],
+      "career": [
+        "(현)구례군소상공인연합회 사무국장",
+        "(전)더불어민주당 전남도당여성위원회부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,688만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,718만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 구례군 구례읍 학교길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100163262/hakruk/20260430160751811_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4611/Hb100163262/gyungruk/20260514162930677_9.PDF"
+      ]
+    }
+  ]
+}

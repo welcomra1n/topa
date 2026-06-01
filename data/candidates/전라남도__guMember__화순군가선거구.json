@@ -1,0 +1,235 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "화순군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160229",
+      "name": "강재홍",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4614/Hb100160229/gicho/thumbnail.100160229.JPG?ver=2023603",
+      "birth": "19810609",
+      "gender": "남",
+      "age": 44,
+      "job": "화순군의회의원",
+      "edu": [
+        "전남대학교 일반대학원 박사과정 토목공학과(공학박사) 졸업"
+      ],
+      "career": [
+        "(전)화순청년회의소(JCI) 회장",
+        "(현)제9대 화순군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,891만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,430만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100160229/byeonguk/20260515103503914_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100160229/byeonguk/20260515103503959_8.PDF"
+      ],
+      "addr": "전라남도 화순군 화순읍 천변좌길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100160229/hakruk/20260323191303778_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100160229/gyungruk/20260515103504269_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160358",
+      "name": "조명순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4614/Hb100160358/gicho/thumbnail.100160358.JPG?ver=2023611",
+      "birth": "19570215",
+      "gender": "여",
+      "age": 69,
+      "job": "화순군의회의원",
+      "edu": [
+        "광주대학교 경상복지대학 사회복지학부 졸업"
+      ],
+      "career": [
+        "(전)화순농협 상무",
+        "(현)화순군의회 총무위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,303만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "69만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 화순군 화순읍 오성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100160358/hakruk/20260324152558823_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100160358/gyungruk/20260515100057598_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159827",
+      "name": "류종옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4614/Hb100159827/gicho/thumbnail.100159827.JPG?ver=2018882",
+      "birth": "19820625",
+      "gender": "남",
+      "age": 43,
+      "job": "화순군의회 운영위원장",
+      "edu": [
+        "전남대학교 정책대학원 일반행정전공 1학년 재학중"
+      ],
+      "career": [
+        "(전)신정훈 국회의원 비서(6급상당)",
+        "(현)화순군의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 492만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "94만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159827/byeonguk/20260515104924690_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159827/byeonguk/20260515104924770_5.PDF"
+      ],
+      "addr": "전라남도 화순군 화순읍 칠충로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159827/hakruk/20260322165719950_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159827/gyungruk/20260515104925112_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159825",
+      "name": "정승태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4614/Hb100159825/gicho/thumbnail.100159825.JPG?ver=2018872",
+      "birth": "19670217",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "화순고등학교 졸업"
+      ],
+      "career": [
+        "(전)신정훈국회의원 비서관",
+        "(전)화순군청 민원실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "1억 9,886만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "76만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159825/junkwa/20260322164919439_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159825/byeonguk/20260515094834628_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159825/byeonguk/20260515094834705_4.PDF"
+      ],
+      "addr": "전라남도 화순군 화순읍 대리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159825/hakruk/20260322164919482_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159825/gyungruk/20260515094834973_7.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100159708",
+      "name": "박상범",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4614/Hb100159708/gicho/thumbnail.100159708.JPG?ver=2018993",
+      "birth": "19590326",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 일반대학원 행정학과(행정학박사) 졸업"
+      ],
+      "career": [
+        "(전)목포시청 문화예술과장 성장동력실장",
+        "(현)전라남도 도민감사관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "23억 8,662만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,026만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159708/byeonguk/20260515101231896_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159708/byeonguk/20260516160927026_1.PDF"
+      ],
+      "addr": "전라남도 화순군 화순읍 서양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159708/hakruk/20260322150547191_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159708/gyungruk/20260515101232318_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159682",
+      "name": "김지숙",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4614/Hb100159682/gicho/thumbnail.100159682.JPG?ver=2018855",
+      "birth": "19811127",
+      "gender": "여",
+      "age": 44,
+      "job": "제9대 화순군의회의원",
+      "edu": [
+        "전남대학교 사회과학대학 심리학과 졸업"
+      ],
+      "career": [
+        "(현)진보당 화순군위원회 공동위원장",
+        "(현)제9대 화순군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,640만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "103만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 화순군 화순읍 칠충로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159682/hakruk/20260322150731420_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100159682/gyungruk/20260515101618795_9.PDF"
+      ]
+    }
+  ]
+}

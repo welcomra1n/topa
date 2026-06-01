@@ -1,0 +1,129 @@
+{
+  "electionType": "시·도의원",
+  "district": "북구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163005",
+      "name": "김규학",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100163005/gicho/thumbnail.100163005.JPG?ver=2084232",
+      "birth": "19640131",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "경북대학교대학원 정치학과 졸업(정치학 박사)"
+      ],
+      "career": [
+        "(전)제6·7·8대 대구광역시의회의원",
+        "(전)경북대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 743만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,951만원",
+        "체납": "1,119만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100163005/junkwa/20260427144609794_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100163005/byeonguk/20260514134723348_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100163005/byeonguk/20260514134723418_5.PDF"
+      ],
+      "addr": "대구광역시 북구 팔거천동로34길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100163005/hakruk/20260427144609889_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100163005/gyungruk/20260514134723768_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158615",
+      "name": "김재용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100158615/gicho/thumbnail.100158615.JPG?ver=2013867",
+      "birth": "19670915",
+      "gender": "남",
+      "age": 58,
+      "job": "기업인",
+      "edu": [
+        "경일대학교 대학원 졸업(경영학 박사)"
+      ],
+      "career": [
+        "(현)대구광역시의회 경제환경위원장",
+        "(전)대구광역시의회 예산결산특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "40억 8,031만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,639만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158615/byeonguk/20260514135614196_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158615/byeonguk/20260514135614287_8.PDF"
+      ],
+      "addr": "대구광역시 북구 칠곡중앙대로53길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158615/hakruk/20260317163840921_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158615/gyungruk/20260514135614557_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160829",
+      "name": "김용주",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100160829/gicho/thumbnail.100160829.JPG?ver=2027705",
+      "birth": "19710201",
+      "gender": "남",
+      "age": 55,
+      "job": "직장인",
+      "edu": [
+        "경운대학교 의료서비스 경영학과 졸업"
+      ],
+      "career": [
+        "(전)민주평화통일 자문위원 (19기)",
+        "(전)직장새마을운동 대구북구협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "8건",
+        "재산": "871만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "50만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100160829/junkwa/20260326182005118_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100160829/byeonguk/20260514134858984_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100160829/byeonguk/20260514134859080_4.PDF"
+      ],
+      "addr": "대구광역시 북구 관음중앙로28길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100160829/hakruk/20260326182005209_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100160829/gyungruk/20260514134859500_7.PDF"
+      ]
+    }
+  ]
+}

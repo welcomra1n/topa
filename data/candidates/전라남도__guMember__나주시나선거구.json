@@ -1,0 +1,209 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "나주시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155325",
+      "name": "김준정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100155325/gicho/thumbnail.100155325.JPEG?ver=1993955",
+      "birth": "19670217",
+      "gender": "남",
+      "age": 59,
+      "job": "정치인",
+      "edu": [
+        "송원고등학교 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 나주읍면동협의회 단장",
+        "(전)더불어민주당 나주화순소상공인위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "3억 6,989만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "586만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155325/junkwa/20260226104507951_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155325/byeonguk/20260515111432295_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155325/byeonguk/20260515111432365_4.PDF"
+      ],
+      "addr": "전라남도 나주시 대호길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155325/hakruk/20260226104508120_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155325/gyungruk/20260515111803733_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157608",
+      "name": "김정숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100157608/gicho/thumbnail.100157608.JPG?ver=2007982",
+      "birth": "19700909",
+      "gender": "여",
+      "age": 55,
+      "job": "나주시의회의원",
+      "edu": [
+        "전남대학교 정책대학원 사회문화복지정책전공(정책학석사)"
+      ],
+      "career": [
+        "(현)나주시의회의원",
+        "(현)광주지방법원 나주시법원 민사조정위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8,670만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "492만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157608/junkwa/20260309163800163_1.PDF"
+      ],
+      "addr": "전라남도 나주시 송월14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157608/hakruk/20260309163800440_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157608/gyungruk/20260515113652378_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163651",
+      "name": "박동민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100163651/gicho/thumbnail.100163651.JPG?ver=2104216",
+      "birth": "19760115",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "동신대학교 사회문화대학 호텔관광경영학과 4학년 재학"
+      ],
+      "career": [
+        "(전)나주시 줄다리기협회 회장",
+        "(현)더불어민주당 나주·화순지역위원회 장애인위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "34만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163651/junkwa/20260508140343477_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163651/byeonguk/20260515111732846_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163651/byeonguk/20260515111732946_4.PDF"
+      ],
+      "addr": "전라남도 나주시 나주천2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163651/hakruk/20260508140343580_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100163651/gyungruk/20260515111733237_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100155696",
+      "name": "최현호",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100155696/gicho/thumbnail.100155696.JPG?ver=1997228",
+      "birth": "19650708",
+      "gender": "남",
+      "age": 60,
+      "job": "나주유통 대표",
+      "edu": [
+        "한국방송통신대학교 법학과 1학년 제적(1992.03.01-1995.09.01)"
+      ],
+      "career": [
+        "(전)나주풀뿌리 참여 자치시민모임 대표",
+        "(현)한진택배 동반성장협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 2,172만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,339만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155696/byeonguk/20260515112313932_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155696/byeonguk/20260515112314027_5.PDF"
+      ],
+      "addr": "전라남도 나주시 토계길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155696/hakruk/20260223183049278_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155696/gyungruk/20260515112314334_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157066",
+      "name": "황광민",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100157066/gicho/thumbnail.100157066.JPG?ver=2004606",
+      "birth": "19800218",
+      "gender": "남",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "조선대학교 경상대학 무역학과 졸업"
+      ],
+      "career": [
+        "(전)조선대학교 총학생회장",
+        "(현)나주시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 4,799만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "273만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157066/junkwa/20260304153138519_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157066/byeonguk/20260515112528885_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157066/byeonguk/20260515112528986_4.PDF"
+      ],
+      "addr": "전라남도 나주시 대호길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157066/hakruk/20260304153138722_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100157066/gyungruk/20260515112529319_8.PDF"
+      ]
+    }
+  ]
+}

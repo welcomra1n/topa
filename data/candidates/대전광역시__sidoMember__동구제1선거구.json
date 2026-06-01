@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "동구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154177",
+      "name": "정근모",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100154177/gicho/thumbnail.100154177.JPG?ver=1990594",
+      "birth": "19691108",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 행정대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)장철민국회의원 보좌관",
+        "(현)더불어민주당 대전동구지역위원회 교육연수위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,343만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,216만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154177/byeonguk/20260515101655700_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154177/byeonguk/20260515101655789_5.PDF"
+      ],
+      "addr": "대전광역시 동구 대성길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154177/hakruk/20260220161907874_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100154177/gyungruk/20260515101656055_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161688",
+      "name": "송인석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3001/Hb100161688/gicho/thumbnail.100161688.JPG?ver=2036814",
+      "birth": "19700425",
+      "gender": "남",
+      "age": 56,
+      "job": "대전광역시의회의원",
+      "edu": [
+        "대전대학교 경영행정·사회복지대학원 경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)대전광역시의회 산업건설위원회 위원장",
+        "(전)제9대 대전광역시의회 예산결산특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 5,165만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,053만원",
+        "체납": "67만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161688/byeonguk/20260515103159130_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161688/byeonguk/20260515103159208_5.PDF"
+      ],
+      "addr": "대전광역시 동구 산내로1352번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161688/hakruk/20260406105845966_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3001/Hb100161688/gyungruk/20260515103159539_9.PDF"
+      ]
+    }
+  ]
+}

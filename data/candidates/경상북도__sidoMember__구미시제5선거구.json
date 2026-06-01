@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "구미시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165178",
+      "name": "이정태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100165178/gicho/thumbnail.100165178.JPG?ver=2118731",
+      "birth": "19650729",
+      "gender": "남",
+      "age": 60,
+      "job": "회사원",
+      "edu": [
+        "고한종합고등학교 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 구미을 지역위원회 사무국장",
+        "(전)경북지방노동위 근로자위원 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 1,466만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,252만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165178/junkwa/20260514173602678_6.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165178/byeonguk/20260514173602324_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165178/byeonguk/20260514173602369_2.PDF"
+      ],
+      "addr": "경상북도 구미시 고아읍 지산25길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165178/hakruk/20260514173602758_7.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100165178/gyungruk/20260514173602828_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157921",
+      "name": "이명희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100157921/gicho/thumbnail.100157921.JPG?ver=2016073",
+      "birth": "19610607",
+      "gender": "여",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 행정대학원 지방자치전공 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)구미시의회의원(6대.9대)",
+        "(전)고아읍발전협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 4,006만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,092만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 구미시 고아읍 들성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157921/hakruk/20260311171300695_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100157921/gyungruk/20260514164258229_5.PDF"
+      ]
+    }
+  ]
+}

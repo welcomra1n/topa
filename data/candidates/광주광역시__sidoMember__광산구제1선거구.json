@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "광산구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154945",
+      "name": "한귀례",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2905/Hb100154945/gicho/thumbnail.100154945.JPEG?ver=1992332",
+      "birth": "19670805",
+      "gender": "여",
+      "age": 58,
+      "job": "공유오피스 하이파이브 대표",
+      "edu": [
+        "동신대학교 대학원 상담심리학과 졸업(심리학 박사)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(전)경제진흥상생일자리재단 평동종합비즈니스센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 2,220만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5억 4,175만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 광산구 송정로16번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100154945/hakruk/20260220151901185_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100154945/gyungruk/20260513132653399_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158948",
+      "name": "국강현",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2905/Hb100158948/gicho/thumbnail.100158948.JPG?ver=2015317",
+      "birth": "19671019",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "광주농업고등학교(현 광주자연과학고등학교) 졸업"
+      ],
+      "career": [
+        "(현)9대 광산구의회의원",
+        "(현)광주공항소음피해 광산구주민대책위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 747만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "207만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100158948/byeonguk/20260513100744235_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100158948/byeonguk/20260513100744335_5.PDF"
+      ],
+      "addr": "광주광역시 광산구 용동길61번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100158948/hakruk/20260319154700397_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100158948/gyungruk/20260513100744716_9.PDF"
+      ]
+    }
+  ]
+}

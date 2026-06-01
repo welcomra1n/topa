@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "유성구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161250",
+      "name": "김미희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100161250/gicho/thumbnail.100161250.JPG?ver=2129538",
+      "birth": "19761128",
+      "gender": "여",
+      "age": 49,
+      "job": "(현)유성구의원",
+      "edu": [
+        "대전대학교 대학원 박사졸업(이학박사)"
+      ],
+      "career": [
+        "(현)유성구의원",
+        "(현)한밭대학교 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,906만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,034만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 유성구 덕명로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161250/hakruk/20260331160748084_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161250/gyungruk/20260515112604006_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162564",
+      "name": "김동수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100162564/gicho/thumbnail.100162564.JPG?ver=2057478",
+      "birth": "19580611",
+      "gender": "남",
+      "age": 67,
+      "job": "유성구의회 의원",
+      "edu": [
+        "중경공업전문대학(현 우송대학교) 토목과 졸업"
+      ],
+      "career": [
+        "(현) 유성구의회 의장",
+        "(전) 유성구청 세무과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 2,711만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,457만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100162564/byeonguk/20260514172406057_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100162564/byeonguk/20260514172406109_6.PDF"
+      ],
+      "addr": "대전광역시 유성구 세동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100162564/hakruk/20260417172717378_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100162564/gyungruk/20260514172406394_10.PDF"
+      ]
+    }
+  ]
+}

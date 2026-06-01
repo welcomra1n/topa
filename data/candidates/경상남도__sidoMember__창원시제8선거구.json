@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163072",
+      "name": "손민식",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100163072/gicho/thumbnail.100163072.JPG?ver=2095227",
+      "birth": "19650528",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "경남대학교 사회학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 경남도당 소상공인위원장",
+        "(현)대통령직속 민주평화통일 정책자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,148만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "181만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100163072/byeonguk/20260515141033817_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100163072/byeonguk/20260515141033907_5.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 진북면 추곡2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100163072/hakruk/20260428105732545_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100163072/gyungruk/20260515162444128_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161324",
+      "name": "김이근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100161324/gicho/thumbnail.100161324.JPG?ver=2032610",
+      "birth": "19551108",
+      "gender": "남",
+      "age": 70,
+      "job": "창원시의회의원",
+      "edu": [
+        "경남대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)창원시의회 의장",
+        "(현)진동초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "45억 6,401만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,056만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100161324/junkwa/20260402112311243_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100161324/byeonguk/20260514202242611_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100161324/byeonguk/20260514202242650_2.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 진동면 삼진의거대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100161324/hakruk/20260402112311344_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100161324/gyungruk/20260514201703185_1.PDF"
+      ]
+    }
+  ]
+}

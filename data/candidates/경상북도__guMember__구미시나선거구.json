@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구미시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162217",
+      "name": "김정미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162217/gicho/thumbnail.100162217.JPG?ver=2044951",
+      "birth": "19711001",
+      "gender": "여",
+      "age": 54,
+      "job": "구미문화연구회 대표",
+      "edu": [
+        "구미1대학(현 구미대학교)음악과 졸업"
+      ],
+      "career": [
+        "(전)구미시의회의원(제6대)",
+        "(현)구미문화연구회 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 244만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "449만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 구미시 봉곡남로21길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162217/hakruk/20260413105459710_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162217/gyungruk/20260514141158671_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161704",
+      "name": "이정호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100161704/gicho/thumbnail.100161704.JPG?ver=2036855",
+      "birth": "19851120",
+      "gender": "남",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "구미1대학(현 구미대학교) 게임멀티미디어전공 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 구미시갑 당원협의회 청년위원장",
+        "(현)국민의힘 경북도당 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "2,360만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "50만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161704/junkwa/20260406111912236_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161704/byeonguk/20260514165345084_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161704/byeonguk/20260514165345139_2.PDF"
+      ],
+      "addr": "경상북도 구미시 원남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161704/hakruk/20260406111912300_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161704/gyungruk/20260514165422699_3.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162228",
+      "name": "박세채",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162228/gicho/thumbnail.100162228.JPG?ver=2046285",
+      "birth": "19611222",
+      "gender": "남",
+      "age": 64,
+      "job": "구미시의회의원",
+      "edu": [
+        "경운대학교 의료서비스경영학과 졸업 "
+      ],
+      "career": [
+        "(전)구미시의회의원(4대,5대)",
+        "(전)선주초등학교 총동창회 회장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "7억 8,931만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,407만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162228/junkwa/20260413115442941_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162228/byeonguk/20260514143159441_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162228/byeonguk/20260514143159522_5.PDF"
+      ],
+      "addr": "경상북도 구미시 봉곡남로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162228/hakruk/20260413115443052_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162228/gyungruk/20260514143159831_9.PDF"
+      ]
+    }
+  ]
+}

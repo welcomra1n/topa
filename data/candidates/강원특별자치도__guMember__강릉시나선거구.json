@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "강릉시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156503",
+      "name": "함은선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100156503/gicho/thumbnail.100156503.JPG?ver=2001567",
+      "birth": "19791027",
+      "gender": "여",
+      "age": 46,
+      "job": "자영업",
+      "edu": [
+        "강릉대학교 지역개발학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 강원특별자치도당 여성위원회 부위원장",
+        "(현)강릉초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "63억 6,007만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,063만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 임영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100156503/hakruk/20260226174010341_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100156503/gyungruk/20260513183330864_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161470",
+      "name": "김은숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100161470/gicho/thumbnail.100161470.JPG?ver=2034357",
+      "birth": "19630514",
+      "gender": "여",
+      "age": 63,
+      "job": "강릉시의회의원",
+      "edu": [
+        "가톨릭관동대학교 일반대학원 사회복지학과(사회복지학 전공) 박사 수료"
+      ],
+      "career": [
+        "(현)강릉시의회의원",
+        "(전)가톨릭관동대학교 사회과학대학 사회복지학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 5,542만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,868만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 노가니길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100161470/hakruk/20260402145254687_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100161470/gyungruk/20260513183210533_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160228",
+      "name": "신보금",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100160228/gicho/thumbnail.100160228.JPG?ver=2021650",
+      "birth": "19840222",
+      "gender": "여",
+      "age": 42,
+      "job": "강릉시의원",
+      "edu": [
+        "고려대학교 환경생태공학부 졸업"
+      ],
+      "career": [
+        "(현)강릉시의원",
+        "(현)2026 강릉ITS세계총회지원 특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,250만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 율곡로2747번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100160228/hakruk/20260323183017432_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100160228/gyungruk/20260513183434702_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100153936",
+      "name": "김태형",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100153936/gicho/thumbnail.100153936.JPG?ver=1992244",
+      "birth": "19800408",
+      "gender": "남",
+      "age": 46,
+      "job": "(주)신화C&S 대표",
+      "edu": [
+        "강원대학교 일반대학원 체육학과 박사과정 졸업"
+      ],
+      "career": [
+        "(현)강원대학교 휴먼스포츠학과 외래교수",
+        "(현)강릉시 자원봉사센터 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 4,323만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "480만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 율곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100153936/hakruk/20260220133534562_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100153936/gyungruk/20260513183533255_8.PDF"
+      ]
+    }
+  ]
+}

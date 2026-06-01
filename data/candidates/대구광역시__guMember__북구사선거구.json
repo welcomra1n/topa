@@ -1,0 +1,163 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "북구사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157990",
+      "name": "김칠상",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100157990/gicho/thumbnail.100157990.JPG?ver=2010567",
+      "birth": "19690508",
+      "gender": "남",
+      "age": 57,
+      "job": "퍼펙트마켓대표",
+      "edu": [
+        "대구과학대학교 금융부동산학과 졸업 (부동산학사)"
+      ],
+      "career": [
+        "(전)더불어민주당 북구을 사무국장",
+        "(전)칠곡청년봉사회 37대 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7억 4,701만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,473만원",
+        "체납": "29만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100157990/junkwa/20260312133434884_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100157990/byeonguk/20260514135743468_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100157990/byeonguk/20260514135743543_6.PDF"
+      ],
+      "addr": "대구광역시 북구 칠곡중앙대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100157990/hakruk/20260312133435035_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100157990/gyungruk/20260514135743905_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158621",
+      "name": "박윤수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100158621/gicho/thumbnail.100158621.JPG?ver=2013920",
+      "birth": "19600730",
+      "gender": "남",
+      "age": 65,
+      "job": "대구과학대학교 사회복지학과 초빙교수",
+      "edu": [
+        "대구한의대학교 대학원 졸업(보건학 박사)"
+      ],
+      "career": [
+        "(전)영신초등학교 학교운영위원장",
+        "(현)대구과학대학교 초빙교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 9,329만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,983만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158621/byeonguk/20260514134924254_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158621/byeonguk/20260514134924343_5.PDF"
+      ],
+      "addr": "대구광역시 북구 학남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158621/hakruk/20260317170451244_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158621/gyungruk/20260514134924674_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158686",
+      "name": "김상선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100158686/gicho/thumbnail.100158686.JPG?ver=2014281",
+      "birth": "19640125",
+      "gender": "여",
+      "age": 62,
+      "job": "북구의회의원",
+      "edu": [
+        "경북대학교 정책정보대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(현)대구칠곡초등학교 제21대 총동창회 회장",
+        "(전)북구의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 2,542만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "304만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 북구 칠곡중앙대로95길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158686/hakruk/20260318131526117_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100158686/gyungruk/20260514135421853_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163965",
+      "name": "김진우",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100163965/gicho/thumbnail.100163965.JPG?ver=2108544",
+      "birth": "19820130",
+      "gender": "남",
+      "age": 44,
+      "job": "(주)레인보우홀딩스 대표이사",
+      "edu": [
+        "강북고등학교 졸업"
+      ],
+      "career": [
+        "미기재"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "737만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100163965/junkwa/20260512165344339_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100163965/byeonguk/20260515170445749_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100163965/byeonguk/20260515170445843_5.PDF"
+      ],
+      "addr": "대구광역시 북구 매전로4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100163965/hakruk/20260512165344435_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100163965/gyungruk/20260515170446209_9.PDF"
+      ]
+    }
+  ]
+}

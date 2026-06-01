@@ -1,0 +1,181 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "춘천시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154483",
+      "name": "유소은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100154483/gicho/thumbnail.100154483.JPG?ver=1995983",
+      "birth": "19780305",
+      "gender": "여",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "한림대학교 사회복지대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 춘천갑 탄소중립위원회 위원장",
+        "(현)미세먼지대책을촉구합니다 강원 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,906만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "73만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 승지골길16번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100154483/hakruk/20260220112035256_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100154483/gyungruk/20260513173401187_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156211",
+      "name": "박순자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100156211/gicho/thumbnail.100156211.JPG?ver=2000084",
+      "birth": "19620125",
+      "gender": "여",
+      "age": 64,
+      "job": "자영업",
+      "edu": [
+        "송곡대학교 사회복지상담과 졸업"
+      ],
+      "career": [
+        "(전)9 ·10대 춘천시의회의원",
+        "(전)민주평화통일자문회의 춘천시협의회 수석부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 2,754만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "209만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 퇴계로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100156211/hakruk/20260225154549334_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100156211/gyungruk/20260513173303999_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159094",
+      "name": "박노일",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100159094/gicho/thumbnail.100159094.JPG?ver=2015949",
+      "birth": "19870528",
+      "gender": "남",
+      "age": 39,
+      "job": "춘천시의회의원",
+      "edu": [
+        "강원대학교 정보과학·행정대학원 행정학과 석사과정 수료(행정학 전공)"
+      ],
+      "career": [
+        "(현) 춘천시의회 의원",
+        "(현) 춘천시청년정책위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 6,327만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "240만원",
+        "체납": "199만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 방송길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100159094/hakruk/20260320114635010_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100159094/gyungruk/20260513173501085_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158979",
+      "name": "배숙경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100158979/gicho/thumbnail.100158979.JPG?ver=2015456",
+      "birth": "19630912",
+      "gender": "여",
+      "age": 62,
+      "job": "춘천시의회의원",
+      "edu": [
+        "강원대학교 일반대학원 행정학과 졸업(행정학박사)"
+      ],
+      "career": [
+        "(현)춘천시의회의원",
+        "(전)한림성심대 행정과 강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,456만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "713만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 춘주로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100158979/hakruk/20260319165051805_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100158979/gyungruk/20260513173555900_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157756",
+      "name": "김병혁",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5201/Hb100157756/gicho/thumbnail.100157756.JPG?ver=2008965",
+      "birth": "19830217",
+      "gender": "남",
+      "age": 43,
+      "job": "노동자",
+      "edu": [
+        "강원대학교 법과대학 법학전공 졸업"
+      ],
+      "career": [
+        "(전)강원대학교 법과대학 학생회장",
+        "(전)이재명후보 강원영서북부권 공동선대본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "949만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,187만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 춘천시 우묵길78번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100157756/hakruk/20260310154448576_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5201/Hb100157756/gyungruk/20260513173647699_8.PDF"
+      ]
+    }
+  ]
+}

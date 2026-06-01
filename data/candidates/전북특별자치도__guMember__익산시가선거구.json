@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "익산시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155960",
+      "name": "김미선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100155960/gicho/thumbnail.100155960.JPG?ver=2126656",
+      "birth": "19640216",
+      "gender": "여",
+      "age": 62,
+      "job": "익산시의회의원",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)익산시의회의원",
+        "(전)더불어민주당 전북특별자치도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 5,548만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,114만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 익산시 학곤로20길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155960/hakruk/20260224152504390_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155960/gyungruk/20260514200756945_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155969",
+      "name": "장경호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5305/Hb100155969/gicho/thumbnail.100155969.JPG?ver=1999146",
+      "birth": "19650810",
+      "gender": "남",
+      "age": 60,
+      "job": "익산시의회 의원",
+      "edu": [
+        "원광대학교 국사교육과 졸업"
+      ],
+      "career": [
+        "(현)제9대 익산시의회 의원",
+        "(현)더불어민주당 전북특별자치도당 주거복지특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,057만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,994만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155969/byeonguk/20260514201627064_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155969/byeonguk/20260514201627174_7.PDF"
+      ],
+      "addr": "전북특별자치도 익산시 선화1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155969/hakruk/20260430184248974_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5305/Hb100155969/gyungruk/20260514201627504_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "거제시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161169",
+      "name": "박명옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100161169/gicho/thumbnail.100161169.JPG?ver=2030336",
+      "birth": "19610920",
+      "gender": "여",
+      "age": 64,
+      "job": "거제시의회의원",
+      "edu": [
+        "국민대학교 정치대학원 여성정치학과 졸업 (정치학석사)"
+      ],
+      "career": [
+        "(현)거제시의회의원 (3선)",
+        "(현)거가대교 통행료인하(국도승격)추진범시민대책위원회 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 2,042만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,638만원",
+        "체납": "601만원",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 거제시 신부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100161169/hakruk/20260330173854675_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100161169/gyungruk/20260513231019123_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155408",
+      "name": "전형기",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100155408/gicho/thumbnail.100155408.JPG?ver=2112708",
+      "birth": "19680702",
+      "gender": "남",
+      "age": 57,
+      "job": "회사원(한화오션주식회사 근무)",
+      "edu": [
+        "경상국립대학교 미래산업융합학과 4학년 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 경남도당 홍보 부위원장",
+        "(현)조선산업세대융합플랫폼운영 본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "42억 7,280만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,572만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100155408/byeonguk/20260513231418902_15.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100155408/byeonguk/20260513231419011_16.PDF"
+      ],
+      "addr": "경상남도 거제시 상동7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100155408/hakruk/20260513231419500_21.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100155408/gyungruk/20260513231419581_22.PDF"
+      ]
+    }
+  ]
+}

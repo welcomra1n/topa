@@ -1,0 +1,44 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "울진군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164891",
+      "name": "박명숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4724/Hb100164891/gicho/thumbnail.100164891.JPG?ver=2115354",
+      "birth": "19680701",
+      "gender": "여",
+      "age": 57,
+      "job": "후포볼링센터(대표)",
+      "edu": [
+        "경안신학대학원대학교 사회복지학전공 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 의성청송영덕울진당원협의회 울진군여성위원장",
+        "(현)울진군소상공인 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 199만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "13만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100164891/junkwa/20260515105423137_7.PDF"
+      ],
+      "addr": "경상북도 울진군 후포면 쇠골1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100164891/hakruk/20260515105423187_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4724/Hb100164891/gyungruk/20260515105423280_9.PDF"
+      ]
+    }
+  ]
+}

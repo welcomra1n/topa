@@ -1,0 +1,206 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "밀양시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154525",
+      "name": "박상현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100154525/gicho/thumbnail.100154525.JPG?ver=1991171",
+      "birth": "19731007",
+      "gender": "남",
+      "age": 52,
+      "job": "무직",
+      "edu": [
+        "밀양대학교 동물자원학과 졸업"
+      ],
+      "career": [
+        "(전)밀양시 배구협회 전무이사",
+        "(현)밀양사회문제연구포럼 '공감' 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,689만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "48만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100154525/byeonguk/20260514104433392_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100154525/byeonguk/20260514104433484_4.PDF"
+      ],
+      "addr": "경상남도 밀양시 삼문2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100154525/hakruk/20260220184930035_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100154525/gyungruk/20260513161321805_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160599",
+      "name": "정희정",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100160599/gicho/thumbnail.100160599.JPG?ver=2025799",
+      "birth": "19710130",
+      "gender": "남",
+      "age": 55,
+      "job": "밀양시의원",
+      "edu": [
+        "동의대학교 대학원 금융보험·재무부동산학과 졸업(부동산학박사)"
+      ],
+      "career": [
+        "(전)(주)해미안휘트니스 이사",
+        "(현)밀양시의회 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 7,883만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,224만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160599/junkwa/20260325181125288_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160599/byeonguk/20260514104611501_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160599/byeonguk/20260514104611601_6.PDF"
+      ],
+      "addr": "경상남도 밀양시 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160599/hakruk/20260325181125397_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160599/gyungruk/20260513161616416_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160799",
+      "name": "박영배",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100160799/gicho/thumbnail.100160799.JPG?ver=2027471",
+      "birth": "19690729",
+      "gender": "남",
+      "age": 56,
+      "job": "무직",
+      "edu": [
+        "밀양전문대학(현 부산대학교) 농업경영과 졸업"
+      ],
+      "career": [
+        "(전)밀양시학교운영위원장협의회 회장",
+        "(현)민주평화통일자문회의 밀양시협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 3,020만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "107만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160799/junkwa/20260326170508850_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160799/byeonguk/20260514094624458_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160799/byeonguk/20260514094624550_4.PDF"
+      ],
+      "addr": "경상남도 밀양시 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160799/hakruk/20260326170508963_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160799/gyungruk/20260513161503563_5.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160958",
+      "name": "손제란",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100160958/gicho/thumbnail.100160958.JPG?ver=2028861",
+      "birth": "19631005",
+      "gender": "여",
+      "age": 62,
+      "job": "밀양시의회의원",
+      "edu": [
+        "서라벌대학교 경찰복지행정과 졸업"
+      ],
+      "career": [
+        "(현)제9대 밀양시의회의원",
+        "(전)밀양시자원봉사단체협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 541만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "490만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 밀양시 밀양대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160958/hakruk/20260420162354725_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100160958/gyungruk/20260513161843705_4.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100164438",
+      "name": "정성원",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4809/Hb100164438/gicho/thumbnail.100164438.JPG?ver=2112215",
+      "birth": "19531122",
+      "gender": "남",
+      "age": 72,
+      "job": "무직",
+      "edu": [
+        "부산동성고등학교 졸업"
+      ],
+      "career": [
+        "(전)밀양씨름협회 회장",
+        "(전)밀양영남루 팔각회회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "8건",
+        "재산": "2억 8,444만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,000원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100164438/junkwa/20260513211611857_4.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100164438/byeonguk/20260514105523596_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100164438/byeonguk/20260514105523688_4.PDF"
+      ],
+      "addr": "경상남도 밀양시 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100164438/hakruk/20260513211611948_5.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4809/Hb100164438/gyungruk/20260513211612036_6.PDF"
+      ]
+    }
+  ]
+}

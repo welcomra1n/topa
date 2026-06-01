@@ -1,0 +1,121 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남원시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158512",
+      "name": "김정현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5308/Hb100158512/gicho/thumbnail.100158512.JPG?ver=2013400",
+      "birth": "19610326",
+      "gender": "남",
+      "age": 65,
+      "job": "남원시의회의원",
+      "edu": [
+        "전주비전대학교 자동화기계과 졸업"
+      ],
+      "career": [
+        "(현)제9대 남원시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 1,592만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4,306만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100158512/byeonguk/20260515113435065_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100158512/byeonguk/20260515113435155_9.PDF"
+      ],
+      "addr": "전북특별자치도 남원시 사매면 대사로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100158512/hakruk/20260317102321631_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100158512/gyungruk/20260515113435517_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157101",
+      "name": "김한수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5308/Hb100157101/gicho/thumbnail.100157101.JPG?ver=2004757",
+      "birth": "19601203",
+      "gender": "남",
+      "age": 65,
+      "job": "남원시의회의원",
+      "edu": [
+        "성원고등학교 졸업"
+      ],
+      "career": [
+        "(현)남원시의회 시의원",
+        "(현)남원시의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,849만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "370만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100157101/byeonguk/20260512170337655_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100157101/byeonguk/20260512170337746_7.PDF"
+      ],
+      "addr": "전북특별자치도 남원시 대산면 감성1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100157101/hakruk/20260304161847944_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100157101/gyungruk/20260512170338059_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163447",
+      "name": "양경님",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5308/Hb100163447/gicho/thumbnail.100163447.JPG?ver=2100997",
+      "birth": "19610120",
+      "gender": "여",
+      "age": 65,
+      "job": "책사랑작은도서관 대표",
+      "edu": [
+        "서남대학교 일반대학원 졸업(문학석사)"
+      ],
+      "career": [
+        "(전)남원시자원봉사센터장",
+        "(전)남원사회봉사단체협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,273만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100163447/junkwa/20260504175037009_1.PDF"
+      ],
+      "addr": "전북특별자치도 남원시 동문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100163447/hakruk/20260504175340951_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100163447/gyungruk/20260515112702097_10.PDF"
+      ]
+    }
+  ]
+}

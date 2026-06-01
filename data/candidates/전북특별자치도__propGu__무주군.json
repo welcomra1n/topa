@@ -1,0 +1,34 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "무주군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165647",
+      "name": "오순덕",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19691211",
+      "gender": "여",
+      "age": 56,
+      "job": "무주군청 공무직",
+      "edu": [
+        "안성고등학교 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 교육연수원 부원장",
+        "(현)더불어민주당 전북특별자치도당 기본사회특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 무주군 안성면 봉명로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100165647/hakruk/20260515170918496_3.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5312/Hb100165647/gyungruk/20260515170637236_10.PDF"
+      ]
+    }
+  ]
+}

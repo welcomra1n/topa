@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "양산시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163390",
+      "name": "이윤구",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100163390/gicho/thumbnail.100163390.JPG?ver=2112832",
+      "birth": "19660328",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "동아대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(현) 국민주권전국회의 경남본부 집행위원",
+        "(전) 한국부동산원 비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 5,453만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,505만원",
+        "체납": "554만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100163390/byeonguk/20260514183938895_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100163390/byeonguk/20260514183939019_5.PDF"
+      ],
+      "addr": "경상남도 양산시 동면 금오2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100163390/hakruk/20260504151436602_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100163390/gyungruk/20260514183939335_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162745",
+      "name": "신경진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100162745/gicho/thumbnail.100162745.JPG?ver=2070015",
+      "birth": "19650609",
+      "gender": "남",
+      "age": 60,
+      "job": "양산 에이아이 메타에듀 사회적협동조합 이사장",
+      "edu": [
+        "성지공업전문대학 전자과 졸업 (현. 부산과학기술대학교)"
+      ],
+      "career": [
+        "(현) 양산 사송신도시발전추진협의회 회장",
+        "(현) 사송트루엘아파트 입주자대표회의 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 6,136만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "2,025만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162745/byeonguk/20260514174637399_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162745/byeonguk/20260514174637508_6.PDF"
+      ],
+      "addr": "경상남도 양산시 동면 내송큰들로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162745/hakruk/20260422140256442_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162745/gyungruk/20260514175815758_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "동구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154658",
+      "name": "박동규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100154658/gicho/thumbnail.100154658.JPG?ver=2010074",
+      "birth": "19720430",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 법학과 4학년 재학중"
+      ],
+      "career": [
+        "(현)(사단법인)순직소방공무원추모기념회 이사 및 운영위원",
+        "(현)한국방송통신대학교 대구·경북지역대학 총동문회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,597만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,305만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100154658/byeonguk/20260514130210660_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100154658/byeonguk/20260514130210759_4.PDF"
+      ],
+      "addr": "대구광역시 동구 동호로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100154658/hakruk/20260514130211113_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100154658/gyungruk/20260514130211207_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158204",
+      "name": "이재숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100158204/gicho/thumbnail.100158204.JPG?ver=2011792",
+      "birth": "19690217",
+      "gender": "여",
+      "age": 57,
+      "job": "대구광역시의회의원",
+      "edu": [
+        "경북대학교 행정대학원 지방자치전공 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)동구의회의원(6대, 7대)",
+        "(현)대구광역시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 3,451만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,407만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 동구 율하동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100158204/hakruk/20260514131411890_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100158204/gyungruk/20260514131411962_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162315",
+      "name": "최일영",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100162315/gicho/thumbnail.100162315.JPG?ver=2046843",
+      "birth": "19780125",
+      "gender": "남",
+      "age": 48,
+      "job": "회사원",
+      "edu": [
+        "경북대학교 대학원 정치학과 졸업(정치학 석사)"
+      ],
+      "career": [
+        "(전)경북대학교 부총학생회장",
+        "(전)제19대 국회 김재연의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "2억 4,244만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "155만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162315/junkwa/20260514212554073_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162315/byeonguk/20260514212553727_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162315/byeonguk/20260514212553831_4.PDF"
+      ],
+      "addr": "대구광역시 동구 반야월북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162315/hakruk/20260514212554157_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162315/gyungruk/20260514212554261_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "보령시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154357",
+      "name": "강학서",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4403/Hb100154357/gicho/thumbnail.100154357.JPG?ver=1992803",
+      "birth": "19601116",
+      "gender": "남",
+      "age": 65,
+      "job": "JJ-in 갤러리 대표",
+      "edu": [
+        "공주대학교 경영행정대학원 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전)지방부이사관(3급)",
+        "(전)보령시 해양수산관광국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 951만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,781만원",
+        "체납": "203만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100154357/byeonguk/20260512215117937_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100154357/byeonguk/20260512215118052_6.PDF"
+      ],
+      "addr": "충청남도 보령시 지장골길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100154357/hakruk/20260516102155776_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100154357/gyungruk/20260515175134082_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160263",
+      "name": "편삼범",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4403/Hb100160263/gicho/thumbnail.100160263.JPG?ver=2022197",
+      "birth": "19590919",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "충남도립대학교 자치행정학과 졸업"
+      ],
+      "career": [
+        "(전)제4, 5, 6대 보령시의회의원",
+        "(현)충청남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 1,835만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,528만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100160263/byeonguk/20260512215339232_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100160263/byeonguk/20260512215339343_7.PDF"
+      ],
+      "addr": "충청남도 보령시 오천면 장고도1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100160263/hakruk/20260516165534676_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4403/Hb100160263/gyungruk/20260515175151959_1.PDF"
+      ]
+    }
+  ]
+}

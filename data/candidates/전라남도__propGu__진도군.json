@@ -1,0 +1,79 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "진도군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164329",
+      "name": "조난영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4619/Hb100164329/gicho/thumbnail.100164329.JPG?ver=2124365",
+      "birth": "19621221",
+      "gender": "여",
+      "age": 63,
+      "job": "사회복지사",
+      "edu": [
+        "동아보건대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현) 재가장기요양기관협동조합 나눔누리의집 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "33만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,192만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 진도군 진도읍 남산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100164329/hakruk/20260515112554131_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100164329/gyungruk/20260515112554209_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165533",
+      "name": "박후근",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4619/Hb100165533/gicho/thumbnail.100165533.JPG?ver=2124387",
+      "birth": "19590215",
+      "gender": "남",
+      "age": 67,
+      "job": "건설업",
+      "edu": [
+        "목포대학교 경영대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전) 진도군 고군면장",
+        "(전) 진도군 안전건설과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,634만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "592만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100165533/byeonguk/20260515163747996_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100165533/byeonguk/20260515163748078_5.PDF"
+      ],
+      "addr": "전라남도 진도군 고군면 내동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100165533/hakruk/20260515163748568_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100165533/gyungruk/20260515163748645_11.PDF"
+      ]
+    }
+  ]
+}

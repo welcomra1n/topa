@@ -1,0 +1,244 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "청도군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159443",
+      "name": "김종명",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4714/Hb100159443/gicho/thumbnail.100159443.JPG?ver=2016853",
+      "birth": "19850413",
+      "gender": "남",
+      "age": 41,
+      "job": "농업인",
+      "edu": [
+        "고려대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)청도군의회 정책지원관",
+        "(현)남성현초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,795만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "430만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100159443/byeonguk/20260515134829231_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100159443/byeonguk/20260515134829331_5.PDF"
+      ],
+      "addr": "경상북도 청도군 화양읍 동송길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100159443/hakruk/20260323091935734_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100159443/gyungruk/20260515134829732_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160506",
+      "name": "손영우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4714/Hb100160506/gicho/thumbnail.100160506.JPG?ver=2025431",
+      "birth": "19650923",
+      "gender": "남",
+      "age": 60,
+      "job": "대성주유소 대표",
+      "edu": [
+        "경북외국어테크노대학 레져스포츠과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 청도 사무국장",
+        "(현)국민의힘 청도 본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 2,774만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,916만원",
+        "체납": "16만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160506/junkwa/20260325155332771_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160506/byeonguk/20260515135234721_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160506/byeonguk/20260515135234802_6.PDF"
+      ],
+      "addr": "경상북도 청도군 화양읍 화양남산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160506/hakruk/20260325160139057_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160506/gyungruk/20260515135235021_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160424",
+      "name": "이수연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4714/Hb100160424/gicho/thumbnail.100160424.JPG?ver=2023662",
+      "birth": "19640513",
+      "gender": "여",
+      "age": 62,
+      "job": "청도군의회의원",
+      "edu": [
+        "대구한의대학교 평생교육융합학부(평생교육복지전공) 재학중"
+      ],
+      "career": [
+        "(현)청도군의회 산업경제위원장",
+        "(전)한국여성농업인 청도군 연합회 초대회장 및 2대회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 4,406만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,510만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160424/junkwa/20260324181816857_1.PDF"
+      ],
+      "addr": "경상북도 청도군 풍각면 차산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160424/hakruk/20260324181830668_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160424/gyungruk/20260515135422232_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160448",
+      "name": "박성곤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4714/Hb100160448/gicho/thumbnail.100160448.JPEG?ver=2023889",
+      "birth": "19840704",
+      "gender": "남",
+      "age": 41,
+      "job": "청도군의회의원",
+      "edu": [
+        "영남대학교 도시공학과 졸업"
+      ],
+      "career": [
+        "(전)영남대학교 총학생회장",
+        "(현)청도군의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 1,450만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "131만원",
+        "체납": "54만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160448/junkwa/20260324181736660_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160448/byeonguk/20260515135023706_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160448/byeonguk/20260515135023751_6.PDF"
+      ],
+      "addr": "경상북도 청도군 각남면 이실길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160448/hakruk/20260324181752548_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160448/gyungruk/20260515135024116_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160717",
+      "name": "정덕석",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4714/Hb100160717/gicho/thumbnail.100160717.JPG?ver=2026934",
+      "birth": "19600405",
+      "gender": "남",
+      "age": 66,
+      "job": "태백건설 대표",
+      "edu": [
+        "밀양대학교(현 부산대학교) 건축공학과 2학년중퇴(2003.3.3~2005.10.19)"
+      ],
+      "career": [
+        "(현)태백건설 대표",
+        "(현)미도건설 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "16억 4,760만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,314만원",
+        "체납": "540만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160717/junkwa/20260326170946661_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160717/byeonguk/20260515135801342_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160717/byeonguk/20260515135801432_4.PDF"
+      ],
+      "addr": "경상북도 청도군 이서면 학산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160717/hakruk/20260326171014350_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100160717/gyungruk/20260515135801852_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100162756",
+      "name": "김태이",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4714/Hb100162756/gicho/thumbnail.100162756.JPG?ver=2069450",
+      "birth": "19620625",
+      "gender": "여",
+      "age": 63,
+      "job": "청도군의회의원",
+      "edu": [
+        "한국복지사이버대학 교정보호학과 졸업"
+      ],
+      "career": [
+        "(현)청도군의회 운영행정위원장",
+        "(현)한국법무보호복지공단 대경청 위원회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,776만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "385만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 청도군 화양읍 도주관로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100162756/hakruk/20260422153941565_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100162756/gyungruk/20260515135611742_9.PDF"
+      ]
+    }
+  ]
+}

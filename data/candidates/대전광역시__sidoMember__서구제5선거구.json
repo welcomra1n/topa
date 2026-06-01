@@ -1,0 +1,119 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160254",
+      "name": "김신웅",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100160254/gicho/thumbnail.100160254.JPG?ver=2022110",
+      "birth": "19841013",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 특허법무대학원 졸업(법학석사)"
+      ],
+      "career": [
+        "(전)대전광역시 8대 서구의원",
+        "(현)더불어민주당 대전광역시당 소상공인위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 306만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,885만원",
+        "체납": "946만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100160254/byeonguk/20260514154919221_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100160254/byeonguk/20260514154919262_2.PDF"
+      ],
+      "addr": "대전광역시 서구 둔산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100160254/hakruk/20260324104905189_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100160254/gyungruk/20260514154753341_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163700",
+      "name": "이중호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100163700/gicho/thumbnail.100163700.JPG?ver=2104969",
+      "birth": "19880104",
+      "gender": "남",
+      "age": 38,
+      "job": "변호사",
+      "edu": [
+        "인하대학교 법학전문대학원 졸업(법무석사)"
+      ],
+      "career": [
+        "(현)대전광역시의회 국민의힘 원내대표",
+        "(현)법률사무소 쉴드 대표변호사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,900만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "451만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100163700/byeonguk/20260514183315897_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100163700/byeonguk/20260514183315988_2.PDF"
+      ],
+      "addr": "대전광역시 서구 둔산북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100163700/hakruk/20260508181954658_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100163700/gyungruk/20260514183248445_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155569",
+      "name": "이하영",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100155569/gicho/thumbnail.100155569.JPG?ver=1997091",
+      "birth": "19850331",
+      "gender": "여",
+      "age": 41,
+      "job": "교육공무직",
+      "edu": [
+        "충남대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)진보당 정혜경국회의원 노동특보",
+        "(현)진보당 대전광역시당 서구위원회 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 유성구 구즉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100155569/hakruk/20260223142636505_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100155569/gyungruk/20260514142132932_9.PDF"
+      ]
+    }
+  ]
+}

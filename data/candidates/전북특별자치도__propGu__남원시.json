@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "남원시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165632",
+      "name": "전인숙",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19730610",
+      "gender": "여",
+      "age": 52,
+      "job": "청담스킨케어대표",
+      "edu": [
+        "전남과학대학 뷰티미용과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 남원장수임실순창지역위원회 여성위원장",
+        "(현)청담스킨케어 대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 남원시 금하정1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100165632/hakruk/20260516093543697_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100165632/gyungruk/20260516093543806_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165643",
+      "name": "김순복",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19620107",
+      "gender": "여",
+      "age": 64,
+      "job": "무직",
+      "edu": [
+        "서남대학교 경영행정대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 남원장수임실순창지역위원회 다문화위원장",
+        "(전)남원시청 여성가족과장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 남원시 송동면 부석안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100165643/hakruk/20260516094206478_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100165643/gyungruk/20260516094206556_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164963",
+      "name": "노현이",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19710707",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "전주기전대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)아이세상속셈 학원장",
+        "(전)희망지역 아동센터장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 남원시 용성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100164963/hakruk/20260515174905016_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100164963/gyungruk/20260515174631988_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164946",
+      "name": "황지영",
+      "party": "진보당",
+      "photo": "",
+      "birth": "19771210",
+      "gender": "여",
+      "age": 48,
+      "job": "농업",
+      "edu": [
+        "상명대학교 정보통신학과 졸업"
+      ],
+      "career": [
+        "(현)지리산농부 협동조합 이사",
+        "(현)남원왕치초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 남원시 주생면 반송길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100164946/hakruk/20260515180756157_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5308/Hb100164946/gyungruk/20260515180756257_11.PDF"
+      ]
+    }
+  ]
+}

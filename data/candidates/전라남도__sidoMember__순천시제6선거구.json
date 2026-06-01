@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "순천시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164538",
+      "name": "신민호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100164538/gicho/thumbnail.100164538.JPG?ver=2113611",
+      "birth": "19670617",
+      "gender": "남",
+      "age": 58,
+      "job": "전라남도의회 의원",
+      "edu": [
+        "국립순천대학교 대학원 생명자원학전공 박사 졸업"
+      ],
+      "career": [
+        "(현)전라남도의회의원",
+        "(현)국립순천대학교 특임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "13억 2,832만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,171만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100164538/junkwa/20260513230405433_10.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100164538/byeonguk/20260513230404904_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100164538/byeonguk/20260513230405016_6.PDF"
+      ],
+      "addr": "전라남도 순천시 왕궁길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100164538/hakruk/20260513230405533_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100164538/gyungruk/20260513230405633_12.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "북구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163902",
+      "name": "임미연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100163902/gicho/thumbnail.100163902.JPG?ver=2106893",
+      "birth": "19710722",
+      "gender": "여",
+      "age": 54,
+      "job": "달서구의회의원",
+      "edu": [
+        "중앙대학교 대학원 의회학과 석사졸업"
+      ],
+      "career": [
+        "(현)달서구의회의원",
+        "(현)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,865만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "221만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 구마로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100163902/hakruk/20260511160121234_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100163902/gyungruk/20260513145735608_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162109",
+      "name": "박현규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100162109/gicho/thumbnail.100162109.JPG?ver=2042540",
+      "birth": "19700223",
+      "gender": "남",
+      "age": 56,
+      "job": "우재준국회의원실 사무국장(선임비서관)",
+      "edu": [
+        "경북대학교 대학원 도시재생학과 석사과정 수료"
+      ],
+      "career": [
+        "(현)우재준 국회의원실 사무국장(선임비서관)",
+        "(현)신암초등학교 운영위원회 지역위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "576만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162109/byeonguk/20260513150446188_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162109/byeonguk/20260513150446289_6.PDF"
+      ],
+      "addr": "대구광역시 북구 대현남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162109/hakruk/20260410103159391_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162109/gyungruk/20260513150446662_10.PDF"
+      ]
+    }
+  ]
+}

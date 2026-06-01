@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "천안시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157336",
+      "name": "김수옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4418/Hb100157336/gicho/thumbnail.100157336.JPG?ver=2006486",
+      "birth": "19670210",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "호서대학교 경영대학원 경영학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전)더불어민주당 충남도당 여성위원회 부위원장",
+        "(현)더불어민주당 천안시(갑)지역위원회 자치분권위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 7,340만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,532만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 목천읍 신계5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157336/hakruk/20260306111854892_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157336/gyungruk/20260514195943272_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162208",
+      "name": "홍성현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4418/Hb100162208/gicho/thumbnail.100162208.JPG?ver=2044663",
+      "birth": "19590924",
+      "gender": "남",
+      "age": 66,
+      "job": "충청남도의회의원",
+      "edu": [
+        "호서대학교 경영대학원 경영학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(전)제10대 충청남도의회 교육위원장",
+        "(현)충청남도의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 2,101만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,683만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100162208/byeonguk/20260514200541476_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100162208/byeonguk/20260514200541588_5.PDF"
+      ],
+      "addr": "충청남도 천안시 동남구 목천읍 동평5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100162208/hakruk/20260413095733580_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100162208/gyungruk/20260514200541907_8.PDF"
+      ]
+    }
+  ]
+}

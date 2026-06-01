@@ -1,0 +1,83 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안동시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162783",
+      "name": "정복순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100162783/gicho/thumbnail.100162783.JPG?ver=2070181",
+      "birth": "19671221",
+      "gender": "여",
+      "age": 58,
+      "job": "안동시의원",
+      "edu": [
+        "경안신학대학원대학교(현 경안대학원대학교) 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)안동시의회의원",
+        "(전)더불어민주당 경북도당여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,676만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "559만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 안동시 옥서4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162783/hakruk/20260514093510248_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100162783/gyungruk/20260514093510417_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163919",
+      "name": "권기윤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100163919/gicho/thumbnail.100163919.JPG?ver=2107084",
+      "birth": "19630122",
+      "gender": "남",
+      "age": 63,
+      "job": "안동시의회의원",
+      "edu": [
+        "경북공업전문대학(현 경일대학교) 기계과 졸업"
+      ],
+      "career": [
+        "(현)안동시의회의원",
+        "(전)세한종합건설(주) 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 7,454만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,036만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163919/junkwa/20260514140855521_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163919/byeonguk/20260514140855125_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163919/byeonguk/20260514140855230_6.PDF"
+      ],
+      "addr": "경상북도 안동시 광명로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163919/hakruk/20260514140855580_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163919/gyungruk/20260514140855668_11.PDF"
+      ]
+    }
+  ]
+}

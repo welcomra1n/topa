@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "옥천군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161886",
+      "name": "김외식",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19550405",
+      "gender": "남",
+      "age": 71,
+      "job": "옥천군의회의원",
+      "edu": [
+        "충북도립대학교 자치행정과 졸업"
+      ],
+      "career": [
+        "(전) 제8대 옥천군의회의원",
+        "(현) 제9대 옥천군의회의원 "
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 옥천군 이원면 묘목로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4309/Hb100161886/hakruk/20260409103228274_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4309/Hb100161886/gyungruk/20260513140432598_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161453",
+      "name": "유재목",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19610419",
+      "gender": "남",
+      "age": 65,
+      "job": "충청북도의회의원",
+      "edu": [
+        "충북도립대학 환경생명과학과 졸업 "
+      ],
+      "career": [
+        "(전)제7대 옥천군의회 의장(후반기)",
+        "(현)제12대 충청북도의회 부의장(후반기)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 옥천군 옥천읍 삼양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4309/Hb100161453/hakruk/20260509170812396_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4309/Hb100161453/gyungruk/20260513143134298_6.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "electionType": "시·도의원",
+  "district": "목포시제5선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160420",
+      "name": "전경선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100160420/gicho/thumbnail.100160420.JPG?ver=2023660",
+      "birth": "19650408",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "대불대학교 관광외국어학부 관광영어전공 졸업"
+      ],
+      "career": [
+        "(전)전라남도의회 부의장",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 7,993만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "753만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100160420/byeonguk/20260515130901664_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100160420/byeonguk/20260515130901754_6.PDF"
+      ],
+      "addr": "전라남도 목포시 남악1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100160420/hakruk/20260324165633321_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100160420/gyungruk/20260515130902044_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154611",
+      "name": "천혁진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100154611/gicho/thumbnail.100154611.JPG?ver=1991300",
+      "birth": "19950130",
+      "gender": "남",
+      "age": 31,
+      "job": "상비예비군 ",
+      "edu": [
+        "한남대학교 사학과 졸업"
+      ],
+      "career": [
+        "(전)유엔평화유지군 동명22진 작전팀 부팀장",
+        "(현)학군56기 총동기회 인사국장/영호남지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "285만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "22만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154611/byeonguk/20260515113215816_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154611/byeonguk/20260515113215886_4.PDF"
+      ],
+      "addr": "전라남도 목포시 통일대로75번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154611/hakruk/20260220115253403_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154611/gyungruk/20260515113216188_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154508",
+      "name": "김우영",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100154508/gicho/thumbnail.100154508.JPG?ver=1991137",
+      "birth": "19901012",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "세한대학교 휴먼서비스학과(경영학전공) 졸업"
+      ],
+      "career": [
+        "(현)진보당 목포시지역위원회 청년위원장",
+        "(현)한국청년위원회 중앙위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "0원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "18만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154508/junkwa/20260220111707769_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154508/byeonguk/20260515115042347_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154508/byeonguk/20260515115042447_4.PDF"
+      ],
+      "addr": "전라남도 목포시 통일대로75번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154508/hakruk/20260220111707872_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154508/gyungruk/20260515115042727_7.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "남구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155250",
+      "name": "박선우영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2903/Hb100155250/gicho/thumbnail.100155250.JPG?ver=1993918",
+      "birth": "19710519",
+      "gender": "여",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 유아교육학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 광주 동남을 자원봉사 부위원장",
+        "(현) 한국 유네스코협회연맹 광주전남협회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 3,966만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "494만원",
+        "체납": "51만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100155250/junkwa/20260220172251540_1.PDF"
+      ],
+      "addr": "광주광역시 남구 제중로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100155250/hakruk/20260220172251745_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100155250/gyungruk/20260514200647441_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157779",
+      "name": "오영순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2903/Hb100157779/gicho/thumbnail.100157779.JPG?ver=2010173",
+      "birth": "19690623",
+      "gender": "여",
+      "age": 56,
+      "job": "제9대 남구의회의원",
+      "edu": [
+        "전남대학교 일반대학원 석사과정 NGO협동과정 수료"
+      ],
+      "career": [
+        "(현) 제9대 남구의회의원",
+        "(현) 더불어민주당 중앙당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,489만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "871만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 남구 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100157779/hakruk/20260311173209655_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100157779/gyungruk/20260514201048196_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100157779/gyungruk/20260514201048312_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157322",
+      "name": "서상기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2903/Hb100157322/gicho/thumbnail.100157322.JPG?ver=2006413",
+      "birth": "19700510",
+      "gender": "남",
+      "age": 56,
+      "job": "시민단체활동가",
+      "edu": [
+        "광주대학교 사회복지전문대학원 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 광주광역시당 부위원장",
+        "(전) 광주경제정의실천시민연합 자치분권위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 6,413만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "602만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100157322/byeonguk/20260514164208671_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100157322/byeonguk/20260514164208770_6.PDF"
+      ],
+      "addr": "광주광역시 남구 독립로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100157322/hakruk/20260306112046678_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100157322/gyungruk/20260515093311324_1.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100159109",
+      "name": "박용화",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2903/Hb100159109/gicho/thumbnail.100159109.JPG?ver=2015955",
+      "birth": "19591209",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "광주대학교 사회과학대학 행정학과 졸업"
+      ],
+      "career": [
+        "(현) 제9대 남구의회의원",
+        "(전) 제21대 대통령선거 이재명 후보 선거대책위원회 공동선거대책부본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 1,745만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,522만원",
+        "체납": "없음",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100159109/junkwa/20260320130634533_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100159109/byeonguk/20260514182151376_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100159109/byeonguk/20260514182151477_6.PDF"
+      ],
+      "addr": "광주광역시 남구 독립로54번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100159109/hakruk/20260320130634611_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100159109/gyungruk/20260514182151847_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154649",
+      "name": "박미영",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2903/Hb100154649/gicho/thumbnail.100154649.JPG?ver=1991385",
+      "birth": "19750111",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "조선대학교 미래인재융합대학원 중독재활복지학과 석사과정 재학중"
+      ],
+      "career": [
+        "(전) 전국공무원노동조합 광주본부 사무국장",
+        "(현) 진보당 광주시당 남구지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 1,279만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "444만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 남구 독립로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100154649/hakruk/20260312140918712_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100154649/gyungruk/20260514200332390_1.PDF"
+      ]
+    }
+  ]
+}

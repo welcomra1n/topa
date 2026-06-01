@@ -1,0 +1,89 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "김제시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165600",
+      "name": "손정애",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19670403",
+      "gender": "여",
+      "age": 59,
+      "job": "농업",
+      "edu": [
+        "전북대학교 생명자원융합학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 전북특별자치도당 부위원장",
+        "(현)김제시장애인체육회부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 김제시 백구면 마산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100165600/hakruk/20260515165628300_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100165600/gyungruk/20260515165628380_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165602",
+      "name": "정경원",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19780901",
+      "gender": "남",
+      "age": 47,
+      "job": "무직",
+      "edu": [
+        "김제북고등학교 졸업(현 덕암고등학교)"
+      ],
+      "career": [
+        "(전)더불어민주당 군산김제부안을 지역위원회 사무차장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 김제시 교정길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100165602/hakruk/20260515165823200_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100165602/gyungruk/20260515165823310_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165310",
+      "name": "강보람",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19920617",
+      "gender": "여",
+      "age": 33,
+      "job": "농업",
+      "edu": [
+        "중앙대학교 산업창업경영대학원 졸업"
+      ],
+      "career": [
+        "(현)강보람고구마 대표",
+        "(전)대통령 직속 균형발전위원회 지역혁신가"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 김제시 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100165310/hakruk/20260515165451770_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100165310/gyungruk/20260515165451819_11.PDF"
+      ]
+    }
+  ]
+}

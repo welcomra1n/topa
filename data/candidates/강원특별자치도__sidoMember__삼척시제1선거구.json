@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "삼척시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154252",
+      "name": "김혁준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5205/Hb100154252/gicho/thumbnail.100154252.JPG?ver=1991084",
+      "birth": "19720615",
+      "gender": "남",
+      "age": 53,
+      "job": "아너스금융서비스(주)삼척지점 대표",
+      "edu": [
+        "삼척대학교(현 강원대학교)정보통신공학과 졸업"
+      ],
+      "career": [
+        "(전)삼척시학교운영위원장협의회 회장",
+        "(현)삼척고등학교 총동문회 사무총장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,352만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,832만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 삼척시 교동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100154252/hakruk/20260220184228277_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100154252/gyungruk/20260514170409810_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156175",
+      "name": "조성운",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5205/Hb100156175/gicho/thumbnail.100156175.JPG?ver=2000068",
+      "birth": "19631123",
+      "gender": "남",
+      "age": 62,
+      "job": "정치인",
+      "edu": [
+        "동신대학교 사회개발대학원 리더십학과 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)강원특별자치도의회의원",
+        "(전)새마을운동 삼척시 지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,975만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 삼척시 원당로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100156175/hakruk/20260514175219104_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5205/Hb100156175/gyungruk/20260514170608580_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "아산시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162053",
+      "name": "안정근",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19810819",
+      "gender": "남",
+      "age": 44,
+      "job": "아산시의회의원",
+      "edu": [
+        "호서대학교 자연과학대학 생명과학과 졸업"
+      ],
+      "career": [
+        "(전) 강훈식국회의원 비서",
+        "(현) 아산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 배방읍 배방로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162053/hakruk/20260409135547229_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162053/gyungruk/20260514170032847_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162178",
+      "name": "이춘호",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19691101",
+      "gender": "남",
+      "age": 56,
+      "job": "아산시의회의원",
+      "edu": [
+        "순천향대학교 국어국문학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 아산을 지역위원회 배방읍협의회장 ",
+        "(현)제9대아산시의회의원(문화복지환경위원장)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 배방읍 배방로201번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162178/hakruk/20260410171045620_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162178/gyungruk/20260515110442380_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158787",
+      "name": "김은아",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19860531",
+      "gender": "여",
+      "age": 40,
+      "job": "아산시의회의원",
+      "edu": [
+        "선문대학교 미래융합대학원 석사 졸업"
+      ],
+      "career": [
+        "(현) 제9대 아산시의회의원",
+        "(현)국민의힘 중앙차세대여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 배방읍 배방로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158787/hakruk/20260318172420656_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158787/gyungruk/20260514130242991_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160719",
+      "name": "최민수",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19731028",
+      "gender": "남",
+      "age": 52,
+      "job": "자영업",
+      "edu": [
+        "백석문화대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)아산시주민자치 연합회 회장",
+        "(현)충청남도 정책 특별보좌관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 아산시 배방읍 배방로105번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100160719/hakruk/20260326152426372_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100160719/gyungruk/20260515172842343_9.PDF"
+      ]
+    }
+  ]
+}

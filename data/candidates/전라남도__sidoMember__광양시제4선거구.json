@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "광양시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155026",
+      "name": "김장권",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4607/Hb100155026/gicho/thumbnail.100155026.JPG?ver=1992876",
+      "birth": "19790620",
+      "gender": "남",
+      "age": 46,
+      "job": "아이앤에스주식회사 대표이사",
+      "edu": [
+        "홍익대학교 대학원 수료(금융보험학 박사과정)"
+      ],
+      "career": [
+        "(현)더불어민주당 순천광양곡성구례을 홍보소통위원장",
+        "(전)광양시청년새마을연대회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "11억 205만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,776만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100155026/junkwa/20260220162346480_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100155026/byeonguk/20260514163219198_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100155026/byeonguk/20260514163219297_6.PDF"
+      ],
+      "addr": "전라남도 광양시 진등6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100155026/hakruk/20260220162346660_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4607/Hb100155026/gyungruk/20260514163219688_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "군산시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154283",
+      "name": "한준희",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19831118",
+      "gender": "남",
+      "age": 42,
+      "job": "개인사업자",
+      "edu": [
+        "고려대학교 정책대학원 국토경제학과 졸업(경제학석사 국토경제)"
+      ],
+      "career": [
+        "(전)더불어민주당 청년명예국회의원",
+        "(전)더불어민주당 전북특별자치도당 인구소멸대책특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 서래로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154283/hakruk/20260429181355533_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154283/gyungruk/20260514210805898_10.PDF"
+      ]
+    }
+  ]
+}

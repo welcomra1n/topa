@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "경주시제1선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100159874",
+      "name": "배진석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100159874/gicho/thumbnail.100159874.JPG?ver=2019654",
+      "birth": "19740430",
+      "gender": "남",
+      "age": 52,
+      "job": "재단법인 경주공원묘원 이사장",
+      "edu": [
+        "고려대학교 대학원 정치외교학과 졸업 (정치학석사)"
+      ],
+      "career": [
+        "(전)국회의원 보좌관 (4급)",
+        "(현)경상북도의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "51억 3,662만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8억 9,222만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100159874/byeonguk/20260514212544196_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100159874/byeonguk/20260514212544284_6.PDF"
+      ],
+      "addr": "경상북도 경주시 북성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100159874/hakruk/20260323094807037_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100159874/gyungruk/20260514212544613_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "신안군라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159729",
+      "name": "강대성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4624/Hb100159729/gicho/thumbnail.100159729.JPG?ver=2017890",
+      "birth": "19760529",
+      "gender": "남",
+      "age": 50,
+      "job": "어업",
+      "edu": [
+        "세한대학교 휴먼서비스학과 재학(3년)"
+      ],
+      "career": [
+        "(전)더불어민주당 대외협력위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "22만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159729/junkwa/20260322151712351_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159729/byeonguk/20260514183638024_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159729/byeonguk/20260514183638071_2.PDF"
+      ],
+      "addr": "전라남도 신안군 안좌면 중부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159729/hakruk/20260322151712458_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159729/gyungruk/20260514183705208_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159950",
+      "name": "김용배",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4624/Hb100159950/gicho/thumbnail.100159950.JPG?ver=2020063",
+      "birth": "19650928",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "초당대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)신안군의회 운영위원장",
+        "(전)신안군의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,423만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "46만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159950/byeonguk/20260514183929206_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159950/byeonguk/20260514183929294_2.PDF"
+      ],
+      "addr": "전라남도 신안군 안좌면 중부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159950/hakruk/20260323120113911_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4624/Hb100159950/gyungruk/20260514183959389_1.PDF"
+      ]
+    }
+  ]
+}

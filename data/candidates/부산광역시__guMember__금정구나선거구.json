@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "금정구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155533",
+      "name": "이승진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2612/Hb100155533/gicho/thumbnail.100155533.JPG?ver=2110227",
+      "birth": "19951018",
+      "gender": "남",
+      "age": 30,
+      "job": "주식회사 어흥 대표이사",
+      "edu": [
+        "부산대학교 대학원 한국음악학과 현악.성악 전공 석사과정 수료"
+      ],
+      "career": [
+        "(현)더불어민주당 금정구지역위 청년위원장",
+        "(현)주식회사 어흥 대표이사(사회적기업)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,639만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "18만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100155533/byeonguk/20260514183846742_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100155533/byeonguk/20260514183846841_4.PDF"
+      ],
+      "addr": "부산광역시 금정구 구서중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100155533/hakruk/20260223132708677_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100155533/gyungruk/20260514183847142_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161662",
+      "name": "강재호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2612/Hb100161662/gicho/thumbnail.100161662.JPG?ver=2036001",
+      "birth": "19600823",
+      "gender": "남",
+      "age": 65,
+      "job": "금정구의회의원",
+      "edu": [
+        "경남대학교 기계설계학과 졸업"
+      ],
+      "career": [
+        "(전)금정구 청년연합회 회장",
+        "(현)금정구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "22억 9,216만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,299만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100161662/junkwa/20260403173158000_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100161662/byeonguk/20260514184100820_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100161662/byeonguk/20260514184100902_5.PDF"
+      ],
+      "addr": "부산광역시 금정구 체육공원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100161662/hakruk/20260403173158113_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100161662/gyungruk/20260514184101173_9.PDF"
+      ]
+    }
+  ]
+}

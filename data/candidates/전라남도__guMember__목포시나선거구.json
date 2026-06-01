@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "목포시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156837",
+      "name": "최환석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100156837/gicho/thumbnail.100156837.JPG?ver=2003454",
+      "birth": "19640821",
+      "gender": "남",
+      "age": 61,
+      "job": "목포시의회의원",
+      "edu": [
+        "조선대학교 기계공학과 졸업"
+      ],
+      "career": [
+        "(현)목포시의회 도시건설위원회 위원장",
+        "(전)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 2,069만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,321만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156837/byeonguk/20260515134021770_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156837/byeonguk/20260515134021863_5.PDF"
+      ],
+      "addr": "전라남도 목포시 하당로227번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156837/hakruk/20260303145444471_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100156837/gyungruk/20260515134022169_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154726",
+      "name": "김종찬",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100154726/gicho/thumbnail.100154726.JPG?ver=1991665",
+      "birth": "19630824",
+      "gender": "남",
+      "age": 62,
+      "job": "로얄가구 대표",
+      "edu": [
+        "초당대학교대학원 사회복지학과 석사 졸업"
+      ],
+      "career": [
+        "(전)하나노인복지관 관장",
+        "(현)사)한국곰두리봉사회 전남지부 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,687만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "57만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154726/byeonguk/20260515133018152_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154726/byeonguk/20260515133018252_5.PDF"
+      ],
+      "addr": "전라남도 목포시 삼학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154726/hakruk/20260220134514460_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154726/gyungruk/20260515133018519_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154686",
+      "name": "이정석",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100154686/gicho/thumbnail.100154686.JPG?ver=1991550",
+      "birth": "19740422",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "조선대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)전국공무원노동조합 전남지역본부 조직부장",
+        "(현)진보당 목포시지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 6,053만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,183만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154686/junkwa/20260220133024435_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154686/byeonguk/20260515134759381_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154686/byeonguk/20260515134759469_5.PDF"
+      ],
+      "addr": "전라남도 목포시 삼학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154686/hakruk/20260220133024539_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100154686/gyungruk/20260515134759781_9.PDF"
+      ]
+    }
+  ]
+}

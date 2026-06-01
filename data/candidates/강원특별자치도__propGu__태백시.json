@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "태백시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164903",
+      "name": "최재순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5206/Hb100164903/gicho/thumbnail.100164903.JPG?ver=2115314",
+      "birth": "19630321",
+      "gender": "여",
+      "age": 63,
+      "job": "조리사",
+      "edu": [
+        "한국방송통신대학교 국어국문학과 재학 중"
+      ],
+      "career": [
+        "(전)민주평화통일자문회의 태백시협의회 여성분과위원장 ",
+        "(전)더불어민주당 강원도당 여성부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "731만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,000만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 태백시 소도길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5206/Hb100164903/hakruk/20260514145332796_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5206/Hb100164903/gyungruk/20260514145332876_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164436",
+      "name": "이경옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5206/Hb100164436/gicho/thumbnail.100164436.JPG?ver=2112119",
+      "birth": "19580402",
+      "gender": "여",
+      "age": 68,
+      "job": "교육업",
+      "edu": [
+        "경안신학대학원대학교 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현) 에듀센터협동조합 센터장",
+        "(전) 우정사업본부 근무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 478만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,071만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 태백시 문예1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5206/Hb100164436/hakruk/20260514141226985_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5206/Hb100164436/gyungruk/20260514141227046_10.PDF"
+      ]
+    }
+  ]
+}

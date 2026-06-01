@@ -1,0 +1,167 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "담양군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159700",
+      "name": "최용만",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100159700/gicho/thumbnail.100159700.JPG?ver=2017766",
+      "birth": "19570520",
+      "gender": "남",
+      "age": 69,
+      "job": "담양군의회의원",
+      "edu": [
+        "담양대학 토목과 졸업"
+      ],
+      "career": [
+        "(전) 담양군·읍 이장연합회장",
+        "(전) 제9대 담양군의회 전반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "1억 6,209만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "383만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159700/junkwa/20260322144654476_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159700/byeonguk/20260514162739248_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159700/byeonguk/20260514162739346_5.PDF"
+      ],
+      "addr": "전라남도 담양군 담양읍 미리산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159700/hakruk/20260322144654541_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159700/gyungruk/20260514162739745_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159761",
+      "name": "장현동",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100159761/gicho/thumbnail.100159761.JPG?ver=2018128",
+      "birth": "19660430",
+      "gender": "남",
+      "age": 60,
+      "job": "자영업",
+      "edu": [
+        "남도대학 관광레저과 졸업"
+      ],
+      "career": [
+        "(전)담양군의용소방대 연합회장",
+        "(현)현대자동차 담양점 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 6,382만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 8,092만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159761/junkwa/20260322154959872_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159761/byeonguk/20260514162544472_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159761/byeonguk/20260514162544578_2.PDF"
+      ],
+      "addr": "전라남도 담양군 담양읍 미리산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159761/hakruk/20260322154959973_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159761/gyungruk/20260514162631337_1.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100161647",
+      "name": "천은경",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100161647/gicho/thumbnail.100161647.JPG?ver=2036037",
+      "birth": "19810423",
+      "gender": "여",
+      "age": 45,
+      "job": "예술인",
+      "edu": [
+        "단국대학교 대학원 국악학과 성악수료(석사과정)"
+      ],
+      "career": [
+        "(전)담양군산림조합 사원",
+        "(현)담양중앙상인회 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 담양군 담양읍 중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161647/hakruk/20260403175647741_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100161647/gyungruk/20260514162833116_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159754",
+      "name": "이기범",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100159754/gicho/thumbnail.100159754.JPG?ver=2018079",
+      "birth": "19741104",
+      "gender": "남",
+      "age": 51,
+      "job": "담양군의회의원",
+      "edu": [
+        "전남대학교 응용화학공학부 졸업(정밀화학전공)"
+      ],
+      "career": [
+        "(현) 담양군의회의원",
+        "(현) 2026 담양군의회의원 하반기 자치행정위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "11억 5,467만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,111만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159754/junkwa/20260322155327333_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159754/byeonguk/20260515102745193_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159754/byeonguk/20260515102745302_5.PDF"
+      ],
+      "addr": "전라남도 담양군 담양읍 태왕3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159754/hakruk/20260322155327394_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159754/gyungruk/20260515102745632_9.PDF"
+      ]
+    }
+  ]
+}

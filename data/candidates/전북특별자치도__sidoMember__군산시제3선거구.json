@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "군산시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165111",
+      "name": "나종대",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19660519",
+      "gender": "남",
+      "age": 60,
+      "job": "제9대 군산시의회의원",
+      "edu": [
+        "군산대학교 무역학과 졸업"
+      ],
+      "career": [
+        "(현)제9대 군산시의회의원",
+        "(전)제8대 군산시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 미장남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100165111/hakruk/20260514214012671_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100165111/gyungruk/20260514214012771_13.PDF"
+      ]
+    }
+  ]
+}

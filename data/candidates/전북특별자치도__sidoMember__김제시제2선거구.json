@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "김제시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158070",
+      "name": "김영자",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630205",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 공공정책대학원 행정학석사 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(전)더불어민주당 전북특별자치도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 김제시 도작로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100158070/hakruk/20260312163656795_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100158070/gyungruk/20260515132858413_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100156256",
+      "name": "백창민",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19740823",
+      "gender": "남",
+      "age": 51,
+      "job": "무직",
+      "edu": [
+        "전북대학교 행정대학원 석사과정수료"
+      ],
+      "career": [
+        "(전)제7대 김제시의회의원",
+        "(전)국회의원 선임비서관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 김제시 도작로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100156256/hakruk/20260225172538165_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5309/Hb100156256/gyungruk/20260515133039013_9.PDF"
+      ]
+    }
+  ]
+}

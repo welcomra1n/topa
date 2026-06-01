@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "청양군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161773",
+      "name": "김기준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4414/Hb100161773/gicho/thumbnail.100161773.JPG?ver=2037375",
+      "birth": "19641001",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "충남도립대학교 자치행정학과(야간) 2학년 재학중"
+      ],
+      "career": [
+        "(현)청양군의회의장",
+        "(현)더불어민주당 당대표 특별보좌역 지방자치특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,886만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,770만원",
+        "체납": "41만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100161773/byeonguk/20260514181527688_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100161773/byeonguk/20260514181527808_5.PDF"
+      ],
+      "addr": "충청남도 청양군 청양읍 칠갑산로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100161773/hakruk/20260406171821205_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100161773/gyungruk/20260514181528256_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154093",
+      "name": "심우성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4414/Hb100154093/gicho/thumbnail.100154093.JPG?ver=1990852",
+      "birth": "19610618",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "나사렛대학교 경영학 학사"
+      ],
+      "career": [
+        "(전)7대 청양군의회 의장",
+        "(전)충청남도체육회 사무처장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,985만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100154093/junkwa/20260514182645338_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100154093/byeonguk/20260514182644847_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100154093/byeonguk/20260514182644938_5.PDF"
+      ],
+      "addr": "충청남도 청양군 청양읍 칠갑산로8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100154093/hakruk/20260514182645438_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4414/Hb100154093/gyungruk/20260514182645499_11.PDF"
+      ]
+    }
+  ]
+}

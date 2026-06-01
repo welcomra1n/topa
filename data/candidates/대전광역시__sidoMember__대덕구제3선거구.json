@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "대덕구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154975",
+      "name": "권인호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100154975/gicho/thumbnail.100154975.JPG?ver=1992398",
+      "birth": "19881204",
+      "gender": "남",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "대전대학교 대학원 행정학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)더불어민주당 대전광역시당 대변인",
+        "(현)더불어민주당 대덕구 지역위원회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,616만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "146만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100154975/byeonguk/20260513163907319_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100154975/byeonguk/20260513163907403_2.PDF"
+      ],
+      "addr": "대전광역시 대덕구 송촌북로4번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100154975/hakruk/20260514133531058_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100154975/gyungruk/20260513163907672_5.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154932",
+      "name": "김수연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3005/Hb100154932/gicho/thumbnail.100154932.JPG?ver=1992277",
+      "birth": "19700815",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "한남대학교 사학과 졸업"
+      ],
+      "career": [
+        "(전)제7대·8대 대덕구의원",
+        "(현)국민의힘 대덕구당협부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 693만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "731만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100154932/byeonguk/20260513200635664_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100154932/byeonguk/20260513200635693_4.PDF"
+      ],
+      "addr": "대전광역시 대덕구 계족로663번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100154932/hakruk/20260220160031194_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3005/Hb100154932/gyungruk/20260513200636054_8.PDF"
+      ]
+    }
+  ]
+}

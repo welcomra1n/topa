@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "천안시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156353",
+      "name": "배관중",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19900509",
+      "gender": "남",
+      "age": 36,
+      "job": "(주)도시합동개발대표",
+      "edu": [
+        "고려대학교 대학원 국토 및 도시정책 협동과정 석사과정수료"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)더불어민주당 전국청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 신부8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100156353/hakruk/20260226144515726_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100156353/gyungruk/20260514201905972_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158361",
+      "name": "조성준",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19860627",
+      "gender": "남",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 경영정보대학원 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전)대통령실 국가안보실 근무",
+        "(현)국민의힘 천안시갑 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 터미널9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100158361/hakruk/20260316140222583_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100158361/gyungruk/20260514192605673_9.PDF"
+      ]
+    }
+  ]
+}

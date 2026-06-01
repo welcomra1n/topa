@@ -1,0 +1,193 @@
+{
+  "electionType": "시·도의원",
+  "district": "광산구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155800",
+      "name": "이영훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2905/Hb100155800/gicho/thumbnail.100155800.JPG?ver=1997634",
+      "birth": "19720116",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "호남대학교 사회융합대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)제 8대 광산구의회 후반기 의장",
+        "(전)대통령직속 국가균형발전위원회 국민소통특별위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 4,857만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "244만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100155800/byeonguk/20260514104151622_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100155800/byeonguk/20260514104151720_5.PDF"
+      ],
+      "addr": "광주광역시 광산구 수완로33번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100155800/hakruk/20260223174727238_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100155800/gyungruk/20260514104152043_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162501",
+      "name": "김광란",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2905/Hb100162501/gicho/thumbnail.100162501.JPG?ver=2112909",
+      "birth": "19710511",
+      "gender": "여",
+      "age": 55,
+      "job": "회사원",
+      "edu": [
+        "조선대학교 대학원 과학기술융합학과 휴학중"
+      ],
+      "career": [
+        "(전)제8대 광주광역시의원",
+        "(전)제7대 광산구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 4,747만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,357만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100162501/junkwa/20260427173247201_1.PDF"
+      ],
+      "addr": "광주광역시 광산구 임방울대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100162501/hakruk/20260427173247305_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100162501/gyungruk/20260513182627176_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157619",
+      "name": "박필순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2905/Hb100157619/gicho/thumbnail.100157619.JPG?ver=2008040",
+      "birth": "19740816",
+      "gender": "남",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 인문대학 불어불문학과 4년 제적 (1993.3. ~ 2004.4.)"
+      ],
+      "career": [
+        "(현)제9대 광주광역시의회 의원 산업건설위원장",
+        "(현)더불어민주당 중앙당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,309만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "184만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100157619/byeonguk/20260515150117734_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100157619/byeonguk/20260515150117803_5.PDF"
+      ],
+      "addr": "광주광역시 광산구 첨단중앙로181번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100157619/hakruk/20260309165018771_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100157619/gyungruk/20260515150118084_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163449",
+      "name": "최경미",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2905/Hb100163449/gicho/thumbnail.100163449.JPG?ver=2101000",
+      "birth": "19670528",
+      "gender": "여",
+      "age": 59,
+      "job": "돌봄노동자",
+      "edu": [
+        "광주경신여자고등학교졸업"
+      ],
+      "career": [
+        "(전)제5.6대 광산구의원",
+        "(전)광주광역시노동센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,495만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "555만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 광산구 수등로258번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100163449/hakruk/20260504175023834_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100163449/gyungruk/20260513145825465_8.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163132",
+      "name": "박은영",
+      "party": "기본소득당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2905/Hb100163132/gicho/thumbnail.100163132.JPG?ver=2097601",
+      "birth": "19820601",
+      "gender": "여",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 환경화학공학부 졸업"
+      ],
+      "career": [
+        "(현)기본소득당 광주시당 위원장",
+        "(전)이재명 대통령 후보광주선대위 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,216만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "149만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 동구 증심천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100163132/hakruk/20260429102912807_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100163132/gyungruk/20260514140447123_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2905/Hb100163132/gyungruk/20260514140447184_2.PDF"
+      ]
+    }
+  ]
+}

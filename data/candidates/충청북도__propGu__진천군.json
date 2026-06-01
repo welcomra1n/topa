@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "진천군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164567",
+      "name": "정필순",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19610629",
+      "gender": "여",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "한국재활복지대학(현 한경국립대학교) 재활복지과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)더불어민주당 당대표특별보좌관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 광혜원면 진광로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100164567/hakruk/20260514084534671_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100164567/gyungruk/20260514084534737_12.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164281",
+      "name": "최상미",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19680828",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "우석대학교 건축 · 인테리어디자인학과 졸업"
+      ],
+      "career": [
+        "(전)진천군 새마을 부녀회장",
+        "(전)옥동초등학교 운영위원장(2023~2024)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 덕산읍 연미로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100164281/hakruk/20260513193753036_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100164281/gyungruk/20260513193753106_11.PDF"
+      ]
+    }
+  ]
+}

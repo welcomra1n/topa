@@ -1,0 +1,149 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "안동시라선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100157158",
+      "name": "안병일",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100157158/gicho/thumbnail.100157158.JPEG?ver=2005336",
+      "birth": "19750110",
+      "gender": "남",
+      "age": 51,
+      "job": "농업인",
+      "edu": [
+        "대구과학대학 측지정보과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 20,21대 대통령선거특보단",
+        "(전)국민의힘 22대 임동면 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "1억 6,148만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "210만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100157158/junkwa/20260514145050635_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100157158/byeonguk/20260514145050266_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100157158/byeonguk/20260514145050345_4.PDF"
+      ],
+      "addr": "경상북도 안동시 임동면 선착장길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100157158/hakruk/20260514145050737_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100157158/gyungruk/20260514145050785_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163936",
+      "name": "권기익",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100163936/gicho/thumbnail.100163936.JPG?ver=2107314",
+      "birth": "19591125",
+      "gender": "남",
+      "age": 66,
+      "job": "농업",
+      "edu": [
+        "가톨릭상지대학 행정과 졸업"
+      ],
+      "career": [
+        "(전)제9대 안동시의회 전반기의장",
+        "(현)안동시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 3,599만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,128만원",
+        "체납": "없음",
+        "입후보": "7회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163936/junkwa/20260514125758997_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163936/byeonguk/20260514125758577_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163936/byeonguk/20260514125758638_5.PDF"
+      ],
+      "addr": "경상북도 안동시 임동면 선착장길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163936/hakruk/20260514125759088_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163936/gyungruk/20260514125759177_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157757",
+      "name": "정재충",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19490423",
+      "gender": "남",
+      "age": 77,
+      "job": "농업",
+      "edu": [
+        "대구교육대학 초등교육과 졸업"
+      ],
+      "career": [
+        "(전)초등학교 교사 재직"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163540",
+      "name": "이재갑",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100163540/gicho/thumbnail.100163540.JPG?ver=2102443",
+      "birth": "19541106",
+      "gender": "남",
+      "age": 71,
+      "job": "안동시시의원",
+      "edu": [
+        "안동대학교 대학원 행정학과 정책이론전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)안동시시의원(제9대)",
+        "(전)안동시시의원(제8대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,560만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,571만원",
+        "체납": "없음",
+        "입후보": "9회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163540/byeonguk/20260514164415357_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163540/byeonguk/20260514164415472_5.PDF"
+      ],
+      "addr": "경상북도 안동시 녹전면 예봉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163540/hakruk/20260514164415910_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163540/gyungruk/20260514164416005_11.PDF"
+      ]
+    }
+  ]
+}

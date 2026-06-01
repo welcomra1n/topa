@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제9선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157005",
+      "name": "구자찬",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100157005/gicho/thumbnail.100157005.JPG?ver=2004432",
+      "birth": "19651112",
+      "gender": "남",
+      "age": 60,
+      "job": "자영업",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)더불어민주당 마산합포구 자치분권위원장",
+        "(현)대통령직속 민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,243만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,348만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157005/byeonguk/20260514200642580_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157005/byeonguk/20260514200642682_4.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 자산남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157005/hakruk/20260304161916578_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100157005/gyungruk/20260514200643010_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162031",
+      "name": "정규헌",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4823/Hb100162031/gicho/thumbnail.100162031.JPG?ver=2041127",
+      "birth": "19670205",
+      "gender": "남",
+      "age": 59,
+      "job": "경상남도의회의원",
+      "edu": [
+        "경남대학교 행정대학원 졸업(정치학석사)"
+      ],
+      "career": [
+        "(현)경상남도의회 운영위원장",
+        "(현)경남대학교 초빙교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 7,942만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 4,666만원",
+        "체납": "26만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162031/byeonguk/20260514202013158_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162031/byeonguk/20260514202013207_8.PDF"
+      ],
+      "addr": "경상남도 창원시 마산합포구 완월남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162031/hakruk/20260409171008119_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4823/Hb100162031/gyungruk/20260514202013575_12.PDF"
+      ]
+    }
+  ]
+}

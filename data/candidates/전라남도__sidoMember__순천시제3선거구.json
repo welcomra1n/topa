@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "순천시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155804",
+      "name": "김정희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100155804/gicho/thumbnail.100155804.JPG?ver=1997697",
+      "birth": "19681211",
+      "gender": "남",
+      "age": 57,
+      "job": "전라남도의회 의원",
+      "edu": [
+        "순천대학교대학원 신소재공학전공 박사과정 수료(현 국립순천대학교)"
+      ],
+      "career": [
+        "(전)제11대 전라남도의회 의원",
+        "(현)제12대 전라남도의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 6,186만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,051만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155804/junkwa/20260223180054833_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155804/byeonguk/20260513232719533_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155804/byeonguk/20260513232719634_5.PDF"
+      ],
+      "addr": "전라남도 순천시 원가곡2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155804/hakruk/20260223180055010_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100155804/gyungruk/20260513232720073_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163665",
+      "name": "조성완",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100163665/gicho/thumbnail.100163665.JPG?ver=2104385",
+      "birth": "19740630",
+      "gender": "남",
+      "age": 51,
+      "job": "순천상회 대표",
+      "edu": [
+        "국립순천대학교 미래융합학부 정원문화산업전공트랙 3학년 재학중"
+      ],
+      "career": [
+        "(전)매곡동 주민자치회장 2,3기",
+        "(현)순천매산여고운영(부)위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100163665/junkwa/20260508153220830_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100163665/byeonguk/20260513233920233_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100163665/byeonguk/20260513233920344_4.PDF"
+      ],
+      "addr": "전라남도 순천시 왕궁길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100163665/hakruk/20260508153220942_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100163665/gyungruk/20260513233920784_8.PDF"
+      ]
+    }
+  ]
+}

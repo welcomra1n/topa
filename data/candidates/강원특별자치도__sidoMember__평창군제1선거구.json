@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "평창군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154626",
+      "name": "이정균",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5215/Hb100154626/gicho/thumbnail.100154626.JPG?ver=1991506",
+      "birth": "19640422",
+      "gender": "남",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "관동대학교 행정학과 졸업"
+      ],
+      "career": [
+        "(전)평창군경제건설국장",
+        "(현)민주평통자문회의평창군협의회부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 3,621만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "8,244만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 평창군 평창읍 평창새싹길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5215/Hb100154626/hakruk/20260220143337908_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5215/Hb100154626/gyungruk/20260513151514542_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161916",
+      "name": "박희서",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5215/Hb100161916/gicho/thumbnail.100161916.JPG?ver=2038897",
+      "birth": "19880329",
+      "gender": "여",
+      "age": 38,
+      "job": "정당인",
+      "edu": [
+        "가톨릭관동대학교 사회복지대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전)평창노인복지센터장",
+        "(전)평창공공실버복지회관장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,052만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "928만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 평창군 평창읍 향교길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5215/Hb100161916/hakruk/20260407162150698_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5215/Hb100161916/gyungruk/20260513150038803_8.PDF"
+      ]
+    }
+  ]
+}

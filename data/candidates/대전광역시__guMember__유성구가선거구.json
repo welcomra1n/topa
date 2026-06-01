@@ -1,0 +1,278 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "유성구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160628",
+      "name": "김양경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100160628/gicho/thumbnail.100160628.JPG?ver=2025905",
+      "birth": "19681203",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "충남대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전) 제7대 유성구의회 의원",
+        "(전) 유성문화원 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,351만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "903만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 유성구 유성대로713번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100160628/hakruk/20260325163510685_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100160628/gyungruk/20260514141012651_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161538",
+      "name": "박석연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100161538/gicho/thumbnail.100161538.JPG?ver=2034781",
+      "birth": "19850815",
+      "gender": "남",
+      "age": 40,
+      "job": "대전광역시 유성구의회 의원",
+      "edu": [
+        "충남대학교 대학원 무역학과 졸업 (무역학 석사)"
+      ],
+      "career": [
+        "(현) 제9대 유성구의회 의원 (행정자치위원장)",
+        "(현) 더불어민주당 대전유성구(갑) 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 748만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "540만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161538/byeonguk/20260514194643718_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161538/byeonguk/20260514194643813_4.PDF"
+      ],
+      "addr": "대전광역시 유성구 유성대로741번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161538/hakruk/20260402174036325_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100161538/gyungruk/20260514194644016_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160403",
+      "name": "최석근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100160403/gicho/thumbnail.100160403.JPG?ver=2125965",
+      "birth": "19800106",
+      "gender": "남",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 행정대학원 행정학과 행정학전공 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 유성구갑 당원협의회 사무국장",
+        "(전)대전광역시 양궁협회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "94억 1,206만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 1,893만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100160403/byeonguk/20260515132103255_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100160403/byeonguk/20260515132103347_9.PDF"
+      ],
+      "addr": "대전광역시 유성구 어은로57번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100160403/hakruk/20260324163018201_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100160403/gyungruk/20260515132103692_13.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155646",
+      "name": "오현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100155646/gicho/thumbnail.100155646.JPG?ver=2124323",
+      "birth": "19840615",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 인문대학 북한학과 4학년 제적 (2006.03.01.~2015.09.24)"
+      ],
+      "career": [
+        "(현) 국민의힘 유성구갑 청년위원장",
+        "(현) 유성구파크골프협회 대외협력위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 483만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "395만원",
+        "체납": "113만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100155646/byeonguk/20260513191756238_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100155646/byeonguk/20260513191756307_5.PDF"
+      ],
+      "addr": "대전광역시 유성구 문화원로10번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100155646/hakruk/20260223161504669_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100155646/gyungruk/20260513191756668_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100163114",
+      "name": "조성한",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100163114/gicho/thumbnail.100163114.JPG?ver=2096639",
+      "birth": "19960424",
+      "gender": "남",
+      "age": 30,
+      "job": "정당인",
+      "edu": [
+        "한밭대학교 공공행정학과 졸업(정책학사)"
+      ],
+      "career": [
+        "(현) 개혁신당 대전광역시당 사무처장",
+        "(전) 개혁신당 중앙당 미래희망위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,360만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,169만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100163114/byeonguk/20260515131722261_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100163114/byeonguk/20260515131722361_5.PDF"
+      ],
+      "addr": "대전광역시 유성구 문화원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100163114/hakruk/20260428170800837_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100163114/gyungruk/20260515131722633_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154247",
+      "name": "김선재",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100154247/gicho/thumbnail.100154247.JPG?ver=1990699",
+      "birth": "19860423",
+      "gender": "남",
+      "age": 40,
+      "job": "정당인",
+      "edu": [
+        "한국과학기술원(KAIST) 기계항공시스템학부 졸업 (기계공학전공)"
+      ],
+      "career": [
+        "(현) 현충원 평화해설단 대표",
+        "(전) 대전 KBS1 라디오 5시N대세남 시민리포터"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 9,847만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "102만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100154247/junkwa/20260220140710274_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100154247/byeonguk/20260515135216852_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100154247/byeonguk/20260515135216896_4.PDF"
+      ],
+      "addr": "대전광역시 유성구 도안대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100154247/hakruk/20260220140710451_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100154247/gyungruk/20260515135217133_7.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163474",
+      "name": "여성용",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100163474/gicho/thumbnail.100163474.JPG?ver=2101603",
+      "birth": "19630930",
+      "gender": "남",
+      "age": 62,
+      "job": "유성구의회의원",
+      "edu": [
+        "한남대학교 사회문화대학원 지역경제학과졸업(경제학석사)"
+      ],
+      "career": [
+        "(현) 제9대 유성구의회 부의장",
+        "(전) 온천1동주민자치회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,142만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,779만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100163474/byeonguk/20260515163516691_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100163474/byeonguk/20260515163516781_8.PDF"
+      ],
+      "addr": "대전광역시 유성구 한우물로155번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100163474/hakruk/20260506101104678_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100163474/gyungruk/20260515163517022_11.PDF"
+      ]
+    }
+  ]
+}

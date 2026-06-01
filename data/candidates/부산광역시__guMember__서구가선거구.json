@@ -1,0 +1,203 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158321",
+      "name": "성진택",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2602/Hb100158321/gicho/thumbnail.100158321.JPG?ver=2012388",
+      "birth": "19850301",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 행정대학원 행정학과 재학중"
+      ],
+      "career": [
+        "(현) (사)기본사회 부산본부 공동대표",
+        "(전) 동의대학교 총학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 8,426만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "606만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100158321/junkwa/20260316115342346_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100158321/byeonguk/20260514132819538_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100158321/byeonguk/20260514132819629_6.PDF"
+      ],
+      "addr": "부산광역시 서구 해돋이로388번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100158321/hakruk/20260316115342537_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100158321/gyungruk/20260514132819886_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163511",
+      "name": "황도인",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2602/Hb100163511/gicho/thumbnail.100163511.JPG?ver=2135530",
+      "birth": "19680203",
+      "gender": "남",
+      "age": 58,
+      "job": "뚜레쥬르 부산서대신역점 대표",
+      "edu": [
+        "한국해양대학교 국제대학 법무비즈니스학부 졸업 (법학사)"
+      ],
+      "career": [
+        "(전)사람사는세상 노무현재단 부산지역위원회 운영위원",
+        "(전)민주평화통일자문회의 20기 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "3억 4,960만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "950만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100163511/junkwa/20260506152056240_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100163511/byeonguk/20260515160812795_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100163511/byeonguk/20260515160812896_5.PDF"
+      ],
+      "addr": "부산광역시 서구 대티로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100163511/hakruk/20260506152056469_4.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100163511/gyungruk/20260515160813145_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161180",
+      "name": "주지웅",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2602/Hb100161180/gicho/thumbnail.100161180.JPG?ver=2030611",
+      "birth": "19840329",
+      "gender": "남",
+      "age": 42,
+      "job": "서구의회의원",
+      "edu": [
+        "부산대학교 행정대학원 행정학석사"
+      ],
+      "career": [
+        "(현) 국민의힘 부산시당 부대변인",
+        "(전) 서부산청년회의소(JC) 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "21억 1,264만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,555만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100161180/byeonguk/20260514135547349_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100161180/byeonguk/20260514135547437_6.PDF"
+      ],
+      "addr": "부산광역시 서구 대영로38번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100161180/hakruk/20260331103553421_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100161180/gyungruk/20260514135547687_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159935",
+      "name": "강경미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2602/Hb100159935/gicho/thumbnail.100159935.JPG?ver=2019965",
+      "birth": "19660323",
+      "gender": "여",
+      "age": 60,
+      "job": "서구의회의원",
+      "edu": [
+        "동아대학교 사회복지대학원 사회복지학석사"
+      ],
+      "career": [
+        "(전)부산광역시국공립어린이집연합회장",
+        "(현)서구의회운영기획위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 124만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,419만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 서구 충무대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100159935/hakruk/20260323113915547_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100159935/gyungruk/20260514145322408_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165601",
+      "name": "나영호",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2602/Hb100165601/gicho/thumbnail.100165601.JPG?ver=2125729",
+      "birth": "19670820",
+      "gender": "남",
+      "age": 58,
+      "job": "부산체험아카데미 대표",
+      "edu": [
+        "동아대학교 법학과 졸업"
+      ],
+      "career": [
+        "(전)꼬망쎄어린이집 대표",
+        "(현)부산체험아카데미 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,407만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,477만원",
+        "체납": "148만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100165601/byeonguk/20260515163102486_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100165601/byeonguk/20260515163102566_4.PDF"
+      ],
+      "addr": "부산광역시 서구 대티로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100165601/hakruk/20260515163102901_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2602/Hb100165601/gyungruk/20260515163103003_9.PDF"
+      ]
+    }
+  ]
+}

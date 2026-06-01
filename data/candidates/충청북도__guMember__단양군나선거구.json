@@ -1,0 +1,174 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "단양군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162163",
+      "name": "오시백",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19590205",
+      "gender": "남",
+      "age": 67,
+      "job": "단양군의회의원",
+      "edu": [
+        "대원대학교 전기전자계열 전기전자전공(야간) 졸업"
+      ],
+      "career": [
+        "(전) 성신양회 노동조합 위원장",
+        "(현) 단양군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 단양군 매포읍 평동38길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100162163/hakruk/20260413140849922_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100162163/gyungruk/20260514182120788_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158662",
+      "name": "강미숙",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19510325",
+      "gender": "여",
+      "age": 75,
+      "job": "단양군의회의원",
+      "edu": [
+        "동국대학교 불교대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전) 세경대학교 미술치료과 강사",
+        "(현) 단양군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 단양군 가곡면 을전길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100158662/hakruk/20260322103857854_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100158662/gyungruk/20260514181738599_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159110",
+      "name": "김진수",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19740620",
+      "gender": "남",
+      "age": 51,
+      "job": "승원건설(주) 대표",
+      "edu": [
+        "국립한국교통대학교 건설방재융합공학과 재학중"
+      ],
+      "career": [
+        "(전) 영춘면주민자치위원장",
+        "(현) 국민의힘 충북연합회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 단양군 영춘면 온달평강로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100159110/hakruk/20260515092651384_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100159110/gyungruk/20260515092651471_2.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160637",
+      "name": "이상훈",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19760215",
+      "gender": "남",
+      "age": 50,
+      "job": "단양군의회의원",
+      "edu": [
+        "건국대학교 사회과학대학원 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전) 제8대 단양군의회 의원",
+        "(현) 제9대 단양군의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 단양군 매포읍 평동4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100160637/hakruk/20260325165116020_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100160637/gyungruk/20260514130108783_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159064",
+      "name": "최순철",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19580225",
+      "gender": "남",
+      "age": 68,
+      "job": "농축산업",
+      "edu": [
+        "영춘중학교 졸업"
+      ],
+      "career": [
+        "(전) 단양군 이장연합회장",
+        "(현) 영춘면 이장협의회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 단양군 영춘면 용진길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100159064/hakruk/20260512200049470_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100159064/gyungruk/20260514172534453_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100163054",
+      "name": "전혜란",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19800720",
+      "gender": "여",
+      "age": 45,
+      "job": "보떼네일대표",
+      "edu": [
+        "강릉영동대학 미용예술과(야간) 졸업"
+      ],
+      "career": [
+        "(전) 충청북도학교학부모 연합회장",
+        "(현) 충청북도교육청특별고문"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 단양군 매포읍 평동4로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100163054/hakruk/20260428180557916_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4305/Hb100163054/gyungruk/20260515142847404_11.PDF"
+      ]
+    }
+  ]
+}

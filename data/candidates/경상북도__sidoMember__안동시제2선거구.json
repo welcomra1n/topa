@@ -1,0 +1,125 @@
+{
+  "electionType": "시·도의원",
+  "district": "안동시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163647",
+      "name": "최미연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100163647/gicho/thumbnail.100163647.JPG?ver=2104165",
+      "birth": "19670210",
+      "gender": "여",
+      "age": 59,
+      "job": "사)경북문화유산보존회 사무국장",
+      "edu": [
+        "안동대학교 일반대학원 사학과 한국사전공 수료(석사과정)"
+      ],
+      "career": [
+        "(전)독립기념관 이사",
+        "(현)더불어민주당 경북도당 교육·연수 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 5,303만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,144만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163647/junkwa/20260514123153724_8.PDF"
+      ],
+      "addr": "경상북도 안동시 경동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163647/hakruk/20260514123153801_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163647/gyungruk/20260514123153914_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163691",
+      "name": "권백신",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100163691/gicho/thumbnail.100163691.JPG?ver=2104855",
+      "birth": "19710711",
+      "gender": "남",
+      "age": 54,
+      "job": "무직",
+      "edu": [
+        "서울대학교 사회과학대학 정치학과 졸업"
+      ],
+      "career": [
+        "(전)국토교통부 장관정책보좌관",
+        "(전)코레일관광개발(주) 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "20억 1,201만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,599만원",
+        "체납": "37만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163691/junkwa/20260514164004354_10.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163691/byeonguk/20260514164003974_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163691/byeonguk/20260514164004022_6.PDF"
+      ],
+      "addr": "경상북도 안동시 강남1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163691/hakruk/20260514164004393_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100163691/gyungruk/20260514164004454_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157660",
+      "name": "김상진",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4706/Hb100157660/gicho/thumbnail.100157660.JPG?ver=2012687",
+      "birth": "19830307",
+      "gender": "남",
+      "age": 43,
+      "job": "무직",
+      "edu": [
+        "국립안동대학교 행정경영대학원 자치행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)경상북도농식품유통교육진흥원 차장",
+        "(전)제8차 영남만인소집행위원회 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,446만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "318만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100157660/byeonguk/20260514172235997_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100157660/byeonguk/20260514172236085_9.PDF"
+      ],
+      "addr": "경상북도 안동시 전거리8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100157660/hakruk/20260515114051057_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4706/Hb100157660/gyungruk/20260514172236575_15.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "함평군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160536",
+      "name": "정현웅",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4623/Hb100160536/gicho/thumbnail.100160536.JPG?ver=2025428",
+      "birth": "19580810",
+      "gender": "남",
+      "age": 67,
+      "job": "자영업",
+      "edu": [
+        "동아보건대학교 사회복지전공 2년 제적(2017.3~2022.4)"
+      ],
+      "career": [
+        "(현)제9대 함평군의회 전반기 운영위원장",
+        "(전)제8대 함평군의회 경제건설위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 3,896만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "926만원",
+        "체납": "46만원",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100160536/junkwa/20260325135309937_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100160536/byeonguk/20260513202452178_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100160536/byeonguk/20260513202452270_6.PDF"
+      ],
+      "addr": "전라남도 함평군 월야면 내세길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100160536/hakruk/20260325135310042_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100160536/gyungruk/20260513202452651_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160218",
+      "name": "김은영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4623/Hb100160218/gicho/thumbnail.100160218.JPG?ver=2021465",
+      "birth": "19770826",
+      "gender": "여",
+      "age": 48,
+      "job": "함평군의회의원",
+      "edu": [
+        "송원전문대학 유아교육과 졸업"
+      ],
+      "career": [
+        "(현)함평군의회의원",
+        "(전)(사)한국여성농업인 함평군연합회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,521만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "390만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 함평군 대동면 학동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100160218/hakruk/20260323174959242_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100160218/gyungruk/20260513205554031_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160003",
+      "name": "정철성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4623/Hb100160003/gicho/thumbnail.100160003.JPG?ver=2020278",
+      "birth": "19710502",
+      "gender": "남",
+      "age": 55,
+      "job": "농업인",
+      "edu": [
+        "전남대학교 대학원 건축공학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)함평군 나비골농협 비상임이사",
+        "(현)더불어민주당 함평지역위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 7,814만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "135만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100160003/byeonguk/20260513203135017_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100160003/byeonguk/20260513203135121_5.PDF"
+      ],
+      "addr": "전라남도 함평군 해보면 산내길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100160003/hakruk/20260323141755663_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100160003/gyungruk/20260513203135480_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159901",
+      "name": "박문서",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4623/Hb100159901/gicho/thumbnail.100159901.JPG?ver=2020428",
+      "birth": "19631007",
+      "gender": "남",
+      "age": 62,
+      "job": "함평군의회의원",
+      "edu": [
+        "고구려대학교 재활복지상담과 졸업"
+      ],
+      "career": [
+        "(현)함평군의회 경제건설위원장",
+        "(전)함평군의회부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "9억 9,331만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,137만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100159901/junkwa/20260323143509280_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100159901/byeonguk/20260513193003532_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100159901/byeonguk/20260513193003624_6.PDF"
+      ],
+      "addr": "전라남도 함평군 월야면 밀재로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100159901/hakruk/20260323143509383_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4623/Hb100159901/gyungruk/20260513193003889_9.PDF"
+      ]
+    }
+  ]
+}

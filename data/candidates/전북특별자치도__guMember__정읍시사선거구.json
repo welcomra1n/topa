@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "정읍시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154195",
+      "name": "정상섭",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19640917",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 대학원 법학과 졸업(법학석사)"
+      ],
+      "career": [
+        "(전)제8대 정읍시의회의원",
+        "(전)재단법인 명봉도서관장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 시기1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100154195/hakruk/20260220142925988_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100154195/gyungruk/20260514102133974_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154276",
+      "name": "김영현",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19810804",
+      "gender": "남",
+      "age": 44,
+      "job": "자영업(셀프빨래방 운영)",
+      "edu": [
+        "군산대학교 교육대학원 교육학과 졸업(교육학석사 체육교육)"
+      ],
+      "career": [
+        "(현)더불어민주당 전북특별자치도당 청년위원회 부위원장",
+        "(전)새마을문고 정읍시지부 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 정읍남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100154276/hakruk/20260220182118890_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100154276/gyungruk/20260514173132316_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100158440",
+      "name": "이홍로",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19620106",
+      "gender": "남",
+      "age": 64,
+      "job": "구파백정기의사 기념사업회 회장",
+      "edu": [
+        "원광대학교 행정대학원 지방자치학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)구파백정기의사기념사업회 회장",
+        "(전)정읍시의회 제2,4,5대 의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 남북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100158440/hakruk/20260316162122154_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100158440/gyungruk/20260514132042342_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100160733",
+      "name": "이만재",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19600624",
+      "gender": "남",
+      "age": 65,
+      "job": "정읍시의회 의원",
+      "edu": [
+        "우석대학교 경영문화대학원 경영학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(전)제7대 정읍시의회 의원",
+        "(현)제9대 정읍시의회 후반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 정읍시 남산5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100160733/hakruk/20260326150145649_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5307/Hb100160733/gyungruk/20260514174032428_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "함양군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164127",
+      "name": "이영미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4817/Hb100164127/gicho/thumbnail.100164127.JPG?ver=2110583",
+      "birth": "19590120",
+      "gender": "여",
+      "age": 67,
+      "job": "강사 ",
+      "edu": [
+        "대성여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(전)적십자봉사회함양군협의회장",
+        "(전)함양군여성단체 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 5,316만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "377만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 함양군 함양읍 함양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4817/Hb100164127/hakruk/20260513163140467_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4817/Hb100164127/gyungruk/20260513163140550_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164155",
+      "name": "임진희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4817/Hb100164155/gicho/thumbnail.100164155.JPG?ver=2110650",
+      "birth": "19880307",
+      "gender": "여",
+      "age": 38,
+      "job": "(주)삼성정보통신 이사 ",
+      "edu": [
+        "경상국립대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)국민의힘 함양군 차세대여성위원회 회장",
+        "(전)국민의힘 경남도당 청년부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 20만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "8,081만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 함양군 함양읍 함양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4817/Hb100164155/hakruk/20260513164555230_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4817/Hb100164155/gyungruk/20260513164555330_11.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4817/Hb100164155/gyungruk/20260513164555461_12.PDF"
+      ]
+    }
+  ]
+}

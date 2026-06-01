@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "예천군제1선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100156670",
+      "name": "김재환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100156670/gicho/thumbnail.100156670.JPG?ver=2002557",
+      "birth": "19680309",
+      "gender": "남",
+      "age": 58,
+      "job": "농업",
+      "edu": [
+        "경북도립대학교 지방행정과 졸업(행정전문학사)"
+      ],
+      "career": [
+        "(전)국제라이온스협회 356-E(경북)지구 32대 총재",
+        "(현)예천군체육회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 7,719만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,832만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100156670/junkwa/20260227163937174_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100156670/byeonguk/20260514112647992_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100156670/byeonguk/20260514112648082_7.PDF"
+      ],
+      "addr": "경상북도 예천군 감천면 수한길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100156670/hakruk/20260227163937334_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100156670/gyungruk/20260514112648592_13.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158154",
+      "name": "조동광",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100158154/gicho/thumbnail.100158154.JPG?ver=2011436",
+      "birth": "19650924",
+      "gender": "남",
+      "age": 60,
+      "job": "축산업",
+      "edu": [
+        "울산공업전문대학 조선과 졸업"
+      ],
+      "career": [
+        "(전)호텔롯데 롯데월드 총무팀(인사교육, 노무후생업무)",
+        "(전)감천면체육회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 3,114만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,892만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100158154/byeonguk/20260515112937424_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100158154/byeonguk/20260515112937511_5.PDF"
+      ],
+      "addr": "경상북도 예천군 감천면 만맛길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100158154/hakruk/20260512142732895_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100158154/gyungruk/20260515112937752_8.PDF"
+      ]
+    }
+  ]
+}

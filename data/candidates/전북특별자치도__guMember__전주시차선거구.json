@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "전주시차선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156305",
+      "name": "신동이",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19861116",
+      "gender": "남",
+      "age": 39,
+      "job": "자영업",
+      "edu": [
+        "전주대학교 경영학부 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 전주시병지역위원회 청년위원회 위원장",
+        "(현)더불어민주당 전라북도당 청년경제인 특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 아중6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100156305/hakruk/20260225183439810_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100156305/gyungruk/20260514180808109_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159087",
+      "name": "온혜정",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19750724",
+      "gender": "여",
+      "age": 50,
+      "job": "전주시의회의원",
+      "edu": [
+        "전주공업전문대학 비서과 졸업 (현 전주비전대학교)"
+      ],
+      "career": [
+        "(현)전주시의회의원",
+        "(현)전주시의회 더불어민주당 원내부대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 호성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100159087/hakruk/20260320161916218_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100159087/gyungruk/20260514174506787_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158963",
+      "name": "오현숙",
+      "party": "정의당",
+      "photo": "",
+      "birth": "19690124",
+      "gender": "여",
+      "age": 57,
+      "job": "전북특별자치도의회 의원",
+      "edu": [
+        "한국방송통신대학교 농학과 졸업"
+      ],
+      "career": [
+        "(현)전북특별자치도의회 의원",
+        "(전)8대~9대 전주시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 호성2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100158963/hakruk/20260323191506802_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100158963/gyungruk/20260515174042546_1.PDF"
+      ]
+    }
+  ]
+}

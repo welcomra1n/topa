@@ -1,0 +1,129 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "구미시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158636",
+      "name": "이영규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100158636/gicho/thumbnail.100158636.JPG?ver=2108606",
+      "birth": "19751203",
+      "gender": "남",
+      "age": 50,
+      "job": "자영업",
+      "edu": [
+        "구미1대학(현 구미대학교) 마케팅경영과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 경북도당 직능위원회 사무국장",
+        "(현)더불어민주당 구미갑지역위원회 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3,407만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,314만원",
+        "체납": "104만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158636/junkwa/20260317171950199_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158636/byeonguk/20260514154030743_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158636/byeonguk/20260514154030854_2.PDF"
+      ],
+      "addr": "경상북도 구미시 상사동로6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158636/hakruk/20260317171950273_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100158636/gyungruk/20260514163236737_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162119",
+      "name": "장세구",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162119/gicho/thumbnail.100162119.JPG?ver=2042670",
+      "birth": "19650809",
+      "gender": "남",
+      "age": 60,
+      "job": "구미시의회의원",
+      "edu": [
+        "구미대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)구미시의회 부의장",
+        "(현)구미시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "89억 7,117만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "20억 8,660만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162119/junkwa/20260410112514713_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162119/byeonguk/20260514171406620_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162119/byeonguk/20260514171406687_2.PDF"
+      ],
+      "addr": "경상북도 구미시 신비로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162119/hakruk/20260410112514820_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162119/gyungruk/20260514171445252_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161769",
+      "name": "김정도",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100161769/gicho/thumbnail.100161769.JPG?ver=2038880",
+      "birth": "19930812",
+      "gender": "남",
+      "age": 32,
+      "job": "구미시의회의원",
+      "edu": [
+        "동국대학교 대학원 법학과 석사과정 수료"
+      ],
+      "career": [
+        "(전)동국대학교 총학생회장",
+        "(현)구미시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,536만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,515만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161769/byeonguk/20260514144522585_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161769/byeonguk/20260514144522692_2.PDF"
+      ],
+      "addr": "경상북도 구미시 1공단로9길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161769/hakruk/20260407162343793_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100161769/gyungruk/20260514144522993_5.PDF"
+      ]
+    }
+  ]
+}

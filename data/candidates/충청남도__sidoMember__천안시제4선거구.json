@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "천안시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161577",
+      "name": "구형서",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4417/Hb100161577/gicho/thumbnail.100161577.JPG?ver=2035375",
+      "birth": "19811126",
+      "gender": "남",
+      "age": 44,
+      "job": "충청남도의회의원",
+      "edu": [
+        "호서대학교 일반대학원 재난안전시스템학과 석사과정 2학기 재학중"
+      ],
+      "career": [
+        "(현)충청남도의회의원",
+        "(현)더불어민주당 정책위 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,997만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,976만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161577/byeonguk/20260514184646707_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161577/byeonguk/20260514184646797_7.PDF"
+      ],
+      "addr": "충청남도 천안시 서북구 불당21로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161577/hakruk/20260403131344154_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161577/gyungruk/20260514184647217_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161163",
+      "name": "김은주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4417/Hb100161163/gicho/thumbnail.100161163.JPG?ver=2117272",
+      "birth": "19660827",
+      "gender": "여",
+      "age": 59,
+      "job": "(사)충청예술원 대표",
+      "edu": [
+        "중앙대학교 대학원 음악학과 수료(박사과정)"
+      ],
+      "career": [
+        "(현)국민의힘 충남도당 문화예술위원장",
+        "(현)한국여성유권자 충남연맹 천안지부 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 6,758만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5억 4,002만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161163/junkwa/20260330172745766_1.PDF"
+      ],
+      "addr": "충청남도 천안시 서북구 불당17길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161163/hakruk/20260330172745852_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4417/Hb100161163/gyungruk/20260514184755378_9.PDF"
+      ]
+    }
+  ]
+}

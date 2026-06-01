@@ -1,0 +1,118 @@
+{
+  "electionType": "시·도의원",
+  "district": "진주시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158134",
+      "name": "강정봉",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100158134/gicho/thumbnail.100158134.JPG?ver=2011327",
+      "birth": "19650707",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "경상대학교(현 경상국립대학교) 화학과 졸업"
+      ],
+      "career": [
+        "(전)창원지방검찰청 진주지청 수사과장",
+        "(전)창원지방검찰청 총무과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 8,943만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,282만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100158134/byeonguk/20260513184051726_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100158134/byeonguk/20260513184051835_6.PDF"
+      ],
+      "addr": "경상남도 진주시 새평거로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100158134/hakruk/20260313112042189_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100158134/gyungruk/20260513184052265_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161649",
+      "name": "양해영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100161649/gicho/thumbnail.100161649.JPG?ver=2112714",
+      "birth": "19650708",
+      "gender": "여",
+      "age": 60,
+      "job": "진주시의회의원",
+      "edu": [
+        "진주산업대학교 벤처창업대학원졸업(아동복지학석사)"
+      ],
+      "career": [
+        "(전)제9·10대 경남도의회의원",
+        "(전)제9대 진주시의회 전반기 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 7,389만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,793만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161649/junkwa/20260403172111310_1.PDF"
+      ],
+      "addr": "경상남도 진주시 신평공원길89번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161649/hakruk/20260403172111413_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100161649/gyungruk/20260512211430052_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163409",
+      "name": "황진선",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4803/Hb100163409/gicho/thumbnail.100163409.JPG?ver=2100653",
+      "birth": "19600820",
+      "gender": "여",
+      "age": 65,
+      "job": "진주시의회의원",
+      "edu": [
+        "선명여자상업고등학교 졸업 "
+      ],
+      "career": [
+        "(전)진주시의회 기획문화위원장",
+        "(현)진주시의회 부의장(후반기)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,984만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,536만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 진주시 명석면 관덕길187번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100163409/hakruk/20260504162500954_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4803/Hb100163409/gyungruk/20260512212241465_11.PDF"
+      ]
+    }
+  ]
+}

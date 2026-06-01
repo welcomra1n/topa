@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "금정구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155126",
+      "name": "임성태",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2612/Hb100155126/gicho/thumbnail.100155126.JPG?ver=1992939",
+      "birth": "19720904",
+      "gender": "남",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 일반대학원 경제학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)부산대학교 사회급변현상연구소 전임연구원",
+        "(전)부산광역시의회 의정자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,448만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,821만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100155126/byeonguk/20260515113219469_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100155126/byeonguk/20260515113219579_4.PDF"
+      ],
+      "addr": "부산광역시 금정구 금강로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100155126/hakruk/20260220170226142_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100155126/gyungruk/20260515113219871_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158641",
+      "name": "이준호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2612/Hb100158641/gicho/thumbnail.100158641.JPG?ver=2013961",
+      "birth": "19891229",
+      "gender": "남",
+      "age": 36,
+      "job": "부산광역시의회의원",
+      "edu": [
+        "부산대학교 일반대학원 체육인문과학전공 박사"
+      ],
+      "career": [
+        "(현)부산시의회 의원",
+        "(전)해군사관학교 조교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,276만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "198만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100158641/byeonguk/20260514144021587_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100158641/byeonguk/20260514144021688_5.PDF"
+      ],
+      "addr": "부산광역시 금정구 중앙대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100158641/hakruk/20260317174044064_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100158641/gyungruk/20260514144021895_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부산진구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156971",
+      "name": "강지백",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100156971/gicho/thumbnail.100156971.JPG?ver=2112999",
+      "birth": "19890421",
+      "gender": "남",
+      "age": 37,
+      "job": "부산진구의회의원",
+      "edu": [
+        "동의대학교 대학원 경제·무역학과 경제학 석사"
+      ],
+      "career": [
+        "(전)부산진구의회 더불어민주당 원내대표",
+        "(현)9대 부산진구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 589만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "186만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100156971/byeonguk/20260515094647831_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100156971/byeonguk/20260515094647931_4.PDF"
+      ],
+      "addr": "부산광역시 부산진구 마철로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100156971/hakruk/20260323163359695_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100156971/gyungruk/20260515094648101_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163938",
+      "name": "이분희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2605/Hb100163938/gicho/thumbnail.100163938.JPG?ver=2107297",
+      "birth": "19680711",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "동서대학교 미래커리어대학 사회복지상담학과 재학중"
+      ],
+      "career": [
+        "(전)국민의힘 20대 대선 중앙선대위 조직통합본부 네트워크어게인총괄위원장",
+        "(현)제9대 부산진구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,438만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "264만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 부산진구 백양관문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163938/hakruk/20260511183714733_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2605/Hb100163938/gyungruk/20260515132518281_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163576",
+      "name": "배금강",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19600615",
+      "gender": "남",
+      "age": 65,
+      "job": "자영업(금강디자인 대표)",
+      "edu": [
+        "동아대학교 경영대학원 경영학과 석사과정 졸업"
+      ],
+      "career": [
+        "(전)새마을지도자부산진구협의회 회장",
+        "(현)국민의힘 중앙위원회 부산연합회 수석부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    }
+  ]
+}

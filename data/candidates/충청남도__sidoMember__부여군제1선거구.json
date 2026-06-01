@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "부여군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158837",
+      "name": "민병희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4411/Hb100158837/gicho/thumbnail.100158837.JPG?ver=2015033",
+      "birth": "19691026",
+      "gender": "여",
+      "age": 56,
+      "job": "부여군의회 의원",
+      "edu": [
+        "공주대학교 경영행정대학원 졸업(경영학석사)"
+      ],
+      "career": [
+        "(현)제9대 부여군의회 의원",
+        "(전)제8대 부여군의원 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 4,926만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,421만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 부여군 부여읍 사비로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100158837/hakruk/20260319140823090_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100158837/gyungruk/20260514140949182_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156954",
+      "name": "정헌구",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4411/Hb100156954/gicho/thumbnail.100156954.JPG?ver=2003953",
+      "birth": "19800319",
+      "gender": "남",
+      "age": 46,
+      "job": "건설업",
+      "edu": [
+        "대전대학교 토목공학과 졸업(공학사)"
+      ],
+      "career": [
+        "(현)국제로타리3680지구 부여중앙로타리클럽 회장",
+        "(전)국민의힘 부여군 당원협의회 청년위원회 총괄위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 3,107만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "864만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100156954/byeonguk/20260514130256572_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100156954/byeonguk/20260514130256671_5.PDF"
+      ],
+      "addr": "충청남도 부여군 부여읍 중앙로5번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100156954/hakruk/20260303183559068_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4411/Hb100156954/gyungruk/20260514130257070_9.PDF"
+      ]
+    }
+  ]
+}

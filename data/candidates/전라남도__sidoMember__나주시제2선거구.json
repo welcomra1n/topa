@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "나주시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155817",
+      "name": "최명수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4606/Hb100155817/gicho/thumbnail.100155817.JPG?ver=2005246",
+      "birth": "19580520",
+      "gender": "남",
+      "age": 68,
+      "job": "전라남도의회의원",
+      "edu": [
+        "고구려대학교 사회복지과졸업(현 나주대학교 사회복지과)"
+      ],
+      "career": [
+        "(현)제12대 전라남도의회의원",
+        "(전)나주시 정책기획실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 390만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,803만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155817/byeonguk/20260515110145599_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155817/byeonguk/20260515110145678_5.PDF"
+      ],
+      "addr": "전라남도 나주시 왕곡면 구천길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155817/hakruk/20260515112802396_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4606/Hb100155817/gyungruk/20260515110146077_9.PDF"
+      ]
+    }
+  ]
+}

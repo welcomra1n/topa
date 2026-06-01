@@ -1,0 +1,160 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "포항시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163341",
+      "name": "김만호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100163341/gicho/thumbnail.100163341.JPG?ver=2100134",
+      "birth": "19600320",
+      "gender": "남",
+      "age": 66,
+      "job": "포항시의원",
+      "edu": [
+        "가톨릭상지대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 정책위원회 부의장",
+        "(현)포항시의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,682만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,130만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163341/byeonguk/20260513091227699_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163341/byeonguk/20260513091227770_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 새천년대로1123번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163341/hakruk/20260504120739916_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163341/gyungruk/20260513091228166_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162909",
+      "name": "황찬규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100162909/gicho/thumbnail.100162909.JPG?ver=2076831",
+      "birth": "19691130",
+      "gender": "남",
+      "age": 56,
+      "job": "포항시의회의원",
+      "edu": [
+        "경기대학교 건축공학과 졸업"
+      ],
+      "career": [
+        "(현)포항시의원",
+        "(전)국민의힘 경북도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "37억 6,279만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 5,215만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162909/byeonguk/20260511203708507_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162909/byeonguk/20260511203708624_7.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 우창로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162909/hakruk/20260506173826171_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162909/gyungruk/20260511203709062_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160981",
+      "name": "김정희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100160981/gicho/thumbnail.100160981.JPG?ver=2029116",
+      "birth": "19680415",
+      "gender": "여",
+      "age": 58,
+      "job": "주부",
+      "edu": [
+        "성덕대학교(현.성운대학교) 사회복지상담과 졸업"
+      ],
+      "career": [
+        "(전)포항여자고등학교 총동창회 사무국장",
+        "(현)문화복지사 포항시지회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "5억 149만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,081만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100160981/junkwa/20260504172942804_1.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 아치로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100160981/hakruk/20260504172942870_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100160981/gyungruk/20260515093338358_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154397",
+      "name": "박희진",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100154397/gicho/thumbnail.100154397.JPG?ver=1990891",
+      "birth": "19751107",
+      "gender": "여",
+      "age": 50,
+      "job": "교육공무직(특수교육실무사)",
+      "edu": [
+        "부산대학교 환경공학과 졸업"
+      ],
+      "career": [
+        "(현)진보당 포항시위원장",
+        "(전)한국청년연대 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 200만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "59만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100154397/junkwa/20260430175734675_1.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 중앙로419번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100154397/hakruk/20260430175734787_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100154397/gyungruk/20260512193952395_8.PDF"
+      ]
+    }
+  ]
+}

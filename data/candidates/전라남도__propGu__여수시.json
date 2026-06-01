@@ -1,0 +1,223 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "여수시",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165707",
+      "name": "최정숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100165707/gicho/thumbnail.100165707.JPG?ver=2127326",
+      "birth": "19670307",
+      "gender": "여",
+      "age": 59,
+      "job": "자영업",
+      "edu": [
+        "한영대학교 사회복지전공 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 여성위원회 부위원장",
+        "(현)더불어민주당 여수(을) 지역위원회 여성국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,248만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,170만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 여수시 소라면 상세동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165707/hakruk/20260515164055981_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165707/gyungruk/20260515164056094_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165709",
+      "name": "김석환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100165709/gicho/thumbnail.100165709.JPG?ver=2127350",
+      "birth": "19840525",
+      "gender": "남",
+      "age": 42,
+      "job": "돌산노인전문요양원 원장",
+      "edu": [
+        "전남대학교 정책대학원 일반행정전공 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전)민주당 여수갑지역위 청년위원장",
+        "(현)돌산노인전문요양원 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 7,085만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,512만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165709/byeonguk/20260515164014054_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165709/byeonguk/20260515164014150_6.PDF"
+      ],
+      "addr": "전라남도 여수시 박람회길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165709/hakruk/20260515164014560_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165709/gyungruk/20260515164014660_12.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165710",
+      "name": "곽인숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100165710/gicho/thumbnail.100165710.JPG?ver=2127421",
+      "birth": "19571104",
+      "gender": "여",
+      "age": 68,
+      "job": "여수시 문화관광해설사",
+      "edu": [
+        "한영대학(현 한영대학교) 관광전공 졸업"
+      ],
+      "career": [
+        "(현)여수시 여성단체연합회 회장",
+        "(현)여수시 문화관광해설사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "12억 930만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,989만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165710/junkwa/20260515164704244_10.PDF"
+      ],
+      "addr": "전라남도 여수시 선원2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165710/hakruk/20260515164704342_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165710/gyungruk/20260515164704453_12.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100165711",
+      "name": "박경숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100165711/gicho/thumbnail.100165711.JPG?ver=2127463",
+      "birth": "19620125",
+      "gender": "여",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "한려대학교 사회복지대학원 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)민주당 여수갑지역위 여성위원장",
+        "(전)나진어린이집 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 8,567만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "728만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 여수시 여서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165711/hakruk/20260515163935751_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165711/gyungruk/20260515163935861_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165468",
+      "name": "조혜현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100165468/gicho/thumbnail.100165468.JPG?ver=2120586",
+      "birth": "19811027",
+      "gender": "여",
+      "age": 44,
+      "job": "방과후강사",
+      "edu": [
+        "서울여자대학교 영어영문학과 3학년 제적(2000.3.~2002.2.)"
+      ],
+      "career": [
+        "(현)방과후강사",
+        "(현)여수짐이지 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,900만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,321만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 여수시 좌수영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165468/hakruk/20260515004502432_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165468/gyungruk/20260515004502542_14.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165389",
+      "name": "최해국",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100165389/gicho/thumbnail.100165389.JPG?ver=2119924",
+      "birth": "19860525",
+      "gender": "여",
+      "age": 40,
+      "job": "무직",
+      "edu": [
+        "건국대학교 교육대학원 교육학과 미용교육전공 졸업"
+      ],
+      "career": [
+        "(전)순천청암고등학교 기간제교사",
+        "(전)데일리한국 광주·전남 취재본부 부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 83만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "310만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 여수시 율촌면 가장문화길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165389/hakruk/20260515003803276_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100165389/gyungruk/20260515003803401_11.PDF"
+      ]
+    }
+  ]
+}

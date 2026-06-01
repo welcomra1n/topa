@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "홍천군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161152",
+      "name": "용준순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5212/Hb100161152/gicho/thumbnail.100161152.JPG?ver=2030242",
+      "birth": "19730807",
+      "gender": "남",
+      "age": 52,
+      "job": "정당인",
+      "edu": [
+        "송호대학교 사회복지과(야) 졸업"
+      ],
+      "career": [
+        "(전) 홍천축산농협 비상임감사",
+        "(현) 홍천군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 5,031만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,500만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 홍천군 남면 시동안로201번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100161152/hakruk/20260330175736567_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100161152/gyungruk/20260515144023608_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161097",
+      "name": "최진현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5212/Hb100161097/gicho/thumbnail.100161097.JPG?ver=2118540",
+      "birth": "19580120",
+      "gender": "남",
+      "age": 68,
+      "job": "농업",
+      "edu": [
+        "상지영서대학교 도시조경인테리어과(현 상지대학교) 졸업"
+      ],
+      "career": [
+        "(전) 강원인삼농협 조합장",
+        "(현) 새농팔봉2리영농조합법인 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "38억 3,996만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 930만원",
+        "체납": "17만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 홍천군 서면 오도치길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100161097/hakruk/20260330163952767_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100161097/gyungruk/20260515144218724_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159355",
+      "name": "남궁석",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5212/Hb100159355/gicho/thumbnail.100159355.JPG?ver=2017674",
+      "birth": "19601109",
+      "gender": "남",
+      "age": 65,
+      "job": "농업",
+      "edu": [
+        "강원대학교 법과대학 행정학과 졸업"
+      ],
+      "career": [
+        "(현) 홍천군주민수당운동본부 공동대표",
+        "(현) 진보당 강원특별자치도당 농민위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 5,536만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "84만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 홍천군 영귀미면 속초길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100159355/hakruk/20260322155258361_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100159355/gyungruk/20260515144340512_9.PDF"
+      ]
+    }
+  ]
+}

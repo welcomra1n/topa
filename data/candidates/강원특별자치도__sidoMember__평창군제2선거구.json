@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "평창군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155954",
+      "name": "김동용",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5215/Hb100155954/gicho/thumbnail.100155954.JPG?ver=1998785",
+      "birth": "19780513",
+      "gender": "남",
+      "age": 48,
+      "job": "정당인",
+      "edu": [
+        "진부고등학교 졸업"
+      ],
+      "career": [
+        "(전)진부중.고등학교총동문회사무국장",
+        "(현)진부면체육회부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8,250만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "68만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 평창군 진부면 한산동모낼길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5215/Hb100155954/hakruk/20260224145725864_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5215/Hb100155954/gyungruk/20260513144825203_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161136",
+      "name": "최종수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5215/Hb100161136/gicho/thumbnail.100161136.JPG?ver=2030127",
+      "birth": "19580109",
+      "gender": "남",
+      "age": 68,
+      "job": "강원특별자치도의회 의원",
+      "edu": [
+        "영동전문대학 경영과(위탁) 졸업 (경영전문학사)"
+      ],
+      "career": [
+        "(현)강원특별자치도의회의원",
+        "(전)진부면장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "20억 5,485만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "932만원",
+        "체납": "157만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 평창군 진부면 진부시장뒷길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5215/Hb100161136/hakruk/20260330164746757_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5215/Hb100161136/gyungruk/20260513133749156_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "진천군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161204",
+      "name": "김성우",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630107",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "동양공업전문대학 공업화학과 졸업"
+      ],
+      "career": [
+        "(전)광혜원농공단지 관리소장",
+        "(현)진천군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 광혜원면 장기길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100161204/hakruk/20260413155153027_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100161204/gyungruk/20260513144153405_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162231",
+      "name": "성한경",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19660222",
+      "gender": "여",
+      "age": 60,
+      "job": "진천군의회의원",
+      "edu": [
+        "일신여자고등학교 졸업"
+      ],
+      "career": [
+        "(현)진천군의회의원",
+        "(현)사단법인 에너지와여성 충청북도지부 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 진천군 덕산읍 구산3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100162231/hakruk/20260413154333908_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4311/Hb100162231/gyungruk/20260512141352018_11.PDF"
+      ]
+    }
+  ]
+}

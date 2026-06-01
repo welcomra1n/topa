@@ -1,0 +1,122 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161027",
+      "name": "서다운",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100161027/gicho/thumbnail.100161027.JPG?ver=2029624",
+      "birth": "19890709",
+      "gender": "여",
+      "age": 36,
+      "job": "서구의회의원",
+      "edu": [
+        "충남대학교 국가정책대학원 국가정책학과 석사과정 재학"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(전)이재명대통령후보 대전선대위 공동대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,195만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "16만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 계룡로406번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161027/hakruk/20260330131023036_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161027/gyungruk/20260514153047211_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157235",
+      "name": "송재웅",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100157235/gicho/thumbnail.100157235.JPG?ver=2005851",
+      "birth": "19550501",
+      "gender": "남",
+      "age": 71,
+      "job": "정당인",
+      "edu": [
+        "서남대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)대전시청 출자 출연기관 예산 등 심의위원(4년)",
+        "(현)대전광역시 눈빛사랑 봉사회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,300만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,239만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100157235/byeonguk/20260514183702330_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100157235/byeonguk/20260514183702413_2.PDF"
+      ],
+      "addr": "대전광역시 서구 남선로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100157235/hakruk/20260305155640426_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100157235/gyungruk/20260514183621618_1.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100158828",
+      "name": "김동석",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100158828/gicho/thumbnail.100158828.JPG?ver=2014991",
+      "birth": "19730911",
+      "gender": "남",
+      "age": 52,
+      "job": "대한물리치료사협회 자문위원",
+      "edu": [
+        "충남대학교 법과대학 법학부 졸업"
+      ],
+      "career": [
+        "(전)사단법인 토닥토닥 이사장",
+        "(전)충남대학교 총학생회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 1,525만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,181만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158828/junkwa/20260319103408183_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158828/byeonguk/20260514175735145_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158828/byeonguk/20260514175735165_4.PDF"
+      ],
+      "addr": "대전광역시 서구 계룡로615번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158828/hakruk/20260319105713534_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100158828/gyungruk/20260514175735544_8.PDF"
+      ]
+    }
+  ]
+}

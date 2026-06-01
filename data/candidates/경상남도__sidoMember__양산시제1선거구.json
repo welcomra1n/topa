@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "양산시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156884",
+      "name": "이상열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100156884/gicho/thumbnail.100156884.JPG?ver=2003641",
+      "birth": "19660509",
+      "gender": "남",
+      "age": 60,
+      "job": "회사원",
+      "edu": [
+        "부산대학교 대학원 아동가족학과 수료(석사과정)"
+      ],
+      "career": [
+        "(전) 제11대 경상남도의회의원",
+        "(전) 양산 서전학원 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "24억 6,639만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,440만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156884/byeonguk/20260514132156158_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156884/byeonguk/20260514132156258_5.PDF"
+      ],
+      "addr": "경상남도 양산시 물금읍 신주로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156884/hakruk/20260303155144608_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100156884/gyungruk/20260514132156618_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162236",
+      "name": "문백청",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4814/Hb100162236/gicho/thumbnail.100162236.JPG?ver=2045370",
+      "birth": "19760405",
+      "gender": "여",
+      "age": 50,
+      "job": "자영업",
+      "edu": [
+        "부산디지털대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전) 물금읍문화체육회 회장",
+        "(현) 마음보다먼저걷는사람들 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,991만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "608만원",
+        "체납": "90만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 양산시 물금읍 오봉8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162236/hakruk/20260413132303328_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4814/Hb100162236/gyungruk/20260515093726804_9.PDF"
+      ]
+    }
+  ]
+}

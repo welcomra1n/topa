@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "철원군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153943",
+      "name": "지형운",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5218/Hb100153943/gicho/thumbnail.100153943.JPG?ver=1990459",
+      "birth": "19570723",
+      "gender": "남",
+      "age": 68,
+      "job": "농업",
+      "edu": [
+        "서울대학교 보건대학원 졸업(보건학 석사)"
+      ],
+      "career": [
+        "(전) 국가정보원 30년 근무(1급)",
+        "(현) 대형팜(파프리카농장) 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 2,816만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,207만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 철원군 철원읍 금학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5218/Hb100153943/hakruk/20260514174055751_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5218/Hb100153943/gyungruk/20260514163701847_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161216",
+      "name": "한종문",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5218/Hb100161216/gicho/thumbnail.100161216.JPG?ver=2031246",
+      "birth": "19691121",
+      "gender": "남",
+      "age": 56,
+      "job": "철원군의회 의원",
+      "edu": [
+        "신흥대학(현 신한대학교)경상정보계열 졸업(경영전공)"
+      ],
+      "career": [
+        "(현) 철원군의회 의원",
+        "(전) 철원군학교운영위원장협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 7,823만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,299만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 철원군 철원읍 묘장로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5218/Hb100161216/hakruk/20260514174204584_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5218/Hb100161216/gyungruk/20260514163809384_9.PDF"
+      ]
+    }
+  ]
+}

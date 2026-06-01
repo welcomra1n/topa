@@ -1,0 +1,150 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "북구바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155667",
+      "name": "정의헌",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100155667/gicho/thumbnail.100155667.JPG?ver=1996917",
+      "birth": "19950419",
+      "gender": "남",
+      "age": 31,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 정책대학원 석사과정 재학 중"
+      ],
+      "career": [
+        "(전)21대 국회의원 김승남 비서관",
+        "(현)노무현재단 청년기획단 1기 단원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,142만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "279만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155667/byeonguk/20260511204328738_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155667/byeonguk/20260511204328817_4.PDF"
+      ],
+      "addr": "광주광역시 북구 설죽로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155667/hakruk/20260430175713874_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155667/gyungruk/20260511204329057_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155528",
+      "name": "서은하",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100155528/gicho/thumbnail.100155528.JPG?ver=1996146",
+      "birth": "19800116",
+      "gender": "여",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "광주대학교 사회복지학부 졸업"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 광주광역시북구협의회 자문위원",
+        "(전)북구주민참여예산위원회 총괄간사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 9,185만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "767만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 설죽로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155528/hakruk/20260511204125089_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100155528/gyungruk/20260511204125179_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157147",
+      "name": "주수영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100157147/gicho/thumbnail.100157147.JPG?ver=2005219",
+      "birth": "19660211",
+      "gender": "여",
+      "age": 60,
+      "job": "한림원교육문화센타 주식회사 대표이사",
+      "edu": [
+        "조선대학교 외국어교육과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(현)더불어민주당 전진숙 국회의원 교육특별보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "25억 9,937만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "9,989만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 설죽로279번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157147/hakruk/20260430175751053_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100157147/gyungruk/20260515095723901_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154182",
+      "name": "손혜진",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2904/Hb100154182/gicho/thumbnail.100154182.JPG?ver=1991038",
+      "birth": "19761124",
+      "gender": "여",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "동신전문대학 경영과 졸업"
+      ],
+      "career": [
+        "(현) 9대 북구의회 의원",
+        "(현) 행복한마을공동체 우리동네사람들 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,472만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "107만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "광주광역시 북구 일곡로41번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100154182/hakruk/20260430175847407_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2904/Hb100154182/gyungruk/20260515095805381_6.PDF"
+      ]
+    }
+  ]
+}

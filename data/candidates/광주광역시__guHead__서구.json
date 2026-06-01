@@ -1,0 +1,45 @@
+{
+  "electionType": "구·시·군의 장",
+  "district": "서구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163972",
+      "name": "김이강",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100163972/gicho/thumbnail.100163972.JPG?ver=2117524",
+      "birth": "19710615",
+      "gender": "남",
+      "age": 54,
+      "job": "서구청장",
+      "edu": [
+        "전남대학교 경영대학원 경영학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현) 서구청장",
+        "(전) 대통령직속 일자리위원회 대외협력관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 9,847만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,585만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163972/byeonguk/20260513175943526_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163972/byeonguk/20260513175943555_6.PDF"
+      ],
+      "addr": "광주광역시 서구 풍암신흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163972/hakruk/20260513175944002_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100163972/gyungruk/20260513175944082_12.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "부안군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159668",
+      "name": "김원진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5317/Hb100159668/gicho/thumbnail.100159668.JPG?ver=2017601",
+      "birth": "19610609",
+      "gender": "남",
+      "age": 64,
+      "job": "정당인",
+      "edu": [
+        "호원대학교 경영학부 졸업"
+      ],
+      "career": [
+        "(현)부안군의회 더불어민주당 원내대표",
+        "(현)부안군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,052만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "673만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159668/byeonguk/20260515111344452_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159668/byeonguk/20260515111344555_2.PDF"
+      ],
+      "addr": "전북특별자치도 부안군 동진면 증동2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159668/hakruk/20260322140128456_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159668/gyungruk/20260514171641276_5.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159735",
+      "name": "오장환",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5317/Hb100159735/gicho/thumbnail.100159735.JPG?ver=2017954",
+      "birth": "19550108",
+      "gender": "남",
+      "age": 71,
+      "job": "농업인",
+      "edu": [
+        "전북과학대학교 복지계열 2학년 제적(2014.03~2015.09)"
+      ],
+      "career": [
+        "(전) 부안군의회의원",
+        "(전) 3670지구 부안서해로타리클럽 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 8,972만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,415만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159735/junkwa/20260322150402524_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159735/byeonguk/20260515111637286_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159735/byeonguk/20260515111637396_2.PDF"
+      ],
+      "addr": "전북특별자치도 부안군 백산면 응봉길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159735/hakruk/20260322150402579_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100159735/gyungruk/20260514172037447_5.PDF"
+      ]
+    }
+  ]
+}

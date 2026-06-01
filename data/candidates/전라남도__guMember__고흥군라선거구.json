@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고흥군라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160731",
+      "name": "박규대",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4612/Hb100160731/gicho/thumbnail.100160731.JPEG?ver=2027171",
+      "birth": "19740612",
+      "gender": "남",
+      "age": 51,
+      "job": "고흥군의회의원",
+      "edu": [
+        "순천제일대학 사회복지과 졸업"
+      ],
+      "career": [
+        "(전) 더불어민주당 전국농어민위원회 부위원장",
+        "(현) 제9대 고흥군의회의원(전반기 행정자치위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,961만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "386만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160731/byeonguk/20260514142144412_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160731/byeonguk/20260514142144526_6.PDF"
+      ],
+      "addr": "전라남도 고흥군 도화면 당곤길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160731/hakruk/20260326145629991_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160731/gyungruk/20260514142144921_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160386",
+      "name": "송종화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4612/Hb100160386/gicho/thumbnail.100160386.JPG?ver=2023207",
+      "birth": "19760318",
+      "gender": "남",
+      "age": 50,
+      "job": "사회복지사",
+      "edu": [
+        "광주대학교 사회복지전문대학원 박사과정 수료(사회복지학과)"
+      ],
+      "career": [
+        "(현) 제27대 포두면청년회장",
+        "(현) 더불어민주당 고흥보성장흥강진지역위원회 고흥군 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "11억 449만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,642만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160386/junkwa/20260324161016583_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160386/byeonguk/20260514093101843_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160386/byeonguk/20260514093101954_5.PDF"
+      ],
+      "addr": "전라남도 고흥군 포두면 후동2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160386/hakruk/20260324161016705_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4612/Hb100160386/gyungruk/20260514093102248_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "electionType": "시·도의원",
+  "district": "여수시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155687",
+      "name": "주연창",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100155687/gicho/thumbnail.100155687.JPG?ver=1997175",
+      "birth": "19670908",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "전남대학교 경영대학 지역개발학과 졸업"
+      ],
+      "career": [
+        "(전)제5대 여수시의회의원",
+        "(전)제10대 전라남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 5,901만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "767만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100155687/junkwa/20260515003818133_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100155687/byeonguk/20260514224122443_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100155687/byeonguk/20260514224122545_5.PDF"
+      ],
+      "addr": "전라남도 여수시 소라면 죽림로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100155687/hakruk/20260515003818244_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100155687/gyungruk/20260514224122884_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100158233",
+      "name": "최무경",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100158233/gicho/thumbnail.100158233.JPG?ver=2011884",
+      "birth": "19660909",
+      "gender": "남",
+      "age": 59,
+      "job": "전라남도의회의원",
+      "edu": [
+        "동신대학교 대학원 관광학과 졸업(관광학석사)"
+      ],
+      "career": [
+        "(현)제12대 전라남도의회의원",
+        "(전)제5대 여수시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "45억 8,131만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,050만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100158233/junkwa/20260313164902767_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100158233/byeonguk/20260514224220575_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100158233/byeonguk/20260514224220653_7.PDF"
+      ],
+      "addr": "전라남도 여수시 소라면 덕양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100158233/hakruk/20260313164902980_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100158233/gyungruk/20260514224221093_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162577",
+      "name": "김춘식",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4602/Hb100162577/gicho/thumbnail.100162577.JPG?ver=2060266",
+      "birth": "19601012",
+      "gender": "남",
+      "age": 65,
+      "job": "발명 연구가",
+      "edu": [
+        "한영대학(현 한영대학교) 전산정보평생학습전공 졸업"
+      ],
+      "career": [
+        "(현)데이탐 우만스타 개발팀 소장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "4억 1,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "31만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162577/junkwa/20260420164457885_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162577/byeonguk/20260515141727465_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162577/byeonguk/20260515141727566_4.PDF"
+      ],
+      "addr": "전라남도 여수시 소라면 여순로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162577/hakruk/20260420110009427_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4602/Hb100162577/gyungruk/20260515141727866_8.PDF"
+      ]
+    }
+  ]
+}

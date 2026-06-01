@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "통영시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157408",
+      "name": "황수배",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100157408/gicho/thumbnail.100157408.JPG?ver=2115396",
+      "birth": "19670309",
+      "gender": "남",
+      "age": 59,
+      "job": "무직",
+      "edu": [
+        "통영고등학교졸업"
+      ],
+      "career": [
+        "(전)통영시청근무",
+        "(전)제6,7대 통영시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,410만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "153만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100157408/byeonguk/20260514150207786_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100157408/byeonguk/20260514150207886_4.PDF"
+      ],
+      "addr": "경상남도 통영시 통영해안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100157408/hakruk/20260306160424889_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100157408/gyungruk/20260514151452877_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158228",
+      "name": "김태종",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4805/Hb100158228/gicho/thumbnail.100158228.JPG?ver=2011830",
+      "birth": "19690324",
+      "gender": "남",
+      "age": 57,
+      "job": "변호사",
+      "edu": [
+        "서울대학교 정치학과 졸업"
+      ],
+      "career": [
+        "(현) 변호사",
+        "(현) 통영초등학교 총동창회회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 4,895만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "9,593만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100158228/byeonguk/20260514164254211_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100158228/byeonguk/20260514164254260_5.PDF"
+      ],
+      "addr": "경상남도 통영시 정동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100158228/hakruk/20260313163913722_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4805/Hb100158228/gyungruk/20260514164254670_9.PDF"
+      ]
+    }
+  ]
+}

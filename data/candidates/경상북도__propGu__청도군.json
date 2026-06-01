@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "청도군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165321",
+      "name": "변소영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4714/Hb100165321/gicho/thumbnail.100165321.JPG?ver=2124766",
+      "birth": "19730130",
+      "gender": "여",
+      "age": 53,
+      "job": "회사원",
+      "edu": [
+        "영진전문대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(현)청도군여성단체협의회장",
+        "(현)청도공영사업공사비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 5,806만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,918만원",
+        "체납": "41만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 청도군 풍각면 헐티로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100165321/hakruk/20260515140037920_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4714/Hb100165321/gyungruk/20260515140038010_12.PDF"
+      ]
+    }
+  ]
+}

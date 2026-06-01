@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "창녕군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159638",
+      "name": "김미정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4813/Hb100159638/gicho/thumbnail.100159638.JPEG?ver=2017455",
+      "birth": "19670515",
+      "gender": "여",
+      "age": 59,
+      "job": "회사원",
+      "edu": [
+        "충렬여자상업고등학교 졸업(현.충렬여자고등학교)"
+      ],
+      "career": [
+        "(전)창녕군시민사회연대회의 상임대표",
+        "(현)창녕군 정의실천연대 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 6,965만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "130만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창녕군 남지읍 남지중앙1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100159638/hakruk/20260322133534469_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100159638/gyungruk/20260514163048896_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163184",
+      "name": "김종호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4813/Hb100163184/gicho/thumbnail.100163184.JPG?ver=2098044",
+      "birth": "19711123",
+      "gender": "남",
+      "age": 54,
+      "job": "창녕군의회 의원",
+      "edu": [
+        "마산대학교 프랜차이즈경영과 졸업"
+      ],
+      "career": [
+        "(전)창녕군자원봉사협의회장",
+        "(전)창녕낙동강유채축제위원회 사무처장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "4억 3,126만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "144만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100163184/junkwa/20260429163129474_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100163184/byeonguk/20260512174641097_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100163184/byeonguk/20260512174641209_6.PDF"
+      ],
+      "addr": "경상남도 창녕군 남지읍 당포길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100163184/hakruk/20260429163129588_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100163184/gyungruk/20260512174641478_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163131",
+      "name": "이동훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4813/Hb100163131/gicho/thumbnail.100163131.JPG?ver=2098249",
+      "birth": "19781015",
+      "gender": "남",
+      "age": 47,
+      "job": "지방기초의원",
+      "edu": [
+        "남지고등학교졸업"
+      ],
+      "career": [
+        "(전)남지향친회회장",
+        "(현)지방기초의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 1,919만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "534만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100163131/byeonguk/20260512135414692_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100163131/byeonguk/20260512135414805_5.PDF"
+      ],
+      "addr": "경상남도 창녕군 남지읍 동포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100163131/hakruk/20260429104120615_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4813/Hb100163131/gyungruk/20260512135415242_9.PDF"
+      ]
+    }
+  ]
+}

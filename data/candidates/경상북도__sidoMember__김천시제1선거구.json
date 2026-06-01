@@ -1,0 +1,47 @@
+{
+  "electionType": "시·도의원",
+  "district": "김천시제1선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100162812",
+      "name": "최병근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4705/Hb100162812/gicho/thumbnail.100162812.JPG?ver=2114937",
+      "birth": "19680701",
+      "gender": "남",
+      "age": 57,
+      "job": "경상북도의회의원",
+      "edu": [
+        "한남대학교 법과대학 법학과 졸업"
+      ],
+      "career": [
+        "(현)경상북도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "18억 3,242만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,344만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162812/junkwa/20260423133638882_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162812/byeonguk/20260511144911729_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162812/byeonguk/20260511144911809_6.PDF"
+      ],
+      "addr": "경상북도 김천시 영남대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162812/hakruk/20260423133639001_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4705/Hb100162812/gyungruk/20260511144912208_10.PDF"
+      ]
+    }
+  ]
+}

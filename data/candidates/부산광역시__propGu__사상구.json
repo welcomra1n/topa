@@ -1,0 +1,75 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "사상구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165192",
+      "name": "임경화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2616/Hb100165192/gicho/thumbnail.100165192.JPG?ver=2118996",
+      "birth": "19721105",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "부산디지털대학교 보건경영학부 평생교육학전공 졸업(복수전공:사회복지학)"
+      ],
+      "career": [
+        "(현)사상구지역위원회 을지키는민생실천위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,336만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "71만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 사상구 사상로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100165192/hakruk/20260516103910242_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100165192/gyungruk/20260516103910339_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165166",
+      "name": "김지윤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2616/Hb100165166/gicho/thumbnail.100165166.JPG?ver=2119000",
+      "birth": "19991120",
+      "gender": "여",
+      "age": 26,
+      "job": "치과위생사",
+      "edu": [
+        "동서대학교 바이오헬스융합대학 치위생학과 졸업"
+      ],
+      "career": [
+        "(전)동서대학교 보건의료계열 학부대표",
+        "(현)사상구 당원협의회 차세대 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,686만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "52만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 사상구 백양대로342번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100165166/hakruk/20260516104035233_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100165166/gyungruk/20260516104035339_9.PDF"
+      ]
+    }
+  ]
+}

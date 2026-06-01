@@ -1,0 +1,40 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "화순군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165267",
+      "name": "주혜정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4614/Hb100165267/gicho/thumbnail.100165267.JPG?ver=2124107",
+      "birth": "19660416",
+      "gender": "여",
+      "age": 60,
+      "job": "재난관리자",
+      "edu": [
+        "동강대학교 보육복지학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "682만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 화순군 화순읍 광덕로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100165267/hakruk/20260515133727480_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4614/Hb100165267/gyungruk/20260515133727589_10.PDF"
+      ]
+    }
+  ]
+}

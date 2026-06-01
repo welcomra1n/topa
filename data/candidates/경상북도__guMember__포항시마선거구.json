@@ -1,0 +1,119 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "포항시마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163328",
+      "name": "김상민",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100163328/gicho/thumbnail.100163328.JPG?ver=2100022",
+      "birth": "19780625",
+      "gender": "남",
+      "age": 47,
+      "job": "포항시의회의원",
+      "edu": [
+        "경희대학교 대학원 관광학과 졸업(관광학석사)"
+      ],
+      "career": [
+        "(전)국회의원 비서관",
+        "(전)한신대 초빙교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,807만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "200만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163328/byeonguk/20260511203457234_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163328/byeonguk/20260511203457323_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 천마로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163328/hakruk/20260504110810431_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163328/gyungruk/20260511203457785_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162969",
+      "name": "김하영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100162969/gicho/thumbnail.100162969.JPG?ver=2082790",
+      "birth": "19820428",
+      "gender": "여",
+      "age": 44,
+      "job": "포항시의원",
+      "edu": [
+        "부산외국어대학교 중국어학부 졸업"
+      ],
+      "career": [
+        "(현)포항시의원",
+        "(현)포항시의회 건설도시위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 991만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "165만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 포항시 북구 두호로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162969/hakruk/20260427111723805_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162969/gyungruk/20260511201201248_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162171",
+      "name": "정원석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100162171/gicho/thumbnail.100162171.JPG?ver=2043108",
+      "birth": "19800201",
+      "gender": "남",
+      "age": 46,
+      "job": "포항시의회의원",
+      "edu": [
+        "영남대학교 대학원 경영학과 졸업(경영학박사)"
+      ],
+      "career": [
+        "(현)포항시의회의원",
+        "(현)한동대학교 글로벌미래평생교육원 객원교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 8,303만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,656만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162171/byeonguk/20260515152626434_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162171/byeonguk/20260515152626550_5.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 침촌지구로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162171/hakruk/20260410161112068_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100162171/gyungruk/20260515152626882_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "달서구자선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162385",
+      "name": "이성순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100162385/gicho/thumbnail.100162385.JPG?ver=2051401",
+      "birth": "19570924",
+      "gender": "남",
+      "age": 68,
+      "job": "정당인",
+      "edu": [
+        "영남대학교 행정대학원 자치행정학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)달서구의회 부의장(제8대, 전반기)",
+        "(전)국회의원 이해봉 비서관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 1,101만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,173만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162385/byeonguk/20260512110546971_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162385/byeonguk/20260512110547071_5.PDF"
+      ],
+      "addr": "대구광역시 달서구 학산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162385/hakruk/20260509105052896_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162385/gyungruk/20260512110547443_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163364",
+      "name": "장시훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163364/gicho/thumbnail.100163364.JPG?ver=2100471",
+      "birth": "19830818",
+      "gender": "남",
+      "age": 42,
+      "job": "인베스트먼트 대표",
+      "edu": [
+        "경북대학교 행정대학원 지방자치전공 석사과정(졸업예정)"
+      ],
+      "career": [
+        "(전)새마을운동중앙회 대구청년새마을연합회장",
+        "(현)대구광역시 공동주택 연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 1,188만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "187만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163364/byeonguk/20260514151346544_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163364/byeonguk/20260514151346621_5.PDF"
+      ],
+      "addr": "대구광역시 달서구 갈밭남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163364/hakruk/20260504145509089_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163364/gyungruk/20260514164224107_4.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163582",
+      "name": "장호섭",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163582/gicho/thumbnail.100163582.JPG?ver=2103222",
+      "birth": "19640409",
+      "gender": "남",
+      "age": 62,
+      "job": "달서구의회 의원",
+      "edu": [
+        "계명문화대학교 사회복지상담과 졸업"
+      ],
+      "career": [
+        "(현)달서구의회의원",
+        "(전)대구광역시 이·통장연합회 달서구지회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 9,667만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,043만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163582/byeonguk/20260512111655292_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163582/byeonguk/20260512111655392_5.PDF"
+      ],
+      "addr": "대구광역시 달서구 진천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163582/hakruk/20260507132921921_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163582/gyungruk/20260512111655751_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163476",
+      "name": "정순옥",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163476/gicho/thumbnail.100163476.JPG?ver=2101636",
+      "birth": "19670508",
+      "gender": "여",
+      "age": 59,
+      "job": "달서구의원",
+      "edu": [
+        "계명대학교 정책대학원 석사 졸업(사회복지학 전공)"
+      ],
+      "career": [
+        "(전)대곡초등학교 운영위원장",
+        "(전)대구시 가정어린이집 연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,527만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "482만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 조암남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163476/hakruk/20260506101514570_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163476/gyungruk/20260512140620848_9.PDF"
+      ]
+    }
+  ]
+}

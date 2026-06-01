@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "청주시제14선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156284",
+      "name": "임동현",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19671209",
+      "gender": "남",
+      "age": 58,
+      "job": "사단법인 징검다리 회장",
+      "edu": [
+        "한국교통대학교 대학원 노인복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)제11대 충청북도의회의원",
+        "(현)주중초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 율봉로286번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100156284/hakruk/20260225173718697_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100156284/gyungruk/20260513164631796_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159008",
+      "name": "노명숙",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19830112",
+      "gender": "여",
+      "age": 43,
+      "job": "자영업",
+      "edu": [
+        "원주대학(현 강원대학교) 여성교양과 졸업"
+      ],
+      "career": [
+        "(현)덕성초등학교 운영위원",
+        "(현)청주소상공인협회 회원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 청원구 율천북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100159008/hakruk/20260512114709573_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4306/Hb100159008/gyungruk/20260512114709675_11.PDF"
+      ]
+    }
+  ]
+}

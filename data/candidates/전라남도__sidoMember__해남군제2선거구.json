@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "해남군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157537",
+      "name": "박성재",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4618/Hb100157537/gicho/thumbnail.100157537.JPEG?ver=2007725",
+      "birth": "19600918",
+      "gender": "남",
+      "age": 65,
+      "job": "전라남도의회 의원",
+      "edu": [
+        "서강정보대학(현.서영대학교) 토목과 졸업"
+      ],
+      "career": [
+        "(현)전라남도의회 의원",
+        "(전)땅끝농협 이.감사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 6,574만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,217만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100157537/junkwa/20260309142845468_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100157537/byeonguk/20260514111817297_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100157537/byeonguk/20260514111817383_6.PDF"
+      ],
+      "addr": "전라남도 해남군 송지면 중리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100157537/hakruk/20260309142845499_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4618/Hb100157537/gyungruk/20260514111817772_10.PDF"
+      ]
+    }
+  ]
+}

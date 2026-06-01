@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "북구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162130",
+      "name": "정양훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100162130/gicho/thumbnail.100162130.JPG?ver=2071889",
+      "birth": "19671229",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 행정대학원 행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(전) 제8대 북구의회의원 주민도시위원장",
+        "(전) 제9대 부산광역시의회의원선거 후보(금곡동, 화명2동)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 1,149만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "411만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100162130/junkwa/20260410135226780_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100162130/byeonguk/20260513214105598_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100162130/byeonguk/20260513214105696_5.PDF"
+      ],
+      "addr": "부산광역시 북구 금곡대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100162130/hakruk/20260410154407290_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100162130/gyungruk/20260513214106086_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161195",
+      "name": "이종진",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2608/Hb100161195/gicho/thumbnail.100161195.JPG?ver=2030749",
+      "birth": "19691224",
+      "gender": "남",
+      "age": 56,
+      "job": "부산광역시의회의원",
+      "edu": [
+        "미국 텍사스주립대학교(UTA) 기계공학과 학사 (1996.9~2000.5)"
+      ],
+      "career": [
+        "(현)부산광역시의회의원",
+        "(전)허태열국회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "35억 8만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 8,158만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161195/byeonguk/20260514170522999_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161195/byeonguk/20260514170523100_9.PDF"
+      ],
+      "addr": "부산광역시 북구 금곡대로470번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161195/hakruk/20260331154135887_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2608/Hb100161195/gyungruk/20260514170523457_13.PDF"
+      ]
+    }
+  ]
+}

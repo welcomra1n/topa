@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "달서구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164595",
+      "name": "장갑호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100164595/gicho/thumbnail.100164595.JPG?ver=2117745",
+      "birth": "19570911",
+      "gender": "남",
+      "age": 68,
+      "job": "재활과학스포츠센터대표",
+      "edu": [
+        "대구대학교 대학원 졸업(행정학 박사)"
+      ],
+      "career": [
+        "(전)대구대학교 겸임교수",
+        "(전)새샘종합학원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "696만원",
+        "체납": "43만원",
+        "입후보": "8회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100164595/junkwa/20260514144820928_8.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100164595/byeonguk/20260514144820538_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100164595/byeonguk/20260514144820628_4.PDF"
+      ],
+      "addr": "대구광역시 동구 팔공로31길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100164595/hakruk/20260514144820959_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100164595/gyungruk/20260514144821038_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162250",
+      "name": "김기열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100162250/gicho/thumbnail.100162250.JPG?ver=2045475",
+      "birth": "19670503",
+      "gender": "남",
+      "age": 59,
+      "job": "달서구의회 의원",
+      "edu": [
+        "대구대학교 산업.행정대학원 졸업(부동산학석사)"
+      ],
+      "career": [
+        "(현)달서구의회 의원",
+        "(전)제9대 달서구의회 전반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 9,102만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "853만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162250/byeonguk/20260511191228612_8.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162250/byeonguk/20260511191228692_9.PDF"
+      ],
+      "addr": "대구광역시 달서구 선원남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162250/hakruk/20260413140951847_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162250/gyungruk/20260511191229084_13.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "electionType": "시·도의원 비례",
+  "scope": "sido",
+  "party": true,
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164713",
+      "name": "이선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4400/Hb100164713/gicho/thumbnail.100164713.JPG?ver=2113935",
+      "birth": "19800514",
+      "gender": "여",
+      "age": 46,
+      "job": "변호사",
+      "edu": [
+        "고려대학교 철학과 졸업"
+      ],
+      "career": [
+        "(현)변호사이선법률사무소 대표변호사",
+        "(전)김앤장법률사무소 변호사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 2,649만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 494만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 동남구 옛시청길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164713/hakruk/20260514142436077_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164713/gyungruk/20260514142436165_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164715",
+      "name": "전형준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4400/Hb100164715/gicho/thumbnail.100164715.JPG?ver=2113936",
+      "birth": "19870302",
+      "gender": "남",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "국민대학교 정치대학원 졸업(리더십개발전공, 정치학석사)"
+      ],
+      "career": [
+        "(전)아산시 정무비서관",
+        "(전)국회의원 비서"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 3,089만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "868만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164715/junkwa/20260514142828665_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164715/byeonguk/20260514142828275_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164715/byeonguk/20260514142828366_4.PDF"
+      ],
+      "addr": "충청남도 아산시 배방읍 배방로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164715/hakruk/20260514142828725_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164715/gyungruk/20260514142828817_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164717",
+      "name": "박유경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4400/Hb100164717/gicho/thumbnail.100164717.JPG?ver=2113982",
+      "birth": "19720728",
+      "gender": "여",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "건국대학교 일반대학원 박사과정 졸업(이학박사)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)더불어민주당 천안시갑 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,923만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "161만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 번영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164717/hakruk/20260514143801016_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164717/gyungruk/20260514143801115_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100164720",
+      "name": "설미경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4400/Hb100164720/gicho/thumbnail.100164720.JPG?ver=2113984",
+      "birth": "19720226",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "경희대학교평생교육원 학점은행제 경영학사과정 이수중"
+      ],
+      "career": [
+        "(현)더불어민주당 전략기획위원회 부위원장",
+        "(전)더불어민주당 충남도당 자치분권위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 378만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,692만원",
+        "체납": "675만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 천안시 서북구 충무로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164720/hakruk/20260514145235307_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164720/gyungruk/20260514145235385_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164220",
+      "name": "박상선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4400/Hb100164220/gicho/thumbnail.100164220.JPG?ver=2112864",
+      "birth": "19690725",
+      "gender": "여",
+      "age": 56,
+      "job": "미술교습소 운영",
+      "edu": [
+        "공주대학교(현 국립공주대학교) 대학원 행정학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)국민의힘 충남도당 여성위원장",
+        "(현)국민의힘 예산당협 미래세대위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,066만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,761만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 삽교읍 예학3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164220/hakruk/20260514213129867_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164220/gyungruk/20260514213129967_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164225",
+      "name": "이병훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4400/Hb100164225/gicho/thumbnail.100164225.JPG?ver=2112865",
+      "birth": "19910909",
+      "gender": "남",
+      "age": 34,
+      "job": "정당인",
+      "edu": [
+        "공주대학교(현 국립공주대학교) 영어영문학과 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 부대변인",
+        "(전)교육부장관 청년보좌역"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,945만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "16만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164225/byeonguk/20260514213653438_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164225/byeonguk/20260514213653527_4.PDF"
+      ],
+      "addr": "충청남도 공주시 신풍면 원골예술길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164225/hakruk/20260514213653848_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164225/gyungruk/20260514213653947_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164236",
+      "name": "김현이",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4400/Hb100164236/gicho/thumbnail.100164236.JPG?ver=2112866",
+      "birth": "19680306",
+      "gender": "여",
+      "age": 58,
+      "job": "대천간호학원부설 요양보호사교육원 대표",
+      "edu": [
+        "공주대학교(현 국립공주대학교) 대학원 사회복지학과 수료(박사과정)"
+      ],
+      "career": [
+        "(현)국민의힘 충남도당 운영위원",
+        "(현)국민의힘 충남도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "26억 1,254만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,778만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 청라면 죽성로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164236/hakruk/20260514214131646_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164236/gyungruk/20260514214131750_11.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100164243",
+      "name": "전순자",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4400/Hb100164243/gicho/thumbnail.100164243.JPG?ver=2112868",
+      "birth": "19620909",
+      "gender": "여",
+      "age": 63,
+      "job": "수호천사노인복지센터장",
+      "edu": [
+        "건양대학교 안보대학원 방위산업학과 석사과정(2학기) 재학중"
+      ],
+      "career": [
+        "(현)수호천사노인복지센터장",
+        "(현)국민의힘 충남도당 사회복지위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "61억 2,881만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,096만원",
+        "체납": "1,101만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 관촉로67번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164243/hakruk/20260514215721657_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164243/gyungruk/20260514215721758_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164029",
+      "name": "백진숙",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4400/Hb100164029/gicho/thumbnail.100164029.JPG?ver=2117535",
+      "birth": "19670203",
+      "gender": "여",
+      "age": 59,
+      "job": "한서대학교 공항행정학과 겸임조교수",
+      "edu": [
+        "경희대학교 대학원 신문방송학과 박사과정 졸업(언론학박사)"
+      ],
+      "career": [
+        "(현)한서대학교 공항행정학과 겸임조교수",
+        "(현)예비사회적기업 (주)모두다 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 8,580만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,444만원",
+        "체납": "14만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 홍성군 홍북읍 홍예로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164029/hakruk/20260514171638042_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164029/gyungruk/20260514171638143_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164020",
+      "name": "한다혜",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4400/Hb100164020/gicho/thumbnail.100164020.JPG?ver=2117543",
+      "birth": "19710505",
+      "gender": "여",
+      "age": 55,
+      "job": "노동자",
+      "edu": [
+        "당진상업고등학교 졸업 현)당진정보고등학교"
+      ],
+      "career": [
+        "(현)전국학교비정규직노동조합 충남지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 6,156만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,349만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 동부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164020/hakruk/20260514171954343_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164020/gyungruk/20260514171954443_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164057",
+      "name": "전상미",
+      "party": "기본소득당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4400/Hb100164057/gicho/thumbnail.100164057.JPG?ver=2149998",
+      "birth": "19700701",
+      "gender": "여",
+      "age": 55,
+      "job": "강사",
+      "edu": [
+        "한국외국어대학교 사범대학 독일어교육과 졸업"
+      ],
+      "career": [
+        "(현)기본소득당 충청남도당 부위원장",
+        "(현)당진 사회대개혁 비상행동 공동대표 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 910만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,907만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 당진중앙2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164057/hakruk/20260514141813746_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100164057/gyungruk/20260514141813847_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163999",
+      "name": "이선숙",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4400/Hb100163999/gicho/thumbnail.100163999.JPG?ver=2117584",
+      "birth": "19690510",
+      "gender": "여",
+      "age": 57,
+      "job": "노동인권강사",
+      "edu": [
+        "공주교육대학교 대학원 인권·시민교육 전공 졸업(교육학 석사)"
+      ],
+      "career": [
+        "(현)정의당보령서천지역위원회위원장",
+        "(현)기후위기보령행동 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 8,300만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,000만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 보령시 주공로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100163999/hakruk/20260514172755192_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4400/Hb100163999/gyungruk/20260514172755293_9.PDF"
+      ]
+    }
+  ]
+}

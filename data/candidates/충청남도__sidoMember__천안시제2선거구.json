@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "천안시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161821",
+      "name": "이병하",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4418/Hb100161821/gicho/thumbnail.100161821.JPG?ver=2037748",
+      "birth": "19810729",
+      "gender": "남",
+      "age": 44,
+      "job": "천안시의회의원",
+      "edu": [
+        "단국대학교 보건복지대학원 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)천안시의회의원",
+        "(현)더불어민주당 충남도당 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 5,543만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "527만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100161821/junkwa/20260406173723109_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100161821/byeonguk/20260514201913838_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100161821/byeonguk/20260514201913929_5.PDF"
+      ],
+      "addr": "충청남도 천안시 동남구 천안천8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100161821/hakruk/20260406173723178_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100161821/gyungruk/20260514201914308_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161281",
+      "name": "신한철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4418/Hb100161281/gicho/thumbnail.100161281.JPG?ver=2031631",
+      "birth": "19790520",
+      "gender": "남",
+      "age": 47,
+      "job": "충청남도의회의원",
+      "edu": [
+        "한국기술교육대학교 산업경영학부 졸업"
+      ],
+      "career": [
+        "(현)충청남도의회의원",
+        "(현)국민의힘 충남도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 5,877만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,863만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100161281/byeonguk/20260514201446969_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100161281/byeonguk/20260514201447086_6.PDF"
+      ],
+      "addr": "충청남도 천안시 동남구 신부8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100161281/hakruk/20260331165056488_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100161281/gyungruk/20260514201447507_10.PDF"
+      ]
+    }
+  ]
+}

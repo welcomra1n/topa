@@ -1,0 +1,216 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "원주시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154053",
+      "name": "노주비",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100154053/gicho/thumbnail.100154053.JPEG?ver=2120459",
+      "birth": "19940726",
+      "gender": "여",
+      "age": 31,
+      "job": "문화기획사 우주비행 대표",
+      "edu": [
+        "성공회대학교 문화대학원 문화기획전공 석사과정 수료"
+      ],
+      "career": [
+        "(현)문체부·교육부 인문학 및 인문정신문화 진흥 심의위원",
+        "(전)한국관광공사 원주시 관광두레 청년PD"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,637만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,599만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 소삼터길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100154053/hakruk/20260506210249188_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100154053/gyungruk/20260515101416355_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162712",
+      "name": "손준기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100162712/gicho/thumbnail.100162712.JPG?ver=2066442",
+      "birth": "19861221",
+      "gender": "남",
+      "age": 39,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 정경대학원 경영학전공 졸업(석사과정)"
+      ],
+      "career": [
+        "(현)제9대 원주시의회의원",
+        "(전)더불어민주당 전국 기초의원 협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 7,819만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "516만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 모란1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100162712/hakruk/20260421170137618_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100162712/gyungruk/20260515101500441_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100163299",
+      "name": "이동현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100163299/gicho/thumbnail.100163299.JPEG?ver=2099252",
+      "birth": "20001116",
+      "gender": "남",
+      "age": 25,
+      "job": "정당인",
+      "edu": [
+        "상지대학교 경상대학 비즈니스융합학부 무역·물류전공 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)민주평화통일자문회의 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "32만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 지정면 가곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100163299/hakruk/20260430172657170_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100163299/gyungruk/20260515101605627_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157703",
+      "name": "황정순",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100157703/gicho/thumbnail.100157703.JPG?ver=2008690",
+      "birth": "19640427",
+      "gender": "여",
+      "age": 62,
+      "job": "원주시의회의원",
+      "edu": [
+        "연세대학교 경법대학 경영학 졸업"
+      ],
+      "career": [
+        "(현)원주시의회의원",
+        "(현)국민의힘 원주갑 당원협의회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 7,115만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "150만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 원문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100157703/hakruk/20260505112316590_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100157703/gyungruk/20260515101825064_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161527",
+      "name": "최재석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100161527/gicho/thumbnail.100161527.JPG?ver=2034704",
+      "birth": "19750120",
+      "gender": "남",
+      "age": 51,
+      "job": "유일컴퍼니 대표",
+      "edu": [
+        "상지영서대학 사이버무역과 졸업"
+      ],
+      "career": [
+        "(전)대통령 직속 국민통합위원회 위원",
+        "(전)강원사회복지신문 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7,522만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "293만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 봉화서부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100161527/hakruk/20260506210352860_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100161527/gyungruk/20260515111412998_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100163232",
+      "name": "이재형",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100163232/gicho/thumbnail.100163232.JPG?ver=2105526",
+      "birth": "19820716",
+      "gender": "남",
+      "age": 43,
+      "job": "유통판매업",
+      "edu": [
+        "한국방송통신대학교 대학원 법학과 재학중(석사학위과정)"
+      ],
+      "career": [
+        "(전)아이컴퓨터 대표",
+        "(전)아이스토어 점장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,665만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,095만원",
+        "체납": "15만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 지정면 가곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100163232/hakruk/20260512100145447_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100163232/gyungruk/20260515112701818_8.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "중구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161014",
+      "name": "석혜영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2701/Hb100161014/gicho/thumbnail.100161014.JPG?ver=2029515",
+      "birth": "19800302",
+      "gender": "여",
+      "age": 46,
+      "job": "경북대학교 사회과학연구원 전임연구원",
+      "edu": [
+        "경북대학교 대학원 문헌정보학 박사 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 중앙당 정책위원회 부의장",
+        "(현) 더불어민주당 대구광역시당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 3,515만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,724만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 중구 국채보상로139길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100161014/hakruk/20260330142556437_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100161014/gyungruk/20260514165538401_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162979",
+      "name": "임인환",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2701/Hb100162979/gicho/thumbnail.100162979.JPG?ver=2083130",
+      "birth": "19560915",
+      "gender": "남",
+      "age": 69,
+      "job": "대구광역시의원",
+      "edu": [
+        "영남대학교 행정대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)제9대 대구광역시의원",
+        "(전)제6대 대구광역시 중구의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 8,114만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,214만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100162979/byeonguk/20260514151930269_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100162979/byeonguk/20260514151930307_4.PDF"
+      ],
+      "addr": "대구광역시 중구 이천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100162979/hakruk/20260427114849949_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2701/Hb100162979/gyungruk/20260514165719258_1.PDF"
+      ]
+    }
+  ]
+}

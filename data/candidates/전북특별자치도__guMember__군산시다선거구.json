@@ -1,0 +1,80 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "군산시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154013",
+      "name": "최경애",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100154013/gicho/thumbnail.100154013.JPG?ver=1991917",
+      "birth": "19641018",
+      "gender": "여",
+      "age": 61,
+      "job": "동군산발전포럼 대표",
+      "edu": [
+        "전북대학교 사회학과 졸업"
+      ],
+      "career": [
+        "(현)사단법인)지역활력센터 감사",
+        "(전)더불어민주당 전북도당 민생경제센터 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,031만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,322만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 대야면 수림로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154013/hakruk/20260220183518667_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154013/gyungruk/20260515084712575_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100153876",
+      "name": "이동현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100153876/gicho/thumbnail.100153876.JPG?ver=1991949",
+      "birth": "19740117",
+      "gender": "남",
+      "age": 52,
+      "job": "농민농약백화점 대표",
+      "edu": [
+        "원광대학교 대학원 수학과 졸업(이학석사)"
+      ],
+      "career": [
+        "(현)농민농약백화점 대표",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "22억 4,751만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,818만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100153876/byeonguk/20260515172533187_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100153876/byeonguk/20260515172533257_11.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 대야면 대야관통로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100153876/hakruk/20260220183246727_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100153876/gyungruk/20260515172533607_15.PDF"
+      ]
+    }
+  ]
+}

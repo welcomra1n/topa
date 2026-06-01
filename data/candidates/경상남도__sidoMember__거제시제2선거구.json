@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "거제시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154630",
+      "name": "박봉휘",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100154630/gicho/thumbnail.100154630.JPG?ver=2125296",
+      "birth": "19710925",
+      "gender": "남",
+      "age": 54,
+      "job": "(주)슬기로운체험교실 대표이사",
+      "edu": [
+        "경희대학교 행정대학원 의료행정학과 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현)옥포도시재생 주민협의체 사무국장",
+        "(현)가덕신공항 조기완공 및 공항철도 거제시민운동본부 공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7억 5,368만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "518만원",
+        "체납": "22만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100154630/junkwa/20260513231507925_9.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100154630/byeonguk/20260513231507376_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100154630/byeonguk/20260513231507482_5.PDF"
+      ],
+      "addr": "경상남도 거제시 옥포로24길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100154630/hakruk/20260513231508036_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100154630/gyungruk/20260513231508144_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158531",
+      "name": "전기풍",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100158531/gicho/thumbnail.100158531.JPG?ver=2013462",
+      "birth": "19660703",
+      "gender": "남",
+      "age": 59,
+      "job": "경상남도의회의원",
+      "edu": [
+        "경남대학교 대학원 정치외교학과 졸업 (행정학 박사)"
+      ],
+      "career": [
+        "(전) 제6대, 7대, 8대 거제시의회의원",
+        "(전) 경남복지정책연구원 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 9,063만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,073만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158531/junkwa/20260317112024832_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158531/byeonguk/20260514101909351_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158531/byeonguk/20260514101909461_6.PDF"
+      ],
+      "addr": "경상남도 거제시 옥포대첩로6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158531/hakruk/20260317112025043_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100158531/gyungruk/20260514114103810_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "화천군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164054",
+      "name": "신승연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5216/Hb100164054/gicho/thumbnail.100164054.JPG?ver=2110339",
+      "birth": "19920519",
+      "gender": "여",
+      "age": 34,
+      "job": "사무직",
+      "edu": [
+        "원광디지털대학교 실용복지학부 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당춘천철원화천양구을지역위원회화천읍협의회장",
+        "(현)화천군독서인연합회회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 7,453만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "513만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 화천군 화천읍 산수화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100164054/hakruk/20260513153748778_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100164054/gyungruk/20260513153748871_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164251",
+      "name": "김은경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5216/Hb100164251/gicho/thumbnail.100164251.JPG?ver=2111369",
+      "birth": "19680901",
+      "gender": "여",
+      "age": 57,
+      "job": "자영업",
+      "edu": [
+        "영진사이버대학교 상담심리학과 졸업(상담심리전문학사)"
+      ],
+      "career": [
+        "(현)화천읍명예읍장",
+        "(현)화천군새마을이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 1,958만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,489만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 화천군 화천읍 중앙로2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100164251/hakruk/20260513191842108_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5216/Hb100164251/gyungruk/20260513191842206_11.PDF"
+      ]
+    }
+  ]
+}

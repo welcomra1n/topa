@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "임실군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159543",
+      "name": "김정흠",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5314/Hb100159543/gicho/thumbnail.100159543.JPG?ver=2017368",
+      "birth": "19671220",
+      "gender": "남",
+      "age": 58,
+      "job": "임실군의회의원",
+      "edu": [
+        "전북대학교 산림자원학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 교육연수원 부원장",
+        "(현)임실군의회의원(농업복지위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "6억 8,678만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "201만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159543/junkwa/20260322164133762_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159543/byeonguk/20260514163337221_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159543/byeonguk/20260514163337285_6.PDF"
+      ],
+      "addr": "전북특별자치도 임실군 임실읍 치즈마을2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159543/hakruk/20260322164133839_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159543/gyungruk/20260514163337631_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159844",
+      "name": "정일윤",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5314/Hb100159844/gicho/thumbnail.100159844.JPG?ver=2018960",
+      "birth": "19570722",
+      "gender": "여",
+      "age": 68,
+      "job": "임실군의회의원",
+      "edu": [
+        "한국방송통신대학교 농학과 3학년 재학중"
+      ],
+      "career": [
+        "(전)임실군 농업기술센터 소장",
+        "(현)임실군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1,230만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "571만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 임실군 임실읍 봉황로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159844/hakruk/20260322173102257_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159844/gyungruk/20260514163449542_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100159685",
+      "name": "이충효",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5314/Hb100159685/gicho/thumbnail.100159685.JPG?ver=2017795",
+      "birth": "19650419",
+      "gender": "남",
+      "age": 61,
+      "job": "농업",
+      "edu": [
+        "서울사이버대학교 사회복지대학 사회복지전공 4학년 재학중"
+      ],
+      "career": [
+        "(현)원광장학회 상임이사",
+        "(현)원광어린이집 법인위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 5,145만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,117만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159685/junkwa/20260322165131385_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159685/byeonguk/20260514163754725_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159685/byeonguk/20260514163754824_2.PDF"
+      ],
+      "addr": "전북특별자치도 임실군 임실읍 중동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159685/hakruk/20260322165131469_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159685/gyungruk/20260515112715971_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159597",
+      "name": "양주영",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5314/Hb100159597/gicho/thumbnail.100159597.JPEG?ver=2017769",
+      "birth": "19591013",
+      "gender": "남",
+      "age": 66,
+      "job": "임실군의회의원",
+      "edu": [
+        "전주농림고등학교(현 전주생명과학고등학교) 졸업"
+      ],
+      "career": [
+        "(전)전북지방우정청 임실우체국 우정주사",
+        "(현)제9대 임실군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 966만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,871만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159597/byeonguk/20260514164227630_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159597/byeonguk/20260514164227672_6.PDF"
+      ],
+      "addr": "전북특별자치도 임실군 임실읍 감천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159597/hakruk/20260322165226448_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5314/Hb100159597/gyungruk/20260514164228027_10.PDF"
+      ]
+    }
+  ]
+}

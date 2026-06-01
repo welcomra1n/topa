@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "장수군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164215",
+      "name": "한선미",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19681127",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "영진사이버대학교 사회복지계열 졸업"
+      ],
+      "career": [
+        "(현)민주당 남장임순지역위 장수군 여성위원장",
+        "(전)장수군여성체육협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 장수군 장수읍 교촌로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100164215/hakruk/20260514170935861_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100164215/gyungruk/20260514170951581_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164235",
+      "name": "오미은",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19640717",
+      "gender": "여",
+      "age": 61,
+      "job": "주부",
+      "edu": [
+        "고등학교 졸업학력 검정고시 합격(취득)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(전)더불어민주당 장수군여성위원회 장수읍회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 장수군 장수읍 시장로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100164235/hakruk/20260514171125281_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100164235/gyungruk/20260514171108451_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164238",
+      "name": "정미경",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19691120",
+      "gender": "여",
+      "age": 56,
+      "job": "자영업",
+      "edu": [
+        "남원여자고등학교 졸업"
+      ],
+      "career": [
+        "(현)한국외식업장수군지부장",
+        "(전)남원시청근무"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 장수군 장수읍 시장로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100164238/hakruk/20260514163853166_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100164238/gyungruk/20260514163853251_9.PDF"
+      ]
+    }
+  ]
+}

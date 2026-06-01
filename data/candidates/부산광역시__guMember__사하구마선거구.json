@@ -1,0 +1,189 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "사하구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157759",
+      "name": "성병욱",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100157759/gicho/thumbnail.100157759.JPG?ver=2008978",
+      "birth": "19630907",
+      "gender": "남",
+      "age": 62,
+      "job": "부산외국어대학교 초빙교수",
+      "edu": [
+        "동아대학교 대학원 정치학과 졸업(정치학 박사)"
+      ],
+      "career": [
+        "(전)더불어민주당 부산시당부위원장",
+        "(현)부산외국어대학교 초빙교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 5,942만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4,340만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100157759/byeonguk/20260515153634219_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100157759/byeonguk/20260515153634320_6.PDF"
+      ],
+      "addr": "부산광역시 사하구 다대낙조1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100157759/hakruk/20260310155202816_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100157759/gyungruk/20260515153634659_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100160636",
+      "name": "이임선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100160636/gicho/thumbnail.100160636.JPG?ver=2026042",
+      "birth": "19730127",
+      "gender": "여",
+      "age": 53,
+      "job": "사하구의회의원",
+      "edu": [
+        "대구대학교 회화과 졸업(미술학사)"
+      ],
+      "career": [
+        "(현) 사하구의회의원",
+        "(전) 사하구의회 예산결산특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "확인 불가",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,781만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 사하구 하신번영로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100160636/hakruk/20260325170949257_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100160636/gyungruk/20260513204144348_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157583",
+      "name": "신현수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100157583/gicho/thumbnail.100157583.JPG?ver=2007914",
+      "birth": "19650926",
+      "gender": "남",
+      "age": 60,
+      "job": "사하구의회 의원",
+      "edu": [
+        "동아대학교 체육학 학사"
+      ],
+      "career": [
+        "(현)부산광역시 사하구의회 의원",
+        "(전)부산광역시 사하구의회 예산결산특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 9,512만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "602만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100157583/byeonguk/20260513203801439_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100157583/byeonguk/20260513203801509_8.PDF"
+      ],
+      "addr": "부산광역시 사하구 다대로429번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100157583/hakruk/20260309171206994_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100157583/gyungruk/20260513203801791_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158088",
+      "name": "장재희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100158088/gicho/thumbnail.100158088.JPG?ver=2010984",
+      "birth": "19700512",
+      "gender": "여",
+      "age": 56,
+      "job": "사하구의회의원",
+      "edu": [
+        "동래여자전문대학 일어과 졸업"
+      ],
+      "career": [
+        "(현)사하구의회 구의원 도시위원회 위원",
+        "(현)부산국민의힘 시당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 7,334만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 3,493만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 사하구 다대낙조2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100158088/hakruk/20260312165247580_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100158088/gyungruk/20260513201227342_11.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100162153",
+      "name": "오다겸",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100162153/gicho/thumbnail.100162153.JPG?ver=2043271",
+      "birth": "19691030",
+      "gender": "여",
+      "age": 56,
+      "job": "건강한 물먹기 범시민운동본부 추진위원장",
+      "edu": [
+        "동아대학교 대학원 행정학과 수료(박사과정)"
+      ],
+      "career": [
+        "(전)사하구의회 부의장",
+        "(현)개혁신당 부산시당 수석 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 1,899만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,055만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 사하구 다대로381번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100162153/hakruk/20260410170925758_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100162153/gyungruk/20260515154104379_9.PDF"
+      ]
+    }
+  ]
+}

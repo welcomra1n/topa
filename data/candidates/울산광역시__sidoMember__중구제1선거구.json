@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "중구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161579",
+      "name": "손일홍",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100161579/gicho/thumbnail.100161579.JPEG?ver=2035692",
+      "birth": "19881226",
+      "gender": "남",
+      "age": 37,
+      "job": "정당인",
+      "edu": [
+        "울산과학대학교 토목환경전공 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 중앙당 전략기획위 부위원장",
+        "(현) 더불어민주당 울산시당 청년위 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4,782만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "273만원",
+        "체납": "25만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161579/junkwa/20260403131457439_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161579/byeonguk/20260512144641050_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161579/byeonguk/20260512144641151_5.PDF"
+      ],
+      "addr": "울산광역시 중구 서원14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161579/hakruk/20260403131457541_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161579/gyungruk/20260512144641463_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161555",
+      "name": "권태호",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3101/Hb100161555/gicho/thumbnail.100161555.JPEG?ver=2036026",
+      "birth": "19710711",
+      "gender": "남",
+      "age": 54,
+      "job": "울산광역시의회의원",
+      "edu": [
+        "울산대학교 정책대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현) 울산광역시의회의원",
+        "(전) 제5, 6, 7대 중구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 7,430만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "142만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161555/junkwa/20260403105023528_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161555/byeonguk/20260512113817633_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161555/byeonguk/20260512113817723_6.PDF"
+      ],
+      "addr": "울산광역시 중구 학성4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161555/hakruk/20260406125738030_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3101/Hb100161555/gyungruk/20260512113818112_10.PDF"
+      ]
+    }
+  ]
+}

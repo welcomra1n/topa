@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "동구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157106",
+      "name": "홍기월",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100157106/gicho/thumbnail.100157106.JPG?ver=2005060",
+      "birth": "19601015",
+      "gender": "남",
+      "age": 65,
+      "job": "광주광역시의회의원",
+      "edu": [
+        "조선대학교 정책대학원 행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부위원장",
+        "(현)더불어민주당 광주시당 예산결산위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 5,615만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5,218만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100157106/byeonguk/20260514164919420_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100157106/byeonguk/20260514164919453_2.PDF"
+      ],
+      "addr": "광주광역시 동구 충장로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100157106/hakruk/20260304164427123_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100157106/gyungruk/20260514165254253_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158198",
+      "name": "문정호",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2901/Hb100158198/gicho/thumbnail.100158198.JPG?ver=2011982",
+      "birth": "19971010",
+      "gender": "남",
+      "age": 28,
+      "job": "사업가",
+      "edu": [
+        "호남대학교 물리치료학과 졸업"
+      ],
+      "career": [
+        "(전)광주북구풍향동주민자치위원",
+        "(전)광주북구청년예산위원회위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 2,266만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "225만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100158198/byeonguk/20260514165415238_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100158198/byeonguk/20260514165415344_2.PDF"
+      ],
+      "addr": "광주광역시 동구 서암대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100158198/hakruk/20260313155809728_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2901/Hb100158198/gyungruk/20260514165438646_1.PDF"
+      ]
+    }
+  ]
+}

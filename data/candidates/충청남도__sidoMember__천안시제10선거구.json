@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "천안시제10선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157036",
+      "name": "정근수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4418/Hb100157036/gicho/thumbnail.100157036.JPG?ver=2005303",
+      "birth": "19670301",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 경영대학원 경영학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현) 더불어민주당 전략기획위원회 부위원장",
+        "(현) 더불어민주당 부대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 5,107만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 8,079만원",
+        "체납": "96만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157036/byeonguk/20260514193814143_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157036/byeonguk/20260514193814263_5.PDF"
+      ],
+      "addr": "충청남도 천안시 동남구 청당3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157036/hakruk/20260305114431388_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157036/gyungruk/20260514193814463_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157512",
+      "name": "노희준",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4418/Hb100157512/gicho/thumbnail.100157512.JPG?ver=2108917",
+      "birth": "19670822",
+      "gender": "남",
+      "age": 58,
+      "job": "순천향대학교 스포츠응용산업학과 초빙교수",
+      "edu": [
+        "순천향대학교 대학원 체육학과 졸업(체육학박사)"
+      ],
+      "career": [
+        "(전)충청남도 정무보좌관",
+        "(전)제7대 천안시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 6,317만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,216만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157512/byeonguk/20260514194740563_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157512/byeonguk/20260514194740663_5.PDF"
+      ],
+      "addr": "충청남도 천안시 동남구 청수2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157512/hakruk/20260309114754867_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4418/Hb100157512/gyungruk/20260514194741093_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "의성군나선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100159750",
+      "name": "신태수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100159750/gicho/thumbnail.100159750.JPG?ver=2018034",
+      "birth": "19640117",
+      "gender": "남",
+      "age": 62,
+      "job": "향토문화연구소 소장",
+      "edu": [
+        "경남대학교 무기재료공학학과 졸업"
+      ],
+      "career": [
+        "(전) 사곡면 오상2리 이장",
+        "(현) 의성 노지스마트농업 시범단지 농가협의체 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,381만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,072만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159750/byeonguk/20260515092336779_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159750/byeonguk/20260515092336872_4.PDF"
+      ],
+      "addr": "경상북도 의성군 사곡면 오상2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159750/hakruk/20260322181227216_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159750/gyungruk/20260515092337261_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159423",
+      "name": "김영대",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100159423/gicho/thumbnail.100159423.JPG?ver=2016812",
+      "birth": "19591111",
+      "gender": "남",
+      "age": 66,
+      "job": "농업",
+      "edu": [
+        "금성고등학교 졸업"
+      ],
+      "career": [
+        "(전)의성군 가음면 이장협의회 회장",
+        "(전)금성농협 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,077만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "24만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159423/byeonguk/20260515092212955_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159423/byeonguk/20260515092213047_4.PDF"
+      ],
+      "addr": "경상북도 의성군 가음면 귀천3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159423/hakruk/20260322152418870_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159423/gyungruk/20260515092213283_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159413",
+      "name": "신광진",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100159413/gicho/thumbnail.100159413.JPG?ver=2016809",
+      "birth": "19581115",
+      "gender": "남",
+      "age": 67,
+      "job": "농민",
+      "edu": [
+        "충남대학교 토목교육공학과 졸업"
+      ],
+      "career": [
+        "(전) 의성군농민회장",
+        "(현) 진보당의성군위원회 공동위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,387만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "339만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159413/byeonguk/20260515092657673_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159413/byeonguk/20260515092657792_5.PDF"
+      ],
+      "addr": "경상북도 의성군 금성면 학미3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159413/hakruk/20260322152756986_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159413/gyungruk/20260515092658122_9.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100159408",
+      "name": "노경윤",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4719/Hb100159408/gicho/thumbnail.100159408.JPG?ver=2016807",
+      "birth": "19820324",
+      "gender": "남",
+      "age": 44,
+      "job": "자영업",
+      "edu": [
+        "대구산업정보대학(현 수성대학교) 치기공과 졸업"
+      ],
+      "career": [
+        "(현) 금성면 의용소방대원",
+        "(현) 해병대의성군전우회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 4,857만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,143만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159408/byeonguk/20260515093307547_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159408/byeonguk/20260515093307669_5.PDF"
+      ],
+      "addr": "경상북도 의성군 금성면 탑리1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159408/hakruk/20260415174405784_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4719/Hb100159408/gyungruk/20260515093307999_9.PDF"
+      ]
+    }
+  ]
+}

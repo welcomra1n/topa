@@ -1,0 +1,805 @@
+{
+  "electionType": "시·도의원 비례",
+  "scope": "sido",
+  "party": true,
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165279",
+      "name": "정숙경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100165279/gicho/thumbnail.100165279.JPG?ver=2122276",
+      "birth": "19630123",
+      "gender": "여",
+      "age": 63,
+      "job": "경상북도의회의원",
+      "edu": [
+        "동국대학교 국사학과 졸업(문학사)"
+      ],
+      "career": [
+        "(전)더불어민주당 중앙당 교육연수원 부원장",
+        "(전)더불어민주당 경북도당 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 9,401만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,523만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165279/junkwa/20260514222023925_7.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 용흥로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165279/hakruk/20260514222024026_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165279/gyungruk/20260514222024113_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165283",
+      "name": "정용채",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100165283/gicho/thumbnail.100165283.JPG?ver=2122653",
+      "birth": "19620318",
+      "gender": "남",
+      "age": 64,
+      "job": "건설업",
+      "edu": [
+        "한국방송통신대학교 문화교양학과졸업(문학사)"
+      ],
+      "career": [
+        "(전)더불어민주당 경북도당 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "8억 7,500만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,123만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165283/junkwa/20260514222415659_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165283/byeonguk/20260514222415256_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165283/byeonguk/20260514222415353_4.PDF"
+      ],
+      "addr": "경상북도 안동시 경동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165283/hakruk/20260514222415765_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165283/gyungruk/20260514222415853_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165293",
+      "name": "장은주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100165293/gicho/thumbnail.100165293.JPG?ver=2122658",
+      "birth": "19830709",
+      "gender": "여",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "한양대학교 공공정책대학원 지방자치학과 재학중"
+      ],
+      "career": [
+        "(전)더불어민주당 중앙당 부대변인",
+        "(현)더불어민주당 경북도당 홍보소통위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 3,225만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "614만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 의성군 의성읍 대동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165293/hakruk/20260514222910032_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165293/gyungruk/20260514222910136_11.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165293/gyungruk/20260514222910237_12.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100165301",
+      "name": "성기수",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100165301/gicho/thumbnail.100165301.JPG?ver=2122660",
+      "birth": "19790923",
+      "gender": "남",
+      "age": 46,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 대학원 정치학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)더불어민주당 경북도당 수석대변인",
+        "(현)더불어민주당 정책위원회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,327만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "987만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165301/byeonguk/20260514223112655_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165301/byeonguk/20260514223112745_5.PDF"
+      ],
+      "addr": "경상북도 경산시 경청로222길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165301/hakruk/20260514223113274_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165301/gyungruk/20260514223113377_11.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100165304",
+      "name": "김두래",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100165304/gicho/thumbnail.100165304.JPG?ver=2122663",
+      "birth": "19960119",
+      "gender": "여",
+      "age": 30,
+      "job": "외래교수",
+      "edu": [
+        "대구대학교 대학원 사회복지학과 졸업(사회복지학박사)"
+      ],
+      "career": [
+        "(현)가톨릭상지대 외래교수",
+        "(전)더불어민주당 전국장애인위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,661만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "25만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 안동시 옥명길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165304/hakruk/20260514223257642_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165304/gyungruk/20260514223257745_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164831",
+      "name": "마정연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100164831/gicho/thumbnail.100164831.JPG?ver=2118812",
+      "birth": "19660207",
+      "gender": "여",
+      "age": 60,
+      "job": "카페이야기 대표",
+      "edu": [
+        "상지실업전문대학 가정과 졸업"
+      ],
+      "career": [
+        "(전)경상북도여성의용소방대연합회 회장",
+        "(전)국민의힘 경북도당 여성위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 224만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "465만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 청송군 청송읍 의료원길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164831/hakruk/20260514204347225_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164831/gyungruk/20260514204347290_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164840",
+      "name": "허지훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100164840/gicho/thumbnail.100164840.JPG?ver=2118965",
+      "birth": "19970429",
+      "gender": "남",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 대학원 도시재생및정비전공 박사과정 재학중"
+      ],
+      "career": [
+        "(현)국민의힘 부대변인",
+        "(전)국가보훈부장관실 청년보좌역"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,131만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164840/byeonguk/20260514211826521_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164840/byeonguk/20260514211826591_4.PDF"
+      ],
+      "addr": "경상북도 영주시 남간로21번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164840/hakruk/20260514211826943_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164840/gyungruk/20260514211827040_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100164853",
+      "name": "김예영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100164853/gicho/thumbnail.100164853.JPG?ver=2119101",
+      "birth": "19880208",
+      "gender": "여",
+      "age": 38,
+      "job": "경일대학교 조교수",
+      "edu": [
+        "경희대학교 대학원 체육학과 졸업(체육학 박사)"
+      ],
+      "career": [
+        "(현)경일대학교 조교수",
+        "(현)국민의힘 경북도당 차세대여성위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,873만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "7,358만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 경산시 압량읍 압독5로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164853/hakruk/20260514212818651_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164853/gyungruk/20260514212818721_9.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100164867",
+      "name": "양유혁",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100164867/gicho/thumbnail.100164867.JPG?ver=2119538",
+      "birth": "19631207",
+      "gender": "남",
+      "age": 62,
+      "job": "노동조합 대표자",
+      "edu": [
+        "상주대학교 인문사회과학대학 행정학과 졸업"
+      ],
+      "career": [
+        "(현)한국노총 경북본부 부의장",
+        "(현)전국운수서비스산업노조 경북본부 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,537만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "174만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164867/byeonguk/20260514222558569_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164867/byeonguk/20260514222558653_4.PDF"
+      ],
+      "addr": "경상북도 고령군 대가야읍 향교길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164867/hakruk/20260514222559033_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164867/gyungruk/20260514222559105_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100164875",
+      "name": "공승희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100164875/gicho/thumbnail.100164875.JPG?ver=2119351",
+      "birth": "19650613",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "김천간호전문대학 간호과 졸업"
+      ],
+      "career": [
+        "(전)경상북도 김천의료원 간호부장",
+        "(전)경상북도 간호사회이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 1,674만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,545만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 김천시 김천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164875/hakruk/20260514223746277_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164875/gyungruk/20260514223746367_10.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100164880",
+      "name": "김미림",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100164880/gicho/thumbnail.100164880.JPG?ver=2119475",
+      "birth": "19590802",
+      "gender": "여",
+      "age": 66,
+      "job": "대구한의대학교 초빙교수",
+      "edu": [
+        "동의대학교 대학원 한의학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)국민의힘 경북도당 홍보위원회 부위원장",
+        "(현)(주)케이메디푸드 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 5,500만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3억 5,766만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 경산시 남산면 프라임밸리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164880/hakruk/20260514225139663_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164880/gyungruk/20260514225139754_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165188",
+      "name": "정성임",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100165188/gicho/thumbnail.100165188.JPG?ver=2119913",
+      "birth": "19690226",
+      "gender": "여",
+      "age": 57,
+      "job": "가나종합동물병원 직원",
+      "edu": [
+        "선린대학교 사회복지심리상담과 졸업"
+      ],
+      "career": [
+        "(전)이준석대통령후보 포항캠프 여성본부장",
+        "(현)개혁신당 포항북당협 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,320만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,503만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 포항시 북구 삼호로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165188/hakruk/20260514205252822_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165188/gyungruk/20260514205415673_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165193",
+      "name": "김봉환",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100165193/gicho/thumbnail.100165193.JPG?ver=2119753",
+      "birth": "19780207",
+      "gender": "남",
+      "age": 48,
+      "job": "중고자동차매매업",
+      "edu": [
+        "위덕대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(전)개혁신당 경상북도당 위원장",
+        "(전)민주평화통일자문위원회 경북청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 5,261만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,615만원",
+        "체납": "2,101만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165193/junkwa/20260514205653900_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165193/byeonguk/20260514205600210_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165193/byeonguk/20260514205600248_2.PDF"
+      ],
+      "addr": "경상북도 포항시 남구 오천읍 문덕로53번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165193/hakruk/20260514205634910_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165193/gyungruk/20260514205619509_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165088",
+      "name": "박해윤",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100165088/gicho/thumbnail.100165088.JPG?ver=2119860",
+      "birth": "19791022",
+      "gender": "여",
+      "age": 46,
+      "job": "학교급식실 조리실무사",
+      "edu": [
+        "영진전문대학 e-비즈니스계열 졸업"
+      ],
+      "career": [
+        "(현)학교급식실 조리실무사",
+        "(현)전국학교비정규직노동조합경북지부 교육선전국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 412만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "910만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 경산시 삼풍로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165088/hakruk/20260514230652329_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165088/gyungruk/20260514230652423_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165094",
+      "name": "김성기",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100165094/gicho/thumbnail.100165094.JPG?ver=2119819",
+      "birth": "19721126",
+      "gender": "남",
+      "age": 53,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 경제학과 졸업"
+      ],
+      "career": [
+        "(현)진보당 경북도당 부위원장",
+        "(현)공공연대노동조합 경북본부 본부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "3억 11만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,108만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165094/junkwa/20260514231125783_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165094/byeonguk/20260514231125423_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165094/byeonguk/20260514231125520_4.PDF"
+      ],
+      "addr": "경상북도 경주시 양남면 동해안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165094/hakruk/20260514231125888_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165094/gyungruk/20260514231126000_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164865",
+      "name": "김규리",
+      "party": "기본소득당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100164865/gicho/thumbnail.100164865.JPG?ver=2115897",
+      "birth": "20000411",
+      "gender": "여",
+      "age": 26,
+      "job": "대학생",
+      "edu": [
+        "고려대학교 노어노문학과 수료"
+      ],
+      "career": [
+        "(현)국회의원 용혜인 청년특보",
+        "(전)밀레니얼 정치포럼 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 5,518만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "120만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 영양군 수비면 자작나무길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164865/hakruk/20260514183418350_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164865/gyungruk/20260514183418441_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164914",
+      "name": "이창실",
+      "party": "공화당",
+      "photo": "",
+      "birth": "19690627",
+      "gender": "여",
+      "age": 56,
+      "job": "회사원",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "미기재"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": ""
+    },
+    {
+      "num": 2,
+      "cnddtId": "100164924",
+      "name": "윤광남",
+      "party": "공화당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100164924/gicho/thumbnail.100164924.JPG?ver=2119796",
+      "birth": "19830410",
+      "gender": "남",
+      "age": 43,
+      "job": "라쿵푸마라탕 경산사동점 대표",
+      "edu": [
+        "미기재"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 자문위원",
+        "(현)경산시탈북민연합회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 4,132만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,552만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164924/junkwa/20260514165357387_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164924/byeonguk/20260514165204213_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164924/byeonguk/20260514165204296_2.PDF"
+      ],
+      "addr": "경상북도 경산시 솔숲길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164924/hakruk/20260514165410012_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164924/gyungruk/20260514165421221_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165332",
+      "name": "김아랑",
+      "party": "국민대통합당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100165332/gicho/thumbnail.100165332.JPG?ver=2122636",
+      "birth": "19941108",
+      "gender": "여",
+      "age": 31,
+      "job": "회사원",
+      "edu": [
+        "구미여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(전)이노닉스 회사 사원",
+        "(현)트라이텍 사원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,500만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "288만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 구미시 인동22길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165332/hakruk/20260514221828013_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165332/gyungruk/20260514221828116_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164877",
+      "name": "손명숙",
+      "party": "국민연합",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100164877/gicho/thumbnail.100164877.JPG?ver=2122334",
+      "birth": "19631024",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "영광여자중학교 졸업"
+      ],
+      "career": [
+        "(현)국민연합 경상북도당 여성위원장",
+        "(전)경상북도장애인바둑협회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3,690만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "32만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 영주시 구성로188번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164877/hakruk/20260514215457728_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164877/gyungruk/20260514215457806_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164895",
+      "name": "진태영",
+      "party": "정의당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100164895/gicho/thumbnail.100164895.JPG?ver=2119573",
+      "birth": "19631125",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 사범대학 과학교육과(지학) 졸업"
+      ],
+      "career": [
+        "(전)흥해중학교 과학교사(34년 근무)",
+        "(전)17대 전국교직원노동조합경북지부수석부지부장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 2,443만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,064만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 포항시 북구 새천년대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164895/hakruk/20260514220425558_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100164895/gyungruk/20260514220425669_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165273",
+      "name": "김현",
+      "party": "친미연합",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4700/Hb100165273/gicho/thumbnail.100165273.JPG?ver=2122632",
+      "birth": "19950703",
+      "gender": "여",
+      "age": 30,
+      "job": "회사원",
+      "edu": [
+        "현풍고등학교 졸업"
+      ],
+      "career": [
+        "(전)이노닉스 사원",
+        "(현)트라이텍 사원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "0원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "36만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 구미시 인동20길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165273/hakruk/20260514215138494_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4700/Hb100165273/gyungruk/20260514215138593_9.PDF"
+      ]
+    }
+  ]
+}

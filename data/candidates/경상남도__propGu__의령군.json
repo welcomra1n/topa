@@ -1,0 +1,114 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "의령군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164693",
+      "name": "오우동",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100164693/gicho/thumbnail.100164693.JPG?ver=2114404",
+      "birth": "19660907",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "계명문화대학교 공연음악학부 졸업"
+      ],
+      "career": [
+        "(전)<사>한국여성농업인 경상남도연합회 회장",
+        "(현)의령군동부농협비상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 9,406만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "429만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 의령군 지정면 함의로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100164693/hakruk/20260514113507493_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100164693/gyungruk/20260514113507664_14.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165011",
+      "name": "오경주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100165011/gicho/thumbnail.100165011.JPG?ver=2117649",
+      "birth": "19650524",
+      "gender": "여",
+      "age": 61,
+      "job": "의령 꿈나르미 육아센터장",
+      "edu": [
+        "진주산업대학교 벤처창업대학원 아동복지학 석사 졸업"
+      ],
+      "career": [
+        "(전)의령어린이집 원장",
+        "(현)의령 꿈나르미 육아센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1억 6,299만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,236만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100165011/junkwa/20260514164301301_8.PDF"
+      ],
+      "addr": "경상남도 의령군 의령읍 의병로22길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100165011/hakruk/20260514164301408_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100165011/gyungruk/20260514164301478_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164639",
+      "name": "유영임",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100164639/gicho/thumbnail.100164639.JPG?ver=2114601",
+      "birth": "19690115",
+      "gender": "여",
+      "age": 57,
+      "job": "조리사",
+      "edu": [
+        "한국방송통신대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)정혜경 국회의원 주민보좌관",
+        "(전)안전한노동 행복한급식 100만청원 경남운동본부 의령 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 9,962만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,042만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 의령군 유곡면 능인로3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100164639/hakruk/20260514164908888_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100164639/gyungruk/20260514164908958_12.PDF"
+      ]
+    }
+  ]
+}

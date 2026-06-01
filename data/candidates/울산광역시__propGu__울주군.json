@@ -1,0 +1,111 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "울주군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164431",
+      "name": "한혜진",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3105/Hb100164431/gicho/thumbnail.100164431.JPG?ver=2112560",
+      "birth": "19750303",
+      "gender": "여",
+      "age": 51,
+      "job": "정당인",
+      "edu": [
+        "한국방송통신대학교 졸업(가정복지학전공)"
+      ],
+      "career": [
+        "(전)울주군시설관리공단비상임이사",
+        "(전)울주군소상공인연합회이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 2,580만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,313만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 울주군 범서읍 대동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100164431/hakruk/20260514191852452_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100164431/gyungruk/20260514145052451_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165641",
+      "name": "장동희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3105/Hb100165641/gicho/thumbnail.100165641.GIF?ver=2126854",
+      "birth": "19930405",
+      "gender": "여",
+      "age": 33,
+      "job": "대학원생",
+      "edu": [
+        "울산과학기술원 기술경영전문대학원 기술경영학박사과정 재학중"
+      ],
+      "career": [
+        "(현) 울산광역시 울주군 정책자문위원회 위원",
+        "(현) 울산광역시 청년정책조정위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 1,359만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "84만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 울주군 범서읍 울밀로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100165641/hakruk/20260515141416439_13.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100165641/gyungruk/20260515141416499_14.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165644",
+      "name": "박미연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3105/Hb100165644/gicho/thumbnail.100165644.GIF?ver=2126855",
+      "birth": "19661119",
+      "gender": "여",
+      "age": 59,
+      "job": "월드통신 대표",
+      "edu": [
+        "영산대학교 융합전공학부 졸업(도시부동산 전공)"
+      ],
+      "career": [
+        "(현) 울산별빛로타리클럽 회장",
+        "(전) 국민의힘울산광역시당 예술봉사위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,363만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,553만원",
+        "체납": "694만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 울주군 온양읍 온양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100165644/hakruk/20260515141645674_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3105/Hb100165644/gyungruk/20260515141645765_10.PDF"
+      ]
+    }
+  ]
+}

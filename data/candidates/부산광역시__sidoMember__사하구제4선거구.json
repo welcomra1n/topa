@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "사하구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160961",
+      "name": "박정순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100160961/gicho/thumbnail.100160961.JPG?ver=2028894",
+      "birth": "19591020",
+      "gender": "여",
+      "age": 66,
+      "job": "사하구의회의원",
+      "edu": [
+        "영산대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 부산시당 다문화위원장",
+        "(현)사하구(을) 구의원(3선/7,8,9대)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "15억 4,106만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 2,189만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 사하구 윤공단로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100160961/hakruk/20260327165052536_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100160961/gyungruk/20260513204248368_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154775",
+      "name": "이상은",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2611/Hb100154775/gicho/thumbnail.100154775.JPEG?ver=2125886",
+      "birth": "19590930",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "동서대학교 외국어학부 일본어전공 졸업"
+      ],
+      "career": [
+        "(전) 부산광역시 의회의원 역임",
+        "(현) 사하구 체육회 고문"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "18억 5,340만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,933만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100154775/junkwa/20260220153004454_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100154775/byeonguk/20260515154224309_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100154775/byeonguk/20260515154224410_5.PDF"
+      ],
+      "addr": "부산광역시 사하구 다대로568번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100154775/hakruk/20260220153004531_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2611/Hb100154775/gyungruk/20260515154224672_9.PDF"
+      ]
+    }
+  ]
+}

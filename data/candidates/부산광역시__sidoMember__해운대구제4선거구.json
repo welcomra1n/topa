@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "해운대구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155548",
+      "name": "윤영동",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100155548/gicho/thumbnail.100155548.JPG?ver=1996296",
+      "birth": "19650725",
+      "gender": "남",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "경성대학교 생물학과 졸업"
+      ],
+      "career": [
+        "(전)해운대신협 이사장",
+        "(현)운봉종합사회복지관 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 2,445만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,418만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100155548/byeonguk/20260513180503763_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100155548/byeonguk/20260513180503852_5.PDF"
+      ],
+      "addr": "부산광역시 해운대구 윗반송로51번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100155548/hakruk/20260223140355746_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100155548/gyungruk/20260513180504222_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158975",
+      "name": "강무길",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2609/Hb100158975/gicho/thumbnail.100158975.JPEG?ver=2015450",
+      "birth": "19641225",
+      "gender": "남",
+      "age": 61,
+      "job": "부산광역시의회의원",
+      "edu": [
+        "부경대학교 대학원 건축공학과 졸업(공학박사)"
+      ],
+      "career": [
+        "(전)부경대학교 건축과 겸임교수",
+        "(현)건축사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "45억 387만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 9,511만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100158975/byeonguk/20260513193920106_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100158975/byeonguk/20260513193920187_8.PDF"
+      ],
+      "addr": "부산광역시 해운대구 반여로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100158975/hakruk/20260319164058667_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2609/Hb100158975/gyungruk/20260513193920607_12.PDF"
+      ]
+    }
+  ]
+}

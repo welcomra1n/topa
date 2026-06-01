@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "남구제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156850",
+      "name": "이용형",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2607/Hb100156850/gicho/thumbnail.100156850.JPG?ver=2003445",
+      "birth": "19641015",
+      "gender": "남",
+      "age": 61,
+      "job": "유퍼스트(주) 동부산지사 지사장",
+      "edu": [
+        "경남상업고등학교 졸업(현, 부경고등학교)"
+      ],
+      "career": [
+        "(전) 8대 부산광역시의회 예산결산특별위원회 위원장",
+        "(현) 부산광역시 교육청 공직자 윤리위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,991만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,365만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100156850/byeonguk/20260513143219888_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100156850/byeonguk/20260513143219988_5.PDF"
+      ],
+      "addr": "부산광역시 남구 우암로2번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100156850/hakruk/20260303151230074_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100156850/gyungruk/20260513143220276_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158835",
+      "name": "서성부",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2607/Hb100158835/gicho/thumbnail.100158835.JPG?ver=2015001",
+      "birth": "19720417",
+      "gender": "남",
+      "age": 54,
+      "job": "남구의회 의장",
+      "edu": [
+        "국립부경대학교 글로벌정책대학원 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현) 제9대 남구의회 의장",
+        "(전) 제8대 남구의회 총무위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7억 8,286만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "180만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100158835/junkwa/20260319104327592_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100158835/byeonguk/20260513104700423_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100158835/byeonguk/20260513104700533_7.PDF"
+      ],
+      "addr": "부산광역시 남구 유엔로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100158835/hakruk/20260319104327651_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2607/Hb100158835/gyungruk/20260513104700884_11.PDF"
+      ]
+    }
+  ]
+}

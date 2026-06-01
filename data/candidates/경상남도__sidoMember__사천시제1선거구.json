@@ -1,0 +1,125 @@
+{
+  "electionType": "시·도의원",
+  "district": "사천시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157313",
+      "name": "황재은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100157313/gicho/thumbnail.100157313.JPG?ver=2006337",
+      "birth": "19670507",
+      "gender": "여",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "경상대학교 대학원 박사과정 교육학과 졸업(교육학박사)"
+      ],
+      "career": [
+        "(전)경상남도의회의원",
+        "(전)사천시우주항공클러스터 실무추진위 공동추진위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 2,049만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,016만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 사천시 사남면 월성1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100157313/hakruk/20260306094824994_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100157313/gyungruk/20260513201801365_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160123",
+      "name": "김규헌",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100160123/gicho/thumbnail.100160123.JPG?ver=2020957",
+      "birth": "19660517",
+      "gender": "남",
+      "age": 60,
+      "job": "사천시의회 의장",
+      "edu": [
+        "경상국립대학교 산업복지대학원 졸업"
+      ],
+      "career": [
+        "(전)사천청년회의소(JC) 회장",
+        "(현)사천시의회 의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7억 3,715만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,992만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160123/junkwa/20260323162242722_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160123/byeonguk/20260512220304392_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160123/byeonguk/20260512220304510_8.PDF"
+      ],
+      "addr": "경상남도 사천시 곤양면 북문길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160123/hakruk/20260323162254825_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100160123/gyungruk/20260512220304952_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154251",
+      "name": "김동수",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100154251/gicho/thumbnail.100154251.JPEG?ver=1992347",
+      "birth": "19700302",
+      "gender": "남",
+      "age": 56,
+      "job": "회사원",
+      "edu": [
+        "진주보건대학교 사회복지과(야간) 졸업"
+      ],
+      "career": [
+        "(전) 한국항공우주산업 노동조합 위원장",
+        "(현) 진보당 사천시 지역위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 6,072만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,275만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154251/junkwa/20260220171456680_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154251/byeonguk/20260513220320872_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154251/byeonguk/20260513220320983_4.PDF"
+      ],
+      "addr": "경상남도 사천시 사천읍 진삼로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154251/hakruk/20260220171456857_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154251/gyungruk/20260513220321373_8.PDF"
+      ]
+    }
+  ]
+}

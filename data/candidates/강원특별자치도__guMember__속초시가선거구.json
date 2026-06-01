@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "속초시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157237",
+      "name": "양용석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100157237/gicho/thumbnail.100157237.JPG?ver=2005780",
+      "birth": "19661202",
+      "gender": "남",
+      "age": 59,
+      "job": "정당인",
+      "edu": [
+        "한국외국어대학교 국제지역대학원 졸업(북미학 박사)"
+      ],
+      "career": [
+        "(현)더불어민주당 강원특별자치도당 부위원장",
+        "(현)강원특별자치도 속초의료원 이사(비상근)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 3,289만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "4,964만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 이목로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100157237/hakruk/20260506151234837_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100157237/gyungruk/20260514190119622_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154293",
+      "name": "남인영",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100154293/gicho/thumbnail.100154293.JPG?ver=1991387",
+      "birth": "19781031",
+      "gender": "여",
+      "age": 47,
+      "job": "강원특별자치도교육청진로교육원 진로교육사",
+      "edu": [
+        "한림대학교 정보전자공과대학 전자공학과 졸업"
+      ],
+      "career": [
+        "(현)강원특별자치도교육청진로교육원 진로교육사",
+        "(전)반야실비노인전문요양원 사회복지사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "6억 810만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,695만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 만천4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100154293/hakruk/20260506150958116_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100154293/gyungruk/20260514184053558_12.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157328",
+      "name": "권덕수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100157328/gicho/thumbnail.100157328.JPG?ver=2006536",
+      "birth": "19690224",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "관동대학교 전자공학과 졸업"
+      ],
+      "career": [
+        "(전)속초시 공무원",
+        "(전) 속초관광수산시장 청년상인 창업지원 사업단장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "2억 1,790만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "858만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 미리내1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100157328/hakruk/20260511114804184_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100157328/gyungruk/20260514184346987_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158394",
+      "name": "김명길",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5208/Hb100158394/gicho/thumbnail.100158394.JPG?ver=2014435",
+      "birth": "19740220",
+      "gender": "남",
+      "age": 52,
+      "job": "속초시의회의원",
+      "edu": [
+        "동국대학교 정보경영학 졸업"
+      ],
+      "career": [
+        "(현) 속초시의회의원",
+        "(현) 대한생활체육회 부총재"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 5,350만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,526만원",
+        "체납": "915만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 속초시 조양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100158394/hakruk/20260508154109145_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5208/Hb100158394/gyungruk/20260514184603646_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "청주시제6선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160814",
+      "name": "김영근",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19620606",
+      "gender": "남",
+      "age": 63,
+      "job": "청주시의회의원",
+      "edu": [
+        "충북대학교 행정대학원 졸업(행정학석사)"
+      ],
+      "career": [
+        "(현) 청주시의회 행정안전위원회 위원장",
+        "(현) 청주흥덕경찰서 자치경찰치안협의체 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 서원구 서부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100160814/hakruk/20260403113950612_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100160814/gyungruk/20260513155024437_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159970",
+      "name": "박재주",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19671112",
+      "gender": "남",
+      "age": 58,
+      "job": "충청북도의회의원",
+      "edu": [
+        "충북대학교 법무대학원 졸업 (법학석사)"
+      ],
+      "career": [
+        "(현) 국민의힘 청주공항 활성화 대책위원장",
+        "(전) 충청북도의회 윤리특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 서원구 1순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100159970/hakruk/20260323172252204_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100159970/gyungruk/20260513091515517_10.PDF"
+      ]
+    }
+  ]
+}

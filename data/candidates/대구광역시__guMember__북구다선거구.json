@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "북구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160545",
+      "name": "황귀주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100160545/gicho/thumbnail.100160545.JPG?ver=2106345",
+      "birth": "19640325",
+      "gender": "여",
+      "age": 62,
+      "job": "자영업자",
+      "edu": [
+        "대구교육대학교 교육대학원 교육학 석사과정 1학기 재학중"
+      ],
+      "career": [
+        "(전)20대 대선 더불어민주당 대구공동선대본부장",
+        "(전)21대 대선 더불어민주당 빛의혁명시민본부 특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 9,896만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "353만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 북구 대동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100160545/hakruk/20260325140259964_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100160545/gyungruk/20260514141757287_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162092",
+      "name": "서상훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100162092/gicho/thumbnail.100162092.JPG?ver=2041406",
+      "birth": "19580315",
+      "gender": "남",
+      "age": 68,
+      "job": "북구의회의원",
+      "edu": [
+        "경북산업대학교(현 경일대학교) 산업공학과 졸업"
+      ],
+      "career": [
+        "(현)북구의회의원",
+        "(전)대한산업안전협회차장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 6,179만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,857만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162092/byeonguk/20260514140930993_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162092/byeonguk/20260514140931032_2.PDF"
+      ],
+      "addr": "대구광역시 북구 신천동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162092/hakruk/20260409172226221_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162092/gyungruk/20260514141016121_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162101",
+      "name": "이성근",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2705/Hb100162101/gicho/thumbnail.100162101.JPG?ver=2041534",
+      "birth": "19621227",
+      "gender": "남",
+      "age": 63,
+      "job": "북구의회의원",
+      "edu": [
+        "한국방송통신대학교 보건환경안전학과 졸업"
+      ],
+      "career": [
+        "(현)대구광역시 북구의회 의원",
+        "(현)연암주민장학회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "17억 8,065만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "253만원",
+        "체납": "29만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162101/junkwa/20260409175622738_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162101/byeonguk/20260514142034218_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162101/byeonguk/20260514142034311_5.PDF"
+      ],
+      "addr": "대구광역시 북구 대구체육관로10길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162101/hakruk/20260409180927353_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2705/Hb100162101/gyungruk/20260514142034561_9.PDF"
+      ]
+    }
+  ]
+}

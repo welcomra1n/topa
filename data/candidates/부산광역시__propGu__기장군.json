@@ -1,0 +1,75 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "기장군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165668",
+      "name": "조혜원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100165668/gicho/thumbnail.100165668.JPG?ver=2126884",
+      "birth": "19750301",
+      "gender": "여",
+      "age": 51,
+      "job": "톰포드코리아패션 점장",
+      "edu": [
+        "인천선화여자상업고등학교 졸업"
+      ],
+      "career": [
+        "(현)기장군지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,101만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,066만원",
+        "체납": "77만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 기장군 정관읍 구연방곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100165668/hakruk/20260515150507871_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100165668/gyungruk/20260515150507972_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165674",
+      "name": "이진희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2610/Hb100165674/gicho/thumbnail.100165674.JPG?ver=2127104",
+      "birth": "19700502",
+      "gender": "여",
+      "age": 56,
+      "job": "에코 s.m.c 대표",
+      "edu": [
+        "대구한의대학교 경영학부 물류통상학과 졸업"
+      ],
+      "career": [
+        "(현)정관아파트 연합회 회장",
+        "(현)정관이지더원 5차 아파트 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,705만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "71만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 기장군 정관읍 방곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100165674/hakruk/20260515152043843_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2610/Hb100165674/gyungruk/20260515152043906_2.PDF"
+      ]
+    }
+  ]
+}

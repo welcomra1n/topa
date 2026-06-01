@@ -1,0 +1,146 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "괴산군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159113",
+      "name": "김종화",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19690124",
+      "gender": "남",
+      "age": 57,
+      "job": "농업",
+      "edu": [
+        "청주농업고등학교 축산과 졸업"
+      ],
+      "career": [
+        "(전)괴산군 축제 추진위원장",
+        "(현)충청북도 쌀전업농 부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 사리면 도화동길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159113/hakruk/20260322134258530_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159113/gyungruk/20260514202944747_13.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100158534",
+      "name": "진석봉",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19651130",
+      "gender": "남",
+      "age": 60,
+      "job": "농업",
+      "edu": [
+        "중원대학교 스포츠지도학과 2학년 재학중"
+      ],
+      "career": [
+        "(전)청천면 이장협의회 사무장",
+        "(현)청천농협 대의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 청천면 도경로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100158534/hakruk/20260322134759822_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100158534/gyungruk/20260514202645828_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158648",
+      "name": "조명동",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19581121",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "유한공업전문대학(현 유한대학교) 전기과 졸업"
+      ],
+      "career": [
+        "(전)경기도 광명시청 사무관",
+        "(현)청천초등학교총동문회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 청천면 청천5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100158648/hakruk/20260322134537499_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100158648/gyungruk/20260514202248387_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158716",
+      "name": "신송규",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19650224",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "충북보건과학대학교 레져스포츠과 졸업"
+      ],
+      "career": [
+        "(전)제8대 괴산군의회의원",
+        "(현)제9대 괴산군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 사리면 모래재로이곡3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100158716/hakruk/20260322134428130_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100158716/gyungruk/20260514203926048_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159102",
+      "name": "김재현",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19660523",
+      "gender": "남",
+      "age": 60,
+      "job": "부흥천흥농약마트 대표",
+      "edu": [
+        "공주사범대학(현 국립공주대학교) 체육교육과 졸업"
+      ],
+      "career": [
+        "(전)청안면 주민자치위원장",
+        "(현)괴산의용소방대 연합대장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 괴산군 청안면 괴산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159102/hakruk/20260322134133472_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4312/Hb100159102/gyungruk/20260514201848323_1.PDF"
+      ]
+    }
+  ]
+}

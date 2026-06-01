@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "전주시제8선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160786",
+      "name": "남관우",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19581006",
+      "gender": "남",
+      "age": 67,
+      "job": "전주시의회 의원",
+      "edu": [
+        "전북과학대학 졸업(방송전문학사)"
+      ],
+      "career": [
+        "(현)전주시의회 의장",
+        "(현)전북 시군의회 의장협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 태진로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100160786/hakruk/20260327144608981_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100160786/gyungruk/20260514175519675_8.PDF"
+      ]
+    }
+  ]
+}

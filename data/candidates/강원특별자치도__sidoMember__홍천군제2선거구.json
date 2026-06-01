@@ -1,0 +1,111 @@
+{
+  "electionType": "시·도의원",
+  "district": "홍천군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161143",
+      "name": "나기호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5212/Hb100161143/gicho/thumbnail.100161143.JPG?ver=2030177",
+      "birth": "19630202",
+      "gender": "남",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "서울디지털대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전) 서석농협 이사",
+        "(현) 홍천군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 5,041만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,239만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 홍천군 서석면 행치령로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100161143/hakruk/20260330175647295_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100161143/gyungruk/20260515143107586_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162380",
+      "name": "홍성기",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5212/Hb100162380/gicho/thumbnail.100162380.JPG?ver=2051306",
+      "birth": "19540104",
+      "gender": "남",
+      "age": 72,
+      "job": "강원특별자치도의회의원",
+      "edu": [
+        "상지영서대학 경영과 졸업"
+      ],
+      "career": [
+        "(전) 홍천군의회부의장",
+        "(현) 강원특별자치도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "35억 9,746만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,552만원",
+        "체납": "219만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 홍천군 두촌면 광석로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100162380/hakruk/20260415141231550_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100162380/gyungruk/20260515143224279_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155613",
+      "name": "박현중",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5212/Hb100155613/gicho/thumbnail.100155613.JPEG?ver=2001093",
+      "birth": "19720221",
+      "gender": "남",
+      "age": 54,
+      "job": "참솔농원 대표",
+      "edu": [
+        "상지대학교 평생교육상담학과 졸업"
+      ],
+      "career": [
+        "(전) 서석중·고등학교 운영위원장",
+        "(현) 서석면 코스모스축제 총괄국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 4,955만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "579만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 홍천군 서석면 구룡령로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100155613/hakruk/20260226164624385_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5212/Hb100155613/gyungruk/20260515143328975_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "electionType": "시·도의원",
+  "district": "금산군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162589",
+      "name": "정옥균",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4407/Hb100162589/gicho/thumbnail.100162589.JPG?ver=2061063",
+      "birth": "19610415",
+      "gender": "남",
+      "age": 65,
+      "job": "금산군의회 의원",
+      "edu": [
+        "한국방송통신대학교 농학과 2학년제적 (2018.3.1-2023.3.21)"
+      ],
+      "career": [
+        "(현)금산군의회 부의장",
+        "(전)추부면 체육회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 802만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "174만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100162589/junkwa/20260420133653794_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100162589/byeonguk/20260513152102192_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100162589/byeonguk/20260513152102248_5.PDF"
+      ],
+      "addr": "충청남도 금산군 추부면 미삭길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100162589/hakruk/20260513215015536_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100162589/gyungruk/20260513152102607_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162624",
+      "name": "김복만",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4407/Hb100162624/gicho/thumbnail.100162624.JPG?ver=2062017",
+      "birth": "19460213",
+      "gender": "남",
+      "age": 80,
+      "job": "정치인",
+      "edu": [
+        "금산고등공민학교 졸업"
+      ],
+      "career": [
+        "(전)충청남도의회의원 제10,11대",
+        "(현)충청남도의회의원 제12대"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 6,622만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,073만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100162624/byeonguk/20260511190635448_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100162624/byeonguk/20260511190635543_5.PDF"
+      ],
+      "addr": "충청남도 금산군 군북면 새말길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100162624/hakruk/20260420153645918_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100162624/gyungruk/20260511190635988_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157598",
+      "name": "황교성",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4407/Hb100157598/gicho/thumbnail.100157598.JPG?ver=2008998",
+      "birth": "19800216",
+      "gender": "남",
+      "age": 46,
+      "job": "무직",
+      "edu": [
+        "충남대학교 대학원 정치외교학과 졸업 (정치학석사)"
+      ],
+      "career": [
+        "(전) 제102보병여단 소대장",
+        "(전) 더불어민주당충남도당 논산시계룡시금산군 지역위원회 기업지원특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,214만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "365만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100157598/byeonguk/20260511141820829_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100157598/byeonguk/20260511141820958_5.PDF"
+      ],
+      "addr": "충청남도 금산군 추부면 하마전로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100157598/hakruk/20260310155752021_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4407/Hb100157598/gyungruk/20260511141821322_8.PDF"
+      ]
+    }
+  ]
+}

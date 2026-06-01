@@ -1,0 +1,132 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "담양군나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159781",
+      "name": "조승준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100159781/gicho/thumbnail.100159781.JPG?ver=2018312",
+      "birth": "19741107",
+      "gender": "남",
+      "age": 51,
+      "job": "주식회사 에스제이이엔지 대표이사",
+      "edu": [
+        "동신대학교 대학원 전기전자공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 담양함평영광장성 지역위원회 담양군 부위원장",
+        "(현)더불어민주당 담양함평영광장성 지역위원회 담양군 대외협력실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "85억 3,395만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 6,430만원",
+        "체납": "1억 1,734만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159781/junkwa/20260322160156654_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159781/byeonguk/20260514162941119_10.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159781/byeonguk/20260514162941157_11.PDF"
+      ],
+      "addr": "전라남도 담양군 금성면 평신기길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159781/hakruk/20260322160156769_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159781/gyungruk/20260514162941525_15.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159675",
+      "name": "최태주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100159675/gicho/thumbnail.100159675.JPG?ver=2017695",
+      "birth": "19770220",
+      "gender": "남",
+      "age": 49,
+      "job": "자영업",
+      "edu": [
+        "조선대학교 법학과 제2학년 재학중"
+      ],
+      "career": [
+        "(현)호남원예고 운영위원장",
+        "(현)담양군 청년정책협의체회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "27억 4,957만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,331만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159675/junkwa/20260322145321032_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159675/byeonguk/20260514163226875_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159675/byeonguk/20260514163226954_6.PDF"
+      ],
+      "addr": "전라남도 담양군 금성면 장항길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159675/hakruk/20260322145321131_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159675/gyungruk/20260514163227224_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100159693",
+      "name": "곽승만",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4608/Hb100159693/gicho/thumbnail.100159693.JPG?ver=2017786",
+      "birth": "19760809",
+      "gender": "남",
+      "age": 49,
+      "job": "농업인",
+      "edu": [
+        "담양추성고등학교 졸업"
+      ],
+      "career": [
+        "(전) (사) 한농연 담양군연합회 사무국장",
+        "(전) 월산시루봉 영농조합법인 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "57만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159693/junkwa/20260322145411907_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159693/byeonguk/20260514163328605_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159693/byeonguk/20260514163328644_6.PDF"
+      ],
+      "addr": "전라남도 담양군 월산면 왕산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159693/hakruk/20260322145412002_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4608/Hb100159693/gyungruk/20260514163329004_10.PDF"
+      ]
+    }
+  ]
+}

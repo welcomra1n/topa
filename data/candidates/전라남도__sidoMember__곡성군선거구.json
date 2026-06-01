@@ -1,0 +1,83 @@
+{
+  "electionType": "시·도의원",
+  "district": "곡성군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159106",
+      "name": "진호건",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4610/Hb100159106/gicho/thumbnail.100159106.JPG?ver=2016143",
+      "birth": "19781020",
+      "gender": "남",
+      "age": 47,
+      "job": "전라남도의회의원",
+      "edu": [
+        "부산외국어대학교 러시아어과 3년 제적(1997.3.4~2002.9.19)"
+      ],
+      "career": [
+        "(현)제12대전라남도의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 2,393만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3억 1,897만원",
+        "체납": "8,995만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159106/byeonguk/20260514123655504_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159106/byeonguk/20260514123655615_6.PDF"
+      ],
+      "addr": "전라남도 곡성군 곡성읍 학정3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159106/hakruk/20260320162216759_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100159106/gyungruk/20260514123656035_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162610",
+      "name": "신현주",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4610/Hb100162610/gicho/thumbnail.100162610.JPEG?ver=2061359",
+      "birth": "19810312",
+      "gender": "남",
+      "age": 45,
+      "job": "농업인",
+      "edu": [
+        "국립순천대학교대학원 졸업(농학박사)"
+      ],
+      "career": [
+        "(전)죽곡면 남양리 이장",
+        "(현)곡성대나무공장 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 7,246만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "281만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100162610/byeonguk/20260514163020040_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100162610/byeonguk/20260514163020090_5.PDF"
+      ],
+      "addr": "전라남도 곡성군 죽곡면 남양마을길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100162610/hakruk/20260420144406460_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4610/Hb100162610/gyungruk/20260514163020390_8.PDF"
+      ]
+    }
+  ]
+}

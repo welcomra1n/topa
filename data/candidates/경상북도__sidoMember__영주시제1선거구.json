@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "영주시제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161253",
+      "name": "조중열",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4708/Hb100161253/gicho/thumbnail.100161253.JPG?ver=2031500",
+      "birth": "19631222",
+      "gender": "남",
+      "age": 62,
+      "job": "회사원",
+      "edu": [
+        "단국대학교 경제학과 졸업"
+      ],
+      "career": [
+        "전)영주경찰서, 봉화경찰서근무",
+        "전)봉화경찰서직장협의회위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 2,986만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "4,135만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100161253/byeonguk/20260515153609942_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100161253/byeonguk/20260515153609993_5.PDF"
+      ],
+      "addr": "경상북도 영주시 향교길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100161253/hakruk/20260331154648893_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100161253/gyungruk/20260515153610303_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160118",
+      "name": "우충무",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4708/Hb100160118/gicho/thumbnail.100160118.JPG?ver=2021063",
+      "birth": "19740323",
+      "gender": "남",
+      "age": 52,
+      "job": "정치인",
+      "edu": [
+        "경북대학교 농업개발대학원 환경조경학전공 졸업(농학석사)"
+      ],
+      "career": [
+        "(현) 제9대 영주시의회 시민행복위원장",
+        "(전) 제8대 영주시의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "17억 5,727만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "947만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100160118/byeonguk/20260514211606034_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100160118/byeonguk/20260514211606135_8.PDF"
+      ],
+      "addr": "경상북도 영주시 대학로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100160118/hakruk/20260323172651455_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4708/Hb100160118/gyungruk/20260514211606456_12.PDF"
+      ]
+    }
+  ]
+}

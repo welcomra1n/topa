@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "영월군제1선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158398",
+      "name": "손경희",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5214/Hb100158398/gicho/thumbnail.100158398.JPG?ver=2012686",
+      "birth": "19630126",
+      "gender": "여",
+      "age": 63,
+      "job": "정당인",
+      "edu": [
+        "연세대학교 정경대학원 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)제6,8대 영월군의회의원",
+        "(현)춘천지방법원영월지원조정위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1,284만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "227만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 영월군 영월읍 내성길50번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100158398/hakruk/20260316154906212_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100158398/gyungruk/20260514205902127_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100153917",
+      "name": "정대옥",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5214/Hb100153917/gicho/thumbnail.100153917.JPG?ver=1990832",
+      "birth": "19650423",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "세경대학(현 세경대학교) 졸업"
+      ],
+      "career": [
+        "(전)영월소방서장",
+        "(전)강원도 소방본부 종합상황실장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,315만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,646만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 영월군 영월읍 단종로15번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100153917/hakruk/20260220144652860_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5214/Hb100153917/gyungruk/20260514205954987_9.PDF"
+      ]
+    }
+  ]
+}

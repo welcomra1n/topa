@@ -1,0 +1,161 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161293",
+      "name": "신진미",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100161293/gicho/thumbnail.100161293.JPG?ver=2031771",
+      "birth": "19650801",
+      "gender": "여",
+      "age": 60,
+      "job": "서구의회의원",
+      "edu": [
+        "대전대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)대전서구의회 예산결산특별위원회 위원장",
+        "(전)대전서구의회 윤리특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 3,657만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "836만원",
+        "체납": "17만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 신갈마로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161293/hakruk/20260331172907609_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161293/gyungruk/20260514134845568_17.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100155900",
+      "name": "이원배",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100155900/gicho/thumbnail.100155900.JPG?ver=2154649",
+      "birth": "19650331",
+      "gender": "남",
+      "age": 61,
+      "job": "일곱색깔유치원 대표",
+      "edu": [
+        "한밭대학교 경영학과 졸업"
+      ],
+      "career": [
+        "(현)장종태 국회의원 특별보좌관",
+        "(전)대전광역시 주민자치회 상임이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "32억 7,619만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "6,664만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100155900/byeonguk/20260514170013956_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100155900/byeonguk/20260514170014042_2.PDF"
+      ],
+      "addr": "대전광역시 서구 괴정로198번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100155900/hakruk/20260224140329036_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100155900/gyungruk/20260514165933334_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161845",
+      "name": "오세길",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100161845/gicho/thumbnail.100161845.JPG?ver=2038097",
+      "birth": "19551009",
+      "gender": "남",
+      "age": 70,
+      "job": "서구의회의원",
+      "edu": [
+        "인천대학교 대학원 도시계획ㆍ정책학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)제20대 대통령직 인수위원회 국민통합위원회 자문위원",
+        "(전)한국기술사회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 4,405만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,096만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161845/byeonguk/20260514122827114_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161845/byeonguk/20260514122827203_7.PDF"
+      ],
+      "addr": "대전광역시 서구 가장로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161845/hakruk/20260407110846038_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161845/gyungruk/20260514122827564_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161918",
+      "name": "고현석",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100161918/gicho/thumbnail.100161918.JPG?ver=2038893",
+      "birth": "19760403",
+      "gender": "남",
+      "age": 50,
+      "job": "정당인",
+      "edu": [
+        "우석대학교 유통통상학부 졸업"
+      ],
+      "career": [
+        "(전)대전 서구청 대외협력실장",
+        "(현)사단법인 삼천원행복나눔 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "781만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "16만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161918/junkwa/20260407162603192_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161918/byeonguk/20260514170224597_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161918/byeonguk/20260514170224621_2.PDF"
+      ],
+      "addr": "대전광역시 서구 도학4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161918/hakruk/20260407162603242_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161918/gyungruk/20260514170210561_3.PDF"
+      ]
+    }
+  ]
+}

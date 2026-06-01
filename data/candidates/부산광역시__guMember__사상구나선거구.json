@@ -1,0 +1,125 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "사상구나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154510",
+      "name": "윤홍현",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2616/Hb100154510/gicho/thumbnail.100154510.JPG?ver=1991217",
+      "birth": "19671223",
+      "gender": "남",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "동의대학교 경영대학원 서비스경영학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전국 대의원",
+        "(현)사상구지역위원회 상무위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 5,205만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,291만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100154510/junkwa/20260220153913605_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100154510/byeonguk/20260515151249646_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100154510/byeonguk/20260515151249727_6.PDF"
+      ],
+      "addr": "부산광역시 사상구 백양대로934번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100154510/hakruk/20260220153913752_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100154510/gyungruk/20260515151250069_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162514",
+      "name": "김향남",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2616/Hb100162514/gicho/thumbnail.100162514.JPG?ver=2056351",
+      "birth": "19680215",
+      "gender": "여",
+      "age": 58,
+      "job": "사상구의회의원",
+      "edu": [
+        "부산대학교 경제통상대학원 졸업(글로벌정책학석사)"
+      ],
+      "career": [
+        "(현)사상구의회 부의장",
+        "(현)더불어민주당 중앙당 중앙위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 3,616만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,301만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 사상구 백양대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100162514/hakruk/20260417101554775_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100162514/gyungruk/20260515144752429_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162656",
+      "name": "김종선",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2616/Hb100162656/gicho/thumbnail.100162656.JPG?ver=2113652",
+      "birth": "19641121",
+      "gender": "남",
+      "age": 61,
+      "job": "사상구의회의원",
+      "edu": [
+        "동명대학 생활체육과 졸업"
+      ],
+      "career": [
+        "(전) 부산시 태권도 협회 감사",
+        "(현) 사상구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 6,889만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,613만원",
+        "체납": "81만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100162656/junkwa/20260420172553950_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100162656/byeonguk/20260515150155781_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100162656/byeonguk/20260515150155888_4.PDF"
+      ],
+      "addr": "부산광역시 사상구 사상로469번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100162656/hakruk/20260420172554044_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2616/Hb100162656/gyungruk/20260515150156207_8.PDF"
+      ]
+    }
+  ]
+}

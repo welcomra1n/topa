@@ -1,0 +1,210 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "의령군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160199",
+      "name": "하종성",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100160199/gicho/thumbnail.100160199.JPG?ver=2021283",
+      "birth": "19660423",
+      "gender": "남",
+      "age": 60,
+      "job": "농업",
+      "edu": [
+        "대구대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)민주평화통일자문회의 의령군협의회 자문위원",
+        "(전)의령군청 사회복지직 공무원 퇴직"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 2,198만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "8,786만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100160199/byeonguk/20260514132842591_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100160199/byeonguk/20260514132842701_2.PDF"
+      ],
+      "addr": "경상남도 의령군 의령읍 충익로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100160199/hakruk/20260323172350501_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100160199/gyungruk/20260514114659084_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161378",
+      "name": "조순종",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100161378/gicho/thumbnail.100161378.JPG?ver=2032985",
+      "birth": "19570705",
+      "gender": "남",
+      "age": 68,
+      "job": "의령군의회의원",
+      "edu": [
+        "창원대학교 철학과 수료"
+      ],
+      "career": [
+        "(전)서본마을 이장 역임",
+        "(전)의령군 정유생 연합 회장 역임"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 8,838만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2억 91만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100161378/byeonguk/20260514145515536_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100161378/byeonguk/20260514145515622_7.PDF"
+      ],
+      "addr": "경상남도 의령군 의령읍 의병로16길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100161378/hakruk/20260401152106417_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100161378/gyungruk/20260514145516001_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159805",
+      "name": "김영윤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100159805/gicho/thumbnail.100159805.JPG?ver=2018374",
+      "birth": "19690715",
+      "gender": "남",
+      "age": 56,
+      "job": "자영업자",
+      "edu": [
+        "창원문성대학교 장례행정복지과 졸업"
+      ],
+      "career": [
+        "(현)바르게살기운동 의령군협의회 부회장",
+        "(전)전국이통장연합회 의령군지회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "25억 4,998만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 4,764만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100159805/junkwa/20260322162228861_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100159805/byeonguk/20260515172217449_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100159805/byeonguk/20260515172217514_2.PDF"
+      ],
+      "addr": "경상남도 의령군 의령읍 의병로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100159805/hakruk/20260322162228901_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100159805/gyungruk/20260515172620213_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161788",
+      "name": "김판곤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100161788/gicho/thumbnail.100161788.JPG?ver=2037421",
+      "birth": "19580706",
+      "gender": "남",
+      "age": 67,
+      "job": "의령군의회의원",
+      "edu": [
+        "마산대학 보건복지학부 졸업(사회복지 전공)"
+      ],
+      "career": [
+        "(현)제9대 의령군의회의원",
+        "(전)공무원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "3억 8,963만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5,334만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100161788/junkwa/20260406163545746_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100161788/byeonguk/20260514174618867_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100161788/byeonguk/20260514174618956_4.PDF"
+      ],
+      "addr": "경상남도 의령군 의령읍 의병로14길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100161788/hakruk/20260406163545816_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100161788/gyungruk/20260514174619157_7.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100162830",
+      "name": "주진규",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4811/Hb100162830/gicho/thumbnail.100162830.JPEG?ver=2119098",
+      "birth": "19750920",
+      "gender": "남",
+      "age": 50,
+      "job": "의령군청년회 이사",
+      "edu": [
+        "의령종합고등학교 졸업"
+      ],
+      "career": [
+        "(전)의령군체육회 사무국장",
+        "(현)의령문화원 정회원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "11억 292만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,613만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100162830/junkwa/20260423152722302_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100162830/byeonguk/20260514174537498_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100162830/byeonguk/20260514174537609_2.PDF"
+      ],
+      "addr": "경상남도 의령군 의령읍 벽화로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100162830/hakruk/20260423152722419_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4811/Hb100162830/gyungruk/20260514174611608_1.PDF"
+      ]
+    }
+  ]
+}

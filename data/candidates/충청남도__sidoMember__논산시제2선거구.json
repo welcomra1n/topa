@@ -1,0 +1,119 @@
+{
+  "electionType": "시·도의원",
+  "district": "논산시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160410",
+      "name": "김종욱",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4409/Hb100160410/gicho/thumbnail.100160410.JPG?ver=2023523",
+      "birth": "19690418",
+      "gender": "남",
+      "age": 57,
+      "job": "논산시의회의원",
+      "edu": [
+        "경희사이버대학 문화예술경영학과 졸업"
+      ],
+      "career": [
+        "(현)논산시의회 운영위원장",
+        "(현)황명선국회의원 정책특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,486만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "102만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100160410/byeonguk/20260513111605081_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100160410/byeonguk/20260513111605201_5.PDF"
+      ],
+      "addr": "충청남도 논산시 부창로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100160410/hakruk/20260324163407826_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100160410/gyungruk/20260513111605570_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154746",
+      "name": "전낙운",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4409/Hb100154746/gicho/thumbnail.100154746.JPG?ver=1991913",
+      "birth": "19550703",
+      "gender": "남",
+      "age": 70,
+      "job": "정당인",
+      "edu": [
+        "육군사관학교 전사학과 졸업"
+      ],
+      "career": [
+        "(전)육군 훈련소 면회부활 추진위원장",
+        "(전)충청남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 1,987만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "278만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100154746/byeonguk/20260513182543005_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100154746/byeonguk/20260513182543130_5.PDF"
+      ],
+      "addr": "충청남도 논산시 시민로258번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100154746/hakruk/20260220141006829_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100154746/gyungruk/20260513182543542_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154824",
+      "name": "박현희",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4409/Hb100154824/gicho/thumbnail.100154824.JPG?ver=1991908",
+      "birth": "19740903",
+      "gender": "여",
+      "age": 51,
+      "job": "논산중앙초 교육복지사",
+      "edu": [
+        "한국침례신학대학교 기독교교육학과 졸업"
+      ],
+      "career": [
+        "(현)진보당 논산시위원회 위원장",
+        "(전)논산중앙초 교육복지사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4,862만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "12만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "충청남도 논산시 상월면 백일헌로963번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100154824/hakruk/20260220142117186_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4409/Hb100154824/gyungruk/20260512200054187_8.PDF"
+      ]
+    }
+  ]
+}

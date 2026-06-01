@@ -1,0 +1,110 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "동구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164861",
+      "name": "전혜화",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3103/Hb100164861/gicho/thumbnail.100164861.JPG?ver=2114960",
+      "birth": "19821124",
+      "gender": "여",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "국가평생교육진흥원 행정학사(사회복지학전공)"
+      ],
+      "career": [
+        "(현)동구지역위원회 청년위원장",
+        "(전)대송동새마을부녀회 총무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,976만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "199만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 동구 봉수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100164861/hakruk/20260514162939246_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100164861/gyungruk/20260514162958870_1.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165808",
+      "name": "천현영",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3103/Hb100165808/gicho/thumbnail.100165808.JPG?ver=2128457",
+      "birth": "19840706",
+      "gender": "여",
+      "age": 41,
+      "job": "어린이집 원장",
+      "edu": [
+        "동국대학교 교육대학원 유아교육 전공 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)어린이집 원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5,432만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,724만원",
+        "체납": "153만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 동구 방어진순환도로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100165808/hakruk/20260515174102449_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100165808/gyungruk/20260515174102541_11.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100164241",
+      "name": "박혜영",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3103/Hb100164241/gicho/thumbnail.100164241.JPG?ver=2114008",
+      "birth": "19840325",
+      "gender": "여",
+      "age": 42,
+      "job": "정당인",
+      "edu": [
+        "국립안동대학교(국립경국대학교)경영학과 졸업(사학과복수전공)"
+      ],
+      "career": [
+        "(전)놀이터참여단 놀면서 꿈꾸는 대표",
+        "(현)진보당 울산시당 동구지역위 사무차장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 3,133만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "울산광역시 동구 봉수로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100164241/hakruk/20260514172011608_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3103/Hb100164241/gyungruk/20260514172029416_1.PDF"
+      ]
+    }
+  ]
+}

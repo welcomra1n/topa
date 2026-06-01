@@ -1,0 +1,111 @@
+{
+  "electionType": "시·도의원",
+  "district": "강릉시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100153934",
+      "name": "고인규",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100153934/gicho/thumbnail.100153934.JPEG?ver=1990588",
+      "birth": "19790104",
+      "gender": "남",
+      "age": 47,
+      "job": "자영업",
+      "edu": [
+        "관동대학교 경상대학 경상학부(경제학전공) 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 강원도당 부위원장",
+        "(현)더불어민주당 강릉시지역위원회 사회적경제위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 7,064만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,360만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 경포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100153934/hakruk/20260220164830208_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100153934/gyungruk/20260513204532519_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155133",
+      "name": "차주철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100155133/gicho/thumbnail.100155133.JPG?ver=1993389",
+      "birth": "19660520",
+      "gender": "남",
+      "age": 60,
+      "job": "(주)시민가스 대표",
+      "edu": [
+        "미국미드웨스트대학원경영학(부동산투자관리)석사 졸업(2023.02~2024.05)"
+      ],
+      "career": [
+        "(전)국제로타리3730지구(강원)총재",
+        "(현)국민의힘 강원특별자치도당 종교소통특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "52억 4,926만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,699만원",
+        "체납": "14만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 경포로463번안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100155133/hakruk/20260511155555503_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100155133/gyungruk/20260513205008723_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100154230",
+      "name": "홍정현",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5203/Hb100154230/gicho/thumbnail.100154230.JPG?ver=1990641",
+      "birth": "19750824",
+      "gender": "남",
+      "age": 50,
+      "job": "미래산업글로벌 공인중개사사무소 대표",
+      "edu": [
+        "강릉대학교 해양생명공학부(해양자원육성전공) 졸업"
+      ],
+      "career": [
+        "(전)강원특별자치도의회 정무비서관",
+        "(현)강원특별자치도 도민감사관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 1,099만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "6,688만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 강릉시 주문진읍 학교길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100154230/hakruk/20260220162355091_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5203/Hb100154230/gyungruk/20260513203802220_9.PDF"
+      ]
+    }
+  ]
+}

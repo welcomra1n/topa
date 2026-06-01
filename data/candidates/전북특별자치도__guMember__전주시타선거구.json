@@ -1,0 +1,62 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "전주시타선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154430",
+      "name": "신인철",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19910220",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 공공정책대학원 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전주시병지역위원회 청년위원회 부위원장",
+        "(전)참여자치전북시민연대 지방자치위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 기지로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100154430/hakruk/20260224090321266_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100154430/gyungruk/20260515190437090_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100157682",
+      "name": "신유정",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19990715",
+      "gender": "여",
+      "age": 26,
+      "job": "전주시의회의원",
+      "edu": [
+        "전북대학교 사회학과 졸업"
+      ],
+      "career": [
+        "(전)더불어민주당 중앙위원",
+        "(현)전주양현초등학교 운영위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 만성중앙로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100157682/hakruk/20260310163837882_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100157682/gyungruk/20260513202252935_7.PDF"
+      ]
+    }
+  ]
+}

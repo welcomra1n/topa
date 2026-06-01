@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "남구제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158960",
+      "name": "박상길",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2903/Hb100158960/gicho/thumbnail.100158960.JPG?ver=2112304",
+      "birth": "19690812",
+      "gender": "남",
+      "age": 56,
+      "job": "제9대 남구의회 의원",
+      "edu": [
+        "조선대학교 법학과 대학원 재학"
+      ],
+      "career": [
+        "(현) 광주동구남구을 안도걸국회의원 정무특별보좌관",
+        "(현) 제9대 남구의회 의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 3,273만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "49만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100158960/junkwa/20260424103712074_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100158960/byeonguk/20260513163637756_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100158960/byeonguk/20260513163637835_5.PDF"
+      ],
+      "addr": "광주광역시 남구 백운로66번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100158960/hakruk/20260424103712161_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2903/Hb100158960/gyungruk/20260513163638217_9.PDF"
+      ]
+    }
+  ]
+}

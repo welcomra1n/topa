@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "강진군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165356",
+      "name": "김경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4616/Hb100165356/gicho/thumbnail.100165356.JPG?ver=2121786",
+      "birth": "19640430",
+      "gender": "여",
+      "age": 62,
+      "job": "정당인",
+      "edu": [
+        "송원실업전문대학 유아교육과 (현 송원대학교) 졸업"
+      ],
+      "career": [
+        "(전)강진군청 주민복지과장",
+        "(현)법무부청소년범죄예방위원 장흥지역협의회"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 6,158만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "5,544만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 강진군 병영면 동삼인길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100165356/hakruk/20260514180030510_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4616/Hb100165356/gyungruk/20260514180254637_4.PDF"
+      ]
+    }
+  ]
+}

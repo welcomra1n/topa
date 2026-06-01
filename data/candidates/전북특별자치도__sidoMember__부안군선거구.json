@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "부안군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157490",
+      "name": "김창현",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19700203",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 행정대학원 사회복지학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 중앙당 정책위원회 부의장",
+        "(전)제20대국회 김종회의원 보좌관"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 부안군 상서면 부안로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100157490/hakruk/20260309110800169_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100157490/gyungruk/20260514175142768_6.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100155735",
+      "name": "최안식",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19640502",
+      "gender": "남",
+      "age": 62,
+      "job": "한국중재원 원장",
+      "edu": [
+        "원광대학교 대학원 법학과 졸업(법학박사)"
+      ],
+      "career": [
+        "(전)원광대학교 법학전문대학원 겸임교수",
+        "(전)전북대학교 법학전문대학원 시간강사"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 부안군 보안면 반평길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100155735/hakruk/20260223174223842_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100155735/gyungruk/20260514174912296_5.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163985",
+      "name": "김동선",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19611020",
+      "gender": "남",
+      "age": 64,
+      "job": "자영업",
+      "edu": [
+        "호원대학교 전기공학과 졸업"
+      ],
+      "career": [
+        "(현)부안군재향군인회회장",
+        "(현)부안군지체장애인후원회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 부안군 변산면 지서로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100163985/hakruk/20260513114148028_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5317/Hb100163985/gyungruk/20260514175332207_6.PDF"
+      ]
+    }
+  ]
+}

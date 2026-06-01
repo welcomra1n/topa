@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "순천시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158952",
+      "name": "김미연",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100158952/gicho/thumbnail.100158952.JPG?ver=2015381",
+      "birth": "19651020",
+      "gender": "여",
+      "age": 60,
+      "job": "순천시의회의원",
+      "edu": [
+        "순천제일대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(전)제8대 순천시의회 도시건설위원회 위원장",
+        "(현)제9대 순천시의회 문화경제위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 3,405만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,730만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "전라남도 순천시 연향2로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100158952/hakruk/20260319155556063_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100158952/gyungruk/20260513230913904_12.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100163949",
+      "name": "김태훈",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4604/Hb100163949/gicho/thumbnail.100163949.JPG?ver=2107957",
+      "birth": "19680321",
+      "gender": "남",
+      "age": 58,
+      "job": "순천시의회의원",
+      "edu": [
+        "전남대학교 일반대학원 법학박사과정 수료"
+      ],
+      "career": [
+        "(현)제9대 순천시의회의원",
+        "(전)광주과학기술원 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 9,923만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,798만원",
+        "체납": "139만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100163949/byeonguk/20260514132154845_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100163949/byeonguk/20260514132154953_5.PDF"
+      ],
+      "addr": "전라남도 순천시 둑실4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100163949/hakruk/20260512113542656_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4604/Hb100163949/gyungruk/20260514132155269_9.PDF"
+      ]
+    }
+  ]
+}

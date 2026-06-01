@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "경주시제2선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100159072",
+      "name": "최덕규",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4704/Hb100159072/gicho/thumbnail.100159072.JPG?ver=2015857",
+      "birth": "19680824",
+      "gender": "남",
+      "age": 57,
+      "job": "경상북도의회의원",
+      "edu": [
+        "동국대학교 법학(법학사)졸업"
+      ],
+      "career": [
+        "(현)경상북도의회의원",
+        "(현)동국대학교 경주직할동창회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "26억 1,033만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,339만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100159072/junkwa/20260323104108725_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100159072/byeonguk/20260514212725583_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100159072/byeonguk/20260514212725683_6.PDF"
+      ],
+      "addr": "경상북도 경주시 외동읍 제내사일길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100159072/hakruk/20260320105408029_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4704/Hb100159072/gyungruk/20260514212726104_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "서구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161671",
+      "name": "박용준",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100161671/gicho/thumbnail.100161671.JPG?ver=2036093",
+      "birth": "19630725",
+      "gender": "남",
+      "age": 62,
+      "job": "서구의회의원",
+      "edu": [
+        "대전대학교 정치외교학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)대전대학교 총동문회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 990만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,106만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161671/byeonguk/20260514150251970_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161671/byeonguk/20260514150252028_2.PDF"
+      ],
+      "addr": "대전광역시 서구 둔산남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161671/hakruk/20260403181830910_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100161671/gyungruk/20260514150252365_6.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162037",
+      "name": "최미자",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100162037/gicho/thumbnail.100162037.JPG?ver=2040702",
+      "birth": "19581010",
+      "gender": "여",
+      "age": 67,
+      "job": "서구의회의원",
+      "edu": [
+        "대덕대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(전)서구자원봉사협의회장",
+        "(전)사단법인자치분권연대 대전공동대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "10억 7,922만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,017만원",
+        "체납": "12만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 서구 둔산북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162037/hakruk/20260409112239017_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162037/gyungruk/20260514123522414_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162389",
+      "name": "김명현",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3003/Hb100162389/gicho/thumbnail.100162389.JPG?ver=2051636",
+      "birth": "19840802",
+      "gender": "남",
+      "age": 41,
+      "job": "정당인",
+      "edu": [
+        "배재대학교 독일어문화학과 졸업"
+      ],
+      "career": [
+        "(전)국민의힘 대전시당 조직차장",
+        "(전)새누리당 대전시당 대학생위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "745만원",
+        "체납": "141만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162389/junkwa/20260415112152839_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162389/byeonguk/20260514182002581_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162389/byeonguk/20260514182002670_2.PDF"
+      ],
+      "addr": "대전광역시 서구 둔산남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162389/hakruk/20260415112152902_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3003/Hb100162389/gyungruk/20260514181931287_1.PDF"
+      ]
+    }
+  ]
+}

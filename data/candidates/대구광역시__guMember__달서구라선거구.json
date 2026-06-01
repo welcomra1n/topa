@@ -1,0 +1,122 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "달서구라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100161637",
+      "name": "남은경",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100161637/gicho/thumbnail.100161637.JPG?ver=2035826",
+      "birth": "19680815",
+      "gender": "여",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 사회복지학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(전)사단법인 생명평화아시아 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 3,014만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "319만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 달서구 상인로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161637/hakruk/20260515210119371_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100161637/gyungruk/20260511201908524_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163028",
+      "name": "최안집",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163028/gicho/thumbnail.100163028.JPG?ver=2085768",
+      "birth": "19681221",
+      "gender": "남",
+      "age": 57,
+      "job": "정당인",
+      "edu": [
+        "대구공업대학교 사회복지경영계열 사회복지경영전공 졸업"
+      ],
+      "career": [
+        "(현)월성2동지역사회보장협의체 위원장",
+        "(전)월성1동새마을협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 2,207만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,342만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163028/byeonguk/20260511203008743_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163028/byeonguk/20260511203008840_6.PDF"
+      ],
+      "addr": "대구광역시 달서구 조암남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163028/hakruk/20260510162924444_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163028/gyungruk/20260511203009244_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163530",
+      "name": "강한곤",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163530/gicho/thumbnail.100163530.JPG?ver=2102371",
+      "birth": "19690221",
+      "gender": "남",
+      "age": 57,
+      "job": "달서구의회의원",
+      "edu": [
+        "계명대학교 대학원 졸업(경찰학박사)"
+      ],
+      "career": [
+        "(전)달서구의회 경제도시위원장",
+        "(현)달서구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "3건",
+        "재산": "15억 6,705만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,366만원",
+        "체납": "523만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163530/junkwa/20260506182904924_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163530/byeonguk/20260513150554484_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163530/byeonguk/20260513150554582_5.PDF"
+      ],
+      "addr": "대구광역시 달서구 조암남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163530/hakruk/20260506182905018_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163530/gyungruk/20260513150554935_9.PDF"
+      ]
+    }
+  ]
+}

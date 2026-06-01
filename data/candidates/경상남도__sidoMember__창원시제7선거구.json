@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제7선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154006",
+      "name": "문병선",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100154006/gicho/thumbnail.100154006.JPG?ver=1990484",
+      "birth": "19701010",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "동아대학교 대학원 체육학석사"
+      ],
+      "career": [
+        "(전)창원시자원봉사단체협의회장",
+        "(현)허성무국회의원 민생정책특보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "3억 1,353만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "477만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100154006/junkwa/20260220114255203_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100154006/byeonguk/20260514214458329_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100154006/byeonguk/20260514214458389_2.PDF"
+      ],
+      "addr": "경상남도 창원시 성산구 가음로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100154006/hakruk/20260220114255341_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100154006/gyungruk/20260514214458746_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162944",
+      "name": "박남용",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4822/Hb100162944/gicho/thumbnail.100162944.JPG?ver=2077591",
+      "birth": "19700106",
+      "gender": "남",
+      "age": 56,
+      "job": "경남도의원",
+      "edu": [
+        "국립창원대학교 대학원 중국학 석사(졸업)"
+      ],
+      "career": [
+        "(현)경상남도의회 교육위원회 위원",
+        "(전)창원시의회 국민의힘 대변인"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 1,843만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "499만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100162944/byeonguk/20260514192103786_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100162944/byeonguk/20260514192103886_2.PDF"
+      ],
+      "addr": "경상남도 창원시 성산구 창원대로1209번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100162944/hakruk/20260424183750689_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4822/Hb100162944/gyungruk/20260514214952734_5.PDF"
+      ]
+    }
+  ]
+}

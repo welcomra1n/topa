@@ -1,0 +1,87 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "공주시가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160594",
+      "name": "구본길",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19700215",
+      "gender": "남",
+      "age": 56,
+      "job": "공주시의회의원",
+      "edu": [
+        "호서대학교 경영학사(경영학 전공)"
+      ],
+      "career": [
+        "(현) 공주시의회의원",
+        "(현) 공주시지속발전가능위원회 심의위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 유구읍 명곡2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100160594/hakruk/20260325154119031_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100160594/gyungruk/20260515134832874_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158492",
+      "name": "박천수",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19611116",
+      "gender": "남",
+      "age": 64,
+      "job": "농업",
+      "edu": [
+        "유구고등학교(현 공주마이스터고등학교) 졸업"
+      ],
+      "career": [
+        "(현)(사)새마을 지도자 유구읍 협의회 회장",
+        "(현)공주시 농업정책 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 유구읍 옥화동길",
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100158492/gyungruk/20260514161907911_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157281",
+      "name": "이맹석",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19620621",
+      "gender": "남",
+      "age": 63,
+      "job": "농업",
+      "edu": [
+        "공주영명고등학교 졸업"
+      ],
+      "career": [
+        "(전)제8대 공주시의회의원",
+        "(전)공주시청 비서실장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 공주시 우성면 보흥1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100157281/hakruk/20260305165345951_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4402/Hb100157281/gyungruk/20260514180759914_9.PDF"
+      ]
+    }
+  ]
+}

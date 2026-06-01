@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "합천군다선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100162456",
+      "name": "이태련",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100162456/gicho/thumbnail.100162456.JPG?ver=2053776",
+      "birth": "19660503",
+      "gender": "여",
+      "age": 60,
+      "job": "합천군의회의원",
+      "edu": [
+        "거창전문대학 토목과 졸업"
+      ],
+      "career": [
+        "(현) 합천군의회의원",
+        "(전) 바르게살기운동 합천군협의회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,962만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "256만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 합천군 초계면 관평길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100162456/hakruk/20260416113315742_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100162456/gyungruk/20260513142522403_7.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100162456/gyungruk/20260513142522492_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162321",
+      "name": "이종철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100162321/gicho/thumbnail.100162321.JPG?ver=2049010",
+      "birth": "19630110",
+      "gender": "남",
+      "age": 63,
+      "job": "합천군의회의원",
+      "edu": [
+        "부산디지털대학교 졸업"
+      ],
+      "career": [
+        "(현) 제9대 합천군의회의원",
+        "(전) 합천군 이장연합회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 65만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "642만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100162321/junkwa/20260414140350159_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100162321/byeonguk/20260514164623385_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100162321/byeonguk/20260514164623475_5.PDF"
+      ],
+      "addr": "경상남도 합천군 적중면 양림길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100162321/hakruk/20260414140350239_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100162321/gyungruk/20260514164623754_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161126",
+      "name": "노성용",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4820/Hb100161126/gicho/thumbnail.100161126.JPG?ver=2030041",
+      "birth": "19670424",
+      "gender": "남",
+      "age": 59,
+      "job": "자영업",
+      "edu": [
+        "동의대학교 경제학과 졸업"
+      ],
+      "career": [
+        "(전) 박근혜 대통령후보 합천군 연락소장",
+        "(전) 조현룡 국회의원 합천군 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "5건",
+        "재산": "4억 6,258만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,948만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100161126/junkwa/20260508175208660_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100161126/byeonguk/20260515171429649_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100161126/byeonguk/20260515171429698_5.PDF"
+      ],
+      "addr": "경상남도 합천군 초계면 원당길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100161126/hakruk/20260508175208746_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4820/Hb100161126/gyungruk/20260515171430095_9.PDF"
+      ]
+    }
+  ]
+}

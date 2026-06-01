@@ -1,0 +1,79 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "금정구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100164997",
+      "name": "임정숙",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2612/Hb100164997/gicho/thumbnail.100164997.JPG?ver=2119648",
+      "birth": "19650125",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "동아대학교 일어일문학과 (문학사) 졸업"
+      ],
+      "career": [
+        "(현) 금정구 주민참여예산위원회 문화복지분과위원회 간사",
+        "(현) 더불어민주당 부산광역시당 교육연수위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "14억 3,200만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,339만원",
+        "체납": "10만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 금정구 금샘로229번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100164997/hakruk/20260515141232846_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100164997/gyungruk/20260515141232937_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165548",
+      "name": "권보성",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2612/Hb100165548/gicho/thumbnail.100165548.JPG?ver=2126180",
+      "birth": "19651003",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "부산대학교 경영대학원 석사과정(1학기) 재학중"
+      ],
+      "career": [
+        "(전) 장전1동 지역보장협의체 회장",
+        "(전) 금정구 축제위원회 위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "9억 1,800만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,940만원",
+        "체납": "7,496만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100165548/junkwa/20260515132111267_7.PDF"
+      ],
+      "addr": "부산광역시 금정구 수림로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100165548/hakruk/20260515132111350_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2612/Hb100165548/gyungruk/20260515132111450_9.PDF"
+      ]
+    }
+  ]
+}

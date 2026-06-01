@@ -1,0 +1,78 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "영도구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165395",
+      "name": "제정은",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2604/Hb100165395/gicho/thumbnail.100165395.JPG?ver=2119903",
+      "birth": "19711018",
+      "gender": "여",
+      "age": 54,
+      "job": "(주)토요 더이로운노인주간보호센터 시설장",
+      "edu": [
+        "부경대학교 글로벌정책대학원 행정학부(사회복지학 전공) 사회복지학 석사"
+      ],
+      "career": [
+        "(현)중구영도구지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,023만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,074만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "부산광역시 영도구 동삼로29번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100165395/hakruk/20260514190241755_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100165395/gyungruk/20260514190241846_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165386",
+      "name": "김보경",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2604/Hb100165386/gicho/thumbnail.100165386.JPG?ver=2119898",
+      "birth": "19780828",
+      "gender": "여",
+      "age": 47,
+      "job": "용진해상급유(주)대표이사",
+      "edu": [
+        "경성대학교 예술대학 무용학과 졸업"
+      ],
+      "career": [
+        "(현)한국해운조합 대의원",
+        "(현)영오션라이프 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "12억 6,067만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,286만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100165386/junkwa/20260514190624015_11.PDF"
+      ],
+      "addr": "부산광역시 영도구 중리로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100165386/hakruk/20260514190624101_12.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2604/Hb100165386/gyungruk/20260514190624203_13.PDF"
+      ]
+    }
+  ]
+}

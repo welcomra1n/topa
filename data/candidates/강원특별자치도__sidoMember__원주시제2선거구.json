@@ -1,0 +1,76 @@
+{
+  "electionType": "시·도의원",
+  "district": "원주시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155085",
+      "name": "용정순",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100155085/gicho/thumbnail.100155085.JPG?ver=1992832",
+      "birth": "19650209",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "상지대학교 대학원 사회복지학과 박사과정(재학)"
+      ],
+      "career": [
+        "(전)5·6·7대 원주시의회의원",
+        "(현)섬강초등학교 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "13억 2,995만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,997만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 지정면 가곡로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155085/hakruk/20260424091736408_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100155085/gyungruk/20260514215446156_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163177",
+      "name": "김희도",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5202/Hb100163177/gicho/thumbnail.100163177.JPG?ver=2098051",
+      "birth": "19921111",
+      "gender": "남",
+      "age": 33,
+      "job": "농업인",
+      "edu": [
+        "한국농수산대학교 특용작물학과 졸업"
+      ],
+      "career": [
+        "(전)원주시 4-H 연합회장",
+        "(전)지정면 주민자치 위원회 분과위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,778만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "27만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "강원특별자치도 원주시 지정면 신평안터길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100163177/hakruk/20260429161024733_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5202/Hb100163177/gyungruk/20260514215654913_8.PDF"
+      ]
+    }
+  ]
+}

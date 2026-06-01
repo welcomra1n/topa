@@ -1,0 +1,203 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "영천시다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154157",
+      "name": "조창호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4709/Hb100154157/gicho/thumbnail.100154157.JPG?ver=1991323",
+      "birth": "19591106",
+      "gender": "남",
+      "age": 66,
+      "job": "정당인",
+      "edu": [
+        "성운대학교 미래휴먼사회복지학부 졸업"
+      ],
+      "career": [
+        "(전)영천시의회 부의장",
+        "(현)한국마사회본사유치특별위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 4,771만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "244만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100154157/byeonguk/20260513221218972_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100154157/byeonguk/20260513221219084_5.PDF"
+      ],
+      "addr": "경상북도 영천시 동부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100154157/hakruk/20260220135850549_3.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100154157/gyungruk/20260514163025114_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159045",
+      "name": "배수예",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4709/Hb100159045/gicho/thumbnail.100159045.JPG?ver=2016357",
+      "birth": "19731218",
+      "gender": "여",
+      "age": 52,
+      "job": "영천시의회의원",
+      "edu": [
+        "대구사이버대학교 상담심리학과 졸업"
+      ],
+      "career": [
+        "(현)영천시의회 시의원",
+        "(현)대구지방법원 민사조정위원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8,004만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "559만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 영천시 봉동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100159045/hakruk/20260320101554064_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100159045/gyungruk/20260514163046204_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154616",
+      "name": "윤영한",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4709/Hb100154616/gicho/thumbnail.100154616.JPG?ver=1991330",
+      "birth": "19641013",
+      "gender": "남",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "영남대학교대학원 체육학과 체육학전공(체육학석사) 졸업"
+      ],
+      "career": [
+        "(전)사단법인 경상북도 청년연합회 초대회장",
+        "(전)효사랑봉사회 회장 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "5억 7,123만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,687만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100154616/junkwa/20260220164626233_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100154616/byeonguk/20260513221443472_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100154616/byeonguk/20260513221443582_6.PDF"
+      ],
+      "addr": "경상북도 영천시 충효로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100154616/hakruk/20260220164626436_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100154616/gyungruk/20260514163125582_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100161839",
+      "name": "김용문",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4709/Hb100161839/gicho/thumbnail.100161839.JPG?ver=2038076",
+      "birth": "19750123",
+      "gender": "남",
+      "age": 51,
+      "job": "영천시의회 의원",
+      "edu": [
+        "경희사이버대학교 사회복지전공 졸업"
+      ],
+      "career": [
+        "(현)영천시의회 윤리특별위원장",
+        "(전)영천중앙로타리클럽 총무"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9,657만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,316만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100161839/byeonguk/20260513221606943_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100161839/byeonguk/20260513221607052_7.PDF"
+      ],
+      "addr": "경상북도 영천시 중앙동1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100161839/hakruk/20260407104207556_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100161839/gyungruk/20260514163153630_1.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100159312",
+      "name": "전종천",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4709/Hb100159312/gicho/thumbnail.100159312.JPG?ver=2016479",
+      "birth": "19600911",
+      "gender": "남",
+      "age": 65,
+      "job": "정치인",
+      "edu": [
+        "영남대학교 정치행정대학 정치외교학과 졸업"
+      ],
+      "career": [
+        "(전)영천시의회부의장",
+        "(전)한나라당경북도당 홍보위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 3,264만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,678만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100159312/junkwa/20260515130250507_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100159312/byeonguk/20260513221728033_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100159312/byeonguk/20260513221728141_5.PDF"
+      ],
+      "addr": "경상북도 영천시 삼산길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100159312/hakruk/20260515130250602_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100159312/gyungruk/20260514163219846_1.PDF"
+      ]
+    }
+  ]
+}

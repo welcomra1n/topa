@@ -1,0 +1,78 @@
+{
+  "electionType": "시·도의원",
+  "district": "유성구제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160691",
+      "name": "하경옥",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100160691/gicho/thumbnail.100160691.JPG?ver=2118350",
+      "birth": "19601225",
+      "gender": "여",
+      "age": 65,
+      "job": "유성구의회의원",
+      "edu": [
+        "청주대학교 산업경영대학원 산업경영학과 졸업(경영학 석사)"
+      ],
+      "career": [
+        "(현)9대 유성구의회의원",
+        "(전)8대 유성구의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 2,875만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1,621만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "addr": "대전광역시 유성구 신성남로95번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100160691/hakruk/20260326111838737_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100160691/gyungruk/20260513155101959_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163099",
+      "name": "한형신",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg3004/Hb100163099/gicho/thumbnail.100163099.JPG?ver=2096252",
+      "birth": "19690822",
+      "gender": "여",
+      "age": 56,
+      "job": "유성구의회의원",
+      "edu": [
+        "동덕여자대학교 대학원 석사학위과정 음악학과(피아노전공)수료"
+      ],
+      "career": [
+        "(현)제9대 대전광역시 유성구 구의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "39억 1,186만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "3,043만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100163099/junkwa/20260428152636331_1.PDF"
+      ],
+      "addr": "대전광역시 유성구 엑스포로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100163099/hakruk/20260428152636422_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg3004/Hb100163099/gyungruk/20260514200249476_10.PDF"
+      ]
+    }
+  ]
+}

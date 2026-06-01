@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "동구다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156348",
+      "name": "이해서",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100156348/gicho/thumbnail.100156348.JPG?ver=2123788",
+      "birth": "19720515",
+      "gender": "여",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 국제대학원 국제지역학과 북한학전공 재학중"
+      ],
+      "career": [
+        "(전)지역아동센터 사회복지사",
+        "(현)더불어민주당 대구광역시당 여성위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2억 145만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "140만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 동구 화랑로39길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100156348/hakruk/20260514203809901_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100156348/gyungruk/20260514203809946_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162719",
+      "name": "손동한",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100162719/gicho/thumbnail.100162719.JPG?ver=2068530",
+      "birth": "19900831",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "고려대학교 일반대학원 사회복지학과 사회정책전공 석사과정 수료"
+      ],
+      "career": [
+        "(전)제21대 국회의원 보좌직원",
+        "(전)제22대 국회의원 보좌직원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 355만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "375만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162719/byeonguk/20260514214516537_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162719/byeonguk/20260514214516635_4.PDF"
+      ],
+      "addr": "대구광역시 동구 동부로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162719/hakruk/20260514214517013_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100162719/gyungruk/20260514214517101_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163428",
+      "name": "이연미",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100163428/gicho/thumbnail.100163428.JPG?ver=2100848",
+      "birth": "19620823",
+      "gender": "여",
+      "age": 63,
+      "job": "동구의회의원",
+      "edu": [
+        "경일대학교 ICT 경영학부 산업경영전공 졸업"
+      ],
+      "career": [
+        "(현)동구의회의원(9대)",
+        "(전)통장연합회사무국장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "31억 5,490만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "1억 113만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "addr": "대구광역시 동구 아양로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100163428/hakruk/20260514201020152_11.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100163428/gyungruk/20260514201020244_12.PDF"
+      ]
+    },
+    {
+      "num": 4,
+      "cnddtId": "100156948",
+      "name": "박철현",
+      "party": "개혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2702/Hb100156948/gicho/thumbnail.100156948.JPG?ver=2148207",
+      "birth": "19910405",
+      "gender": "남",
+      "age": 35,
+      "job": "정당인",
+      "edu": [
+        "계명대학교 경영대학 경영학전공 졸업"
+      ],
+      "career": [
+        "(전)공군부사관",
+        "(전)BM테크 대표이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "2,578만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "115만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100156948/byeonguk/20260515145027841_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100156948/byeonguk/20260515145027941_4.PDF"
+      ],
+      "addr": "대구광역시 동구 동북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100156948/hakruk/20260515145028308_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2702/Hb100156948/gyungruk/20260515145028407_9.PDF"
+      ]
+    }
+  ]
+}

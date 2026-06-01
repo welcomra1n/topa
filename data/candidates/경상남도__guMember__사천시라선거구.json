@@ -1,0 +1,202 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "사천시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154909",
+      "name": "여지훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100154909/gicho/thumbnail.100154909.JPG?ver=2165633",
+      "birth": "19751127",
+      "gender": "남",
+      "age": 50,
+      "job": "자영업",
+      "edu": [
+        "한려대학교 전자계산학과 제적(1996. 3.~1996.12.)"
+      ],
+      "career": [
+        "(현)더불어민주당 벌용동협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1,942만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "17만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154909/junkwa/20260508203112941_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154909/byeonguk/20260513223157453_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154909/byeonguk/20260513223157563_4.PDF"
+      ],
+      "addr": "경상남도 사천시 문선6길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154909/hakruk/20260508203426196_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100154909/gyungruk/20260513223158002_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156413",
+      "name": "김경숙",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100156413/gicho/thumbnail.100156413.JPG?ver=2002317",
+      "birth": "19601223",
+      "gender": "여",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "경상대학교 대학원 문화콘텐츠학과 졸업(문학박사)"
+      ],
+      "career": [
+        "(전)제8대 사천시의회의원",
+        "(현)경남문화예술진흥원 이사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 9,387만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "2,109만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 사천시 강청길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156413/hakruk/20260508203331271_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156413/gyungruk/20260514141848172_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156138",
+      "name": "김경민",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100156138/gicho/thumbnail.100156138.JPG?ver=1999913",
+      "birth": "19811128",
+      "gender": "남",
+      "age": 44,
+      "job": "자영업",
+      "edu": [
+        "가야대학교 국제관광학 졸업"
+      ],
+      "career": [
+        "(전)바르게살기운동 사천시협의회 부회장",
+        "(전)사천시 용산초등학교 운영위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 4,955만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1억 3,253만원",
+        "체납": "79만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156138/byeonguk/20260513224610367_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156138/byeonguk/20260513224610477_6.PDF"
+      ],
+      "addr": "경상남도 사천시 강청1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156138/hakruk/20260508203308695_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156138/gyungruk/20260513224610883_10.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100157039",
+      "name": "전재석",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100157039/gicho/thumbnail.100157039.JPG?ver=2004498",
+      "birth": "19541220",
+      "gender": "남",
+      "age": 71,
+      "job": "사천시의회의원",
+      "edu": [
+        "삼가국민학교 졸업"
+      ],
+      "career": [
+        "(현)제9대 사천시의회의원",
+        "(현)경상남도 개인개별화물 자동차 운송사업협회 이사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "18억 7,042만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "5억 5,548만원",
+        "체납": "1억 5,840만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100157039/byeonguk/20260514105054749_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100157039/byeonguk/20260514105054857_6.PDF"
+      ],
+      "addr": "경상남도 사천시 벌리3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100157039/hakruk/20260509095451083_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100157039/gyungruk/20260514105055317_10.PDF"
+      ]
+    },
+    {
+      "num": 6,
+      "cnddtId": "100156001",
+      "name": "김명석",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4807/Hb100156001/gicho/thumbnail.100156001.JPG?ver=1999002",
+      "birth": "19610418",
+      "gender": "남",
+      "age": 65,
+      "job": "농업",
+      "edu": [
+        "동명정보대학교 졸업"
+      ],
+      "career": [
+        "(현)고성그린파워발전소 우회도로 준공 추진위원장",
+        "(현)사천시 용강주공아파트 운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "6억 1,181만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "591만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156001/junkwa/20260509095348665_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156001/byeonguk/20260514111106361_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156001/byeonguk/20260514111106460_7.PDF"
+      ],
+      "addr": "경상남도 사천시 주공로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156001/hakruk/20260509095348752_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4807/Hb100156001/gyungruk/20260514111106711_10.PDF"
+      ]
+    }
+  ]
+}

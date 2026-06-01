@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "청주시제15선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156710",
+      "name": "박진희",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19710424",
+      "gender": "여",
+      "age": 55,
+      "job": "충청북도의회의원",
+      "edu": [
+        "충북대학교 인문대학 국어국문학과 졸업"
+      ],
+      "career": [
+        "(현)충청북도의회의원",
+        "(전)충북학교학부모연합회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 2순환로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100156710/hakruk/20260428091811444_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100156710/gyungruk/20260514175457862_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100155625",
+      "name": "박봉순",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19590407",
+      "gender": "남",
+      "age": 67,
+      "job": "충청북도의회의원",
+      "edu": [
+        "충북대학교 법무대학원 법학과 졸업 (법학석사)"
+      ],
+      "career": [
+        "(현)충청북도의회의원",
+        "(전)제10대충청북도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 흥덕구 가경로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100155625/hakruk/20260423200329574_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4302/Hb100155625/gyungruk/20260514175636190_8.PDF"
+      ]
+    }
+  ]
+}

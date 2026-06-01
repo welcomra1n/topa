@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "구미시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100163102",
+      "name": "이준모",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100163102/gicho/thumbnail.100163102.JPG?ver=2096323",
+      "birth": "19691210",
+      "gender": "남",
+      "age": 56,
+      "job": "정당인",
+      "edu": [
+        "구미전문대학(현 구미대학교)전자계산과 졸업"
+      ],
+      "career": [
+        "(전)디오션시스템 대표",
+        "(현)더불어민주당 경북도당 직능위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,154만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "154만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100163102/byeonguk/20260514163515107_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100163102/byeonguk/20260514163515222_2.PDF"
+      ],
+      "addr": "경상북도 구미시 송동로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100163102/hakruk/20260428152830036_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100163102/gyungruk/20260514163515640_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162123",
+      "name": "허복",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4707/Hb100162123/gicho/thumbnail.100162123.JPG?ver=2043360",
+      "birth": "19600613",
+      "gender": "남",
+      "age": 65,
+      "job": "경상북도의회의원",
+      "edu": [
+        "영남대학교행정대학원석사학위과정 졸업(행정학석사(일반행정))"
+      ],
+      "career": [
+        "(전)구미시의회 6대 의장",
+        "(현)경상북도의회의원 "
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "13억 9,236만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "7,993만원",
+        "체납": "없음",
+        "입후보": "6회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162123/junkwa/20260410115906220_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162123/byeonguk/20260514163607223_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162123/byeonguk/20260514163607261_2.PDF"
+      ],
+      "addr": "경상북도 구미시 상사동로8길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162123/hakruk/20260410115906330_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4707/Hb100162123/gyungruk/20260514163607679_6.PDF"
+      ]
+    }
+  ]
+}

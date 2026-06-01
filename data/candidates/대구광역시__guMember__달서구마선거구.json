@@ -1,0 +1,132 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "달서구마선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162525",
+      "name": "배지훈",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100162525/gicho/thumbnail.100162525.JPG?ver=2056823",
+      "birth": "19720423",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "경북대학교 법과대학 법학부 졸업"
+      ],
+      "career": [
+        "(전)달서구의회의원",
+        "(전)대경대학교 강사"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "1억 3,854만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "208만원",
+        "체납": "없음",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162525/junkwa/20260510164031229_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162525/byeonguk/20260512095227040_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162525/byeonguk/20260512095227134_4.PDF"
+      ],
+      "addr": "대구광역시 달서구 월곡로47길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162525/hakruk/20260510164031329_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100162525/gyungruk/20260512095227345_7.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163373",
+      "name": "이선주",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163373/gicho/thumbnail.100163373.JPG?ver=2100320",
+      "birth": "19561213",
+      "gender": "남",
+      "age": 69,
+      "job": "대구광역시 달서구의회 의원",
+      "edu": [
+        "경일대학교 졸업"
+      ],
+      "career": [
+        "(현)대구광역시 달서구의회 의원",
+        "(전)한국전력공사 과장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "15억 5,499만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 8,847만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163373/junkwa/20260504145018845_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163373/byeonguk/20260512095550351_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163373/byeonguk/20260512095550435_5.PDF"
+      ],
+      "addr": "대구광역시 달서구 송현로7길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163373/hakruk/20260504145018928_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163373/gyungruk/20260512095550755_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100163436",
+      "name": "김광수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2707/Hb100163436/gicho/thumbnail.100163436.JPG?ver=2100917",
+      "birth": "19770505",
+      "gender": "남",
+      "age": 49,
+      "job": "정당인",
+      "edu": [
+        "대구한의대학교 환경공학 전공/경영학 전공 졸업"
+      ],
+      "career": [
+        "(현)국민의힘 달서을 대외협력위원회 부위원장",
+        "(현)대한여성파크골프협회 대구지회 고문"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "8억 6,243만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,953만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163436/junkwa/20260504194122383_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163436/byeonguk/20260515102212664_6.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163436/byeonguk/20260515102212743_7.PDF"
+      ],
+      "addr": "대구광역시 달서구 상원로5길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163436/hakruk/20260504194122483_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2707/Hb100163436/gyungruk/20260515102213101_11.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "예산군가선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159264",
+      "name": "오현주",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19651228",
+      "gender": "여",
+      "age": 60,
+      "job": "정당인",
+      "edu": [
+        "경희사이버대학교 문화창조대학원 석사 졸업(문화예술경영 전공)"
+      ],
+      "career": [
+        "(전)더불어민주당 충남도당 홍보소통위원장",
+        "(현)국제라이온스협회 예산여성라이온스 회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 예산읍 역전로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159264/hakruk/20260322104944755_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159264/gyungruk/20260514163909127_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100159282",
+      "name": "고진석",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19680903",
+      "gender": "남",
+      "age": 57,
+      "job": "회사원",
+      "edu": [
+        "순천향대학교 공과대학 전산학과 졸업"
+      ],
+      "career": [
+        "(전)예산군자율방범연합대 대장",
+        "(전)예산초등학교  학교운영위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 예산읍 예산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159282/hakruk/20260322105049635_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159282/gyungruk/20260513141643119_16.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159270",
+      "name": "황두현",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19830101",
+      "gender": "남",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "순천향대학교 졸업 (관광경영학 전공)"
+      ],
+      "career": [
+        "(현) 국민의힘 충청남도당 청년위원회 수석 부위원장",
+        "(현) 국민의힘 예산군 당원협의회 청년위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 예산읍 향교길12번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159270/hakruk/20260325141757300_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159270/gyungruk/20260513142815090_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160750",
+      "name": "이길원",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19590907",
+      "gender": "남",
+      "age": 66,
+      "job": "예산군의회 부의장",
+      "edu": [
+        "대한유도학교 (현 용인대학교) 졸업"
+      ],
+      "career": [
+        "(전) 전국생활체조연합회 부회장",
+        "(현) 예산군의회 부의장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 예산읍 아리랑로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100160750/hakruk/20260326153810590_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100160750/gyungruk/20260513150444942_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159293",
+      "name": "김태금",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19560404",
+      "gender": "여",
+      "age": 70,
+      "job": "예산군의회의원",
+      "edu": [
+        "충남도립대학교 자치행정학과(야) 졸업"
+      ],
+      "career": [
+        "(전)예산군여성단체협의회 회장",
+        "(현)충청남도예산교육지원청 미래교육자문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 예산읍 아리랑로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159293/hakruk/20260322163036561_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159293/gyungruk/20260513142154430_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100159301",
+      "name": "박성실",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19660704",
+      "gender": "남",
+      "age": 59,
+      "job": "한일공사 대표",
+      "edu": [
+        "충남도립대학교 자치행정학과(야) 졸업"
+      ],
+      "career": [
+        "(전)예산읍내자율방범대장",
+        "(전)예산읍 향천리 이장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 예산군 예산읍 향천삽티길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159301/hakruk/20260322111628820_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4415/Hb100159301/gyungruk/20260514141538759_9.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "시·도의원",
+  "district": "진도군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160602",
+      "name": "이현명",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4619/Hb100160602/gicho/thumbnail.100160602.JPG?ver=2027181",
+      "birth": "19761020",
+      "gender": "남",
+      "age": 49,
+      "job": "진도군의회의원",
+      "edu": [
+        "조선대학교 경제학과 졸업"
+      ],
+      "career": [
+        "(전) 진도군사회복지협의회 초대 회장",
+        "(현) 진도군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "10억 9,046만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "3,043만원",
+        "체납": "315만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100160602/junkwa/20260326155042434_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100160602/byeonguk/20260515163505256_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100160602/byeonguk/20260515163505359_6.PDF"
+      ],
+      "addr": "전라남도 진도군 진도읍 동외3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100160602/hakruk/20260326155042476_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100160602/gyungruk/20260515163505725_10.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100156524",
+      "name": "장일",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4619/Hb100156524/gicho/thumbnail.100156524.JPG?ver=2002129",
+      "birth": "19560819",
+      "gender": "남",
+      "age": 69,
+      "job": "정당인",
+      "edu": [
+        "세한대학교 휴먼서비스학과(경영학전공) 졸업"
+      ],
+      "career": [
+        "(전) 제8, 9, 10대 전라남도의회의원",
+        "(전) 진도군체육회 배구협회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "4건",
+        "재산": "확인 불가",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,750만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100156524/junkwa/20260514171855597_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100156524/byeonguk/20260514173453504_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100156524/byeonguk/20260514173453544_4.PDF"
+      ],
+      "addr": "전라남도 진도군 진도읍 서문길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100156524/hakruk/20260514171855685_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4619/Hb100156524/gyungruk/20260514173453903_8.PDF"
+      ]
+    }
+  ]
+}

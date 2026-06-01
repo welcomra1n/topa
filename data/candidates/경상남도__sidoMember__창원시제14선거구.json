@@ -1,0 +1,115 @@
+{
+  "electionType": "시·도의원",
+  "district": "창원시제14선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100162017",
+      "name": "김묘정",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4825/Hb100162017/gicho/thumbnail.100162017.JPEG?ver=2039877",
+      "birth": "19750801",
+      "gender": "여",
+      "age": 50,
+      "job": "창원시의회의원",
+      "edu": [
+        "경남대학교 대학원 정치외교학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)창원시의회 더불어민주당 원내대표",
+        "(현)더불어민주당 경상남도당 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,087만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "385만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 진해구 조천북로97번가길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100162017/hakruk/20260408171353342_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100162017/gyungruk/20260515115037308_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100160772",
+      "name": "박동철",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4825/Hb100160772/gicho/thumbnail.100160772.JPG?ver=2027335",
+      "birth": "19700920",
+      "gender": "남",
+      "age": 55,
+      "job": "정당인",
+      "edu": [
+        "동아대학교 대학원 에너지·자원공학과 박사과정 수료"
+      ],
+      "career": [
+        "(현)경상남도의회의원",
+        "(현)경상남도의회 국민의힘 원내부대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "12억 3,663만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 4,180만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100160772/byeonguk/20260514202852731_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100160772/byeonguk/20260514202852808_10.PDF"
+      ],
+      "addr": "경상남도 창원시 진해구 해원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100160772/hakruk/20260326161600235_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100160772/gyungruk/20260515090801900_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155615",
+      "name": "정혜숙",
+      "party": "진보당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4825/Hb100155615/gicho/thumbnail.100155615.JPG?ver=2042788",
+      "birth": "19811220",
+      "gender": "여",
+      "age": 44,
+      "job": "정당인",
+      "edu": [
+        "경상대학교 인문대학 한문학과 제 4학년 제적(2000년 3월2일~2008년 2월12일)"
+      ],
+      "career": [
+        "(전)윤석열퇴진 창원광장 총괄상황실장",
+        "(현)여좌동 벚꽃상회 대표"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 651만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "32만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 창원시 진해구 제황로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100155615/hakruk/20260223151549313_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4825/Hb100155615/gyungruk/20260514203338071_1.PDF"
+      ]
+    }
+  ]
+}

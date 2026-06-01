@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "포항시제5선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100163417",
+      "name": "김희수",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4701/Hb100163417/gicho/thumbnail.100163417.JPG?ver=2100657",
+      "birth": "19590305",
+      "gender": "남",
+      "age": 67,
+      "job": "경상북도의회의원",
+      "edu": [
+        "동국대학교 사회과학대학원 행정학과 지방자치전공 졸업 (행정학석사)"
+      ],
+      "career": [
+        "(현)경상북도의회의원",
+        "(전)포항시 새마을회 회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "20억 4,833만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 1,869만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163417/junkwa/20260504162916302_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163417/byeonguk/20260512194144339_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163417/byeonguk/20260512194144429_6.PDF"
+      ],
+      "addr": "경상북도 포항시 북구 대안길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163417/hakruk/20260504162916385_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4701/Hb100163417/gyungruk/20260512194144819_10.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "electionType": "시·도의원",
+  "district": "아산시제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100158395",
+      "name": "조철기",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4404/Hb100158395/gicho/thumbnail.100158395.JPG?ver=2013080",
+      "birth": "19650923",
+      "gender": "남",
+      "age": 60,
+      "job": "충청남도의회의원",
+      "edu": [
+        "예산농업전문대학(현국립공주대학교) 농업과 졸업"
+      ],
+      "career": [
+        "(전)제11대 충청남도의회의원",
+        "(현)제12대 충청남도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 8,825만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,049만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158395/byeonguk/20260514132136993_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158395/byeonguk/20260514132137062_6.PDF"
+      ],
+      "addr": "충청남도 아산시 탕정면 선문로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158395/hakruk/20260316153622643_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100158395/gyungruk/20260514132137423_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162117",
+      "name": "손도신",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4404/Hb100162117/gicho/thumbnail.100162117.JPG?ver=2043332",
+      "birth": "19731210",
+      "gender": "남",
+      "age": 52,
+      "job": "(주)소명비제이씨 대표",
+      "edu": [
+        "충남산업대학교(현청운대학교) 경영학과 1년 제적 (1997.03~1997.11)"
+      ],
+      "career": [
+        "(전) 제6,7회 지방선거 옹진군수 무소속 후보",
+        "(전) 제8회 지방선거 충남도의회 아산시제5선거구 후보"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "2건",
+        "재산": "7억 8,800만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 7,217만원",
+        "체납": "486만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162117/junkwa/20260410114258532_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162117/byeonguk/20260515171630024_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162117/byeonguk/20260515171630093_5.PDF"
+      ],
+      "addr": "충청남도 아산시 탕정면 매곡로27번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162117/hakruk/20260410114258639_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4404/Hb100162117/gyungruk/20260515171630483_9.PDF"
+      ]
+    }
+  ]
+}

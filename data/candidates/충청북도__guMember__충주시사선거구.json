@@ -1,0 +1,118 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "충주시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100154964",
+      "name": "김자운",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19620109",
+      "gender": "여",
+      "age": 64,
+      "job": "충주시의회의원",
+      "edu": [
+        "중원대학교 평생학습대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)충주시의회의원",
+        "(전) 더불어민주당 충주시지역위원회 여성위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 봉방4길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100154964/hakruk/20260220160650472_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100154964/gyungruk/20260512165927527_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100156745",
+      "name": "이회수",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19630520",
+      "gender": "여",
+      "age": 63,
+      "job": "충주시의회의원",
+      "edu": [
+        "중원대학교 평생학습대학원 졸업(교육학석사)"
+      ],
+      "career": [
+        "(현)충주시의회의원",
+        "(현)민주평화통일자문회의 충주시협의회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 중원대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100156745/hakruk/20260512162454063_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100156745/gyungruk/20260512101415309_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100154326",
+      "name": "백승대",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19771026",
+      "gender": "남",
+      "age": 48,
+      "job": "유성스포츠 대표",
+      "edu": [
+        "용인대학교 체육학과 졸업"
+      ],
+      "career": [
+        "(전) 새마을지도자 문화동협의회장",
+        "(전) 민주평화통일자문회의 충주시협의회 청년분과위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 삼원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100154326/hakruk/20260219212119619_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100154326/gyungruk/20260513155316733_9.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100155972",
+      "name": "박해수",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19631223",
+      "gender": "남",
+      "age": 62,
+      "job": "충주시의회의원",
+      "edu": [
+        "극동대학교대학원 경영학과 박사과정 수료(2014.08~2017.08.)"
+      ],
+      "career": [
+        "(전) 강동대학교 겸임교수",
+        "(현) 제7대,8대,9대 충주시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 봉계1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100155972/hakruk/20260224153609015_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100155972/gyungruk/20260513160104519_14.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "electionType": "시·도의원",
+  "district": "영양군선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100155778",
+      "name": "이종열",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100155778/gicho/thumbnail.100155778.JPG?ver=1997464",
+      "birth": "19620730",
+      "gender": "남",
+      "age": 63,
+      "job": "주식회사 태성에이앤씨 대표이사",
+      "edu": [
+        "안동대학교 일반대학원 체육학과 졸업(이학박사)"
+      ],
+      "career": [
+        "(전)경상북도의회의원",
+        "(현)국민의힘 영양군당원협의회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 4,793만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,630만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100155778/byeonguk/20260513210531739_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100155778/byeonguk/20260513210531849_4.PDF"
+      ],
+      "addr": "경상북도 영양군 영양읍 옥골2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100155778/hakruk/20260223175446150_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100155778/gyungruk/20260513210532238_8.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158254",
+      "name": "윤철남",
+      "party": "무소속",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4721/Hb100158254/gicho/thumbnail.100158254.JPG?ver=2012387",
+      "birth": "19611003",
+      "gender": "남",
+      "age": 64,
+      "job": "경상북도의회의원",
+      "edu": [
+        "숭실대학교 노사관계대학원 졸업(경제학석사)"
+      ],
+      "career": [
+        "(현) 경상북도의회의원",
+        "(전) 남해화학(주) 경북북부지사장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 1,339만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "589만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100158254/byeonguk/20260513211406778_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100158254/byeonguk/20260513211406879_5.PDF"
+      ],
+      "addr": "경상북도 영양군 영양읍 낙원로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100158254/hakruk/20260507165640882_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4721/Hb100158254/gyungruk/20260513211407198_8.PDF"
+      ]
+    }
+  ]
+}

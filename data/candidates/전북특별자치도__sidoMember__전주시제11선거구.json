@@ -1,0 +1,34 @@
+{
+  "electionType": "시·도의원",
+  "district": "전주시제11선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100157972",
+      "name": "김남규",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19581007",
+      "gender": "남",
+      "age": 67,
+      "job": "무직",
+      "edu": [
+        "전북대학교 축산학과 졸업"
+      ],
+      "career": [
+        "(전)제6대 ~ 제11대 전주시의회 의원",
+        "(전)전북대학교 산학협력단 특임교수"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 전주시 덕진구 솔내로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100157972/hakruk/20260312142318123_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5302/Hb100157972/gyungruk/20260514103019639_5.PDF"
+      ]
+    }
+  ]
+}

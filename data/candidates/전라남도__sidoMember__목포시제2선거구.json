@@ -1,0 +1,86 @@
+{
+  "electionType": "시·도의원",
+  "district": "목포시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155354",
+      "name": "강성찬",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100155354/gicho/thumbnail.100155354.JPG?ver=1993987",
+      "birth": "19970106",
+      "gender": "남",
+      "age": 29,
+      "job": "정당인",
+      "edu": [
+        "동국대학교 경제학과 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전남도당 청년위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 1,235만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100155354/byeonguk/20260515112446337_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100155354/byeonguk/20260515112446437_4.PDF"
+      ],
+      "addr": "전라남도 목포시 영산로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100155354/hakruk/20260220180316379_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100155354/gyungruk/20260515112446787_8.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100165152",
+      "name": "정승욱",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4601/Hb100165152/gicho/thumbnail.100165152.JPG?ver=2122109",
+      "birth": "19610528",
+      "gender": "남",
+      "age": 65,
+      "job": "정당인",
+      "edu": [
+        "한국외국어대학교 대학원 국제관계학과 졸업(박사)"
+      ],
+      "career": [
+        "(전)김대중정부 청와대 출입기자",
+        "(전)한국외국어대학교 대학원 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "1,000만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,012만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100165152/junkwa/20260515152106562_7.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100165152/byeonguk/20260515152106212_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100165152/byeonguk/20260515152106292_4.PDF"
+      ],
+      "addr": "전라남도 목포시 백년대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100165152/hakruk/20260515152106644_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4601/Hb100165152/gyungruk/20260515152106699_9.PDF"
+      ]
+    }
+  ]
+}

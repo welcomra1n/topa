@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "장수군선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160395",
+      "name": "장정복",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19610115",
+      "gender": "남",
+      "age": 65,
+      "job": "장수군의회의원",
+      "edu": [
+        "원광보건전문대학(현,원광대학교) 임상병리과 졸업"
+      ],
+      "career": [
+        "(전)제9대 장수군의회 전반기 의장",
+        "(현)제9대 장수군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 장수군 계북면 파파실길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100160395/hakruk/20260324174751453_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100160395/gyungruk/20260513211708098_1.PDF"
+      ]
+    },
+    {
+      "num": 5,
+      "cnddtId": "100158310",
+      "name": "박용근",
+      "party": "무소속",
+      "photo": "",
+      "birth": "19600620",
+      "gender": "남",
+      "age": 65,
+      "job": "정치인",
+      "edu": [
+        "전북대학교 대학원 법학과 졸업(법학박사)"
+      ],
+      "career": [
+        "(전)기획예산처장관 정책보좌관",
+        "(현)제12대 전북특별자치도의회의원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 장수군 장수읍 하비길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100158310/hakruk/20260316143410578_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5313/Hb100158310/gyungruk/20260513212119530_1.PDF"
+      ]
+    }
+  ]
+}

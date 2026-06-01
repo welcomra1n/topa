@@ -1,0 +1,154 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "군산시사선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155759",
+      "name": "김효주",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100155759/gicho/thumbnail.100155759.JPG?ver=1997400",
+      "birth": "19790918",
+      "gender": "여",
+      "age": 46,
+      "job": "문화예술 일상 대표",
+      "edu": [
+        "한국방송통신대학교 교육학과 졸업"
+      ],
+      "career": [
+        "(현)전주지방법원 군산지원 가사조정위원",
+        "(전)군산경찰서 안보자문협의회 부회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 8,912만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "4,491만원",
+        "체납": "140만원",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 경포천로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155759/hakruk/20260501104638205_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155759/gyungruk/20260514213203460_8.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154280",
+      "name": "오승철",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100154280/gicho/thumbnail.100154280.JPG?ver=1994005",
+      "birth": "19681101",
+      "gender": "남",
+      "age": 57,
+      "job": "무직",
+      "edu": [
+        "군산대학교 산업대학원 환경공학과 졸업(공학석사)"
+      ],
+      "career": [
+        "(현)더불어민주당 전북기본사회 부위원장",
+        "(전)군산시 복지환경국 지방환경 사무관"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "11억 1,122만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,817만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154280/byeonguk/20260514212624369_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154280/byeonguk/20260514212624479_5.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 미장13길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154280/hakruk/20260501104740826_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154280/gyungruk/20260514212624849_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154098",
+      "name": "윤신애",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100154098/gicho/thumbnail.100154098.JPG?ver=1991695",
+      "birth": "19690121",
+      "gender": "여",
+      "age": 57,
+      "job": "(현)군산시의회의원",
+      "edu": [
+        "전북대학교 대학원 정치학과 박사과정 제적(1학기 이수)"
+      ],
+      "career": [
+        "(현)국립군산대학교 자율전공학부 겸임교수",
+        "(현)더불어민주당 진로교육특별위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7억 8,048만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "598만원",
+        "체납": "88만원",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 동메2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154098/hakruk/20260501104131476_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100154098/gyungruk/20260513130038730_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100155922",
+      "name": "김상윤",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5303/Hb100155922/gicho/thumbnail.100155922.JPG?ver=1998682",
+      "birth": "19680401",
+      "gender": "남",
+      "age": 58,
+      "job": "정당인",
+      "edu": [
+        "군산대학교 해양생물공학과 졸업"
+      ],
+      "career": [
+        "(전)삼학동장",
+        "(전)군산시공무원노동조합3,4,5대위원장(3선)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 9,187만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,463만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155922/byeonguk/20260513125502757_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155922/byeonguk/20260513125502861_4.PDF"
+      ],
+      "addr": "전북특별자치도 군산시 미장남로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155922/hakruk/20260501104332535_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155922/gyungruk/20260513125503191_7.PDF"
+      ]
+    }
+  ]
+}

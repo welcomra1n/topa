@@ -1,0 +1,62 @@
+{
+  "electionType": "시·도의원",
+  "district": "군산시제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155907",
+      "name": "김동구",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19640813",
+      "gender": "남",
+      "age": 61,
+      "job": "전북특별자치도의회의원",
+      "edu": [
+        "원광대학교 물리학과 졸업"
+      ],
+      "career": [
+        "(현)전북특별자치도의회의원",
+        "(현)전북특별자치도의회 첨단전략산업지원 특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 대야면 대야관통로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155907/hakruk/20260224132841544_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100155907/gyungruk/20260514205447373_9.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100157378",
+      "name": "안근",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19621203",
+      "gender": "남",
+      "age": 63,
+      "job": "뿌리기획 대표",
+      "edu": [
+        "군산대학교대학원 사법행정학과 졸업(법학박사)"
+      ],
+      "career": [
+        "(전)군산시의회의원(4대)",
+        "(전)군산대학교 법학과 겸임교수"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 군산시 양안2길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100157378/hakruk/20260306155256765_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5303/Hb100157378/gyungruk/20260514210107492_8.PDF"
+      ]
+    }
+  ]
+}

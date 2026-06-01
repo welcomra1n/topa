@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "영천시제1선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100163884",
+      "name": "이춘우",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4709/Hb100163884/gicho/thumbnail.100163884.JPG?ver=2115007",
+      "birth": "19700312",
+      "gender": "남",
+      "age": 56,
+      "job": "경상북도의회의원",
+      "edu": [
+        "영남대학교 대학원 박사학위과정 경영학과 운영관리전공 졸업(경영학박사)"
+      ],
+      "career": [
+        "(현)제12대 경북도의회 후반기 의회운영위원회 위원장",
+        "(전)제5·6·7대 영천시의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 6,907만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,776만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100163884/byeonguk/20260513220213989_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100163884/byeonguk/20260513220214072_6.PDF"
+      ],
+      "addr": "경상북도 영천시 북안면 운북로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100163884/hakruk/20260513221843192_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4709/Hb100163884/gyungruk/20260514163558837_1.PDF"
+      ]
+    }
+  ]
+}

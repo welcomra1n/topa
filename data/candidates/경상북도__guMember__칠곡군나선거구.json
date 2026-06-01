@@ -1,0 +1,84 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "칠곡군나선거구",
+  "candidates": [
+    {
+      "num": 2,
+      "cnddtId": "100159793",
+      "name": "이진구",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100159793/gicho/thumbnail.100159793.JPG?ver=2018284",
+      "birth": "19631221",
+      "gender": "남",
+      "age": 62,
+      "job": "건설업",
+      "edu": [
+        "경운대학교 서비스경영학과 재학중"
+      ],
+      "career": [
+        "(전)칠곡소방서 의용소방대 연합회장",
+        "(현)동명면 체육회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6억 1,093만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,642만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159793/byeonguk/20260513164428789_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159793/byeonguk/20260513164428898_5.PDF"
+      ],
+      "addr": "경상북도 칠곡군 동명면 금암중앙길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159793/hakruk/20260322161338728_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159793/gyungruk/20260513191822169_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162465",
+      "name": "이상승",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100162465/gicho/thumbnail.100162465.JPG?ver=2054012",
+      "birth": "19710921",
+      "gender": "남",
+      "age": 54,
+      "job": "칠곡군의회의원",
+      "edu": [
+        "경북대학교 행정대학원 재학중(석사과정)"
+      ],
+      "career": [
+        "(전)8대 칠곡군의회의원",
+        "(현)칠곡군의회의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "5억 2,118만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "65만원",
+        "체납": "93만원",
+        "입후보": "3회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162465/byeonguk/20260514114410194_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162465/byeonguk/20260514114410306_6.PDF"
+      ],
+      "addr": "경상북도 칠곡군 동명면 금암중앙길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162465/hakruk/20260416140914230_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162465/gyungruk/20260514114410714_10.PDF"
+      ]
+    }
+  ]
+}

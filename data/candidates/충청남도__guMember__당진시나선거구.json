@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "당진시나선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155055",
+      "name": "김초롱",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19890912",
+      "gender": "여",
+      "age": 36,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 졸업 사학(전공), 국어국문학(복수전공), 신문방송학(부전공)"
+      ],
+      "career": [
+        "(현)더불어민주당 정책위원회 부의장",
+        "(현)민주평화통일자문회의 당진시협의회 자문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 먹거리길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100155055/hakruk/20260220163210278_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100155055/gyungruk/20260514220900242_8.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100156806",
+      "name": "문선이",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19580930",
+      "gender": "여",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "공주대학교 교육대학원 평생교육전공 졸업(현 국립공주대학교)"
+      ],
+      "career": [
+        "(전)당진1동 통장협의회 회장",
+        "(현)해나루시민학교 교장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 계성3길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100156806/hakruk/20260514221155760_8.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100156806/gyungruk/20260514221155861_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161543",
+      "name": "서영훈",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19660123",
+      "gender": "남",
+      "age": 60,
+      "job": "당진시의회의원",
+      "edu": [
+        "단국대학교 정책경영대학원 행정학과 졸업(행정학 석사)"
+      ],
+      "career": [
+        "(전)당진시의회 의장",
+        "(전)당진시의회 예산결산.행정감사 특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청남도 당진시 대덕1로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161543/hakruk/20260403092423926_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4416/Hb100161543/gyungruk/20260514220958863_11.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "완주군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165584",
+      "name": "이미경",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19640723",
+      "gender": "여",
+      "age": 61,
+      "job": "정당인",
+      "edu": [
+        "군장대학교 호텔외식조리과 졸업"
+      ],
+      "career": [
+        "(전)이서면주민자치위원회 부위원장",
+        "(현)완주군체육회 여성체육회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 완주군 이서면 반교로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100165584/hakruk/20260515125133674_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100165584/gyungruk/20260515125133784_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100165586",
+      "name": "최은규",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19811002",
+      "gender": "남",
+      "age": 44,
+      "job": "회사원",
+      "edu": [
+        "전북대학교 공과대학 기계항공 시스템공학부(기계설계공학) 졸업"
+      ],
+      "career": [
+        "(현)더불어민주당 전북특별자치도당 환경생태특별위원장",
+        "(현)민주평화통일자문회의자문위원"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 완주군 삼례읍 삼봉3로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100165586/hakruk/20260515132231660_9.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100165586/gyungruk/20260515132231751_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100165016",
+      "name": "이효진",
+      "party": "조국혁신당",
+      "photo": "",
+      "birth": "19820708",
+      "gender": "여",
+      "age": 43,
+      "job": "정당인",
+      "edu": [
+        "전북대학교 농업경제학과 박사과정 수료"
+      ],
+      "career": [
+        "(전)완주소셜굿즈센터센터장",
+        "(현)조국혁신당 전북특별자치도당 대변인"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "전북특별자치도 완주군 용진읍 간중길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100165016/hakruk/20260514213819776_10.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5310/Hb100165016/gyungruk/20260514213819834_11.PDF"
+      ]
+    }
+  ]
+}

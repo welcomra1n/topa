@@ -1,0 +1,164 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "칠곡군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100159502",
+      "name": "이영석",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100159502/gicho/thumbnail.100159502.JPG?ver=2016967",
+      "birth": "19610810",
+      "gender": "남",
+      "age": 64,
+      "job": "농업인",
+      "edu": [
+        "동국대학교 국어국문학 졸업"
+      ],
+      "career": [
+        "(전)북삼읍 이장협의회장",
+        "(전)칠곡인문학마을협의회장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "6,187만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "289만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159502/byeonguk/20260513164000609_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159502/byeonguk/20260513164000710_4.PDF"
+      ],
+      "addr": "경상북도 칠곡군 북삼읍 칠곡대로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159502/hakruk/20260322110036702_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159502/gyungruk/20260513191038974_1.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162526",
+      "name": "오용만",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100162526/gicho/thumbnail.100162526.JPG?ver=2056943",
+      "birth": "19690610",
+      "gender": "남",
+      "age": 56,
+      "job": "칠곡군 군의원",
+      "edu": [
+        "경북과학대학교 사회복지과 졸업"
+      ],
+      "career": [
+        "(현)칠곡군 군의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "3억 8,632만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1억 2,696만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162526/byeonguk/20260513192123186_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162526/byeonguk/20260513192123275_6.PDF"
+      ],
+      "addr": "경상북도 칠곡군 북삼읍 인강1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162526/hakruk/20260417145123161_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162526/gyungruk/20260513192123666_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100162617",
+      "name": "김태희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100162617/gicho/thumbnail.100162617.JPG?ver=2061441",
+      "birth": "19640816",
+      "gender": "남",
+      "age": 61,
+      "job": "자영업",
+      "edu": [
+        "대구대학교 사범대학 수학교육과 졸업"
+      ],
+      "career": [
+        "(현)칠곡군의회 행정복지위원장",
+        "(전)경북학원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "4억 8,717만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,667만원",
+        "체납": "없음",
+        "입후보": "1회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162617/junkwa/20260420163018250_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162617/byeonguk/20260513203647204_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162617/byeonguk/20260513203647285_6.PDF"
+      ],
+      "addr": "경상북도 칠곡군 약목면 복성13길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162617/hakruk/20260420163018358_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100162617/gyungruk/20260513203647694_10.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100159042",
+      "name": "이기훈",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4717/Hb100159042/gicho/thumbnail.100159042.JPG?ver=2016102",
+      "birth": "19730825",
+      "gender": "남",
+      "age": 52,
+      "job": "나무의사",
+      "edu": [
+        "대구대학교 행정대학원 부동산학과 졸업(부동산학 석사)"
+      ],
+      "career": [
+        "(현) (사)한국후계농업경영인 칠곡군연합회 정책부회장",
+        "(현) (사)한국나무의사협회 대의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "4억 288만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "197만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159042/byeonguk/20260513193339016_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159042/byeonguk/20260513193339097_5.PDF"
+      ],
+      "addr": "경상북도 칠곡군 약목면 약목로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159042/hakruk/20260322115203181_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4717/Hb100159042/gyungruk/20260513193339466_9.PDF"
+      ]
+    }
+  ]
+}

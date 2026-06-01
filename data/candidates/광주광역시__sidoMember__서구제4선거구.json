@@ -1,0 +1,45 @@
+{
+  "electionType": "시·도의원",
+  "district": "서구제4선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156009",
+      "name": "심철의",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg2902/Hb100156009/gicho/thumbnail.100156009.JPG?ver=1999024",
+      "birth": "19731029",
+      "gender": "남",
+      "age": 52,
+      "job": "제9대 광주광역시의원",
+      "edu": [
+        "고려대학교 정경대학 정치외교학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 광주광역시당 대변인",
+        "(전) 제9대 광주광역시의회 전반기 부의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "9억 7,869만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "5,610만원",
+        "체납": "37만원",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100156009/byeonguk/20260512164318695_5.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100156009/byeonguk/20260512164318778_6.PDF"
+      ],
+      "addr": "광주광역시 서구 화운로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100156009/hakruk/20260224163752994_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg2902/Hb100156009/gyungruk/20260512164319114_10.PDF"
+      ]
+    }
+  ]
+}

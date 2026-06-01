@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "충주시바선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155575",
+      "name": "김원일",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19670625",
+      "gender": "남",
+      "age": 58,
+      "job": "충주관광협회 사무장",
+      "edu": [
+        "청주대학교 관광경영학과 졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 충주지역위원회 관광특별위원장",
+        "(전) 충주시청 체험관광센터장 (6급 임기제)"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 금릉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100155575/hakruk/20260223145003377_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100155575/gyungruk/20260512162135809_9.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100154736",
+      "name": "정석훈",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19700803",
+      "gender": "남",
+      "age": 55,
+      "job": "자영업",
+      "edu": [
+        "충주대학교 건축공학과(현 국립한국교통대학교)졸업"
+      ],
+      "career": [
+        "(현) 더불어민주당 중앙당 전략기획위원회 부위원장",
+        "(현) 제22기 민주평화통일자문회의 충주시협의회 기획분과위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 행정1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100154736/hakruk/20260220154319424_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100154736/gyungruk/20260512093927778_11.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100157970",
+      "name": "김영석",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19610113",
+      "gender": "남",
+      "age": 65,
+      "job": "충주시의회의원",
+      "edu": [
+        "충주공업전문대학(현 국립한국교통대학교) 건축과 졸업"
+      ],
+      "career": [
+        "(전)칠금금릉동 주민자치위원회 위원장",
+        "(전)목행용탄동 바르게살기위원회 위원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 충주시 금릉로",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100157970/hakruk/20260312102901626_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4303/Hb100157970/gyungruk/20260512095254459_12.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "electionType": "시·도의원",
+  "district": "무안군제2선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156458",
+      "name": "이정운",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4621/Hb100156458/gicho/thumbnail.100156458.JPEG?ver=2001587",
+      "birth": "19581015",
+      "gender": "남",
+      "age": 67,
+      "job": "정당인",
+      "edu": [
+        "초당대학교 산업대학원 사회복지상담학과 졸업(사회복지학석사)"
+      ],
+      "career": [
+        "(전)무안군청 지방행정사무관",
+        "(전)제8대 무안군의회 전반기의장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "5억 1,616만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "152만원",
+        "체납": "없음",
+        "입후보": "2회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100156458/junkwa/20260227132233072_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100156458/byeonguk/20260513191649178_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100156458/byeonguk/20260513191649265_5.PDF"
+      ],
+      "addr": "전라남도 무안군 삼향읍 남악5로72번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100156458/hakruk/20260227155137922_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4621/Hb100156458/gyungruk/20260513191649577_8.PDF"
+      ]
+    }
+  ]
+}

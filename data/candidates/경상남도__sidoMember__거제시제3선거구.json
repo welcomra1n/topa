@@ -1,0 +1,80 @@
+{
+  "electionType": "시·도의원",
+  "district": "거제시제3선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100156173",
+      "name": "김성갑",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100156173/gicho/thumbnail.100156173.JPG?ver=2112787",
+      "birth": "19720301",
+      "gender": "남",
+      "age": 54,
+      "job": "정당인",
+      "edu": [
+        "경남대학교 행정대학원 석사과정 사회복지학과 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(전)제11대 경남도의원 (전반기경제환경위원장)",
+        "(전)제7대 거제시의원 (후반기총무사회위원장)"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "8억 6,930만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "1,166만원",
+        "체납": "없음",
+        "입후보": "4회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100156173/byeonguk/20260513230113788_1.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100156173/byeonguk/20260513230113907_2.PDF"
+      ],
+      "addr": "경상남도 거제시 거제중앙로13길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100156173/hakruk/20260225144348739_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100156173/gyungruk/20260513230114346_6.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100161294",
+      "name": "양정연",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4810/Hb100161294/gicho/thumbnail.100161294.JPG?ver=2112741",
+      "birth": "19680201",
+      "gender": "여",
+      "age": 58,
+      "job": "자영업",
+      "edu": [
+        "한국방송통신대학교 도시콘텐츠 · 관광학과 졸업"
+      ],
+      "career": [
+        "(현)거제시요트협회 회장",
+        "(현)경남주민참여예산위원회 부위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 325만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "6,382만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상남도 거제시 거제중앙로23길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100161294/hakruk/20260331174235271_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4810/Hb100161294/gyungruk/20260513224831016_2.PDF"
+      ]
+    }
+  ]
+}

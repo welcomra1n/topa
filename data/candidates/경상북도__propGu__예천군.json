@@ -1,0 +1,41 @@
+{
+  "electionType": "구·시·군의원 비례",
+  "district": "예천군",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100165650",
+      "name": "전선희",
+      "party": "국민의힘",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg4712/Hb100165650/gicho/thumbnail.100165650.JPEG?ver=2126396",
+      "birth": "19620914",
+      "gender": "여",
+      "age": 63,
+      "job": "자영업",
+      "edu": [
+        "동양대학교 정보대학원 사회복지학과 졸업(사회복지학 석사)"
+      ],
+      "career": [
+        "(현)국민의힘 안동예천당원협의회 예천군여성위원회 부위원장",
+        "(전)예천군다문화센터 센터장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "1억 4,151만원",
+        "병역": "해당없음(비대상)",
+        "세금납부": "662만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "addr": "경상북도 예천군 예천읍 밤나무골길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100165650/hakruk/20260515142817714_3.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4712/Hb100165650/gyungruk/20260515142615644_8.PDF"
+      ]
+    }
+  ]
+}

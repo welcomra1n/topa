@@ -1,0 +1,126 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "고창군다선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100160121",
+      "name": "강상원",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5316/Hb100160121/gicho/thumbnail.100160121.JPEG?ver=2020875",
+      "birth": "19600414",
+      "gender": "남",
+      "age": 66,
+      "job": "무직",
+      "edu": [
+        "조선대학교 보건대학원 졸업(보건학석사)"
+      ],
+      "career": [
+        "(전)조선대학교 총무처장",
+        "(현)더불어민주당 정읍·고창 지역위원회 따뜻한복지특별위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "16억 7,643만원",
+        "병역": "군복무를 마치지 아니한 사람",
+        "세금납부": "1,694만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100160121/byeonguk/20260514213135585_3.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100160121/byeonguk/20260514213135704_4.PDF"
+      ],
+      "addr": "전북특별자치도 고창군 공음면 장곡회룡길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100160121/hakruk/20260323173830071_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100160121/gyungruk/20260514213136041_7.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100162068",
+      "name": "임정호",
+      "party": "더불어민주당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5316/Hb100162068/gicho/thumbnail.100162068.JPG?ver=2041234",
+      "birth": "19581125",
+      "gender": "남",
+      "age": 67,
+      "job": "고창군의회의원",
+      "edu": [
+        "전북대학교 농업생명과학대학 농생명과학과 졸업"
+      ],
+      "career": [
+        "(전) 제9대 전반기 고창군의회의장",
+        "(현) 전북특별자치도 고창군의회의원"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "1건",
+        "재산": "7억 111만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "2,951만원",
+        "체납": "없음",
+        "입후보": "5회"
+      },
+      "gongboPdf": "",
+      "crimePdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100162068/junkwa/20260409171845360_1.PDF"
+      ],
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100162068/byeonguk/20260514213755303_9.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100162068/byeonguk/20260514213755370_10.PDF"
+      ],
+      "addr": "전북특별자치도 고창군 공음면 수원길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100162068/hakruk/20260409171845404_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100162068/gyungruk/20260514213755661_13.PDF"
+      ]
+    },
+    {
+      "num": 3,
+      "cnddtId": "100163899",
+      "name": "정관진",
+      "party": "조국혁신당",
+      "photo": "http://cdn.nec.go.kr/photo_20260603/Gsg5316/Hb100163899/gicho/thumbnail.100163899.JPG?ver=2106861",
+      "birth": "19690929",
+      "gender": "남",
+      "age": 56,
+      "job": "농업",
+      "edu": [
+        "전북대학교 농업생명과학대학 농생명과학과 졸업"
+      ],
+      "career": [
+        "(전)대산면 청년회장",
+        "(전)제10,11회 고창수박축제 위원장"
+      ],
+      "pledges": [],
+      "disclosure": {
+        "전과": "없음",
+        "재산": "7,193만원",
+        "병역": "군복무를 마친사람",
+        "세금납부": "640만원",
+        "체납": "없음",
+        "입후보": "0회"
+      },
+      "gongboPdf": "",
+      "militaryPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100163899/byeonguk/20260515102629378_4.PDF",
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100163899/byeonguk/20260515102629493_5.PDF"
+      ],
+      "addr": "전북특별자치도 고창군 대산면 계룡1길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100163899/hakruk/20260515120740002_4.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg5316/Hb100163899/gyungruk/20260515132921525_1.PDF"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "electionType": "구·시·군의원",
+  "district": "청주시라선거구",
+  "candidates": [
+    {
+      "num": 1,
+      "cnddtId": "100155915",
+      "name": "박승찬",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19800116",
+      "gender": "남",
+      "age": 46,
+      "job": "청주시의회의원",
+      "edu": [
+        "충북대학교 세종국가정책대학원(석사) 정책학과 재학중"
+      ],
+      "career": [
+        "(현) 남성초등학교 총동문회 부회장",
+        "(현) 더불어민주당 교육연수원 부원장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 서원구 1순환로1137번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100155915/hakruk/20260304163231383_1.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100155915/gyungruk/20260513124320566_10.PDF"
+      ]
+    },
+    {
+      "num": 1,
+      "cnddtId": "100161826",
+      "name": "임은성",
+      "party": "더불어민주당",
+      "photo": "",
+      "birth": "19670322",
+      "gender": "여",
+      "age": 59,
+      "job": "청주시의회의원",
+      "edu": [
+        "러시아 상트페테르부르크 국립음악원 졸업 피아노전공(1997.09~2002.06)"
+      ],
+      "career": [
+        "(전) 청주시의회 복지교육위원회 위원장",
+        "(현) 청주시의회 더불어민주당 원내대표"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 서원구 매봉로2번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100161826/hakruk/20260407134138734_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100161826/gyungruk/20260512141346020_9.PDF"
+      ]
+    },
+    {
+      "num": 2,
+      "cnddtId": "100158073",
+      "name": "김재년",
+      "party": "국민의힘",
+      "photo": "",
+      "birth": "19670517",
+      "gender": "남",
+      "age": 59,
+      "job": "회사원",
+      "edu": [
+        "성균관대학교 문헌정보학과 졸업"
+      ],
+      "career": [
+        "(현) 청주서부소방서 의용소방대 산남지역대장",
+        "(전) 국민의힘 청주시서원구당원협의회 사무국장"
+      ],
+      "pledges": [],
+      "disclosure": null,
+      "gongboPdf": "",
+      "addr": "충청북도 청주시 서원구 매봉로12번길",
+      "eduPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100158073/hakruk/20260313132443679_2.PDF"
+      ],
+      "careerPdf": [
+        "http://info.nec.go.kr/unielec_pdf_file/20260603/open/Gsg4314/Hb100158073/gyungruk/20260512215403055_15.PDF"
+      ]
+    }
+  ]
+}
