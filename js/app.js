@@ -543,7 +543,12 @@ function buildAnchors(groups) {
     }).join('');
     return `<div class="anchor-sub" data-sec="${g.secId}"><a class="anchor-sub-h" data-anchor="${g.secId}" href="#${g.secId}">${g.label} <span class="ash-n">${g.cands.length}</span></a><div class="anchor-sub-row">${items}</div></div>`;
   }).join('');
-  return `<nav class="anchor-bar grouped" aria-label="선거구·후보 바로가기">
+  const totalCands = groups.reduce((s, g) => s + g.cands.length, 0);
+  return `<nav class="anchor-bar grouped collapsed" aria-label="선거구·후보 바로가기">
+    <button class="anchor-toggle" type="button" aria-expanded="false">
+      <span class="anchor-toggle-label">후보 목록 (${groups.length}그룹 · ${totalCands}명)</span>
+      <span class="anchor-toggle-icon">▾</span>
+    </button>
     <div class="anchor-lists">${lists}</div>
   </nav>`;
 }
@@ -928,6 +933,14 @@ document.addEventListener('click', (e) => {
       dongPickedSession.delete(path[1]);
       go([path[0], path[1]]);  // ballot로 이동 → picker 자동 표시
     }
+    return;
+  }
+  const tog = e.target.closest('.anchor-toggle');
+  if (tog) {
+    e.preventDefault();
+    const bar = tog.closest('.anchor-bar');
+    const collapsed = bar.classList.toggle('collapsed');
+    tog.setAttribute('aria-expanded', String(!collapsed));
     return;
   }
   const anc = e.target.closest('.anchor-chip, .anchor-sub-h');

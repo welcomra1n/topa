@@ -186,6 +186,17 @@ body {
 /* 선거구별 후보 리스트 (탭 제거, 항상 그룹 노출) */
 .anchor-lists { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
 @media (max-width: 560px) { .anchor-lists { grid-template-columns: 1fr; } }
+
+.anchor-toggle {
+  font: inherit; font-size: 13px; font-weight: 700; color: var(--ink);
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  width: 100%; padding: 8px 12px; cursor: pointer;
+  background: var(--shade-1); border: 1.5px solid var(--shade-3); border-radius: 8px;
+}
+.anchor-toggle:hover { background: var(--shade-2); }
+.anchor-toggle-icon { font-size: 14px; transition: transform 0.2s; }
+.anchor-bar.collapsed .anchor-toggle-icon { transform: rotate(-90deg); }
+.anchor-bar.collapsed .anchor-lists { display: none; }
 .anchor-sub {
   display: flex; flex-direction: column; gap: 8px;
   padding: 10px 12px; background: var(--shade-1);
